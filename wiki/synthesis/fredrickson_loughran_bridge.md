@@ -64,3 +64,19 @@
 **Open question the wiki cannot yet answer:** Does resonance during disagreement scale from dyads to groups, and how would one measure it between traditions?
 
 **Wikilinks (sewing, 2026-11-15):** [[2026-11-12_fredrickson_positivity-resonance-couples-health-longevity]]
+
+
+---
+
+## Connection across difference
+*Sewing Agent, 2026-11-29*
+
+**Orphaned page at the intersection:** `inbox/proposals/pending/2026-11-26_fredrickson_opening-to-connection-compassion-across-difference.md` (0 backlinks).
+
+**Why it sits here:** Fredrickson applies positivity resonance to group boundaries ("us vs. them"). That is the condition C2A2 needs for inter-tradition dialogue.
+
+**Synthesis claim.** Broadened attention from shared positive moments may be the affective precondition for understanding a rival tradition from inside.
+
+**Open question the wiki cannot yet answer:** Does positivity resonance across a tradition boundary raise accurate understanding of the other tradition, or only liking? The wiki has no measure that separates the two.
+
+**Wikilinks (sewing, 2026-11-29):** [[2026-11-26_fredrickson_opening-to-connection-compassion-across-difference]]

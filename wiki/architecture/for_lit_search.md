@@ -29939,3 +29939,53 @@ Not re-filed (standing unconsumed blocks): MONITOR-701..709, 687 (11-15); 697..7
 *2026-11-27 (cloud-lit-2026-11-27): null run, queue empty for new intake. No 14a/14b pass since the 11-22 local pass (assumptions.md/presumptions.md unchanged since 2026-11-23T04:43Z; max ASSUMPTION-2166, PRESUMPTION-1263). queue_scan.py output identical to 11-25/11-26: 159 bare literature-lane items (2026-07: 120, 2026-08: 6, 2026-10: 11, 2026-11: 22), all 2026-07/08 backlog or 15d re-trigger cohorts, untouched per standing scope; ASSUMPTION-2109 searched-not-dispositioned is the same parser artifact noted 11-25, not a real undispositioned item. Lock not taken; no searches run, no result files written.*
 
 *2026-11-28 (cloud-lit-2026-11-28): null run, queue empty for new intake. No 14a/14b registration since the 11-22 local pass (assumptions.md/presumptions.md unchanged since 2026-11-23T04:43Z; today's 14a changelog 2026-11-28_changes.md is a run-status note, registries untouched). queue_scan.py output identical to 11-25..11-27: 159 bare literature-lane items (2026-07: 120, 2026-08: 6, 2026-10: 11, 2026-11: 22), all backlog or 15d re-trigger cohorts, untouched per standing scope; ASSUMPTION-2109 searched-not-dispositioned is the known parser artifact. Lock not taken; no searches run, no result files written.*
+
+*2026-11-29 (cloud-lit-2026-11-29): null run, queue empty for new intake. No 14a/14b registration since the 11-22 local pass (assumptions.md/presumptions.md unchanged since 2026-11-23T04:43Z; max ASSUMPTION-2166, PRESUMPTION-1263; changelog 2026-11-29_changes.md is a run-status note, registries untouched). queue_scan.py output identical to 11-25..11-28: 159 bare literature-lane items (2026-07: 120, 2026-08: 6, 2026-10: 11, 2026-11: 22), all backlog or 15d re-trigger cohorts, untouched per standing scope; ASSUMPTION-2109 searched-not-dispositioned is the known parser artifact. Lock not taken; no searches run, no result files written.*
+
+## 2026-11-29 — 15d Periodic Monitor: weekly re-triggers (weekly cycle only; day 29, monthly not due)
+
+*15d re-trigger only; no evidence evaluated. Each entry confirmed overdue from its own first-check date; none carries a later 15c status note. Lane = 15d's reading where 15c gave no routing note (EMPIRICAL where the only route named is an in-house count, sample or viewer check; restatement + wiki-use routes kept [QUEUED], per the committed 11-22 precedent for 721/722).*
+
+[ASSUMPTION] ASSUMPTION-2141: (see MONITOR-724 in monitor_queue.md)
+  Status: [QUEUED] [RE-TRIGGER by 15d: 2026-11-29, cycle 1]
+  Provenance: Chain=[14a->15a,15b->15c->15d]; Priority: Low
+  Cycle: 0 -> 1; Last checked: 2026-11-29; Next 15d check: 2026-12-06
+  Owed (15c): a full read of Rosa's Resonance (relational restatement). Wiki-use check: 'slow resonator' used as mechanism or cell/community scales linked as one process -> REVISE (REVISE-543).
+  Evidence trajectory: Baseline (first 15d cycle); no search since 15c disposition. Due since 2026-11-26.
+
+[ASSUMPTION] ASSUMPTION-2147: (see MONITOR-725 in monitor_queue.md)
+  Status: [QUEUED] [RE-TRIGGER by 15d: 2026-11-29, cycle 1]
+  Provenance: Chain=[14a->15a,15b->15c->15d]; Priority: Low
+  Cycle: 0 -> 1; Last checked: 2026-11-29; Next 15d check: 2026-12-06
+  Owed (15c): restatement with independently judged novel joint output as the marker. In-house limb: whether any C2A2 health metric scores falling friction or agreement rate as success -> REVISE.
+  Evidence trajectory: Baseline (first 15d cycle); no search since 15c disposition. Due since 2026-11-27.
+
+[ASSUMPTION] ASSUMPTION-2149: (see MONITOR-726 in monitor_queue.md)
+  Status: [QUEUED-EMPIRICAL] [RE-TRIGGER by 15d: 2026-11-29, cycle 1]
+  Provenance: Chain=[14a->15a,15b->15c->15d]; Priority: Low
+  Cycle: 0 -> 1; Last checked: 2026-11-29; Next 15d check: 2026-12-06
+  Owed (15c): in-house only: matched near-peer vs expert comparison at a later workshop (engagement and learning). Wiki-use check: near-peers used to replace expert sessions -> REVISE.
+  Evidence trajectory: Baseline (first 15d cycle); no search since 15c disposition. Due since 2026-11-27.
+
+[ASSUMPTION] ASSUMPTION-2153: (see MONITOR-727 in monitor_queue.md)
+  Status: [QUEUED] [RE-TRIGGER by 15d: 2026-11-29, cycle 1]
+  Provenance: Chain=[14a->15a,15b->15c->15d]; Priority: Medium
+  Cycle: 0 -> 1; Last checked: 2026-11-29; Next 15d check: 2026-12-06
+  Owed (15c): published representational convergence across models trained on disjoint data (different-language corpora, non-human sensor data); REVISE if convergence vanishes off the shared distribution or design text uses it as proof of shared ground (REVISE-546).
+  Evidence trajectory: Baseline (first 15d cycle); no search since 15c disposition. Due since 2026-11-28.
+
+[ASSUMPTION] ASSUMPTION-2157: (see MONITOR-728 in monitor_queue.md)
+  Status: [QUEUED] [RE-TRIGGER by 15d: 2026-11-29, cycle 1]
+  Provenance: Chain=[14a->15a,15b->15c->15d]; Priority: Low
+  Cycle: 0 -> 1; Last checked: 2026-11-29; Next 15d check: 2026-12-06
+  Owed (15c): restatement on peer-reviewed grounding (e.g., Lazer & Friedman 2007), Bloom as pointer only; REVISE if Bloom adopted as grounding or tournament/resource-shifting enters design text.
+  Evidence trajectory: Baseline (first 15d cycle); no search since 15c disposition. Due since 2026-11-28.
+
+[ASSUMPTION] ASSUMPTION-2161: (see MONITOR-729 in monitor_queue.md)
+  Status: [QUEUED-EMPIRICAL] [RE-TRIGGER by 15d: 2026-11-29, cycle 1]
+  Provenance: Chain=[14a->15a,15b->15c->15d]; Priority: Low
+  Cycle: 0 -> 1; Last checked: 2026-11-29; Next 15d check: 2026-12-06
+  Owed (15c): viewer check only: on film 2, do viewers correctly identify what was synthesized. Wiki-use check: disclosure justified by trust preservation -> REVISE (REVISE-548).
+  Evidence trajectory: Baseline (first 15d cycle); no search since 15c disposition. Due since 2026-11-29.
+
+Not re-filed (standing unconsumed blocks): MONITOR-710..723 (11-22); 701..709, 687 (11-15); 697..700, 656 (11-08); 696 (11-01); the 2026-10-25, 10-18 and 10-11 cohorts. Not duplicated; cycle counts held (precedent 09-20..11-22).

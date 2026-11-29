@@ -21,3 +21,19 @@
 **Synthesis claim.** Read carelessly this contradicts broaden-and-build; read carefully it is a test case the theory may pass. Broaden-and-build predicts that positive emotion widens the thought-action repertoire. If the widening includes the capacity to inhabit states previously avoided, then increased tolerance for sorrow is a *predicted* consequence of flourishing rather than an exception to it — and Fredrickson's framework would have absorbed a contemplative claim without modification. If the theory instead requires that negative affect be reduced rather than better tolerated, the boundary is real and should be named.
 
 **Open question the wiki cannot yet answer.** Does the framework have an operational distinction between *reduced* negative affect and *better-tolerated* negative affect? The measurement instruments were built to detect the former. If they cannot separate the two, this test cannot be run with existing apparatus, and that is a finding about the instruments rather than about either tradition.
+
+
+---
+
+## Resonance builds structure
+*Sewing Agent, 2026-11-29*
+
+**Orphaned page at the intersection:** `inbox/2026-11-25_kastrup_membrane-of-mind-meditation-resonance.md` (0 backlinks).
+
+**Why it sits here:** Kastrup's membrane model: a repeated resonant mode builds until it reshapes the structure that hosts it. Broaden-and-build makes the same claim about small positive states.
+
+**Synthesis claim.** Both say repeated small states change the structure that produces them. Kastrup gives the metaphysics; Fredrickson's meditation studies give the data.
+
+**Open question the wiki cannot yet answer:** Do Fredrickson's dose-response data show cumulative build-up, as resonance predicts, or a plateau? The wiki holds a null result on frequency that may count against it.
+
+**Wikilinks (sewing, 2026-11-29):** [[2026-11-25_kastrup_membrane-of-mind-meditation-resonance]]

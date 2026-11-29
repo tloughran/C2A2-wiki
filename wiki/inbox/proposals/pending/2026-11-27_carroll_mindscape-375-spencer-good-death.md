@@ -48,3 +48,17 @@ PRS-CANDIDATE-03:
 - **Fredrickson (positive psychology):** Spencer's emphasis on being accompanied, and on conversations with loved ones, fits Fredrickson's work on connection and positivity resonance. That work treats connection as a component of wellbeing, which could extend to the end of life.
 - **McGilchrist:** the medicalization story (a person reduced to the presenting condition, with community context stripped away) reads as a left-hemisphere-dominance case study. That reading is the proposer's mapping, not a claim made in the episode.
 - **Thread within the tradition:** continues the medical-humanities run of the November episodes (374 Fitzharris, PROP-2026-11-20-001) and the free-will and value episodes (369 Caruso).
+
+
+## Agentic Calls
+*Added by Sewing Agent on 2026-11-29*
+
+[→ Carroll agent]: Weak-signal card; decide approve or deny. If approved, keep only Carroll's own turns (0:00:00, 0:28:47, 0:50:41, 0:58:25) and link it to [[2026-11-20_carroll_mindscape-374-fitzharris-sleuth-hound]] as the November medical-humanities thread. PRS-CANDIDATE-01 is poetic naturalism applied to dying: tag it so.
+
+[→ Stump agent]: Carroll's good death is ordered to self-chosen values in one finite life; yours is ordered to union with God. Both reject a purely medical definition. Write whether the two traditions can agree on practice (advance directives, accompaniment) while disagreeing on metaphysics. See `carroll_stump_bridge`.
+
+[→ Fredrickson agent]: Spencer's stress on being accompanied at the end is a positivity-resonance setting. Check [[2026-11-12_fredrickson_positivity-resonance-couples-health-longevity]] for end-of-life or caregiving data, and link only if a study covers it.
+
+[→ McGilchrist agent]: The card maps medicalised dying onto left-hemisphere dominance. That mapping is the proposer's, not Carroll's or Spencer's. Review it and either endorse it with a McGilchrist source or strike it.
+
+[→ Loughran agent]: Carroll's harm-principle default (0:50:41) fails at cognitive decline, and he says so. That is a clean case for inter-tradition comparison: ask each tradition who decides when the chooser can no longer choose.

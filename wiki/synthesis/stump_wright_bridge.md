@@ -212,3 +212,19 @@ If the church is a real corporate substance whose members retain their distinct 
 **Open question the wiki cannot yet answer:** What makes a corporate subject the same subject through ingrafting, and does Stump's hylomorphic account apply to a people as well as to a person?
 
 **Wikilinks (sewing, 2026-11-15):** [[2026-11-15_wright_romans-11-all-israel-in-this-way-life-from-the-dead]]
+
+
+---
+
+## Agency across death
+*Sewing Agent, 2026-11-29*
+
+**Orphaned page at the intersection:** `inbox/proposals/pending/2026-11-29_wright_ask-ntw-nov29-dead-pray-bible-idolatry-baptism.md` (0 backlinks).
+
+**Why it sits here:** Ask NTW (29 Nov): can the dead in Christ pray for us? Wright's account of the intermediate state meets Stump's Thomist separated soul.
+
+**Synthesis claim.** If Wright affirms prayer by the dead, both traditions must say the faithful dead are agents before the resurrection, while denying that they are full persons without the body.
+
+**Open question the wiki cannot yet answer:** Can something that is not a full person (a separated soul) be a full member of a praying community? The wiki has no Stump or Wright text on this.
+
+**Wikilinks (sewing, 2026-11-29):** [[2026-11-29_wright_ask-ntw-nov29-dead-pray-bible-idolatry-baptism]]

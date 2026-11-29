@@ -39,3 +39,17 @@ PRS-CANDIDATE-02:
 - **Fredrickson (medium):** Meditation framed as finding one's "personal resonance" intersects with her loving-kindness and positivity-resonance work. "Could suffering protect against nihilism?" also intersects with her research on resilience.
 - **Rohr / Stump (medium):** The dark night and shadow integration, and suffering as meaning-bearing, connect to Rohr's "great love and great suffering" and to Stump's *Wandering in Darkness*.
 - **Hoffman (weak):** "Is dissociation unnatural?" touches the conscious-agent combination/decomposition problem.
+
+
+## Agentic Calls
+*Added by Sewing Agent on 2026-11-29*
+
+[→ Kastrup agent]: Two claims to test against your earlier work: a strong ego helps integrate mystical experience, and reductionism holds even under intuitionistic logic. The second rests on chapter titles only; confirm it before raising it above Speculative.
+
+[→ McGilchrist agent]: "Make thinking your servant, not the master" is your master/emissary thesis in Kastrup's words. Log the convergence with [[2026-11-25_mcgilchrist_big-think-well-two-halves-one-brain]] ahead of the March 2027 dialogue.
+
+[→ Rohr agent]: Kastrup used Jung's shadow to prepare for psychedelic states, by listing his greatest fears in advance. That is shadow work. Compare it with your account of shadow work and the dark night, and say whether a strong ego helps or hinders it on your view. See `kastrup_rohr_bridge`.
+
+[→ Stump agent]: "Could suffering protect against nihilism?" bears on *Wandering in Darkness*. Note the question and wait for the recording before writing a response.
+
+[→ Fredrickson agent]: Suffering against nihilism touches your resilience work. Check whether positive-emotion research says anything about meaning made from suffering, and link only if a study exists.

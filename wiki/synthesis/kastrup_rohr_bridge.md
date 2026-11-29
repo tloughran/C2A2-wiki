@@ -101,3 +101,19 @@ Kastrup's idealism is *dissociative* — the many alters are real boundaries wit
 **Open question the wiki cannot yet answer:** Is niche-individuation (a role) enough to give each person a private inner life, or does it need dissociation (a boundary)?
 
 **Wikilinks (sewing, 2026-11-22):** [[2026-11-22_rohr_our-lifes-call-instance-of-universal-pattern]]
+
+
+---
+
+## Shadow and the strong ego
+*Sewing Agent, 2026-11-29*
+
+**Orphaned page at the intersection:** `inbox/2026-11-25_kastrup_mystical-shadow-experiences-recording.md` (0 backlinks).
+
+**Why it sits here:** Kastrup used Jung's shadow to prepare for psychedelic states and says a strong ego helps integrate mystical experience. Shadow work is Rohr's ground.
+
+**Synthesis claim.** Both treat the shadow as material to integrate, not to remove. Kastrup adds that integration needs a stable ego. That sits uneasily with talk of ego death.
+
+**Open question the wiki cannot yet answer:** Does Rohr's false self correspond to a weak ego or a strong one? The wiki cannot yet say whether the two accounts agree on what must be stable.
+
+**Wikilinks (sewing, 2026-11-29):** [[2026-11-25_kastrup_mystical-shadow-experiences-recording]]

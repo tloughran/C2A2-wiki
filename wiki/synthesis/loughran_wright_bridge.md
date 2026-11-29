@@ -67,3 +67,19 @@
 **Open question the wiki cannot yet answer:** Does a tradition defined by vocation hold its boundary differently from one defined by doctrine?
 
 **Wikilinks (sewing, 2026-11-08):** [[2026-11-08_wright_fresh-challenge-of-romans-dallas-qa-israel-true-humanity]]
+
+
+---
+
+## Memory kept across new creation
+*Sewing Agent, 2026-11-29*
+
+**Orphaned page at the intersection:** `inbox/proposals/pending/2026-11-29_wright_ask-ntw-nov15-loved-ones-heaven-memory-spirit.md` (0 backlinks).
+
+**Why it sits here:** Ask NTW (15 Nov): will we remember loved ones who are absent? This is the personal-identity question the Summa 2026 perspective-limitation claim depends on.
+
+**Synthesis claim.** If memory is kept and transfigured, as the Wright/Lewis line likely holds, then a perspective's history is part of what individuates it, and final unity keeps distinct persons.
+
+**Open question the wiki cannot yet answer:** Is a perspective still the same perspective if its history is kept but no longer causes grief? The wiki has no account of what changes and what stays.
+
+**Wikilinks (sewing, 2026-11-29):** [[2026-11-29_wright_ask-ntw-nov15-loved-ones-heaven-memory-spirit]]

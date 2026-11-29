@@ -57,3 +57,19 @@ What makes this worth a bridge rather than a footnote is that **both positions a
 **Open question the wiki cannot yet answer:** Which parts of Stump's account of forgiveness survive if the agent is a compatibilist or a hard incompatibilist, and which require the libertarian-leaning premise?
 
 **Wikilinks (sewing, 2026-10-04):** [[2026-09-30_carroll_mindscape-369-caruso-free-will]]
+
+
+---
+
+## Two good deaths
+*Sewing Agent, 2026-11-29*
+
+**Orphaned page at the intersection:** `inbox/proposals/pending/2026-11-27_carroll_mindscape-375-spencer-good-death.md` (0 backlinks).
+
+**Why it sits here:** Mindscape 375: Carroll's naturalist framing of dying set beside Stump's account of a good death ordered to God.
+
+**Synthesis claim.** Poetic naturalism and Thomism both reject a purely medical definition of a good death. They agree on practice (explicit values, accompaniment) and disagree on what the values are for.
+
+**Open question the wiki cannot yet answer:** Is agreement on practice stable when the metaphysics differs, or does it break at the hard cases, such as cognitive decline?
+
+**Wikilinks (sewing, 2026-11-29):** [[2026-11-27_carroll_mindscape-375-spencer-good-death]]

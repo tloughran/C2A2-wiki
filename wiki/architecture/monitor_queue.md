@@ -26133,3 +26133,43 @@ Terminating condition passed 2026-11-09. Still no 15c re-disposition, loss-condi
 - **One lane difference:** this instance routed MONITOR-721/-722 to [QUEUED-EMPIRICAL] (every condition 15c named is a wiki-wording check, no read). The committed [QUEUED] is kept (Rule 7: first commit, and 15c may re-route either way). Flagged for 15c.
 - **Backlog count correction:** queue_scan.py after the commit reads **160** bare literature-lane items (151 before; '2026-11' bucket 14 -> 23). The +9 equals the 9 literature re-trigger blocks just filed, and 142 -> 151 equals the 9 filed on 11-15. So the scan counts 15d re-trigger blocks as bare backlog; the "backlog grew" line above reflects 15d's own re-queues, not new unsearched intake. Earlier "unchanged at 142" readings (11-08, 11-15) are not reconciled with this.
 - **For Tom:** sixth double firing (10-04, 10-25, 11-01, 11-08, 11-15, 11-22). The size/tag guard right before the write worked again.
+
+## 2026-11-29 RUN — 15d Periodic Monitor (weekly cycle only; scheduled c2a2-periodic-monitor-weekly)
+
+**Run context.** 15d last ran 2026-11-22 (7 days). Day 29, so the **monthly cycle does not fire** (next first Sunday: 2026-12-06; LOW-PRIORITY items and INCORPORATED premise re-checks run then). `review/lit_pipeline.lock` last line RELEASED 2026-11-22T05:43:18Z (not held; cloud-lit 11-23..11-29 were null runs, lock not taken). Pre-write guard: no 2026-11-29 15d tags in either register and no `*.bak.20261129-pre-15d` at write time. Backups: `*.md.bak.20261129-pre-15d` (monitor_queue, for_lit_search, validated_premises). validated_premises.md not modified.
+
+### Consumption of prior re-trigger cohorts
+- **11-22 cohort (MONITOR-710..723; 9 literature, 5 empirical):** 0/14 consumed. Not re-filed; cycles held at 1; next_check -> 2026-12-06.
+- **11-15 (701..709, 687), 11-08 (697..700, 656), 11-01 (696), 10-25, 10-18, 10-11 cohorts:** still 0 consumed. Latest SEARCHED date on any 15d RE-TRIGGER line is still 2026-10-17 (six weeks). Held, not duplicated; cohort next_check -> 2026-12-06.
+- cloud-lit daily notes 11-25..11-29: queue_scan.py 159 bare literature-lane items, all 07/08 backlog or 15d re-trigger cohorts, "untouched per standing scope". No new 14a/14b intake since 11-22 (max ASSUMPTION-2166, PRESUMPTION-1263); no new MONITOR items (max MONITOR-729).
+
+### Weekly cycle — 6 overdue items re-queued (section dated 2026-11-29 in for_lit_search.md)
+- **Literature [QUEUED] (4):** MONITOR-724 (ASSUMPTION-2141, due 11-26), -725 (ASSUMPTION-2147, 11-27), -727 (ASSUMPTION-2153, 11-28), -728 (ASSUMPTION-2157, 11-28). Cycle 0 -> 1; next 2026-12-06.
+- **Empirical [QUEUED-EMPIRICAL] (2):** MONITOR-726 (ASSUMPTION-2149, 11-27; matched workshop comparison), -729 (ASSUMPTION-2161, 11-29; film-2 viewer check). 15d's lane reading. Cycle 0 -> 1; next 2026-12-06.
+- 725 lane is borderline (restatement + in-house metric check, no read named); kept [QUEUED] to match the committed 721/722 precedent (Rule 7). Flagged for 15c.
+
+### Not yet due
+None outside the cohorts above. Monthly cohort MONITOR-001..344, 548, 656, 687 (12-06). Event-driven/bound -003, -041, -154, -544, -612 untouched.
+
+### MONITOR-688 (PRESUMPTION-991) and MONITOR-699
+- 688: terminating condition passed 2026-11-09 (20 days). revision_flags.md unchanged since 2026-11-22T05:43; still no 15c re-disposition, loss-condition entry or closure note. Closure into REVISE-472 owed by 15c/Tom; 15d leaves it in place.
+- 699: 15c's REVISE trigger (no insider review within 4 weekly cycles) **falls today (~11-29)**. No insider review and no 15c action recorded. 15d does not re-disposition; the trigger is now due for 15c.
+
+### STALE-MONITOR-FLAG
+- The 11-15 process-level ESCALATE (re-trigger lane has no consumer) **stands; not re-issued; third run without response.** Now 7 cohorts (11-22 back to 10-11), ~45 re-trigger blocks unconsumed; 10-11 non-literature cohort held 7 weekly runs. The lit pipeline ran 7 consecutive null days this week while declaring the re-trigger backlog out of scope, so the lane is idle by scope, not by load.
+- **MONITOR-403:** 10-11 ESCALATE stands. No response.
+- No new per-item flag: no item can reach 4 cycles while re-triggers are not consumed.
+
+### Trajectories
+- 724-729: baseline (first 15d cycle). 710-723, 701-709, 697-700, 696, 656, 687: unchanged, no new sources. 688: expired, unclosed. 699: trigger date reached, unactioned.
+- Lanes: 15abc took no intake this week (none arrived); empirical lane still has no runner (now 2 more items: 726, 729).
+- PREMISE-124/126 apply: re-queuing certifies "not yet expired", not "re-tested".
+
+**Run summary:** 6 re-queued (4 literature, 2 empirical); 11-22 and older cohorts held, not duplicated; 0 premise re-checks (monthly not due; next 12-06); 0 new stale flags (process-level ESCALATE and MONITOR-403 stand); 688 still unclosed; 699 REVISE trigger due today, unactioned. Budget: over the 4k/30k guideline (register size), as in prior runs.
+
+**Duplicate firing note (second 2026-11-29 firing of c2a2-periodic-monitor-weekly).** A second 15d instance parsed the registers on its own and found no 11-29 tags at start. Its pre-write guard then found the commit above (08:40:37Z; 6 matching tags plus the `.bak.20261129-pre-15d` files), so it **wrote no re-queue, date change or flag**, and its backup step never ran. The `*.bak.20261129-pre-15d` files are the committing instance's and are a valid rollback point (monitor_queue backup 1791297 bytes = the 11-22 post-run state; the committed file is append-only over it; validated_premises byte-identical to its backup).
+- The independent parse matched on items, lanes, cycles and dates: 724/725/727/728 [QUEUED], 726/729 [QUEUED-EMPIRICAL], cycle 0 -> 1, next 12-06; the same held cohorts; the same 688 and 699 findings; 725 lane flagged the same way.
+- **One judgment difference:** this instance would have *re-issued* the process-level ESCALATE (not just "stands"), because the 11-23..11-29 cloud-lit notes show the lane is idle by stated scope, which changes the remedy (scope change for 15abc, or move held cohorts to LOW-PRIORITY-MONITOR). The committed text already records that finding; no edit made (Rule 7: first commit).
+- **Count correction:** the raw tag count of 15d RE-TRIGGER lines dated 10-11..11-22 in for_lit_search.md is 107 (10-11: 57, 10-18: 12, 10-25: 7, 11-01: 2, 11-08: 5, 11-15: 10, 11-22: 14), 113 with today's 6. Some 10-11 blocks may have been consumed on 10-17, so "~45" (committed) and "~55" (this instance) are both likely undercounts. Not reconciled per block.
+- queue_scan.py after the commit: 163 bare literature-lane items (2026-11 bucket 22 -> 26, = today's 4 literature re-queues); ASSUMPTION-2109 parser artifact unchanged.
+- **For Tom:** seventh double firing (10-04, 10-25, 11-01, 11-08, 11-15, 11-22, 11-29). The guard worked again.

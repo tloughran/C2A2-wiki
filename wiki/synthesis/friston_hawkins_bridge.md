@@ -152,3 +152,19 @@ The disanalogy is equally specific and should be recorded with it. VOCUS2 salien
 **Open question the wiki cannot yet answer:** Does Monty's location-only update behave like an unprecedented prediction, and can it be tested?
 
 **Wikilinks (sewing, 2026-10-25):** [[2026-10-23_hawkins_cmp-reference-frame-changes]]
+
+
+---
+
+## Alternating versus simultaneous
+*Sewing Agent, 2026-11-29*
+
+**Orphaned page at the intersection:** `inbox/2026-11-24_hawkins_shared-simultaneous-learning-oscillating-columns.md` (0 backlinks).
+
+**Why it sits here:** Hawkins proposes that columns alternate between inferring parent and child objects. Predictive coding passes messages both ways at once.
+
+**Synthesis claim.** The two programs agree that each level both predicts and is predicted. They differ on timing: alternation over time versus simultaneous message passing.
+
+**Open question the wiki cannot yet answer:** Would sleep-consolidation replay tell the two apart? The wiki has no data on whether replay alternates by level.
+
+**Wikilinks (sewing, 2026-11-29):** [[2026-11-24_hawkins_shared-simultaneous-learning-oscillating-columns]]

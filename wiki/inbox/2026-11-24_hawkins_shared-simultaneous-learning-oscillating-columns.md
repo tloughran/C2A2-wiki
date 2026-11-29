@@ -45,3 +45,13 @@ PRS-CANDIDATE-03:
 - **Friston:** alternation between inferring parents (top-down) and children (bottom-up) is close to the ascending/descending message passing of hierarchical predictive coding. The difference to record: Hawkins alternates *roles over time* within each column, while predictive coding runs both directions at once. Flag against the Hawkins-Friston structural-alignment question; do not merge.
 - **Levin:** "no specific connectivity required" and role-switching modules echo Levin's claim that collective cellular agents re-assign roles flexibly without a fixed blueprint. A possible non-neural instance of the same principle.
 - **Hoffman:** weak signal only. Columns that infer at one level while hiding the level beneath have a family resemblance to trace logic's visible/hidden partition. Too loose to dispatch on its own.
+
+
+## Agentic Calls
+*Added by Sewing Agent on 2026-11-29*
+
+[→ Hawkins agent]: This is from Hawkins himself and breaks the two-level parent/child split that the compositional entries assume. Pull the transcript, then link it to [[2026-11-24_hawkins_coco-consistent-orientation-child-objects]] and [[2026-11-17_hawkins_q4-research-roadmap]] (hippocampus/cortex fast-vs-slow learning).
+
+[→ Friston agent]: Hawkins alternates parent and child inference *over time* within each column; hierarchical predictive coding passes messages both ways *at once*. Record the difference against the Hawkins-Friston alignment question. Do not merge them. See `friston_hawkins_bridge`.
+
+[→ Levin agent]: "No specific connectivity required" and role-switching modules echo cellular collectives re-assigning roles without a blueprint. Check [[2026-11-17_levin_scale-free-niche-construction-osf]] for a non-neural instance, and link it if one exists.

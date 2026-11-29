@@ -2046,3 +2046,71 @@ Before writing: each page asserted to exist with no Agentic Calls heading; every
 The weekly run above already finished today, and `connectivity_log.csv` already has a 2026-11-22 row. Nothing was re-run: no census, no new calls, no bridge notes, no CSV row. Desktop Commander was declined (no one present to approve it), and the sandbox shell was not used, per the three-tier rule. This is the duplicate local schedule named in item 5 above. Recommend disabling it.
 
 *Logged by Sewing Agent on 2026-11-22.*
+
+---
+
+## Run: 2026-11-29 (bootstrap-audit task, run 24) — census only
+
+Census written to `metrics/bootstrap_backlink_census_2026-11-29.md`; CSV row `2026-11-29,5140,868,214,6222` appended. 6,222 pages; orphans 5,140 (+56), sparse 868 (+12), connected 214 (+14). Unresolved links unchanged at 384 (59 targets). Phases 3–4 not executed (unattended; weekly agent owns capped batches). Report: `sewing_agent_bootstrap_2026-11-29.md`. Recommend disabling this duplicate task.
+
+*Logged by Sewing Agent on 2026-11-29.*
+
+---
+
+## Run: 2026-11-29 (Sunday, scheduled weekly sewing run, ~09:36 UTC)
+
+**Resolver:** same as recent runs (stem, case-insensitive, self-links excluded, node_modules skipped).
+
+### Connectivity snapshot
+
+Pre-run: orphan 5,142 / sparse 896 / connected 186 / total 6,224. Post-run: 5,120 / 914 / 190. **No new CSV row written:** `connectivity_log.csv` already holds a `2026-11-29` row (5,140 / 868 / 214 / 6,222) from the bootstrap audit earlier today. The two jobs count sparse/connected differently.
+
+### Pages processed (backlinks before to after)
+
+| Page | Before | After | Calls to |
+|---|---|---|---|
+| `inbox/proposals/pending/2026-11-29_wright_ask-ntw-nov29-dead-pray-bible-idolatry-baptism` | 0 | 1 | Wright, Stump, Loughran, Kastrup, Rohr |
+| `inbox/proposals/pending/2026-11-29_wright_ask-ntw-nov15-loved-ones-heaven-memory-spirit` | 0 | 1 | Wright, Stump, Loughran, Friston, Rohr |
+| `inbox/proposals/pending/2026-11-27_carroll_mindscape-375-spencer-good-death` | 0 | 1 | Carroll, Stump, Fredrickson, McGilchrist, Loughran |
+| `inbox/proposals/pending/2026-11-26_fredrickson_opening-to-connection-compassion-across-difference` | 0 | 1 | Fredrickson, Loughran, McGilchrist, Stump, Rohr |
+| `inbox/2026-11-25_mcgilchrist_no-small-endeavor-parts-1-2` | 0 | 1 | McGilchrist, Fredrickson (hold), Stump (hold) |
+| `inbox/2026-11-25_mcgilchrist_bapt-jung-and-the-brain-recording` | 0 | 1 | McGilchrist, Kastrup |
+| `inbox/2026-11-25_kastrup_mystical-shadow-experiences-recording` | 0 | 2 | Kastrup, McGilchrist, Rohr, Stump, Fredrickson |
+| `inbox/2026-11-25_kastrup_membrane-of-mind-meditation-resonance` | 0 | 1 | Kastrup, Fredrickson, McGilchrist, Levin, Friston, Rohr |
+| `inbox/2026-11-24_hoffman_ions-spacetime-headset-webinar` | 0 | 1 | Hoffman, Kastrup, Arkani-Hamed |
+| `inbox/2026-11-24_hawkins_shared-simultaneous-learning-oscillating-columns` | 0 | 1 | Hawkins, Friston, Levin |
+
+The No Small Endeavor and Hoffman IONS cards got their backlink from companion lines in the Jung and membrane calls (neither had a second thinker above 0.5, so no bridge).
+
+### Agentic calls injected: 42
+
+Stump 6, McGilchrist 6, Kastrup 5, Rohr 5, Fredrickson 5, Loughran 4, Friston 3, Wright 2, Levin 2, Carroll 1, Hoffman 1, Hawkins 1, Arkani-Hamed 1. **Wolfram: none** (no page scored above 0.4). None duplicated; no page had a prior Agentic Calls section.
+
+### Bridge notes written (8 sections appended to 8 existing files; none created)
+
+`stump_wright`, `loughran_wright`, `carroll_stump`, `fredrickson_loughran`, `kastrup_mcgilchrist`, `kastrup_rohr`, `fredrickson_kastrup`, `friston_hawkins`. One bridge per page (the strongest pair), following prior runs; pages with several pairs above 0.5 got only one. For the shadow card I chose Kastrup–Rohr over the higher-scoring Kastrup–McGilchrist, because shadow work is Rohr's vocabulary and Kastrup–McGilchrist already took the Jung card.
+
+### Worth Tom's attention
+
+1. **Most cards this week are unverified:** both Wright Ask-NTW cards, Fredrickson Opening to Connection and Hoffman IONS rest on descriptions or listings only; McGilchrist No Small Endeavor is titles only, with unknown air date (possible repost). The calls tell agents to pull audio/transcripts before ingest.
+2. **Strongest pairings:** Kastrup's membrane/resonance model and Fredrickson's broaden-and-build make the same structural claim (repeated small states rebuild their host); the Fredrickson card itself flags a null result on meditation frequency that may count against both. Hawkins's alternating column roles vs Friston's simultaneous message passing is a clean, testable difference.
+3. **Backlog not processed (cap of 10):** last week's backlog is still open (four Hawkins 2026-11-17 cards, Levin LoRA-NCA, McGilchrist Ralston, Carroll Mindscape 374, Wright Fujimura), plus this week's Kastrup AI-consciousness panel, McGilchrist Big Think, Hawkins CoCo, and the 2026-11-23 Friston/Levin cards. Newest pages were taken first; the backlog keeps growing by more than 10 a week.
+4. **Wright mismatch persists:** the prompt's Wright vocabulary (evolutionary psychology, zero-sum) is Robert Wright, but the vault's `wright` tradition is N.T. Wright. Scored against N.T. Wright, as before.
+5. **Duplicate census job persists:** the bootstrap audit again wrote today's CSV row first. Still recommend disabling `c2a2-sewing-agent--c2a2-wiki-bootstrap-audit`.
+6. Rule 6 token budget exceeded again (a full run needs more than 4k tokens).
+
+### Verification (fail-loud)
+
+Before writing: each page asserted to exist with no Agentic Calls heading; every bridge file asserted present; every wikilink in new calls asserted to resolve to an existing stem (dry run passed). After writing: backlink map rebuilt; all 10 pages now have at least 1 backlink. Content only appended; nothing deleted.
+
+*Logged by Sewing Agent on 2026-11-29.*
+
+---
+
+## Run: 2026-11-29 (~09:43 UTC) — duplicate firing, no-op
+
+The scheduled task fired again about 6 minutes after the weekly run above had finished (log written 09:36 UTC; 10 pages carry today's Agentic Calls stamp). I did not process a second batch, because two batches on the same day would break the one-run-per-week cadence and double-count in the log. I wrote no CSV row (today's row already exists) and changed no pages.
+
+**Worth Tom's attention:** this task fired twice within minutes. Check whether `c2a2-sewing-agent-weekly` has a duplicate schedule entry or a catch-up re-fire.
+
+*Logged by Sewing Agent on 2026-11-29.*

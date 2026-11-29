@@ -150,3 +150,19 @@ Harpur's objection to the cockpit metaphor is, in effect, an objection to the **
 **Open question the wiki cannot yet answer:** Is meaning a criterion for choosing between ontologies or a consequence of one?
 
 **Wikilinks (sewing, 2026-11-08):** [[2026-11-04_kastrup_death-imagination-reality]]
+
+
+---
+
+## Jung as shared reference
+*Sewing Agent, 2026-11-29*
+
+**Orphaned page at the intersection:** `inbox/2026-11-25_mcgilchrist_bapt-jung-and-the-brain-recording.md` (0 backlinks).
+
+**Why it sits here:** McGilchrist maps Jung's functions onto the hemispheres; Kastrup builds on Jung's archetypes and shadow.
+
+**Synthesis claim.** Jung gives the two traditions a common third vocabulary, so their March 2027 dialogue can compare claims through one shared referent.
+
+**Open question the wiki cannot yet answer:** Does McGilchrist's Jung mapping place the shadow in either hemisphere, and would Kastrup accept a neural location for it?
+
+**Wikilinks (sewing, 2026-11-29):** [[2026-11-25_mcgilchrist_bapt-jung-and-the-brain-recording]]
