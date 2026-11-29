@@ -17,15 +17,15 @@ length_ratio_to_target: 0.96
 mind_first_reframe: "Clarity is the body made transparent to the soul's state — inner glory rendered as outward brightness, with visibility itself answering to the will; the perfected perspective has no gap between what it is and what it shows."
 central_theme_thread: "The whole project's destination, stated at the level of appearance: loving unity is the mutual transparency of perspectives — each viewpoint fully legible to the others in love — while the damned are the closed perspective, restored to full feeling yet shut against the whole."
 tags: [synthesis, day/300, theme/clarity-as-the-body-made-transparent-to-the-soul]
-last_qc_at: "2026-11-20T00:18:16"
-last_qc_outcome: "pass"
+last_qc_at: "2026-11-28T06:18:52"
+last_qc_outcome: "rewrote"
 ---
 
 # Day 300 — Clarity and Invisibility (Contemporary Parallel)
 
 ## Frame
 
-Q.85–86 close the qualities of risen bodies. **Clarity** is the glorified body's brightness ("lightsomeness") — the *visible manifestation* of the saints' invisible spiritual glory, "a beauty becoming to their reward." Its degrees track charity: "star differs from star in glory" (1 Cor 15); "the righteous will shine like the sun." This clarity is visible to non-glorified eyes (the Transfiguration is the precedent), yet the glorified body can also will to be *invisible* — Christ "vanished from their sight" at Emmaus — so visibility itself becomes obedient to the will. Then the dark mirror, Q.86: the **bodies of the damned** rise *incorruptible* (they cannot die again) and *passible* — restored to full health *precisely so that they can feel and endure pain* without the dulling that sickness or missing limbs would bring; the deformities that would *lessen* suffering are removed, while the body remains able to suffer. The symmetry is explicit: "as the body cooperated in merit, so it cooperated in sin," and is therefore rewarded or punished accordingly. The contemporary version, at the close of the Summa's anthropology: **what is a body that has become the fully legible expression of the soul it organizes — and what is a perspective restored to full capacity yet closed against the whole?**
+Q.85–86 close the qualities of risen bodies. **Clarity** (Q.85 a.1) is the glorified body's brightness ("lightsomeness") — the *visible manifestation* of the saints' invisible spiritual glory, "a beauty becoming to their reward." Its degrees track charity: "star differs from star in glory" (1 Cor 15); "the righteous will shine like the sun." This clarity is visible to non-glorified eyes (a.2; the Transfiguration is the precedent), yet the glorified body can also will to be *invisible* (a.3) — Christ "vanished from their sight" at Emmaus — so visibility itself becomes obedient to the will. Then the dark mirror, Q.86: the **bodies of the damned** rise *incorruptible* (a.2; they cannot die again) and *passible* (a.3) — restored to full health *precisely so that they can feel and endure pain* without the dulling that sickness or missing limbs would bring; the deformities that would *lessen* suffering are removed (a.1), while the body remains able to suffer. The symmetry is explicit: "as the body cooperated in merit, so it cooperated in sin," and is therefore rewarded or punished accordingly. The contemporary version, at the close of the Summa's anthropology: **what is a body that has become the fully legible expression of the soul it organizes — and what is a perspective restored to full capacity yet closed against the whole?**
 
 ## Problem
 

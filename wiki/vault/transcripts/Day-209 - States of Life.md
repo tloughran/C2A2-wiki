@@ -16,7 +16,7 @@ fetch_path: youtube-transcript-api (bash sandbox)
 synthesis: "[[Day-209 - States of Life - Contemporary]]"
 fidelity_checked: true
 tags: [summa, day/209, pars/II, q/182 q/183]
-last_qc_at: "2026-11-03T20:17:23"
+last_qc_at: "2026-11-28T12:18:22"
 last_qc_outcome: "pass"
 ---
 

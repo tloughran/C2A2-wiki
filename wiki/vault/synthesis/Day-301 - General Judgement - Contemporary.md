@@ -17,15 +17,15 @@ evidence_strength_summary: "The blanket formalism is formal, and the two records
 mind_first_reframe: "The general judgment is read as the limit case of mutual legibility — every Markov/trace blanket made transparent at once, so each agent's individuating interior becomes contained in and visible to every other perspective."
 central_theme_thread: "Bandwidth tracks union: the agent nearest the simple whole sees all limited perspectives at once because it sees them in the whole, while the agent still bound to its limitation reads them only serially on borrowed power — judgment is where perspective-containment becomes manifest."
 tags: [synthesis, day/301, theme/legibility-of-perspective]
-last_qc_at: "2026-11-20T00:18:17"
-last_qc_outcome: "pass"
+last_qc_at: "2026-11-28T06:18:52"
+last_qc_outcome: "rewrote"
 ---
 
 # Day 301 — General Judgement (Contemporary Parallel)
 
 ## Frame
 
-Aquinas asks two questions about the end: whether each risen person will know the full moral character of all his own deeds, and whether each will read everything written in everyone else's conscience (Suppl. Q.87), and then whether there is a *general* judgment over and above the particular judgment at death (Q.88). His answer is striking in its emphasis on disclosure: nothing stays hidden. The "books" of Revelation are read as the book of each person's conscience; "the one divine power will cause all to recall their deeds"; and the interior of every soul becomes legible to every other, "unto God's glory."
+Aquinas asks two questions about the end: whether each risen person will know the full moral character of all his own deeds (Suppl. Q.87 a.1), and whether each will read everything written in everyone else's conscience (a.2), and then whether there is a *general* judgment over and above the particular judgment at death (Q.88 a.1). His answer is striking in its emphasis on disclosure: nothing stays hidden. The "books" of Revelation are read as the book of each person's conscience; "the one divine power will cause all to recall their deeds"; and the interior of every soul becomes legible to every other, "unto God's glory."
 
 Under mind / conscious-realist monism the question becomes one about *the boundary of a perspective*. Every finite agent is individuated partly by what only it can see — its own history, its own conscience, the inner states that no one else has access to. What would it mean for that boundary to become transparent?
 
@@ -47,9 +47,9 @@ Honesty about evidence: the blanket formalism is genuinely well-developed (forma
 
 ## The central-theme thread
 
-The most suggestive detail is Aquinas's asymmetry. The blessed see all merits and demerits "at the same time in an instant... in the Word"; the damned grasp them only successively, "in a very short time, the divine power coming to their aid" — but *from the outside*, not from any intrinsic gift. Bandwidth tracks union. The agent nearest to the simple whole sees all the limited perspectives at once because it sees them *in* the whole; the agent still bound to its own limitation must grind through them serially, on borrowed power.
+The most suggestive detail is Aquinas's asymmetry. The blessed (Q.87 a.3) see all merits and demerits "at the same time in an instant... in the Word"; the damned grasp them only successively, "in a very short time, the divine power coming to their aid" — but *from the outside*, not from any intrinsic gift. Bandwidth tracks union. The agent nearest to the simple whole sees all the limited perspectives at once because it sees them *in* the whole; the agent still bound to its own limitation must grind through them serially, on borrowed power.
 
-That is precisely the project's central claim. Conscious agents are individuated by the limitations of their perspective; when the limitations are removed the simple whole is seen, and every limited perspective is contained in it. Judgment is where that containment becomes manifest. And the reason the synthesis can still speak of "fear and trembling" (Phil 2:12) is Q.88's insistence that the hour is unknown: the computation toward loving unity runs under genuine resource-scarcity and genuine vigilance, "as a thief in the night."
+That is precisely the project's central claim. Conscious agents are individuated by the limitations of their perspective; when the limitations are removed the simple whole is seen, and every limited perspective is contained in it. Judgment is where that containment becomes manifest. And the reason the synthesis can still speak of "fear and trembling" (Phil 2:12) is Q.88 a.3's insistence that the hour is unknown: the computation toward loving unity runs under genuine resource-scarcity and genuine vigilance, "as a thief in the night."
 
 ## Bridges
 

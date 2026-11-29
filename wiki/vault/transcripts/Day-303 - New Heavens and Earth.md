@@ -15,7 +15,7 @@ fetched_at: 2026-06-25
 fetch_path: youtube-transcript-api (bash sandbox)
 synthesis: "[[Day-303 - New Heavens and Earth - Contemporary]]"
 fidelity_checked: true
-last_qc_at: "2026-11-05T08:18:49"
+last_qc_at: "2026-11-28T08:17:19"
 last_qc_outcome: "pass"
 tags: [summa, day/303, pars/supplement, q/91]
 ---

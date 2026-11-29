@@ -17,15 +17,15 @@ evidence_strength_summary: "End-directedness under free-energy (active inference
 mind_first_reframe: "To have an end is to carry a preference structure (a generative model's priors) that makes some outcomes count as success; rightly judging an agent is reading it against the true end — loving union — it actually computes toward, and fitness to judge is alignment of preference structures across a shared interface."
 central_theme_thread: "No finite agent yet holds the true end completely; each computes toward loving unity from its own limited perspective, and legible judgment is possible only between agents who share enough nature/interface to make the verdict intelligible."
 tags: [synthesis, day/302, theme/right-end-of-agency]
-last_qc_at: "2026-11-20T02:18:17"
-last_qc_outcome: "pass"
+last_qc_at: "2026-11-28T06:18:53"
+last_qc_outcome: "rewrote"
 ---
 
 # Day 302 — General Judges (Contemporary Parallel)
 
 ## Frame
 
-Aquinas asks who will judge alongside Christ and who will be judged (Suppl. Q.89), and then in what form the Judge appears (Q.90). The answers cluster around two principles. First, **conformity**: judges-assessors must share the nature of the judged — they must have human nature so as to be "visible to all, both good and wicked," which is why the angels do not judge in the strict sense and the demons merely *execute* the sentence. Second, **the right end**: those who "left all and followed Christ" judge by a fittingness earned through voluntary poverty, and — the load-bearing article — unbelievers' works are not all sinful, yet they are not *meritorious*, because they lack the correct ultimate end. The episode closes on a metaphysical jewel: "it is impossible to see the Godhead without joy," because seeing the truth is itself delightful (Aristotle: "all naturally desire to know").
+Aquinas asks who will judge alongside Christ and who will be judged (Suppl. Q.89), and then in what form the Judge appears (Q.90). The answers cluster around two principles. First, **conformity**: judges-assessors must share the nature of the judged — they must have human nature so as to be "visible to all, both good and wicked," which is why the angels do not judge in the strict sense (Q.89 a.3) and the demons merely *execute* the sentence (a.4). Second, **the right end**: those who "left all and followed Christ" judge by a fittingness earned through voluntary poverty (a.2), and — the load-bearing article, a.7 — unbelievers' works are not all sinful, yet they are not *meritorious*, because they lack the correct ultimate end. The episode closes on a metaphysical jewel (Q.90 a.3): "it is impossible to see the Godhead without joy," because seeing the truth is itself delightful (Aristotle: "all naturally desire to know").
 
 The contemporary version of Aquinas's question is about **what orients an agent toward the good at all** — what it is for an action to be aimed at the right end, and what it is for one agent to be fit to evaluate another.
 
