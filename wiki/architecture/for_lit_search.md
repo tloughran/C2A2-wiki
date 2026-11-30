@@ -29989,3 +29989,5 @@ Not re-filed (standing unconsumed blocks): MONITOR-701..709, 687 (11-15); 697..7
   Evidence trajectory: Baseline (first 15d cycle); no search since 15c disposition. Due since 2026-11-29.
 
 Not re-filed (standing unconsumed blocks): MONITOR-710..723 (11-22); 701..709, 687 (11-15); 697..700, 656 (11-08); 696 (11-01); the 2026-10-25, 10-18 and 10-11 cohorts. Not duplicated; cycle counts held (precedent 09-20..11-22).
+
+*2026-11-30 (cloud-lit-2026-11-30): null run, queue empty for new intake. No 14a/14b registration since the 11-22 local pass (assumptions.md/presumptions.md unchanged since 2026-11-23T04:43Z; max ASSUMPTION-2166, PRESUMPTION-1263). queue_scan.py: 163 bare literature-lane items (2026-07: 120, 2026-08: 6, 2026-10: 11, 2026-11: 26); the +4 vs 11-29 are the 11-29 15d re-triggers (ASSUMPTION-2141, 2147, 2153, 2157), re-trigger cohort, untouched per standing scope. ASSUMPTION-2109 searched-not-dispositioned is the known parser artifact (prose run notes inside a 15d block), not a real undispositioned item. Lock not taken; no searches run, no result files written, no 15c dispositions issued.*
