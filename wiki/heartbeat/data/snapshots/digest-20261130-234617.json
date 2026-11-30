@@ -1,0 +1,187 @@
+{
+  "seed": false,
+  "generated": "2026-11-30",
+  "generated_at": "2026-11-30T23:46:17Z",
+  "window": "weekly",
+  "metrics": {
+    "sources_reached": 19,
+    "items_checked": 132,
+    "high_relevance": 0,
+    "primary_themes": "Capability Jump"
+  },
+  "signals": [
+    {
+      "title": "Untitled",
+      "source": "Emily M. Bender (Bluesky)",
+      "url": "https://bsky.app/profile/emilymbender.bsky.social/post/3n3airbutk22i",
+      "relevance": 0,
+      "tags": [],
+      "summary": "*taps sign* *cringe-laughs again at typo in sign* [contains quote post or other embedded content]",
+      "implication": "Track for context; no immediate governance action required.",
+      "published_at": "26 Nov 2026 20:20 +0000",
+      "first_seen_at": "2026-11-30T23:46:17.219253+00:00",
+      "long_summary": "The source text consists of brief interactions characterized by humor, as indicated by the mention of a typo in a sign that elicits a cringe-laugh response. The emphasis on a lighthearted moment suggests a focus on how small errors can provoke an amusing reaction rather than serious discourse. This reflects informal communication styles present in today's digital interactions, particularly on social media platforms. While the details are minimal, it highlights the importance of humor and relatability in engaging online communities. Understanding such dynamics is crucial for a community keeping up with AI, as it informs how AI can facilitate and reflect conversational styles that resonate with users.",
+      "summary_provenance": {
+        "model": "openai/gpt-4o-mini",
+        "generated": "2026-11-30",
+        "kind": "machine-generated"
+      }
+    },
+    {
+      "title": "Untitled",
+      "source": "Emily M. Bender (Bluesky)",
+      "url": "https://bsky.app/profile/emilymbender.bsky.social/post/3n3cetbqwak2i",
+      "relevance": 1,
+      "tags": [],
+      "summary": "“AI” research cosplayers have long promoted “alignment” to protect us from their imagined machine god. Now they want “reverse alignment”.",
+      "implication": "Track for context; no immediate governance action required.",
+      "published_at": "27 Nov 2026 14:15 +0000",
+      "first_seen_at": "2026-11-30T23:46:17.215346+00:00",
+      "long_summary": "Some individuals involved in AI research are advocating for a concept they call “reverse alignment,” which seems to stem from a long-standing emphasis on “alignment” aimed at safeguarding humanity from perceived future threats posed by artificial intelligence. This move represents a shift in focus within the community, suggesting that the traditional approach may need re-evaluation. The term \"reverse alignment\" implies considerations that are perhaps contrary or complementary to the original alignment goals. The discourse around this shift indicates that there are evolving views on how to ethically and safely manage AI developments. Understanding these shifts is crucial for the community, as it reflects changing perspectives that could influence the trajectory of AI governance and safety measures.",
+      "summary_provenance": {
+        "model": "openai/gpt-4o-mini",
+        "generated": "2026-11-30",
+        "kind": "machine-generated"
+      }
+    },
+    {
+      "title": "Managing frontier AI risk: From training to deployment",
+      "source": "OpenAI Blog",
+      "url": "https://openai.com/index/managing-frontier-ai-risk",
+      "relevance": 1,
+      "tags": [
+        "capability_jump"
+      ],
+      "summary": "OpenAI explains how it manages frontier AI risk from training through deployment with model alignment, sandboxing, blocking safeguards, and monitoring.",
+      "implication": "Reassess role boundaries and human override for community deployments.",
+      "published_at": "Wed, 18 Nov 2026 06:00:00 GMT",
+      "first_seen_at": "2026-11-30T23:46:11.075948+00:00",
+      "long_summary": "OpenAI outlines its approach to managing frontier AI risk by employing various strategies throughout the AI development process, from training to deployment. This includes techniques such as model alignment, which ensures the AI behaves in a manner consistent with human values, and sandboxing, which creates controlled environments to test the AI's behavior. Additionally, the organization implements blocking safeguards to prevent unintended actions and employs monitoring practices to oversee AI operations. This comprehensive framework aims to mitigate potential risks associated with advanced AI systems. Understanding these risk management strategies is essential for the community as they highlight the precautions being taken in the ongoing evolution of AI technology.",
+      "summary_provenance": {
+        "model": "openai/gpt-4o-mini",
+        "generated": "2026-11-30",
+        "kind": "machine-generated"
+      }
+    },
+    {
+      "title": "Untitled",
+      "source": "Emily M. Bender (Bluesky)",
+      "url": "https://bsky.app/profile/emilymbender.bsky.social/post/3n3afzqsmmk2i",
+      "relevance": 0,
+      "tags": [],
+      "summary": "What a phenomenally silly take. I wonder what he thinks the word \"write\" means.",
+      "implication": "Track for context; no immediate governance action required.",
+      "published_at": "26 Nov 2026 19:32 +0000",
+      "first_seen_at": "2026-11-30T23:46:17.217022+00:00",
+      "long_summary": "The source text expresses a dismissive opinion about someone's perspective, describing it as “phenomenally silly” and questioning their understanding of the word “write.” The comment suggests a disagreement or critique of a viewpoint, though specific details regarding the context or subject of the discussion are not provided. This highlights the variations in interpretation and understanding of language and concepts, which is important for discussions about AI and writing. For the community keeping up with AI, recognizing different perspectives is crucial in navigating the evolving discourse around language use in AI-generated content.",
+      "summary_provenance": {
+        "model": "openai/gpt-4o-mini",
+        "generated": "2026-11-30",
+        "kind": "machine-generated"
+      }
+    },
+    {
+      "title": "Untitled",
+      "source": "Emily M. Bender (Bluesky)",
+      "url": "https://bsky.app/profile/emilymbender.bsky.social/post/3n3cct4n7mk2i",
+      "relevance": 0,
+      "tags": [],
+      "summary": "A citation alert brought me this abstract of a forthcoming book chapter entitled \"Ethical Guidelines and Best Practices for Implementing AI in Social Work\" (what??), because the chapter (not yet available) apparently cites The AI Con. The title alone is bonkers.",
+      "implication": "Track for context; no immediate governance action required.",
+      "published_at": "27 Nov 2026 13:39 +0000",
+      "first_seen_at": "2026-11-30T23:46:17.213305+00:00",
+      "long_summary": "A citation alert highlighted an abstract for an upcoming book chapter titled \"Ethical Guidelines and Best Practices for Implementing AI in Social Work.\" The chapter, which is not yet accessible, reportedly cites a work called The AI Con. The title of the chapter has raised eyebrows due to its unexpected focus on the intersection of AI and social work, indicating a significant review of ethical considerations in this area. This matters for a community keeping up with AI as it signals evolving discussions around the ethical implementation of AI technologies in various professional fields, including social work.",
+      "summary_provenance": {
+        "model": "openai/gpt-4o-mini",
+        "generated": "2026-11-30",
+        "kind": "machine-generated"
+      }
+    },
+    {
+      "title": "Untitled",
+      "source": "Emily M. Bender (Bluesky)",
+      "url": "https://bsky.app/profile/emilymbender.bsky.social/post/3n3exjukbdk27",
+      "relevance": 0,
+      "tags": [],
+      "summary": "A sad reminder that we live in a very interconnected system. The mad rush for scale, justified as the race to create a machine god & buoyed by every gushing report of whichever product being so amazing, incentivizes vandalism of Shinto shrines in remote places w/o the resources to fully repair them.",
+      "implication": "Track for context; no immediate governance action required.",
+      "published_at": "28 Nov 2026 14:55 +0000",
+      "first_seen_at": "2026-11-30T23:46:17.211379+00:00",
+      "long_summary": "The text reflects concerns about the interconnectedness of modern systems, highlighting how the intense drive for technological scaling, often framed as a quest for superior AI, can lead to negative consequences, such as the vandalism of Shinto shrines in less accessible locations that lack the resources for full restoration. This situation serves as a poignant reminder that the pursuit of rapid advancement in AI technology can inadvertently harm cultural heritage sites. Understanding this connection is crucial for communities to engage critically with AI developments and advocate for responsible integration of technology that respects cultural and historical values.",
+      "summary_provenance": {
+        "model": "openai/gpt-4o-mini",
+        "generated": "2026-11-30",
+        "kind": "machine-generated"
+      }
+    },
+    {
+      "title": "Untitled",
+      "source": "Emily M. Bender (Bluesky)",
+      "url": "https://bsky.app/profile/emilymbender.bsky.social/post/3n3hfw5ypm22d",
+      "relevance": 0,
+      "tags": [],
+      "summary": "Tomorrow! [contains quote post or other embedded content]",
+      "implication": "Track for context; no immediate governance action required.",
+      "published_at": "29 Nov 2026 14:18 +0000",
+      "first_seen_at": "2026-11-30T23:46:17.209410+00:00",
+      "long_summary": "The source text is very brief and provides minimal information. It simply states \"Tomorrow!\" and suggests there is more content like a quote or embedded element that is not included. The limited nature of the source restricts any detailed analysis or contextual understanding. This highlights the importance of staying alert for timely updates and discussions in AI, as even brief mentions can signify imminent developments or announcements.",
+      "summary_provenance": {
+        "model": "openai/gpt-4o-mini",
+        "generated": "2026-11-30",
+        "kind": "machine-generated"
+      }
+    },
+    {
+      "title": "Untitled",
+      "source": "Emily M. Bender (Bluesky)",
+      "url": "https://bsky.app/profile/emilymbender.bsky.social/post/3n3jvawbqgkg5",
+      "relevance": 0,
+      "tags": [],
+      "summary": "USian friends: Call your representatives in the House *today* to demand a NO on BAAJA. Fun fact, it's supported by the \"Chamber of Progress\" whose partners include a16z, Amazon, Apple, Coinbase, Flock Safety, Google, OpenAI, Uber and others.",
+      "implication": "Track for context; no immediate governance action required.",
+      "published_at": "30 Nov 2026 13:58 +0000",
+      "first_seen_at": "2026-11-30T23:46:17.207162+00:00",
+      "long_summary": "US residents are urged to contact their House representatives today to oppose the BAAJA legislation. The push against this bill is particularly noteworthy as it is backed by the \"Chamber of Progress,\" an organization that counts major tech companies among its partners, including a16z, Amazon, Apple, Coinbase, Flock Safety, Google, OpenAI, and Uber. This situation highlights potential conflicts between legislative actions and the interests of influential tech entities, emphasizing the importance of public engagement in shaping policies that impact the technology landscape. Staying informed and involved is crucial for a community that wishes to understand the implications of such developments in AI and related fields.",
+      "summary_provenance": {
+        "model": "openai/gpt-4o-mini",
+        "generated": "2026-11-30",
+        "kind": "machine-generated"
+      }
+    },
+    {
+      "title": "Untitled",
+      "source": "Emily M. Bender (Bluesky)",
+      "url": "https://bsky.app/profile/emilymbender.bsky.social/post/3n3jvntfjn2g5",
+      "relevance": 0,
+      "tags": [],
+      "summary": "Join in on the fun today! [contains quote post or other embedded content]",
+      "implication": "Track for context; no immediate governance action required.",
+      "published_at": "30 Nov 2026 14:05 +0000",
+      "first_seen_at": "2026-11-30T23:46:17.205458+00:00",
+      "long_summary": "The source text invites participation in an event or activity without providing specific details. While it contains a quote or embedded content, the context is limited, offering no further insights into the nature of the event or its relevance to AI developments. The brief nature of the source indicates an opportunity for community engagement, suggesting that participation could foster learning and connection among members interested in AI. This matters for a community keeping up with AI as it highlights the importance of active involvement in discussions and events related to advancements in the field.",
+      "summary_provenance": {
+        "model": "openai/gpt-4o-mini",
+        "generated": "2026-11-30",
+        "kind": "machine-generated"
+      }
+    },
+    {
+      "title": "Untitled",
+      "source": "Emily M. Bender (Bluesky)",
+      "url": "https://bsky.app/profile/emilymbender.bsky.social/post/3n3jvukdo7sg5",
+      "relevance": 0,
+      "tags": [],
+      "summary": "Us, since 2020: LLMs don't understand, they are just designed to output plausible text. AI industry: Our tech is magic!",
+      "implication": "Track for context; no immediate governance action required.",
+      "published_at": "30 Nov 2026 14:09 +0000",
+      "first_seen_at": "2026-11-30T23:46:17.203797+00:00",
+      "long_summary": "The source text discusses the contrasting perspectives on large language models (LLMs) since 2020. It highlights a common view that LLMs lack true understanding and are instead engineered to produce text that appears plausible. In contrast, the AI industry promotes its technology as revolutionary and almost magical in its capabilities. This dialogue reflects the tension between a more skeptical, analytical perspective of AI's limitations and the industry's optimistic portrayal of its innovations. Understanding these differing views is essential for the community as it navigates the complexities of AI and its implications.",
+      "summary_provenance": {
+        "model": "openai/gpt-4o-mini",
+        "generated": "2026-11-30",
+        "kind": "machine-generated"
+      }
+    }
+  ],
+  "schema_ver": 1
+}
