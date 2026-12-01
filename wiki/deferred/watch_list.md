@@ -7997,3 +7997,18 @@ A second Agent 16 instance started at ~02:37, while the first was still writing.
 *Nothing routed to pending/, resolved/, or incoming_dispatches.md. No web checks run (none due). No notification sent: nothing resolved or newly stale. Standing advisory: watch_list.md is ~975 KB, mostly run log; splitting the RUN LOG into its own file remains a recommendation for Tom.*
 
 *Duplicate firing (~07:38–07:41 UTC, running at the same time as the 11-30 run above, which wrote first at 07:39). Checked independently: `needs_review/` (5 files, all [TRACKED-16], newest mtime 11-15); `review/archive/` 36 files, newest `2026-11-26_decisions.md`; Fredrickson card still has the flagged sentence (2 matches, WATCH-004); `traditions/macintyre/prs_triplets.md` unchanged since 10-16 and no watched PROP-ID in `pending/` (WATCH-006 NOT met, matching the run above); no Wonderstruck/xZcB file in the vault (WATCH-005). These findings agree with the run above. No items due; nothing routed; no notification sent. This is the second day running with two Agent 16 firings minutes apart, and Sewing logged the same thing on 11-29. Recommend Tom check the scheduler for duplicate entries or catch-up re-fires.*
+
+---
+
+## AGENT 16 RUN SUMMARY — 2026-12-01
+
+  Intake: all 5 `needs_review/` files carry [TRACKED-16]; none modified since 11-15 (newest mtime Hawkins card). New items added: 0.
+  Event sweep: `review/archive/` still 36 files (newest `2026-11-26_decisions.md`); Gmail `subject:C2A2-review-decision after:2026/11/26`: no threads. No new disposition, so no off-cadence check for WATCH-003/-007. `architecture/sewing_agent_log.md` unchanged since 11-29 04:43; `traditions/macintyre/prs_triplets.md` unchanged since 10-16; no watched PROP-ID in `pending/` (5 newest: 11-30 Friston/Levin×2, 11-27 Carroll, 11-26 Fredrickson, all different items). Fredrickson card still carries the flagged sentence (2 matches, WATCH-004). No new Wonderstruck/xZcB-tmvJaU file since 11-29 (WATCH-005).
+  Items checked: 0 on cadence (none due today); event sweep only.
+  Resolved: 0 · Watching: 5 (WATCH-003..007) · Stale: 5 (all existing flags stand; no new STALE-WATCH-FLAG).
+  Next scheduled checks: WATCH-007 12-03 · WATCH-003/-004 12-04 · WATCH-005/-006 12-05 · WATCH-006 event trigger 12-06 Sewing run · any new decision file/email triggers WATCH-003/-007.
+  Waiting on Tom (unchanged): WATCH-003 INTEGRITY ruling · WATCH-004 Fredrickson CT-Signals edit · WATCH-005 YouTube "Show transcript" text (xZcB-tmvJaU) · WATCH-006 owner / option (a) · WATCH-007 what the CHECK is for.
+
+*Nothing routed to pending/, resolved/, or incoming_dispatches.md. No web checks run (none due). No notification sent. Standing advisories: watch_list.md is ~977 KB, mostly run log (split recommended); duplicate Agent 16 firings on 11-29 and 11-30 — check the scheduler.*
+
+*Duplicate firing (~07:40 UTC, two minutes after the 12-01 run above, which wrote at 07:38). Checked on its own: `needs_review/` (5 files, all [TRACKED-16]); `review/archive/` 36 files, newest `2026-11-26_decisions.md`; the 5 newest `pending/` files match the list above and none is a watched PROP-ID; the Fredrickson card still has the flagged sentence (2 matches, WATCH-004); no vault `.md` outside deferred/ is newer than the 07:38 write. Same findings as the run above. No items due; nothing routed; no notification sent. This is the third day in a row (11-29, 11-30, 12-01) with two Agent 16 firings minutes apart, so the scheduler probably has a duplicate entry.*

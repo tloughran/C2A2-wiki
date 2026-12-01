@@ -29991,3 +29991,34 @@ Not re-filed (standing unconsumed blocks): MONITOR-701..709, 687 (11-15); 697..7
 Not re-filed (standing unconsumed blocks): MONITOR-710..723 (11-22); 701..709, 687 (11-15); 697..700, 656 (11-08); 696 (11-01); the 2026-10-25, 10-18 and 10-11 cohorts. Not duplicated; cycle counts held (precedent 09-20..11-22).
 
 *2026-11-30 (cloud-lit-2026-11-30): null run, queue empty for new intake. No 14a/14b registration since the 11-22 local pass (assumptions.md/presumptions.md unchanged since 2026-11-23T04:43Z; max ASSUMPTION-2166, PRESUMPTION-1263). queue_scan.py: 163 bare literature-lane items (2026-07: 120, 2026-08: 6, 2026-10: 11, 2026-11: 26); the +4 vs 11-29 are the 11-29 15d re-triggers (ASSUMPTION-2141, 2147, 2153, 2157), re-trigger cohort, untouched per standing scope. ASSUMPTION-2109 searched-not-dispositioned is the known parser artifact (prose run notes inside a 15d block), not a real undispositioned item. Lock not taken; no searches run, no result files written, no 15c dispositions issued.*
+
+[QUEUED] [SEARCHED-15a: 2026-12-01] [SEARCHED-15b: 2026-12-01] [DISPOSITIONED-15c: 2026-12-01] [PRESUMPTION] PRESUMPTION-1264
+  Statement: [inferred] Codex given repo zip + handoffs bundle presumed able to design a valid C2A2 experiment without Tom's tacit context.
+  Claim to test: Literature: limits of codifying tacit/project knowledge (Polanyi; knowledge-transfer studies); evidence on context sufficiency for LLM agents working on unfamiliar projects from documentation alone.
+  Result (2026-12-01): 15a PARTIALLY-SUPPORTED (Weak-to-Moderate); 15b CHALLENGED (Moderate); DISPOSITION-1158 -> MONITOR-730 (Medium)
+  PROVENANCE: Origin: 14b | Chain: [14b -> 15a, 15b -> 15c] | Item type: PRESUMPTION (unstated - surfaced by inference) | Current status: MONITORING
+
+[QUEUED] [SEARCHED-15a: 2026-12-01] [SEARCHED-15b: 2026-12-01] [DISPOSITIONED-15c: 2026-12-01] [PRESUMPTION] PRESUMPTION-1266
+  Statement: [inferred] AI-delegated experiment design presumed appropriate; a second model reading Claude-written handoffs presumed an independent view.
+  Claim to test: Literature: quality/feasibility of LLM-generated research ideas and designs (e.g., Si et al. 2024 and follow-ups); correlated errors / reduced independence when multiple models share inputs.
+  Result (2026-12-01): 15a PARTIALLY-SUPPORTED (Moderate/Weak); 15b CHALLENGED (Moderate-to-Strong); DISPOSITION-1159 -> REVISE-550 (Medium)
+  PROVENANCE: Origin: 14b | Chain: [14b -> 15a, 15b -> 15c] | Item type: PRESUMPTION (unstated - surfaced by inference) | Current status: REVISION-FLAGGED
+
+[QUEUED] [IN-HOUSE] [ASSUMPTION] ASSUMPTION-2167
+  Statement: [stated, second-hand] Send Codex the handoffs bundle first, plus inhabiting-a-tradition §5 and three-tiers-of-standing §8.
+  Claim to test: In-house: if Codex returns a design, log which inputs it cites and what it asks for that the bundle lacked.
+  PROVENANCE: Origin: 14a | Chain: [14a] | Item type: ASSUMPTION (stated) | Current status: UNTESTED
+
+[QUEUED] [IN-HOUSE] [ASSUMPTION] ASSUMPTION-2169
+  Statement: [stated, second-hand] No canonical list of "the fifteen thinkers"; an experiment design will hit this immediately.
+  Claim to test: In-house: enumerate the roster as declared in agents/, CLAUDE.md, master wiki and skills; report count and disagreements (OPEN-308).
+  PROVENANCE: Origin: 14a | Chain: [14a] | Item type: ASSUMPTION (stated) | Current status: UNTESTED
+
+[QUEUED] [IN-HOUSE] [PRESUMPTION] PRESUMPTION-1265
+  Statement: [inferred] Mini disk presumed a safe sole store for four untracked folders.
+  Claim to test: In-house: git status on handoffs/, curriculum/, narration/, provenance/; check weekly projects backup scope and Time Machine (OPEN-309).
+  PROVENANCE: Origin: 14b | Chain: [14b] | Item type: PRESUMPTION (unstated - surfaced by inference) | Current status: UNTESTED
+
+*2026-11-30 (local pass): 5 items queued: 2 literature-lane (PRESUMPTION-1264, -1266), 3 [IN-HOUSE] (ASSUMPTION-2167, -2169, PRESUMPTION-1265). All second-hand (no primary transcript). Lock last line read this run: RELEASED 2026-11-22T05:43:18Z by cloud-lit-2026-11-22; not held, append safe (~04:45Z 12-01). Note for 15c: 1264 and 1266 share the Codex handoff and may be searched together.*
+
+*2026-12-01 (cloud-lit-2026-12-01): 2 literature-lane items from the 11-30 local pass processed. PRESUMPTION-1264 and -1266 searched 15a/15b (preliminary, 6 shared web searches, titles only); DISPOSITION-1158 -> MONITOR-730 (Medium), DISPOSITION-1159 -> REVISE-550 (Medium); SYSTEMIC-RISK 2026-12-01 (outside-model review fed only Claude-authored text). [IN-HOUSE] ASSUMPTION-2167, -2169, PRESUMPTION-1265 and the 15d re-trigger cohorts untouched, per standing scope. Backups *.md.bak.20261201-pre-15pipeline. Lock review/lit_pipeline.lock taken and released this run.*

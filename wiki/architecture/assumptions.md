@@ -40871,3 +40871,56 @@ ASSUMPTION-2166:
 *2026-11-21 14a (local pass): ASSUMPTION-2161-2166 (6). Queued: 2161, 2163 (literature); 2162 [IN-HOUSE]. 2161-2164 are second-hand (Chat recap of the 11-20 film thread; messages ~10-25 unread). Today's walk not registered (topic list only; ASSUMPTION-2165). Status updates from lit returns applied to 2147, 2149, 2153, 2157; 2159 marked SUPPORTED (in-house observation).*
 
 *2026-11-22 14a (local pass): no new assumptions. No interactive Cowork session and no walk chat today; the only C2A2 content is a topic-list recap of Saturday's walk (not registrable per ASSUMPTION-2165) and unscraped film/audio Chat threads. Status updates from lit returns applied to 2161 (MONITOR-729) and 2163 (REVISE-547). Max ASSUMPTION-2166.*
+
+ASSUMPTION-2167:
+  Date identified: 2026-11-30
+  Statement: [stated, second-hand] Claude "recommended sending Codex the handoffs bundle first, plus notes/inhabiting-a-tradition.md §5 and notes/three-tiers-of-standing.md §8" as what Codex needs to propose a C2A2 experiment design. Rationale implied: handoffs/ plus two note sections carry the context an outside agent most needs. Claude's advice; Tom made no decision.
+  Context: interactive Cowork session "C2A2 explorer experiment design" (resumed from a ~2-month-old prompt), via 11-30 cowork summary
+  Type: methodological
+  Related decisions: PRESUMPTION-1264; PRESUMPTION-1266; cf. ASSUMPTION entries on Codex 5.5 review (2026-05-08)
+  Testability: testable empirically (in-house): what Codex's proposal draws on, and what it asks for that the bundle lacks
+  Status: UNTESTED
+  Provenance:
+    Origin: 14a
+    Chain: [14a]
+    Original item: ASSUMPTION-2167
+    Item type: ASSUMPTION (stated)
+    Transform at each step:
+      14a: Extracted from local pass 2026-11-30 (~23:45 EST). Primary transcript NOT available: session "C2A2 explorer experiment design" (project AI Personhood Discussion) absent from session_info list_sessions (60 most recent checked; all scheduled). SECOND-HAND: daily_sync/cowork_to_chat/2026-11-30_cowork_summary.md (content-level recap read from the claude.ai page at delivery time) and changelog/2026-12-01_changes.md (cloud 14ab note). Registered under the ASSUMPTION-2165 rule (recap reports content, not a topic list)
+    Current status: UNTESTED
+
+ASSUMPTION-2168:
+  Date identified: 2026-11-30
+  Statement: [stated, second-hand] "The gap that matters: handoffs/ (129 files, 6 MB), curriculum/, narration/, provenance/ are untracked in git." Repo HEAD 6,855 files / 176 MB vs the Mini's ~140,000 files / 16 GB (video 8.6 GB, claude-mem 1.3 GB, daily assumptions.md.bak ~2.7 MB/day). No separate GitHub Wiki exists, so the repo zip is the only "gh wiki zip".
+  Context: same session, via 11-30 cowork summary
+  Type: empirical
+  Related decisions: OPEN-111 (architecture content not converging to origin); OPEN-309; PRESUMPTION-1265
+  Testability: testable empirically (in-house): git status on the four folders; confirm whether any off-Mini copy exists
+  Status: UNTESTED
+  Provenance:
+    Origin: 14a
+    Chain: [14a]
+    Original item: ASSUMPTION-2168
+    Item type: ASSUMPTION (stated)
+    Transform at each step:
+      14a: Extracted from local pass 2026-11-30 (~23:45 EST). Primary transcript NOT available: session "C2A2 explorer experiment design" (project AI Personhood Discussion) absent from session_info list_sessions (60 most recent checked; all scheduled). SECOND-HAND: daily_sync/cowork_to_chat/2026-11-30_cowork_summary.md (content-level recap read from the claude.ai page at delivery time) and changelog/2026-12-01_changes.md (cloud 14ab note). Registered under the ASSUMPTION-2165 rule (recap reports content, not a topic list)
+    Current status: UNTESTED
+
+ASSUMPTION-2169:
+  Date identified: 2026-11-30
+  Statement: [stated, second-hand] "There is still no canonical list of 'the fifteen thinkers', which an experiment design will hit immediately." Assumes an experiment design requires a fixed tradition roster. [inferred, 14a note] Wiki sources disagree on the count: project CLAUDE.md palette lists 14 thinkers; open_questions.md and the paper-response skill say fifteen.
+  Context: flag from the same session, as relayed in the 11-30 cowork summary ("For Morning Discussion" A)
+  Type: architectural
+  Related decisions: OPEN-308
+  Testability: testable empirically (in-house): enumerate roster as declared in agents/, CLAUDE.md, master wiki, skills; report disagreements
+  Status: UNTESTED
+  Provenance:
+    Origin: 14a
+    Chain: [14a]
+    Original item: ASSUMPTION-2169
+    Item type: ASSUMPTION (stated)
+    Transform at each step:
+      14a: Extracted from local pass 2026-11-30 (~23:45 EST). Primary transcript NOT available: session "C2A2 explorer experiment design" (project AI Personhood Discussion) absent from session_info list_sessions (60 most recent checked; all scheduled). SECOND-HAND: daily_sync/cowork_to_chat/2026-11-30_cowork_summary.md (content-level recap read from the claude.ai page at delivery time) and changelog/2026-12-01_changes.md (cloud 14ab note). Registered under the ASSUMPTION-2165 rule (recap reports content, not a topic list)
+    Current status: UNTESTED
+
+*2026-11-30 14a (local pass): ASSUMPTION-2167-2169 (3), all second-hand (no primary transcript reachable). Queued [IN-HOUSE]: 2167, 2169. 2168 not queued (covered by PRESUMPTION-1265 in-house item). No decisions (Tom skipped the interop questions; Claude's send-first advice is not a decision). Max ASSUMPTION-2169.*

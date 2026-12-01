@@ -53613,3 +53613,83 @@ SYSTEMIC-RISK-FLAG (2026-11-22, 15b):
   Risk level: Medium
   Recommendation: Make the safeguard structural and local: mark synthetic content where it appears, list Claude-chosen defaults with a dated review. Read with REVISE-545.
 EVIDENCE-QUALITY NOTE (2026-11-22): all searches PRELIMINARY (6 web searches, titles only, no fetches). Parasuraman & Riley, Lee & See, Parasuraman & Manzey, Goddard et al., Pennycook et al., Skloot, PAI synthetic-media framework, 17 U.S.C. 105 are background recall, not re-read. Altay & Gilardi title supplied from recall (result link showed no title). 15a/15b independence procedural only. No NOVELTY flags.
+
+## 2026-12-01 (cloud-lit-2026-12-01): PRESUMPTION-1264, PRESUMPTION-1266
+
+RETURN-TO-14b:
+  Date: 2026-12-01
+  Original item: PRESUMPTION-1264
+  Search direction: FOR (confirmatory)
+  Result: PARTIALLY-SUPPORTED
+  Strength: Weak-to-Moderate
+  Summary: Codification can carry more working knowledge than the tacit/explicit split suggests (Cowan, David & Foray 2000), and agents work from repository context on bounded tasks. Supports "useful draft from documents," not "valid design without the owner."
+  Full results: wiki/architecture/lit_search_results/for/PRESUMPTION-1264_for.md
+  PROVENANCE: Origin: 14b | Chain: [14b -> 15a] | Original item: PRESUMPTION-1264 | Item type: PRESUMPTION (unstated - surfaced by inference) | Transform: Searched for supporting literature | Current status: PARTIALLY-SUPPORTED
+
+RETURN-TO-14b:
+  Date: 2026-12-01
+  Original item: PRESUMPTION-1266
+  Search direction: FOR (confirmatory)
+  Result: PARTIALLY-SUPPORTED
+  Strength: Moderate (AI drafting); Weak (independence)
+  Summary: LLM research ideas are rated novel by experts (Si et al. 2024), and a different-vendor model adds some error diversity; PREMISE-234 gives a degraded-but-nonzero value to a second reader. Does not support Codex as an independent check.
+  Full results: wiki/architecture/lit_search_results/for/PRESUMPTION-1266_for.md
+  PROVENANCE: Origin: 14b | Chain: [14b -> 15a] | Original item: PRESUMPTION-1266 | Item type: PRESUMPTION (unstated - surfaced by inference) | Transform: Searched for supporting literature | Current status: PARTIALLY-SUPPORTED
+
+RETURN-TO-14b:
+  Date: 2026-12-01
+  Original item: PRESUMPTION-1264
+  Search direction: AGAINST (challenging)
+  Result: CHALLENGED
+  Strength: Moderate
+  Summary: Documentation transfers explicit knowledge well and practice poorly (Polanyi; Szulanski 1996); underspecification is a recognized agent failure mode (Ambig-SWE, QuestBench). Likely output: a plausible design for the documented system, not the one in use.
+  Specific risk: Codex designs against the repo-visible architecture; the untracked handoffs/provenance record and Tom's community knowledge are absent.
+  Steelman: Design validity depends on the owner's questions and the people involved, the knowledge least likely to survive compression; agents fill gaps with confident defaults rather than ask.
+  Full results: wiki/architecture/lit_search_results/against/PRESUMPTION-1264_against.md
+  PROVENANCE: Origin: 14b | Chain: [14b -> 15b] | Original item: PRESUMPTION-1264 | Item type: PRESUMPTION (unstated - surfaced by inference) | Transform: Searched for challenging literature | Current status: CHALLENGED
+
+RETURN-TO-14b:
+  Date: 2026-12-01
+  Original item: PRESUMPTION-1266
+  Search direction: AGAINST (challenging)
+  Result: CHALLENGED
+  Strength: Moderate-to-Strong
+  Summary: Codex would read only Claude-written summaries, so their framing errors become its inputs; cross-model errors are already correlated (Kim et al. 2025; PREMISE-111) and a reader of the first agent's output counts as one vote (PREMISE-234). AI ideas lose much of their edge on execution (Si et al. 2025).
+  Specific risk: Handoff framing errors pass into the design with an apparent second endorsement; no human methodologist or community voice judges validity before execution.
+  Steelman: A second model reading the first model's summaries reviews the summaries, not the project; its agreement is close to an echo.
+  Full results: wiki/architecture/lit_search_results/against/PRESUMPTION-1266_against.md
+  PROVENANCE: Origin: 14b | Chain: [14b -> 15b] | Original item: PRESUMPTION-1266 | Item type: PRESUMPTION (unstated - surfaced by inference) | Transform: Searched for challenging literature | Current status: CHALLENGED
+
+DISPOSITION-1158:
+  Date: 2026-12-01
+  Item: PRESUMPTION-1264
+  Item type: PRESUMPTION (unstated - surfaced by inference)
+  15a result: PARTIALLY-SUPPORTED  15a strength: Weak-to-Moderate
+  15b result: CHALLENGED  15b strength: Moderate
+  Net assessment: Support covers a document-built draft; the challenge (tacit-knowledge stickiness, agent underspecification failures) is moderate and general, from code tasks and organisational transfer rather than research design. Neither side has evidence on C2A2's configuration, and the outcome is directly observable once Codex replies.
+  Disposition: MONITOR (MONITOR-730)
+  Reasoning: Moderate challenge against weak-to-moderate support, on a presumption whose test is imminent and cheap (ASSUMPTION-2167's in-house log of what Codex cites and asks). Heuristic would lean REVISE for a presumption with strong challenge; this challenge is moderate, so MONITOR with Medium priority. The mitigation (ask Codex for its questions and assumptions first; ship a "what is not in this bundle" note) is low-cost and recorded in MONITOR-730.
+  Consistency check: grep of validated_premises.md for tacit / Codex / handoff; PREMISE-111, -234 concern independence, not context sufficiency. Not an INCORPORATE; no premise added, no conflict.
+  PROVENANCE: Origin: 14b | Chain: [14b -> 15a, 15b -> 15c] | Original item: PRESUMPTION-1264 | Item type: PRESUMPTION (unstated - surfaced by inference) | Transform at this step: Net evaluation and disposition | Current status: MONITORING
+  Results: wiki/architecture/lit_search_results/for/PRESUMPTION-1264_for.md ; wiki/architecture/lit_search_results/against/PRESUMPTION-1264_against.md
+
+DISPOSITION-1159:
+  Date: 2026-12-01
+  Item: PRESUMPTION-1266
+  Item type: PRESUMPTION (unstated - surfaced by inference)
+  15a result: PARTIALLY-SUPPORTED  15a strength: Moderate (AI drafting); Weak (independence)
+  15b result: CHALLENGED  15b strength: Moderate-to-Strong
+  Net assessment: The "AI drafts candidate designs" half is defensible (Si et al. 2024), but execution evidence weakens it (Si et al. 2025). The "independent view" half is contradicted by external literature and by C2A2's own register: PREMISE-234 says a checker reading the first agent's output counts as one vote, and PREMISE-111 records heavy cross-model error correlation even without shared inputs.
+  Disposition: REVISE (REVISE-550)
+  Reasoning: Weak support for independence against a moderate-to-strong challenge on a presumption, and the presumption conflicts with two ACTIVE validated premises: heuristic 'PRESUMPTION with strong challenge -> REVISE'. Medium rather than High: no design has been produced or run yet, and the fix (label Codex as a draft source, add a non-Claude input, name a human reviewer) is cheap if applied before Codex replies.
+  Consistency check: PREMISE-111, PREMISE-234 (ACTIVE) agree with the 15b reading; REVISE is consistent with both. No premise added, no conflict.
+  PROVENANCE: Origin: 14b | Chain: [14b -> 15a, 15b -> 15c] | Original item: PRESUMPTION-1266 | Item type: PRESUMPTION (unstated - surfaced by inference) | Transform at this step: Net evaluation and disposition | Current status: REVISION-FLAGGED
+  Results: wiki/architecture/lit_search_results/for/PRESUMPTION-1266_for.md ; wiki/architecture/lit_search_results/against/PRESUMPTION-1266_against.md
+
+SYSTEMIC-RISK-FLAG (2026-12-01, 15b):
+  Affected items: PRESUMPTION-1264, PRESUMPTION-1266 (related: PRESUMPTION-115, PRESUMPTION-1262 / REVISE-549, PREMISE-111, PREMISE-234)
+  Common vulnerability: Outside-model review is used as a check while its only view of C2A2 is Claude-authored text. Context gaps (1264) and shared framing (1266) are the same dependency seen from two sides: whatever the handoffs omit or misframe, the second model cannot recover.
+  Literature basis: Szulanski 1996; Kim et al. 2025 (ICML); arXiv 2605.29800; Si et al. 2025 (arXiv 2506.20803) (recall / titles).
+  Risk level: Medium
+  Recommendation: For any outside-model review, include at least one non-Claude primary input and a named human judge; count Claude/Codex agreement as one vote.
+EVIDENCE-QUALITY NOTE (2026-12-01): all searches PRELIMINARY (6 web searches, titles only, no fetches). Polanyi, Collins, Szulanski, Cowan-David-Foray, Nonaka-Takeuchi, Ladha are background recall, not re-read. Findings attributed to Si et al. 2024/2025 and Kim et al. 2025 are from recall; only titles were seen this run. Both items registered second-hand by 14b. 15a/15b independence procedural only. No NOVELTY flags.

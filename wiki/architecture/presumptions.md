@@ -27456,3 +27456,85 @@ PRESUMPTION-1263:
 *2026-11-21 14b: PRESUMPTION-1260 (normative, Medium-High), 1261 (normative, Medium), 1262 (methodological, Medium), 1263 (epistemic, Medium). Checked against 14a 2161-2166 and the registry (no prior entries on cloned/synthesized voice, HeLa or blanket approval). Not re-surfaced (already registered; new evidence today): permission prompt halts unattended run (PRESUMPTION-942; evening sync blocked again); copies reading only their own artifacts (PRESUMPTION-1256; morning status 23 vs scheduler 27); tool parity between copies (PRESUMPTION-1196; cloud 14ab thirteenth no-transcript firing). Scaling: none new today.*
 
 *2026-11-22 14b (local pass): no new presumptions (no primary source). Status updates from lit returns applied to 1260 (REVISE-548) and 1262 (REVISE-549). Not re-surfaced (already registered; new evidence today): the evening sync withheld delivery because the only active chats were in-use film threads (cf. PRESUMPTION-942 family on unattended delivery); the scheduler's "disable the 27 local copies" advice would include the local 14a/14b, the only copy with transcript access (PRESUMPTION-1196, tool parity between copies). Max PRESUMPTION-1263.*
+
+PRESUMPTION-1264:
+  Date surfaced: 2026-11-30
+  Statement: [inferred] An external model (Codex) handed the repo zip plus a handoffs bundle is presumed able to propose a valid C2A2 experiment design without Tom's tacit context or the untracked corpus. Is a 2.7 MB bundle an adequate compression of a project whose working knowledge lives in walks, Chat threads and Tom's judgment?
+  Evidence it was operative: session goal "give Codex what it needs to propose a C2A2 experiment design"; work centred on which files to send, not on what Codex would need to ask Tom
+  Why it was unstated: framed as a packaging problem (what to zip), so the transfer question never surfaced
+  Type: epistemic
+  Related decisions: ASSUMPTION-2167; PRESUMPTION-1263 (partial records)
+  Testability: testable via literature (limits of codifying tacit knowledge; context sufficiency for LLM agents on unfamiliar codebases/projects)
+  Risk if wrong: Medium: a design built on the visible repo may test the documented system rather than the one Tom is running.
+  Confidence: medium
+  Status: UNTESTED
+  Provenance:
+    Origin: 14b
+    Chain: [14b]
+    Original item: PRESUMPTION-1264
+    Item type: PRESUMPTION (unstated — surfaced by inference)
+    Transform at each step:
+      14b: Inferred from local pass 2026-11-30 (~23:45 EST). Primary transcript NOT available: session "C2A2 explorer experiment design" (project AI Personhood Discussion) absent from session_info list_sessions (60 most recent checked; all scheduled). SECOND-HAND: daily_sync/cowork_to_chat/2026-11-30_cowork_summary.md (content-level recap read from the claude.ai page at delivery time) and changelog/2026-12-01_changes.md (cloud 14ab note). Registered under the ASSUMPTION-2165 rule (recap reports content, not a topic list)
+    Current status: UNTESTED
+
+PRESUMPTION-1265:
+  Date surfaced: 2026-11-30
+  Statement: [inferred] The Mini's disk copy is presumed a safe sole store for handoffs/, curriculum/, narration/ and provenance/. The summary asks "no backup off the Mini?" but nothing in the record shows a check. Separately, git-tracked state is presumed to be what outside agents (and future collaborators) see as "C2A2", which the session's own finding contradicts.
+  Evidence it was operative: four folders untracked; the 11-21..11-29 handoff and provenance practice writes there daily
+  Why it was unstated: too foundational to notice (the folders work locally, so their durability is never tested)
+  Type: structural
+  Related decisions: ASSUMPTION-2168; OPEN-111; OPEN-309
+  Testability: testable empirically (in-house): confirm backup status (Time Machine, weekly projects backup task scope)
+  Risk if wrong: High: loss of the Mini loses the handoff and provenance record the self-awareness pipeline cites.
+  Confidence: medium (backup may exist outside git; the weekly "claude projects backup" task's scope was not checked)
+  Status: UNTESTED
+  Provenance:
+    Origin: 14b
+    Chain: [14b]
+    Original item: PRESUMPTION-1265
+    Item type: PRESUMPTION (unstated — surfaced by inference)
+    Transform at each step:
+      14b: Inferred from local pass 2026-11-30 (~23:45 EST). Primary transcript NOT available: session "C2A2 explorer experiment design" (project AI Personhood Discussion) absent from session_info list_sessions (60 most recent checked; all scheduled). SECOND-HAND: daily_sync/cowork_to_chat/2026-11-30_cowork_summary.md (content-level recap read from the claude.ai page at delivery time) and changelog/2026-12-01_changes.md (cloud 14ab note). Registered under the ASSUMPTION-2165 rule (recap reports content, not a topic list)
+    Current status: UNTESTED
+
+PRESUMPTION-1266:
+  Date surfaced: 2026-11-30
+  Statement: [inferred] Delegating C2A2's experiment design to an AI agent is presumed appropriate, with no human methodologist or participant community named in the loop. Codex is also presumed to add an independent view, though it would read Claude-written handoffs and notes. Is a second model reading the first model's summaries an independent check?
+  Evidence it was operative: task framed as Codex proposing the design; the inputs chosen are Claude-authored
+  Why it was unstated: culturally embedded (multi-model review is a working habit since the 2026-05 Codex 5.5 review)
+  Type: methodological
+  Related decisions: ASSUMPTION-2167; PRESUMPTION-1264; cf. PRESUMPTION-115 (Codex priorities adopted without project-context check); PRESUMPTION-1262 (delegated judgment)
+  Testability: testable via literature (quality and novelty of LLM-generated research designs; correlated errors across models given shared inputs)
+  Risk if wrong: Medium: framing errors in the handoffs would pass into the design unchallenged.
+  Confidence: medium
+  Status: UNTESTED
+  Provenance:
+    Origin: 14b
+    Chain: [14b]
+    Original item: PRESUMPTION-1266
+    Item type: PRESUMPTION (unstated — surfaced by inference)
+    Transform at each step:
+      14b: Inferred from local pass 2026-11-30 (~23:45 EST). Primary transcript NOT available: session "C2A2 explorer experiment design" (project AI Personhood Discussion) absent from session_info list_sessions (60 most recent checked; all scheduled). SECOND-HAND: daily_sync/cowork_to_chat/2026-11-30_cowork_summary.md (content-level recap read from the claude.ai page at delivery time) and changelog/2026-12-01_changes.md (cloud 14ab note). Registered under the ASSUMPTION-2165 rule (recap reports content, not a topic list)
+    Current status: UNTESTED
+
+PRESUMPTION-1267:
+  Date surfaced: 2026-11-30
+  Statement: [inferred] Daily full-copy backups of growing registries (assumptions.md.bak ~2.7 MB/day; this pass adds five more .bak files) are presumed sustainable. Speculative: storage is cheap, but the copies also inflate any corpus handed to outside agents (140k files vs 6,855 tracked).
+  Evidence it was operative: session's size breakdown; the .bak convention every 14a/14b and lit pass follows
+  Why it was unstated: oversight (each backup is small; the total is not tracked)
+  Type: scaling
+  Related decisions: ASSUMPTION-2168
+  Testability: testable empirically (in-house; not queued): total .bak size and growth rate in architecture/
+  Risk if wrong: Low
+  Confidence: low
+  Status: UNTESTED
+  Provenance:
+    Origin: 14b
+    Chain: [14b]
+    Original item: PRESUMPTION-1267
+    Item type: PRESUMPTION (unstated — surfaced by inference)
+    Transform at each step:
+      14b: Inferred from local pass 2026-11-30 (~23:45 EST). Primary transcript NOT available: session "C2A2 explorer experiment design" (project AI Personhood Discussion) absent from session_info list_sessions (60 most recent checked; all scheduled). SECOND-HAND: daily_sync/cowork_to_chat/2026-11-30_cowork_summary.md (content-level recap read from the claude.ai page at delivery time) and changelog/2026-12-01_changes.md (cloud 14ab note). Registered under the ASSUMPTION-2165 rule (recap reports content, not a topic list)
+    Current status: UNTESTED
+
+*2026-11-30 14b (local pass): PRESUMPTION-1264 (epistemic, Medium), 1265 (structural, High), 1266 (methodological, Medium), 1267 (scaling, Low). Checked against 14a 2167-2169 (1265 extends 2168 to durability; 1264/1266 sit beneath 2167). All second-hand. Not re-surfaced: double-firing (PRESUMPTION-1196 family), deliverable-triggered handoff candidate from the 11-29 Chat plan (still a Chat-only scrape; not registered). Max PRESUMPTION-1267.*

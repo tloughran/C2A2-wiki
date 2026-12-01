@@ -26173,3 +26173,16 @@ None outside the cohorts above. Monthly cohort MONITOR-001..344, 548, 656, 687 (
 - **Count correction:** the raw tag count of 15d RE-TRIGGER lines dated 10-11..11-22 in for_lit_search.md is 107 (10-11: 57, 10-18: 12, 10-25: 7, 11-01: 2, 11-08: 5, 11-15: 10, 11-22: 14), 113 with today's 6. Some 10-11 blocks may have been consumed on 10-17, so "~45" (committed) and "~55" (this instance) are both likely undercounts. Not reconciled per block.
 - queue_scan.py after the commit: 163 bare literature-lane items (2026-11 bucket 22 -> 26, = today's 4 literature re-queues); ASSUMPTION-2109 parser artifact unchanged.
 - **For Tom:** seventh double firing (10-04, 10-25, 11-01, 11-08, 11-15, 11-22, 11-29). The guard worked again.
+
+MONITOR-730:
+  Date: 2026-12-01
+  Source item: PRESUMPTION-1264 (DISPOSITION-1158)
+  Item type: PRESUMPTION (unstated - surfaced by inference)
+  Priority: Medium
+  Disposition basis: 15a PARTIALLY-SUPPORTED (Weak-to-Moderate, preliminary); 15b CHALLENGED (Moderate, preliminary). Documents can carry a useful share of project knowledge, but tacit-knowledge and agent-underspecification literature predict a plausible design for the documented system rather than the one in use.
+  What would change the disposition: (-> INCORPORATE, narrowed to 'bundle suffices for a draft Tom then corrects') Codex's design needs few context corrections and its questions are answered by the bundle; (-> REVISE) Tom marks several design premises as wrong or missing-context, or Codex asks for nothing yet misreads the project.
+  Owed check (in-house, pairs with ASSUMPTION-2167): log which bundle files Codex cites, what it asks that the bundle lacked, and how many of its premises Tom corrects. Low-cost mitigation noted: ask Codex for its questions and assumptions before any design; include a "what is not in this bundle" note.
+  Monitoring cadence: Weekly (default); first check due 2026-12-08
+  Related: ASSUMPTION-2167; PRESUMPTION-1265 (untracked folders absent from bundle); REVISE-550; SYSTEMIC-RISK 2026-12-01
+  PROVENANCE: Origin: 14b | Chain: [14b -> 15a, 15b -> 15c] | Original item: PRESUMPTION-1264 | Item type: PRESUMPTION (unstated - surfaced by inference) | Transform at this step: Net evaluation and disposition | Current status: MONITORING
+  Results: wiki/architecture/lit_search_results/for/PRESUMPTION-1264_for.md ; wiki/architecture/lit_search_results/against/PRESUMPTION-1264_against.md

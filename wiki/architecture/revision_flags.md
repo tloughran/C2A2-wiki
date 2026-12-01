@@ -16451,3 +16451,12 @@ REVISE-549: [2026-11-22] Source item: PRESUMPTION-1262 (DISPOSITION-1157)
   Status: AWAITING TOM
   PROVENANCE: Origin: 14b | Chain: [14b -> 15a, 15b -> 15c] | Original item: PRESUMPTION-1262 | Item type: PRESUMPTION (unstated - surfaced by inference) | Transform at this step: Net evaluation and disposition | Current status: REVISION-FLAGGED
   Results: wiki/architecture/lit_search_results/for/PRESUMPTION-1262_for.md ; wiki/architecture/lit_search_results/against/PRESUMPTION-1262_against.md
+
+REVISE-550: [2026-12-01] Source item: PRESUMPTION-1266 (DISPOSITION-1159)
+  What is at risk: The Codex experiment-design handoff, and any later claim that the design was independently reviewed.
+  Recommended action (for Tom): (1) Treat Codex's design as a draft from an idea generator, not as a check on Claude. (2) Give Codex at least one input not written by Claude (raw transcript excerpts or Tom's own notes). (3) Name a human judge of design validity (a methodologist or a participant-community voice) before anything runs. (4) If Claude and Codex agree, count that as one vote (PREMISE-234).
+  Urgency: Medium (higher if the bundle has already been sent and a design comes back before this is read)
+  Related: PREMISE-111; PREMISE-234; REVISE-549 (delegated judgment); PRESUMPTION-115; MONITOR-730; SYSTEMIC-RISK 2026-12-01.
+  Status: AWAITING TOM
+  PROVENANCE: Origin: 14b | Chain: [14b -> 15a, 15b -> 15c] | Original item: PRESUMPTION-1266 | Item type: PRESUMPTION (unstated - surfaced by inference) | Transform at this step: Net evaluation and disposition | Current status: REVISION-FLAGGED
+  Results: wiki/architecture/lit_search_results/for/PRESUMPTION-1266_for.md ; wiki/architecture/lit_search_results/against/PRESUMPTION-1266_against.md

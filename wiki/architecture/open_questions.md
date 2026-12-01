@@ -4181,3 +4181,45 @@ OPEN-307:
     Transform at each step:
       14a: Raised from local pass 2026-11-21 (cowork_to_chat local addendum; changelog/2026-11-22_changes.md)
     Current status: OPEN
+
+OPEN-308:
+  Raised: 2026-11-30 by 14a (ASSUMPTION-2169)
+  Question: What is the canonical tradition roster? Sources disagree (CLAUDE.md palette: 14 thinkers; open_questions.md and the paper-response skill: fifteen). Which file is authoritative, and should an experiment design wait for it?
+  Needs: Tom
+  Status: OPEN
+  Provenance:
+    Origin: 14a
+    Chain: [14a]
+    Original item: OPEN-308
+    Item type: OPEN QUESTION
+    Transform at each step:
+      14a: Raised from local pass 2026-11-30 (second-hand: daily_sync/cowork_to_chat/2026-11-30_cowork_summary.md; primary transcript of "C2A2 explorer experiment design" not reachable via session_info)
+    Current status: OPEN
+
+OPEN-309:
+  Raised: 2026-11-30 by 14a (ASSUMPTION-2168; PRESUMPTION-1265)
+  Question: Should handoffs/, curriculum/, narration/ and provenance/ be tracked in git, backed up off the Mini, or both? Is the weekly projects backup already covering them? (Related: OPEN-111.)
+  Needs: Tom
+  Status: OPEN
+  Provenance:
+    Origin: 14a
+    Chain: [14a]
+    Original item: OPEN-309
+    Item type: OPEN QUESTION
+    Transform at each step:
+      14a: Raised from local pass 2026-11-30 (second-hand: daily_sync/cowork_to_chat/2026-11-30_cowork_summary.md; primary transcript of "C2A2 explorer experiment design" not reachable via session_info)
+    Current status: OPEN
+
+OPEN-310:
+  Raised: 2026-11-30 by 14a (PRESUMPTION-1266)
+  Question: Claude↔Codex interop was raised (read ~/.codex rules and memories; a shared AGENTS.md/CLAUDE.md inbox/outbox folder) and Tom skipped it. Wanted? If so, does it fold into the handoff-log phase of the 11-29 ecosystem plan?
+  Needs: Tom
+  Status: OPEN
+  Provenance:
+    Origin: 14a
+    Chain: [14a]
+    Original item: OPEN-310
+    Item type: OPEN QUESTION
+    Transform at each step:
+      14a: Raised from local pass 2026-11-30 (second-hand: daily_sync/cowork_to_chat/2026-11-30_cowork_summary.md; primary transcript of "C2A2 explorer experiment design" not reachable via session_info)
+    Current status: OPEN
