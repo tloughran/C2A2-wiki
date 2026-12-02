@@ -1,7 +1,20 @@
 {
-  "generated": "2026-11-30",
+  "generated": "2026-12-02",
   "count": 61,
   "snapshots": [
+    {
+      "date": "2026-12-02",
+      "time": "08:19 UTC",
+      "sort_key": "20261202081915",
+      "generated_at": "2026-12-02T08:19:15Z",
+      "file": "digest-20261202-081915.json",
+      "window": "weekly",
+      "signals": 10,
+      "items_checked": 128,
+      "sources_reached": 19,
+      "high_relevance": 0,
+      "primary_themes": "capability_jump(19), market_platform(10), misuse_security(3), governance_policy(1)"
+    },
     {
       "date": "2026-11-30",
       "time": "23:46 UTC",
@@ -767,19 +780,6 @@
       "items_checked": 177,
       "sources_reached": 19,
       "high_relevance": 1,
-      "primary_themes": "Capability Jump + Governance Policy"
-    },
-    {
-      "date": "2026-10-01",
-      "time": "17:10 UTC",
-      "sort_key": "20261001171024",
-      "generated_at": "2026-10-01T17:10:24Z",
-      "file": "digest-20261001-171024.json",
-      "window": "weekly",
-      "signals": 10,
-      "items_checked": 223,
-      "sources_reached": 19,
-      "high_relevance": 2,
       "primary_themes": "Capability Jump + Governance Policy"
     },
     {
