@@ -212,3 +212,8 @@ Ingested 2 triplet(s): PRS-95, PRS-96. See prs_triplets.md. Confidence labels pr
 
 ### Update 2026-11-25 — 'Glory doesn't mean going to Heaven' but rather 'becoming fully human,' says NT Wright (report on 'The Fresh Challenge of Romans', Park Cities Baptist Church, Dallas, 2 Nov 2026) (PROP-2026-11-22-001)
 Ingested 2 triplet(s): PRS-97, PRS-98. See prs_triplets.md. Confidence labels preserved from the card; Speculative/locator items await primary-source verification per the card's Agentic Calls.
+
+
+### Update 2026-12-02 — Ask NTW Nov 29 (PROP-2026-11-29-001) and Nov 15 (PROP-2026-11-29-002)
+Ingested 1 triplet: PRS-99 (Scripture's authority as delegated from Jesus; Speculative, description only).
+Open questions (approved, no triplet minted because the card Solutions read 'to verify'): (1) Does Wright affirm that the dead in Christ pray for us, i.e. the covenant people acting across death before the resurrection? (2) Is memory kept and transfigured in new creation (Rev 21, Lewis's Great Divorce), so grief is healed rather than deleted? (3) Reign as active vocation (Rev 5:10) in new creation; pair with [[2026-11-22_wright_glory-romans-5-becoming-fully-human]]. All three await the audio.

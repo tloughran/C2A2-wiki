@@ -1010,3 +1010,17 @@ Arkani-Hamed (amplituhedron, positive geometry): direct. Carroll: opposition on 
 - **Kastrup x McGilchrist**: process ontology stated in matching images (vibrating field / phases and whirlpools); servant thinking vs master/emissary. Remaining difference: phase of consciousness vs extrinsic appearance.
 - **Kastrup x Fredrickson x McGilchrist**: cumulative resonance as the mechanism of change; flourishing factors.
 - **C2A2 dialogue design**: McGilchrist's 'they can't both be right' as a left-hemisphere failure mode of formal debate.
+
+
+### 2026-12-02 — PROP-2026-11-27-001 (carroll) + PROP-2026-11-29-001/-002 (wright): dying well; communion and memory across death
+[forwarded by orchestrator; tension signal] [EVALUATED: 2026-12-02 -> FINDING-119]
+- **Carroll x Stump x Wright**: good death ordered to self-chosen values vs union with God; agreement on practice, disagreement on metaphysics; Wright items held pending audio.
+
+### 2026-12-02 — PROP-2026-11-30-001/-002 (levin): thin client, mind:body :: math:physics, disclosure gated on tractability
+[forwarded by orchestrator; explanatory-bridge signal] [EVALUATED: 2026-12-02 -> FINDING-119]
+- **Levin x Kastrup/Hoffman x Wolfram/Arkani-Hamed**: is the server behind the thin client mind-like or mathematical?
+
+### 2026-12-02 — PROP-2026-12-01-001 (hawkins) + PROP-2026-11-30-003 (friston): goal-filtered attention; alignment as shared priors
+[forwarded by orchestrator; bridge signal] [EVALUATED: 2026-12-02 -> FINDING-119]
+- **Hawkins x Friston x Fredrickson**: decaying weights plus goal filter as engineered precision; broaden setting of the filter.
+- **Friston x C2A2**: alignment as community-acquired priors (watch only, chapter titles).

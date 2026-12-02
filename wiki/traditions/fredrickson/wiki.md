@@ -184,3 +184,8 @@ Ingested 2 triplet(s): PRS-51, PRS-52. See prs_triplets.md. Confidence labels pr
 
 ### Update 2026-11-20 — Positivity resonance in long-term married couples: Multimodal characteristics and consequences for health and longevity (PROP-2026-11-12-001)
 Ingested 2 triplet(s): PRS-53, PRS-54. See prs_triplets.md. Confidence labels preserved from the card; Speculative/locator items await primary-source verification per the card's Agentic Calls.
+
+
+### Update 2026-12-02 — Opening to Connection: compassion across difference (PROP-2026-11-26-001)
+Ingested 1 triplet: PRS-55 (Speculative, event description only). Positivity resonance moved from dyads to group boundaries ('us vs. them').
+Open question: does contemplative practice raise positivity resonance across difference? Test against the White, Fredrickson et al. (2023) null result (meditation frequency did not raise positivity resonance) and against [[2026-10-08_fredrickson_positivity-resonance-across-cultures-relational-mobility]]. Obtain the registrant recording before upgrading confidence.

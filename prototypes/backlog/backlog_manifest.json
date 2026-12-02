@@ -4104,6 +4104,14 @@
   "processed": false
  },
  {
+  "card": "PROP-2026-11-26-001",
+  "tradition": "fredrickson",
+  "source_date": "2026-10-29",
+  "title": "Opening to Connection: Positive Emotions and Compassion Across Difference",
+  "file": "inbox/proposals/approved/2026-11-26_fredrickson_opening-to-connection-compassion-across-difference.md",
+  "processed": false
+ },
+ {
   "card": "PROP-2026-11-01-004",
   "tradition": "rohr",
   "source_date": "2026-10-30",
@@ -4248,6 +4256,14 @@
   "processed": false
  },
  {
+  "card": "PROP-2026-11-30-001",
+  "tradition": "levin",
+  "source_date": "2026-11-07",
+  "title": "At the Edge of Our World Model, State of the World Forum 2026, Day 2 of 3, Nov 7",
+  "file": "inbox/proposals/approved/2026-11-30_levin_state-of-world-forum-edge-of-world-model.md",
+  "processed": false
+ },
+ {
   "card": "PROP-2026-11-11-003",
   "tradition": "kastrup",
   "source_date": "2026-11-08",
@@ -4277,6 +4293,22 @@
   "source_date": "2026-11-09",
   "title": "Mindscape Ask Me Anything, Sean Carroll | November 2026",
   "file": "inbox/proposals/approved/2026-11-13_carroll_mindscape-ama-november-2026.md",
+  "processed": false
+ },
+ {
+  "card": "PROP-2026-11-30-002",
+  "tradition": "levin",
+  "source_date": "2026-11-12",
+  "title": "Criticality of a path through idea space and academia - Michael Levin | ERA Minicon 2026",
+  "file": "inbox/proposals/approved/2026-11-30_levin_era-minicon-building-your-compass.md",
+  "processed": false
+ },
+ {
+  "card": "PROP-2026-11-30-003",
+  "tradition": "friston",
+  "source_date": "2026-11-12",
+  "title": "Where Is AI Taking Us? | Karl Friston",
+  "file": "inbox/proposals/approved/2026-11-30_friston_hernandez-where-is-ai-taking-us.md",
   "processed": false
  },
  {
@@ -4317,6 +4349,14 @@
   "source_date": "2026-11-15",
   "title": "Art Leads Us to the Depths (CAC Daily Meditation, 'Contemplation and Art' week)",
   "file": "inbox/proposals/approved/2026-11-22_rohr_art-leads-us-to-the-depths-second-gaze.md",
+  "processed": false
+ },
+ {
+  "card": "PROP-2026-11-29-002",
+  "tradition": "wright",
+  "source_date": "2026-11-15",
+  "title": "What if someone you love isn't in heaven | N.T. Wright",
+  "file": "inbox/proposals/approved/2026-11-29_wright_ask-ntw-nov15-loved-ones-heaven-memory-spirit.md",
   "processed": false
  },
  {
@@ -4416,11 +4456,35 @@
   "processed": false
  },
  {
+  "card": "PROP-2026-11-27-001",
+  "tradition": "carroll",
+  "source_date": "2026-11-23",
+  "title": "Mindscape 375 | Karen Lutfey Spencer on Dying and How to Prepare for It",
+  "file": "inbox/proposals/approved/2026-11-27_carroll_mindscape-375-spencer-good-death.md",
+  "processed": false
+ },
+ {
   "card": "PROP-2026-11-25-001",
   "tradition": "mcgilchrist",
   "source_date": "2026-11-23",
   "title": "Iain McGilchrist Part 1 - No Small Endeavor (Full Video)",
   "file": "inbox/proposals/approved/2026-11-25_mcgilchrist_no-small-endeavor-parts-1-2.md",
+  "processed": false
+ },
+ {
+  "card": "PROP-2026-12-01-001",
+  "tradition": "hawkins",
+  "source_date": "2026-11-24",
+  "title": "2026/10 - How to Use the New Attention System in Monty",
+  "file": "inbox/proposals/approved/2026-12-01_hawkins_new-attention-system-in-monty.md",
+  "processed": false
+ },
+ {
+  "card": "PROP-2026-11-29-001",
+  "tradition": "wright",
+  "source_date": "2026-11-29",
+  "title": "Who can baptise a baby? Can the dead pray for us? | N.T. Wright",
+  "file": "inbox/proposals/approved/2026-11-29_wright_ask-ntw-nov29-dead-pray-bible-idolatry-baptism.md",
   "processed": false
  }
 ]

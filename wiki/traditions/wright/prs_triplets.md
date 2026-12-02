@@ -911,4 +911,13 @@ PRS-98:
   Confidence: High
   Evidence: Isaiah 40:5 citation and the "Yahweh returning ... taking his throne" reading in the report.
 
-*Total PRS triplets: 98*
+PRS-99:
+  Problem: How should Scripture act as a constraint without being treated as an independent authority (bibliolatry)?
+  Resource: Wright: 'all authority belongs to Jesus'; Scripture should lead back to him
+  Solution: Scripture's authority is delegated: a reading is checked by whether it leads back to Jesus's story, not only by matching proof-texts
+  Date Added: 2026-12-02
+  Source: Ask NT Wright Anything, 'Who can baptise a baby? Can the dead pray for us?' (2026-11-29); PROP-2026-11-29-001
+  Confidence: Speculative (episode description only; matches Scripture and the Authority of God, episode wording unchecked)
+  Evidence: Episode description, question (b)
+
+*Total PRS triplets: 99*

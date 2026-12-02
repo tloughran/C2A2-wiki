@@ -276,3 +276,8 @@ Ingested 3 triplet(s): PRS-171, PRS-172, PRS-173. See prs_triplets.md. Confidenc
 
 ### Update 2026-11-25 — Agency & Intelligence Across Scales | Levin, Friston & Chis-Ciure (PROP-2026-11-23-006)
 Ingested 1 triplet(s): PRS-174. See prs_triplets.md. Confidence labels preserved from the card; Speculative/locator items await primary-source verification per the card's Agentic Calls.
+
+
+### Update 2026-12-02 — State of the World Forum Day 2 (PROP-2026-11-30-001) and ERA Minicon 'Building Your Compass' (PROP-2026-11-30-002)
+Ingested 4 triplets: PRS-175, PRS-176 (mind:body :: math:physics; bodies as thin clients for ingressing patterns; Speculative, secondhand summary), PRS-177 (publication gated on experimental tractability), PRS-178 (morphogenetic code via closed-loop experiment, not LLM reasoning).
+Open question: is the 'server' behind the thin client mind-like (idealism: Kastrup, Hoffman) or mathematical (Platonism: Wolfram, Arkani-Hamed)? Logged as CROSS-178.

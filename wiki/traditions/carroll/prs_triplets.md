@@ -1064,4 +1064,22 @@ PRS-117:
   Confidence: Speculative
   Evidence: Abstract only; body needs checking.
 
-*Total PRS triplets: 117*
+PRS-118:
+  Problem: If death is a purely biological endpoint (no afterlife, maximum lifespan near 120), where do the norms for dying well come from?
+  Resource: Carroll's framing: mortality is 'part of the fabric of biology'; the listener should decide 'what it is that makes it all meaningful to me' and tell the people who will be in the hospital room
+  Solution: The norms come from the person's own values and conversations with family and caregivers, not from physics or biology. Tag: poetic naturalism applied to dying (Carroll does not name the framework in the episode)
+  Date Added: 2026-12-02
+  Source: Mindscape 375, Karen Lutfey Spencer on Dying and How to Prepare for It (2026-11-23); PROP-2026-11-27-001
+  Confidence: Medium
+  Evidence: Transcript 0:00:00.8, 0:28:47.4 (Carroll's own turns)
+
+PRS-119:
+  Problem: Institutions built to cure (hospitals, insurers) shape the end of life badly because their incentives point only at treatment
+  Resource: Spencer's account of the mid-1900s medicalization of death; the Medicare hospice rule (two physicians certify six-month prognosis; curative coverage given up)
+  Solution: Make end-of-life choices explicit and early (advance directives, repeated family conversations) so individual values can override institutional defaults; Carroll leaves open whether a cultural reorientation is also needed
+  Date Added: 2026-12-02
+  Source: Mindscape 375 (2026-11-23); PROP-2026-11-27-001
+  Confidence: Medium (institutional account is the guest's; Carroll's contribution is the closing question)
+  Evidence: Transcript 0:09:53-0:10:35, 0:15:13, 0:58:25
+
+*Total PRS triplets: 119*

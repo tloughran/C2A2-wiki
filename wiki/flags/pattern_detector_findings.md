@@ -1499,3 +1499,15 @@ Eleven of 42 triplets are Speculative (wolfram 2, carroll 1, rohr 2, wright 2, f
 - **Kastrup x Fredrickson x McGilchrist (CROSS-176), MEDIUM-LOW:** cumulative resonance as a shared mechanism of change. Fredrickson's program is the only one of the three with measured outcomes, so it is the natural test bed. The links are proposer-drawn. **Not escalated.**
 - **C2A2 dialogue design, note:** McGilchrist's 'they can't both be right' diagnosis supports the network's state-don't-blend rule. Usable for the ISMI paper.
 - **Housekeeping, note:** PROP-2026-11-25-004 superseded the concurrent unverified card PROP-2026-11-25-002 (now in proposals/_pending_dupes_resolved/). Three approved cards (-001, -003, -005) carried 'Solution: to be extracted' and were held as open questions in the tradition wikis, not minted as triplets.
+
+
+## FINDING-119 - Ingest of 8 approved cards: dying well across traditions, Levin's thin client, goal-filtered attention in Monty
+
+**Date:** 2026-12-02 · **Source signals:** 3 forwarded bundles; 11 triplets (fredrickson PRS-55; carroll PRS-118, PRS-119; wright PRS-99; levin PRS-175..178; friston PRS-100, PRS-101; hawkins PRS-99); 5 candidate triplets held as open questions (solutions 'to verify' or unknown) · **Confidence:** Medium for CROSS-179, Medium-Low for CROSS-177 and CROSS-178, Low for the watch items · **Recommended action:** pull the Wright Nov 15 and Nov 29 audio and the Levin State of the World Forum segment (t=2556s) before promoting CROSS-177 or CROSS-178; ask the Friston agent to test the Monty pooler-as-precision mapping.
+
+- **Carroll x Stump x Wright (CROSS-177), MEDIUM-LOW:** three cards in one batch take up death from rival frames. Carroll's account is first-hand (his own turns); Stump's side is from her captured corpus, not new material; Wright's side is description-only. The practice-vs-metaphysics test is well posed and fits the C2A2 claim that traditions can cooperate without blending. **Not escalated.**
+- **Levin thin client (CROSS-178), MEDIUM-LOW:** a sharp, answerable question (mind-like vs mathematical server) that divides four other programs cleanly. Evidence is a secondhand summary. **Not escalated** until the recording confirms Levin's wording.
+- **Hawkins x Friston x Fredrickson (CROSS-179), MEDIUM:** an implemented mechanism (not a proposal) that can be checked against active-inference precision. Presenter is TBP staff, not Hawkins. **Not escalated.**
+- **Friston alignment-as-shared-priors, watch:** chapter titles only; continues CROSS-173.
+- **Levin disclosure rule, note:** usable meta-evidence for the ISMI paper on how traditions mature under hostile peer review.
+- **Housekeeping, note:** five approved candidate triplets were held as open questions in the tradition wikis rather than minted: carroll CANDIDATE-03 (unresolved), wright Nov 29 CANDIDATE-1 and Nov 15 CANDIDATE-1/-2 ('to verify'), friston CANDIDATE-02 (answer unknown).

@@ -229,3 +229,8 @@ Ingested 3 triplet(s): PRS-110, PRS-111, PRS-112. See prs_triplets.md. Confidenc
 Ingested 5 triplet(s): PRS-113, PRS-114, PRS-115 (Mindscape 374; all Speculative, guest-heavy episode, Carroll contributes framing and questions) and PRS-116, PRS-117 (Nature Reviews Physics perspective; abstract only, Carroll last of eight co-authors). See prs_triplets.md.
 
 Open questions added: (1) Is abductive inference from small clues a repeatable skill (PRS-113)? (2) Does the four-faces pluralism about information hold up in the paper body, and does it amount to poetic naturalism applied to information (PRS-117, needs body read)?
+
+
+### Update 2026-12-02 — Mindscape 375, Spencer on dying (PROP-2026-11-27-001)
+Ingested 2 triplets: PRS-118 (poetic naturalism applied to dying), PRS-119 (medicalization vs advance directives). Only Carroll's own turns used. Continues the November medical-humanities thread with [[2026-11-20_carroll_mindscape-374-fitzharris-sleuth-hound]].
+Open question (no triplet minted, card CANDIDATE-03): Carroll's Millian harm-principle default for end-of-life autonomy (0:50:41) and its failure case, cognitive decline. Who decides when the chooser can no longer choose? Carroll leaves it unresolved.

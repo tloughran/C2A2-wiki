@@ -1577,7 +1577,43 @@ PRS-174:
   Confidence: Speculative
   Evidence: 18:12–21:23. No data, figures or publication are cited in the episode.
 
-*Total PRS triplets: 174*
+PRS-175:
+  Problem: How can a physical body bear a mind without the mind being reducible to, or produced by, the body's physics?
+  Resource: Analogy: mind is to body as mathematics is to physics (physics is constrained by mathematical truths it does not produce)
+  Solution: Treat minds as patterns that constrain and inform bodies the way mathematical structure informs physical dynamics; the mind-body relation becomes a special case of the math-physics relation
+  Date Added: 2026-12-02
+  Source: At the Edge of Our World Model, State of the World Forum 2026, Day 2 (2026-11-07); PROP-2026-11-30-001
+  Confidence: Speculative (secondhand Morphospace summary; wording unverified)
+  Evidence: Morphospace summary of Levin's segment reports the analogy explicitly
+
+PRS-176:
+  Problem: What computational role does the organism play if goal-directed patterns come from a 'Platonic' space?
+  Resource: 'Thin client' metaphor: a lightweight terminal drawing on a remote server
+  Solution: Bodies, cells and engineered constructs are thin-client interfaces through which pre-existing patterns ingress; predicts that novel architectures (xenobots, anthrobots) call up competencies never selected for
+  Date Added: 2026-12-02
+  Source: State of the World Forum 2026, Day 2 (2026-11-07); PROP-2026-11-30-001
+  Confidence: Speculative
+  Evidence: Morphospace summary cites 'thin clients' and 'ingression' of patterns, 'all the way down'
+
+PRS-177:
+  Problem: When should a research program go public with a speculative metaphysical hypothesis (the Platonic space) without damaging its empirical credibility?
+  Resource: Levin's disclosure rule: withhold an idea until it yields actionable experiments (he held the Platonic-space view privately until 2025)
+  Solution: Gate publication of speculative frameworks on experimental tractability (e.g. 'ingressions' in bubble sort, Halley-map structure) so the hypothesis enters the record as a research program, not a worldview
+  Date Added: 2026-12-02
+  Source: Criticality of a path through idea space and academia, ERA Minicon 2026 (2026-11-12); PROP-2026-11-30-002
+  Confidence: Medium
+  Evidence: Caption t=3442s: 'I didn't talk about this stuff until then because it really wasn't actionable, but now I think it is.'
+
+PRS-178:
+  Problem: Language models trained on existing literature cannot supply the missing morphogenetic code
+  Resource: The 'anatomical compiler' framed as 'a communications device'; Mombot closed-loop robot scientist (with Bongard and Blackiston)
+  Solution: Discover the morphogenetic code through embodied closed-loop experiment rather than text-based reasoning
+  Date Added: 2026-12-02
+  Source: ERA Minicon 2026 (2026-11-12); PROP-2026-11-30-002
+  Confidence: Medium (overlaps approved 2026-11-23 Mombot card; adds the explicit claim about LLM limits)
+  Evidence: t=2647s 'This is a communications device.'; t=2760s 'not something that language models is just going to sort of reason themselves to'
+
+*Total PRS triplets: 178*
 ## Agentic Calls
 *Added by Sewing Agent on 2026-05-18*
 

@@ -932,7 +932,16 @@ PRS-98:
   Confidence: Speculative (chapter title only)
   Evidence: Forum description lists cross-modal learning as one of the questions explored.
 
-*Total PRS triplets: 98*
+PRS-99:
+  Problem: A thousand-brains system must decide where to attend before it can recognize an object (model-free focus-until-recognized); Monty's attention interface had been a no-op stub
+  Resource: Implemented attention pipeline: SalienceSM segments the scene into candidate regions with voxel-level weights, pooled, decaying over time, merged when overlapping, and passed through a goal filter
+  Solution: Attention is now a working, documented, switchable part of Monty; regions are spatial areas (fits the 'attentional area' proposal) and the goal filter is the first place goals act on the model-free mechanism
+  Date Added: 2026-12-02
+  Source: 2026/10 - How to Use the New Attention System in Monty (TBP forum video, 2026-11-24); PROP-2026-12-01-001
+  Confidence: Medium (TBP staff presenter, not Hawkins himself)
+  Evidence: Forum description; chapters 3:03 SalienceSM, 8:51 voxels/weights/goal filtering, 14:02 decay, 18:02 merging, 22:54 goal filter
+
+*Total PRS triplets: 99*
 ## Agentic Calls
 *Added by Sewing Agent on 2026-06-07*
 

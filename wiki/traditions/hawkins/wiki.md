@@ -201,3 +201,8 @@ Ingested 2 triplet(s): PRS-94, PRS-95. See prs_triplets.md. Confidence labels pr
 
 ### Update 2026-11-25 — 2026/10 - Shared Simultaneous Learning Across Multiple Learning Modules (PROP-2026-11-24-001)
 Ingested 3 triplet(s): PRS-96, PRS-97, PRS-98. See prs_triplets.md. Confidence labels preserved from the card; Speculative/locator items await primary-source verification per the card's Agentic Calls.
+
+
+### Update 2026-12-02 — New attention system in Monty (PROP-2026-12-01-001)
+Ingested 1 triplet: PRS-99 (salience segmentation, voxel weights, decay, merging, goal filter; Medium, TBP staff presenter). Advances the open attention question from hackathon prototype (2026-10-06) to documented feature.
+Open question: can the weight pooler be re-described as precision estimation (Friston)? What does a 'broadened' goal-filter setting do to learning (Fredrickson)? Logged as CROSS-179.

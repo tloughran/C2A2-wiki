@@ -907,7 +907,25 @@ PRS-99:
   Confidence: High (as a statement of both speakers' positions)
   Evidence: 1:18:14–1:20:57 (Chis-Ciure); 1:21:18–1:22:37 and 1:23:14–1:24:46 (Friston).
 
-*Total PRS triplets: 99*
+PRS-100:
+  Problem: Values cannot be written into an AI as fixed rules; how can an artificial agent come to share human values?
+  Resource: Active inference: preferences as prior beliefs about outcomes an agent expects to occupy, learned through embodied exchange with a shared world
+  Solution: Treat alignment as acquiring shared priors through interaction within a community, not as programming moral rules
+  Date Added: 2026-12-02
+  Source: Where Is AI Taking Us? | Karl Friston (Jon Hernandez, 2026-11-12); PROP-2026-11-30-003
+  Confidence: Speculative (chapter titles only, 01:10:01 and 01:13:58; consistent with captured prior-preference sources)
+  Evidence: Chapters 'AI Alignment and Where Our Values Come From', 'Can We Program Moral Values Into AI?'
+
+PRS-101:
+  Problem: Psychiatric diagnosis lacks mechanistic, individual models
+  Resource: Patient-specific generative models (computational psychiatry, DCM lineage)
+  Solution: 'Digital twins' that simulate a patient's inference so interventions can be tested in silico
+  Date Added: 2026-12-02
+  Source: Where Is AI Taking Us? (2026-11-12); PROP-2026-11-30-003
+  Confidence: Speculative (chapter title only, 00:36:53)
+  Evidence: Chapter 'Digital Twins in Psychiatry'; continuous with Embodied DCM card (2026-11-12)
+
+*Total PRS triplets: 101*
 ## Agentic Calls
 *Added by Sewing Agent on 2026-06-07*
 

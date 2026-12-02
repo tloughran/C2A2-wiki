@@ -2722,3 +2722,18 @@ No decision email (unread or newer_than:2d = 0). No new approved cards in inbox;
 
 ### 2026-12-01 second orchestrator firing (04:37 local, verification only)
 Started 04:37:48, 20s after the primary run last write (log 04:37:28, master 04:37:27; review page 04:36:40, review_log 04:37:14, level2 04:37:15, Gmail draft r-5485699886822091852 at 09:37:02Z). So this firing made no pipeline writes: no Phase 0 moves, no ingest, no searches, no review page, no Gmail draft, no review_log or level2 rebuild, no git. Verified: Gmail [C2A2-review-decision] (unread or newer_than:2d) = 0 threads; exactly one 12-01 draft; review/2026-12-01_review.html present (8 pending); review pages kept 11-28..12-01; review_log.html address-clean (0 matches); master 12-01 narrative present (1248 PRS / 176 CROSS / 118 FINDING); no .git lock present. Phase 6: no git.
+
+### 2026-12-02 orchestrator run (Wednesday)
+Approved via [C2A2-review-decision] 2026-12-01 (thread 1a232ffb699af8d0). Lookup: Step 1 matched on the proposal_id line for all eight.
+- PROP-2026-11-26-001 fredrickson 2026-11-26_fredrickson_opening-to-connection-compassion-across-difference.md PRS-55 (1 triplet, Speculative)
+- PROP-2026-11-27-001 carroll 2026-11-27_carroll_mindscape-375-spencer-good-death.md PRS-118, PRS-119 (2 triplets; CANDIDATE-03 held as open question)
+- PROP-2026-11-29-001 wright 2026-11-29_wright_ask-ntw-nov29-dead-pray-bible-idolatry-baptism.md PRS-99 (1 triplet; CANDIDATE-1 'to verify', held)
+- PROP-2026-11-29-002 wright 2026-11-29_wright_ask-ntw-nov15-loved-ones-heaven-memory-spirit.md (0 triplets; both candidates 'to verify', held as open questions)
+- PROP-2026-11-30-001 levin 2026-11-30_levin_state-of-world-forum-edge-of-world-model.md PRS-175, PRS-176 (2 triplets)
+- PROP-2026-11-30-002 levin 2026-11-30_levin_era-minicon-building-your-compass.md PRS-177, PRS-178 (2 triplets)
+- PROP-2026-11-30-003 friston 2026-11-30_friston_hernandez-where-is-ai-taking-us.md PRS-100, PRS-101 (2 triplets; CANDIDATE-02 answer unknown, held)
+- PROP-2026-12-01-001 hawkins 2026-12-01_hawkins_new-attention-system-in-monty.md PRS-99 (1 triplet)
+Total: 8 files, 11 triplets. CROSS-177..179; FINDING-119 (3 forwarded bundles evaluated). Legacy backlog left under standing deferral. Pending after run: PROP-2026-12-02-001..003 -> review/2026-12-02_review.html. Network 1259 PRS / 179 CROSS / 119 FINDING. Phase 6: no git.
+
+### 2026-12-02 second orchestrator firing (04:37 local, verification only)
+Started 04:37:43 while the primary run was mid-Phase 1 (Phase 0 moves + decisions archive at 04:36:46; tradition prs_triplets writes 04:38-04:39). Waited for the primary to finish (last write 04:40:03, tree quiet from 04:41). So this firing made no pipeline writes: no Phase 0 moves, no ingest, no searches, no review page, no Gmail draft, no review_log or level2 rebuild, no git. Verified: decision thread 1a232ffb699af8d0 already read; exactly one 12-02 draft (r-4499554112641505984); review/2026-12-02_review.html present (3 pending: PROP-2026-12-02-001..003); review pages kept 11-29, 11-30, 12-02 (12-01 deleted by Phase 0 as reviewed); review_log.html address-clean (0 matches); master 12-02 narrative present (1259 PRS / 179 CROSS / 119 FINDING); no .git lock present. Phase 6: no git.

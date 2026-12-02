@@ -259,3 +259,8 @@ Ingested 3 triplet(s): PRS-95, PRS-96, PRS-97. See prs_triplets.md. Confidence l
 
 ### Update 2026-11-25 — Agency & Intelligence Across Scales | Levin, Friston & Chis-Ciure (PROP-2026-11-23-007)
 Ingested 2 triplet(s): PRS-98, PRS-99. See prs_triplets.md. Confidence labels preserved from the card; Speculative/locator items await primary-source verification per the card's Agentic Calls.
+
+
+### Update 2026-12-02 — Where Is AI Taking Us? (Hernandez interview, PROP-2026-11-30-003)
+Ingested 2 triplets: PRS-100 (alignment as shared priors acquired in community), PRS-101 (psychiatric digital twins). Both Speculative, chapter titles only.
+Open question (no triplet minted, CANDIDATE-02): can market selection favour safer AI (cf. FEP-and-free-markets, Medrano, Verbelen, Friston 2026)? Friston's actual answer is unknown until the recording is checked.
