@@ -15,7 +15,7 @@ fetched_at: 2026-06-02
 fetch_path: youtube-transcript-api via bash sandbox
 synthesis: "[[Day-190 - Beauty and Disgrace - Contemporary]]"
 fidelity_checked: true
-last_qc_at: "2026-11-30T16:16:54"
+last_qc_at: "2026-12-01T12:17:41"
 last_qc_outcome: "pass"
 tags: [summa, day/190, pars/II, q/144]
 ---
