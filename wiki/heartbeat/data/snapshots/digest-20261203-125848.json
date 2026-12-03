@@ -1,0 +1,192 @@
+{
+  "seed": false,
+  "generated": "2026-12-03",
+  "generated_at": "2026-12-03T12:58:48Z",
+  "window": "weekly",
+  "metrics": {
+    "sources_reached": 19,
+    "items_checked": 175,
+    "high_relevance": 0,
+    "primary_themes": "Capability Jump + Governance Policy"
+  },
+  "signals": [
+    {
+      "title": "Import AI 468: 23 RSI ideas; PostTrainBench+; and how trust and transparency interplay with AI racing",
+      "source": "Import AI (Jack Clark)",
+      "url": "https://importai.substack.com/p/import-ai-468-23-rsi-ideas-posttrainbench",
+      "relevance": 1,
+      "tags": [],
+      "summary": "Which galaxy will you choose?",
+      "implication": "Track for context; no immediate governance action required.",
+      "published_at": "Mon, 10 Aug 2026 12:32:20 GMT",
+      "first_seen_at": "2026-12-03T12:58:45.946821+00:00",
+      "long_summary": "The source text is too brief and does not provide any specific details or information to summarize. Its single sentence, \"Which galaxy will you choose?\", lacks context and content for a meaningful overview. This brevity highlights the challenges of engaging with AI development topics, reinforcing the need for clear and informative communication within the community.",
+      "summary_provenance": {
+        "model": "openai/gpt-4o-mini",
+        "generated": "2026-12-03",
+        "kind": "machine-generated"
+      }
+    },
+    {
+      "title": "Import AI 478: Math for alignment; ProgramBench; and Mirendil shows what RSI means",
+      "source": "Import AI (Jack Clark)",
+      "url": "https://importai.substack.com/p/import-ai-478-math-for-alignment",
+      "relevance": 1,
+      "tags": [],
+      "summary": "What is “night” to a machine?",
+      "implication": "Track for context; no immediate governance action required.",
+      "published_at": "Mon, 26 Oct 2026 12:31:52 GMT",
+      "first_seen_at": "2026-12-03T12:58:45.936812+00:00",
+      "long_summary": "The source text is very brief and poses the question of what \"night\" means to a machine without providing additional context or information. This prompts readers to consider the different ways in which machines perceive concepts that are understood differently by humans, particularly when it comes to time, environment, and sensory experiences. Understanding how machines interpret such terms is crucial in the development of AI systems. It matters for a community keen on AI to recognize these distinctions in perception, as they impact the design and interaction of AI with human concepts.",
+      "summary_provenance": {
+        "model": "openai/gpt-4o-mini",
+        "generated": "2026-12-03",
+        "kind": "machine-generated"
+      }
+    },
+    {
+      "title": "Schema-Mem: Structured and Evolving Memory for Long-term Conversational Knowledge",
+      "source": "arXiv cs.CL",
+      "url": "https://arxiv.org/abs/2612.03541",
+      "relevance": 1,
+      "tags": [
+        "capability_jump"
+      ],
+      "summary": "Long-term conversational agents require memory systems that continuously acquire and maintain user-specific knowledge from unstructured dialogue histories. Existing LLM memory solutions often rely on flat text storage or coarse summaries, which suffer from redundancy and weak factual grounding, making it difficult to reason over evolving information in long-term interactions.",
+      "implication": "Reassess role boundaries and human override for community deployments.",
+      "published_at": "Thu, 03 Dec 2026 00:00:00 -0500",
+      "first_seen_at": "2026-12-03T12:58:45.079085+00:00",
+      "long_summary": "The paper discusses the need for memory systems in long-term conversational agents that can effectively manage user-specific knowledge derived from unstructured dialogue histories. Current large language model (LLM) memory solutions often utilize flat text storage or broad summaries, which can lead to issues such as redundancy and a lack of strong factual grounding. These limitations hinder the ability of conversational agents to reason about evolving information throughout extended interactions. This development highlights the importance of improving memory systems for AI, as better memory handling enhances user experience and interaction continuity. Keeping informed about such advancements is crucial for understanding the future of AI conversational capabilities.",
+      "summary_provenance": {
+        "model": "openai/gpt-4o-mini",
+        "generated": "2026-12-03",
+        "kind": "machine-generated"
+      }
+    },
+    {
+      "title": "Coupled Activation Flow and Submodular Path Selection for Context-Bounded Knowledge Graph Question Answering",
+      "source": "arXiv cs.CL",
+      "url": "https://arxiv.org/abs/2612.03321",
+      "relevance": 1,
+      "tags": [
+        "capability_jump",
+        "governance_policy"
+      ],
+      "summary": "Growing data-privacy and governance demands increasingly compel institutions to self-host language models rather than transmitting sensitive queries and proprietary knowledge graphs (KGs) to external cloud services; under practical hardware and serving-cost constraints, locally deployed 8B-27B small-to-medium language models (SLMs) offer economical choices yet operate under tight context-memory limits. However, existing KG retrieval methods suffer from slow traversal speed, complex fine-tuning or multi-agent deployment, and heavy prompt token consumption that inflates inference latency, raising a central hypothesis: can accurate multi-hop KG re",
+      "implication": "Reassess role boundaries and human override for community deployments. Update constitutional clauses and compliance mappings for community operators.",
+      "published_at": "Thu, 03 Dec 2026 00:00:00 -0500",
+      "first_seen_at": "2026-12-03T12:58:45.074640+00:00",
+      "long_summary": "The recent study introduces a approach for question answering using locally hosted language models, motivated by growing data privacy and governance needs that discourage reliance on external cloud services. It highlights that smaller language models, like those in the 8B-27B range, present affordable solutions but face limitations due to tight context-memory constraints. Existing knowledge graph (KG) retrieval methods struggle with slow traversal speeds, complex fine-tuning processes, and high prompt token usage, which increases latency during inference. This raises an important question of whether effective multi-hop KG retrieval can be achieved under these conditions. This discussion is particularly relevant for a community focused on AI, as it addresses key challenges and potential solutions in the deployment of language models for sensitive applications.",
+      "summary_provenance": {
+        "model": "openai/gpt-4o-mini",
+        "generated": "2026-12-03",
+        "kind": "machine-generated"
+      }
+    },
+    {
+      "title": "Paired Evaluation of Reader- and Question-Level Response Information for Eye-Tracking-Based Reading-Comprehension Prediction",
+      "source": "arXiv cs.CL",
+      "url": "https://arxiv.org/abs/2612.03188",
+      "relevance": 1,
+      "tags": [],
+      "summary": "Evaluation protocols for eye-tracking-based reading-comprehension prediction differ in which readers and texts are heldout.They also differ in whether training contains correctness labels from other responses by the same reader or to the same question. Reported performance can therefore reflect both current-trial inputs and information from other responses.",
+      "implication": "Track for context; no immediate governance action required.",
+      "published_at": "Thu, 03 Dec 2026 00:00:00 -0500",
+      "first_seen_at": "2026-12-03T12:58:45.071432+00:00",
+      "long_summary": "The study discusses evaluation protocols for eye-tracking-based reading-comprehension prediction by examining the variations in how readers and texts are held out during evaluation. It highlights differences in training setups, particularly regarding the use of correctness labels from prior responses given by the same reader or addressing the same question. The findings suggest that reported performance can be influenced by the inputs from the current trial as well as information obtained from earlier responses. This research underscores the complexities involved in evaluating reading comprehension predictions using eye-tracking data, which is crucial for developing more effective educational tools and understanding reading behaviors. Keeping abreast of such nuances is essential for the community, as it sheds light on improving methodologies in AI research and applications related to education.",
+      "summary_provenance": {
+        "model": "openai/gpt-4o-mini",
+        "generated": "2026-12-03",
+        "kind": "machine-generated"
+      }
+    },
+    {
+      "title": "UI-Redline-bench: A Benchmark for Web UI Code Modification based on Redline Instructions",
+      "source": "arXiv cs.CL",
+      "url": "https://arxiv.org/abs/2612.03171",
+      "relevance": 1,
+      "tags": [],
+      "summary": "While humans frequently use non-linguistic visual marks such as simple sketches in collaborative work, interpreting these marks remains a crucial challenge for Vision-Language Models (VLMs). To systematically evaluate this capability, we focus on the Web UI development \"redline\" process as a practical scenario where such intuitive marks are essential for conveying intent that is difficult to verbalize.",
+      "implication": "Track for context; no immediate governance action required.",
+      "published_at": "Thu, 03 Dec 2026 00:00:00 -0500",
+      "first_seen_at": "2026-12-03T12:58:45.070245+00:00",
+      "long_summary": "The paper introduces UI-Redline-bench, a benchmark designed to assess the ability of Vision-Language Models (VLMs) to interpret non-linguistic visual marks, specifically within the context of web UI development. The \"redline\" process often employs simple sketches or marks to communicate design changes, making interpretation a significant challenge. The authors highlight the necessity of evaluating VLMs in this practical setting, where conveying intent through visual means can be more effective than verbal descriptions. This work is particularly relevant for improving collaborative design tools that rely on intuitive visual communication, which is a vital aspect in enhancing the efficiency of web UI development workflows. Understanding these developments in AI can help the community recognize the importance of integrating advanced capabilities in visual interpretation into collaborative technology.",
+      "summary_provenance": {
+        "model": "openai/gpt-4o-mini",
+        "generated": "2026-12-03",
+        "kind": "machine-generated"
+      }
+    },
+    {
+      "title": "PreLat: Prefill States as Latent Messages Between Model Families",
+      "source": "arXiv cs.CL",
+      "url": "https://arxiv.org/abs/2612.02983",
+      "relevance": 1,
+      "tags": [],
+      "summary": "Language models in multi-model systems usually exchange text, which any model can read but which must be decoded token by token. Latent channels avoid decoding, yet existing cross-family designs are typically trained per model pair, modify receiver internals, or keep most of their gains when messages are swapped with another example's.",
+      "implication": "Track for context; no immediate governance action required.",
+      "published_at": "Thu, 03 Dec 2026 00:00:00 -0500",
+      "first_seen_at": "2026-12-03T12:58:45.063622+00:00",
+      "long_summary": "Language models in multi-model systems typically exchange text that requires decoding token by token. An alternative, latent channels, can avoid this decoding process, but current methods for cross-family designs often necessitate training for each specific model pair, altering the receiver's internal structure, or retaining most of their improvements even when different examples are used for communication. This work suggests a new approach to efficiently manage communication between language models. Understanding these complexities is vital for a community engaged with AI, as it highlights ongoing innovations in enhancing model intercommunication capabilities without demanding extensive modifications or retraining.",
+      "summary_provenance": {
+        "model": "openai/gpt-4o-mini",
+        "generated": "2026-12-03",
+        "kind": "machine-generated"
+      }
+    },
+    {
+      "title": "What Gets Lost in the Mix: Revisiting the Universal Refusal Direction under Multilingual Blending",
+      "source": "arXiv cs.CL",
+      "url": "https://arxiv.org/abs/2612.02865",
+      "relevance": 1,
+      "tags": [
+        "governance_policy"
+      ],
+      "summary": "Safety-aligned large language models (LLMs) are thought to share a universal refusal direction across languages, but its robustness to multilingual blending attacks remains unclear. These attacks mix several languages token by token, potentially disrupting harmful-intent recognition.",
+      "implication": "Update constitutional clauses and compliance mappings for community operators.",
+      "published_at": "Thu, 03 Dec 2026 00:00:00 -0500",
+      "first_seen_at": "2026-12-03T12:58:45.058910+00:00",
+      "long_summary": "Safety-aligned large language models (LLMs) are believed to possess a universal refusal direction across different languages; however, there is uncertainty regarding their robustness against multilingual blending attacks. These attacks involve mixing various languages token by token, which could interfere with the models' ability to recognize harmful intent. Understanding this vulnerability is crucial for improving the efficacy and safety of LLMs in multilingual contexts. This matters for a community keeping up with AI as it highlights the importance of ensuring safety in language models when faced with diverse inputs.",
+      "summary_provenance": {
+        "model": "openai/gpt-4o-mini",
+        "generated": "2026-12-03",
+        "kind": "machine-generated"
+      }
+    },
+    {
+      "title": "Untitled",
+      "source": "Emily M. Bender (Bluesky)",
+      "url": "https://bsky.app/profile/emilymbender.bsky.social/post/3n3exjukbdk27",
+      "relevance": 0,
+      "tags": [],
+      "summary": "A sad reminder that we live in a very interconnected system. The mad rush for scale, justified as the race to create a machine god & buoyed by every gushing report of whichever product being so amazing, incentivizes vandalism of Shinto shrines in remote places w/o the resources to fully repair them.",
+      "implication": "Track for context; no immediate governance action required.",
+      "published_at": "28 Nov 2026 14:55 +0000",
+      "first_seen_at": "2026-12-03T12:58:48.406871+00:00",
+      "long_summary": "The source highlights the interconnected nature of global systems, illustrating how the intense competition to develop advanced AI technologies can lead to unintended consequences, such as the vandalism of Shinto shrines in remote areas. The pursuit of scaling AI, driven by excitement over product advancements, can inadvertently harm cultural and historical sites that lack the resources for restoration. This situation serves as a cautionary reminder of the impacts that technological progress can have on local communities and their heritage. Understanding these dynamics is vital for a community keeping up with AI, as it emphasizes the need for responsible technology development that considers cultural preservation and ethical implications.",
+      "summary_provenance": {
+        "model": "openai/gpt-4o-mini",
+        "generated": "2026-12-03",
+        "kind": "machine-generated"
+      }
+    },
+    {
+      "title": "Untitled",
+      "source": "Emily M. Bender (Bluesky)",
+      "url": "https://bsky.app/profile/emilymbender.bsky.social/post/3n3hfw5ypm22d",
+      "relevance": 0,
+      "tags": [],
+      "summary": "Tomorrow! [contains quote post or other embedded content]",
+      "implication": "Track for context; no immediate governance action required.",
+      "published_at": "29 Nov 2026 14:18 +0000",
+      "first_seen_at": "2026-12-03T12:58:48.405712+00:00",
+      "long_summary": "The source text is a brief mention of an event labeled \"Tomorrow!\" along with a note that it contains quote posts or other embedded content, although no specific details are provided. The lack of substantive information limits the summary, though it indicates anticipation for an upcoming presentation or announcement. This matters for a community keeping up with AI as it highlights the importance of staying updated on live events and discussions in the rapidly evolving AI landscape.",
+      "summary_provenance": {
+        "model": "openai/gpt-4o-mini",
+        "generated": "2026-12-03",
+        "kind": "machine-generated"
+      }
+    }
+  ],
+  "schema_ver": 1
+}
