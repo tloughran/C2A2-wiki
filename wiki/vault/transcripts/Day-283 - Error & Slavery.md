@@ -16,13 +16,15 @@ fetched_at: 2026-06-22
 fetch_path: sandbox youtube-transcript-api (innertube playlist id resolve)
 synthesis: "[[Day-283 - Error & Slavery - Contemporary]]"
 tags: [summa, day/283, pars/suppl, q/51-52]
-last_qc_at: "2026-11-16T12:17:48"
-last_qc_outcome: "pass"
+last_qc_at: "2026-12-02T16:17:59"
+last_qc_outcome: "rewrote"
 ---
 
 # Day 283 — Error & Slavery
 
 *Supplement to the Tertia Pars, Suppl. Q.51-52. Verbatim ASR (lightly cleaned) from the Think Catholic “Summa in a Year” podcast, Austin Habash.*
+
+> Typo cleanup: QC 2026-12-02: a Maria Press → Ave Maria Press (×2, sponsor, incl. possessive); discount code "Summa 10" left as heard. (Typo-cleanup blockquote added by QC 2026-12-02; earlier fixes, if any, were unlogged.)
 
 [00:04] Hello, my name is Austin Habash, the founder of Think Catholic, and you're listening to the Summa in a Year podcast, where we study St. Thomas Aquinas's Summa
 
@@ -32,9 +34,9 @@ Summa a day will seek to summarize St. Thomas's responses, discovering the brill
 
 started. We're covering today questions 51 and 52 of the supplement to the Summa that is of the impediment of error and of the impediment of the condition of
 
-[00:39] slavery. The translation that I always use in these podcasts is the one generously provided to me by a Maria Press. The five volume set translated by
+[00:39] slavery. The translation that I always use in these podcasts is the one generously provided to me by Ave Maria Press. The five volume set translated by
 
-the fathers of the English Dominican province which you can now get at a discounted price from a Maria Press's site by typing in the code Summa 10. And
+the fathers of the English Dominican province which you can now get at a discounted price from Ave Maria Press's site by typing in the code Summa 10. And
 
 so here we go. Article one, whether error of its very nature is an impediment to matrimony, that which hinders a cause also hinders its effect.
 

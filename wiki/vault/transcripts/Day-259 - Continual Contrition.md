@@ -5,7 +5,7 @@ url: https://www.youtube.com/watch?v=cU202U3KcO4
 title: Continual Contrition
 summa_ref: Supplement, Suppl. Q.2-3
 duration_seconds: 548
-word_count: 1561
+word_count: 1564
 raw_asr_word_count: 1558
 length_tier: short
 fidelity_checked: true
@@ -16,15 +16,15 @@ fetched_at: 2026-06-16
 fetch_path: youtube-transcript-api (bash sandbox)
 synthesis: "[[Day-259 - Continual Contrition - Contemporary]]"
 tags: [summa, day/259, pars/suppl, q/2]
-last_qc_at: "2026-11-04T12:16:49"
-last_qc_outcome: "pass"
+last_qc_at: "2026-12-02T08:18:12"
+last_qc_outcome: "rewrote"
 ---
 
 # Day 259 — Continual Contrition
 
-> Aquinas's *Summa Theologiae*, Supplement, Suppl. Q.2-3. Verbatim ASR captured 2026-06-16; light cleanup of common transcription errors (Summa, Aquinas, Theologiae, Damascene, narrator "Austin Habash"). Episode-intro name garble ("Summa in a Year") normalized. Residual intro garbles fixed at QC 2026-07-09: suma → Summa; Sumir → Summa in a Year.
+> Aquinas's *Summa Theologiae*, Supplement, Suppl. Q.2-3. Verbatim ASR captured 2026-06-16; light cleanup of common transcription errors (Summa, Aquinas, Theologiae, Damascene, narrator "Austin Habash"). Episode-intro name garble ("Summa in a Year") normalized. Residual intro garbles fixed at QC 2026-07-09: suma → Summa; Sumir → Summa in a Year. Residual intro/outro garbles fixed at QC 2026-12-02 against ASR refetched 2026-12-02: Summa podcast -> Summa in a Year; a Maria -> Ave Maria x2 (discount code left as heard).
 
-[00:04] Hello, my name is Austin Habash, the founder of Think Catholic, and you're listening to the Summa podcast, where we study St. Thomas Aquinas's Summa
+[00:04] Hello, my name is Austin Habash, the founder of Think Catholic, and you're listening to the Summa in a Year podcast, where we study St. Thomas Aquinas's Summa
 
 Theologiae in a way simple and insightful for anyone to understand. The Summa in a Year podcast is brought to you by Think Catholic. Taking two questions of the
 
@@ -32,9 +32,9 @@ Summa a day will seek to summarize St. Thomas's responses, discovering the brill
 
 We're covering today questions three and four of the supplement to the suma that [00:35] is of the degree of contrition and of the time for contrition. The translation
 
-that I always use in these podcasts is the one generously provided to me by a Maria Press. The five volume set translated by the fathers of the English
+that I always use in these podcasts is the one generously provided to me by Ave Maria Press. The five volume set translated by the fathers of the English
 
-Dominican province which you can now get at a discounted price from a Maria Press's site by typing in the code sum 10. And so here we go. Article one,
+Dominican province which you can now get at a discounted price from Ave Maria Press's site by typing in the code sum 10. And so here we go. Article one,
 
 whether contrition is the greatest possible sorrow in the world. Sorrow, as we learned back in our treatment of the passions, is a resting in some perceived
 

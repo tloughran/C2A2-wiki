@@ -16,13 +16,15 @@ fetched_at: 2026-06-22
 fetch_path: sandbox youtube-transcript-api (innertube playlist id resolve)
 synthesis: "[[Day-282 - Goods of Marriage - Contemporary]]"
 tags: [summa, day/282, pars/suppl, q/49-50]
-last_qc_at: "2026-11-16T12:17:48"
-last_qc_outcome: "pass"
+last_qc_at: "2026-12-02T16:17:59"
+last_qc_outcome: "rewrote"
 ---
 
 # Day 282 — Goods of Marriage
 
 *Supplement to the Tertia Pars, Suppl. Q.49-50. Verbatim ASR (lightly cleaned) from the Think Catholic “Summa in a Year” podcast, Austin Habash.*
+
+> Typo cleanup: QC 2026-12-02: a Maria Press → Ave Maria Press (×2, sponsor, incl. possessive); betroal → betrothal (×1, public-honesty passage, consistent with Day 285). Left as heard: discount code "Summa 10" and the ASR's "questions 45 and 50" (summa_ref is Q.49-50; not a spelling fix). (Typo-cleanup blockquote added by QC 2026-12-02; earlier fixes, if any, were unlogged.)
 
 [00:05] Hello, my name is Austin Habash, the founder of Think Catholic, and you're listening to the Summa in a Year podcast, where we study St. Thomas Aquinas's Summa
 
@@ -32,9 +34,9 @@ Summa a day will seek to summarize St. Thomas's responses, discovering the brill
 
 started. We're covering today questions 45 and 50 of the supplement to the Summa that is of the marriage goods and of the impediments of marriage in general. The
 
-[00:39] translation that always used in these podcasts is the one generously provided to me by a Maria Press. The five volume set translated by the fathers of the
+[00:39] translation that always used in these podcasts is the one generously provided to me by Ave Maria Press. The five volume set translated by the fathers of the
 
-English Dominican province which you can now get at a discounted price from a Maria Press's site by typing in the code Summa 10. And so here we go. Article one,
+English Dominican province which you can now get at a discounted price from Ave Maria Press's site by typing in the code Summa 10. And so here we go. Article one,
 
 whether certain blessings are necessary in order to excuse marriage. What Aquinas is getting at here as he says is for a thing that has a loss attached to
 
@@ -138,7 +140,7 @@ one of whom was baptized in the Catholic Church or received into it after baptis
 
 So, it would be invalid to try and marry Jane, your sister or mother. affinity trying to marry Jane who was the daughter of your ex-wife though not your
 
-daughter biologically public honesty which St. Thomas says is where we have a close relationship between two persons arising out of the betroal of one of
+daughter biologically public honesty which St. Thomas says is where we have a close relationship between two persons arising out of the betrothal of one of
 
 them to a third person. Lastly, there is crime. So trying to marry Jane after you've killed her husband, Lord forbid. Quite a list and worth comparing to
 

@@ -15,8 +15,8 @@ fetched_at: 2026-06-16
 fetch_path: youtube-transcript-api (bash sandbox)
 synthesis: "[[Day-254 - The Sacrament of Penance - Contemporary]]"
 fidelity_checked: true
-last_qc_at: "2026-11-16T00:17:52"
-last_qc_outcome: "pass"
+last_qc_at: "2026-12-02T04:18:52"
+last_qc_outcome: "rewrote"
 tags: [summa, day/254, pars/3, q/84]
 ---
 
@@ -24,9 +24,11 @@ tags: [summa, day/254, pars/3, q/84]
 
 > Aquinas's *Summa Theologiae*, Tertia Pars, III Q.84. Verbatim ASR captured 2026-06-16; light cleanup of common transcription errors (Summa, Aquinas, Theologiae, Damascene, narrator "Austin Habash"). Episode-intro name garble ("Summa in a Year") normalized.
 
-[00:05] Hello, my name is Austin Habash, the founder of Think Catholic, and you're listening to the Sumeir podcast, where we study St. Thomas Aquinas's Summa
+> **Typo cleanup (QC pass 2026-12-02).** The header above asserted intro/name normalization that had only partly been applied; fixed against the live ASR: *Sumeir/Sumir/shortened 'Summa' podcast -> Summa in a Year podcast* x2; *Theologia -> Theologiae* x1; *a Maria Press's -> Ave Maria Press's* x1; *in the suma -> in the Summa* x1. Discount code left as heard (Days 306/307 precedent).
 
-Theologia in a way simple and insightful for anyone to understand. The Sumir podcast is brought to you by Think Catholic. Taking two questions of the
+[00:05] Hello, my name is Austin Habash, the founder of Think Catholic, and you're listening to the Summa in a Year podcast, where we study St. Thomas Aquinas's Summa
+
+Theologiae in a way simple and insightful for anyone to understand. The Summa in a Year podcast is brought to you by Think Catholic. Taking two questions of the
 
 Summa a day will seek to summarize St. Thomas's responses discovering the brilliance of Aquinas and his Catholic faith is day 254. So let's get started.
 
@@ -34,7 +36,7 @@ We're covering today questions 83 and 84 of the ters of ours. That is of the [00
 
 that I always use in these podcasts is the one generously provided to me by a Maria Press. a five volume set translated by the fathers of the English
 
-Dominican province which you can now get at a discounted price from a Maria Press's site by typing in the code suma 10 and so here we go article one whether
+Dominican province which you can now get at a discounted price from Ave Maria Press's site by typing in the code suma 10 and so here we go article one whether
 
 Christ is sacrificed in the sacrament beginning with Augustine which we can then explain Augustine says Christ was sacrificed once in himself and yet he is
 
@@ -78,7 +80,7 @@ accomplished by Christ's words only but the other words must be added to dispose
 
 mass explaining all of the parts of the mass the rationale behind it and for brevity's sake since we have 16 articles in this episode I will again allow the
 
-listener to go line by line with Aquinas [04:16] in the suma if they have interest I would also recommend to those who are interested reading Justin Martyr apology
+listener to go line by line with Aquinas [04:16] in the Summa if they have interest I would also recommend to those who are interested reading Justin Martyr apology
 
 one from 150 AD who describes the mass as well and then to gain from both of them for our non-atholics or our Catholics the apostolic nature of the
 

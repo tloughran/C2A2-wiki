@@ -5,7 +5,7 @@ url: https://www.youtube.com/watch?v=9QDdl6_syCs
 title: The Means of Satisfaction
 summa_ref: Supplement, Suppl. Q.15-16
 duration_seconds: 471
-word_count: 1430
+word_count: 1433
 raw_asr_word_count: 1424
 length_tier: short
 segment_count: 205
@@ -15,18 +15,18 @@ fetched_at: 2026-06-17
 fetch_path: youtube-transcript-api (bash sandbox)
 synthesis: "[[Day-265 - The Means of Satisfaction - Contemporary]]"
 fidelity_checked: true
-last_qc_at: "2026-11-16T04:18:07"
-last_qc_outcome: "pass"
+last_qc_at: "2026-12-02T08:18:12"
+last_qc_outcome: "rewrote"
 tags: [summa, day/265, pars/supplement, q/penance]
 ---
 
 # Day 265 — The Means of Satisfaction
 
-> Austin Habash's daily walk through the *Summa* (Supplement, Suppl. Q.15). Verbatim ASR, lightly cleaned (Suma → Summa, Aquinus → Aquinas, Suma Theologia → Summa Theologiae; QC sweep 2026-07-11: intro garble "Suminir" → "Summa in a Year", Habish → Habash — verified against raw ASR refetched 2026-07-11, no other edits). Continuing the Supplement's treatment of the sacrament of Penance.
+> Austin Habash's daily walk through the *Summa* (Supplement, Suppl. Q.15). Verbatim ASR, lightly cleaned (Suma → Summa, Aquinus → Aquinas, Suma Theologia → Summa Theologiae; QC sweep 2026-07-11: intro garble "Suminir" → "Summa in a Year", Habish → Habash — verified against raw ASR refetched 2026-07-11, no other edits). Continuing the Supplement's treatment of the sacrament of Penance. Residual intro/outro garbles fixed at QC 2026-12-02 against ASR refetched 2026-12-02: Suminir -> Summa in a Year (discount code left as heard).
 
 [00:05] Hello, my name is Austin Habash, the founder of Think Catholic, and you're listening to the Summa in a Year podcast, where we study St. Thomas Aquinas's Summa
 
-Theologiae in a way simple and insightful for anyone to understand. The Suminir podcast is brought to you by Think Catholic. Taking two questions of the
+Theologiae in a way simple and insightful for anyone to understand. The Summa in a Year podcast is brought to you by Think Catholic. Taking two questions of the
 
 Summa a day will seek to summarize St. Thomas's responses discovering the brilliance of Aquinas and his Catholic faith is day 265. So let's get started.
 

@@ -16,17 +16,19 @@ fetch_path: youtube-transcript-api (bash sandbox)
 synthesis: "[[Day-242 - Judgement & Sacrament - Contemporary]]"
 fidelity_checked: true
 tags: [summa, day/242, pars/3, q/59]
-last_qc_at: "2026-11-15T20:18:16"
-last_qc_outcome: "pass"
+last_qc_at: "2026-12-02T04:18:52"
+last_qc_outcome: "rewrote"
 ---
 
 # Day 242 — Judgement & Sacrament
 
 > Aquinas's *Summa Theologiae*, Tertia Pars, III Q.59-60. Verbatim ASR captured 2026-06-16; light cleanup of common transcription errors (Summa, Aquinas, Theologiae, Damascene, narrator "Austin Habash"). Episode-intro name garble ("Summa in a Year") normalized.
 
-[00:05] Hello, my name is Austin Habash, the founder of Think Catholic, and you're listening to the Summa podcast, where we study St. Thomas Aquinas's suma
+> **Typo cleanup (QC pass 2026-12-02).** The header above asserted intro/name normalization that had only partly been applied; fixed against the live ASR: *Sumeir/Sumir/shortened 'Summa' podcast -> Summa in a Year podcast* x2; *suma -> Summa (opening line)* x1; *a Maria Press's -> Ave Maria Press's* x1. Discount code left as heard (Days 306/307 precedent).
 
-Theologiae in a way simple and insightful for anyone to understand. The Summa podcast is brought to you by Think Catholic. Taking two questions of the
+[00:05] Hello, my name is Austin Habash, the founder of Think Catholic, and you're listening to the Summa in a Year podcast, where we study St. Thomas Aquinas's Summa
+
+Theologiae in a way simple and insightful for anyone to understand. The Summa in a Year podcast is brought to you by Think Catholic. Taking two questions of the
 
 Summa a day will seek to summarize St. Thomas's responses discovering the brilliance of Aquinas and his Catholic faith is day 242. So let's get started.
 
@@ -34,7 +36,7 @@ We're covering today questions 59 and 60 of the tertiapars that is of Christ's [
 
 podcasts is the one generously provided to me by a Maria Press, a five volume set translated by the fathers of the English Dominican province, which you
 
-can now get at a discounted price from a Maria Press's site by typing in the code suma 10. And so here we go. Article one, whether judiciary power is to be
+can now get at a discounted price from Ave Maria Press's site by typing in the code suma 10. And so here we go. Article one, whether judiciary power is to be
 
 specially attributed to Christ. As St. Thomas said in our previous volume on wisdom, he that knows the highest cause [01:07] in any particular genus and by its means
 

@@ -15,8 +15,8 @@ fetched_at: 2026-06-16
 fetch_path: youtube-transcript-api (bash sandbox)
 synthesis: "[[Day-256 - Remitted Venial Sin - Contemporary]]"
 fidelity_checked: true
-last_qc_at: "2026-10-27T12:19:35"
-last_qc_outcome: "pass"
+last_qc_at: "2026-12-02T04:18:53"
+last_qc_outcome: "rewrote"
 tags: [summa, day/256, pars/3, q/87]
 ---
 
@@ -24,9 +24,11 @@ tags: [summa, day/256, pars/3, q/87]
 
 > Aquinas's *Summa Theologiae*, Tertia Pars, III Q.87. Verbatim ASR captured 2026-06-16; light cleanup of common transcription errors (Summa, Aquinas, Theologiae, Damascene, narrator "Austin Habash"). Episode-intro name garble ("Summa in a Year") normalized.
 
-[00:04] Hello, my name is Austin Habash, the founder of Think Catholic, and you're listening to the Sumeir podcast, where we study St. Thomas Aquinas's Summa
+> **Typo cleanup (QC pass 2026-12-02).** The header above asserted intro/name normalization that had only partly been applied; fixed against the live ASR: *Sumeir/Sumir/shortened 'Summa' podcast -> Summa in a Year podcast* x2; *Theologia -> Theologiae* x1; *a Maria Press's -> Ave Maria Press's* x1. Discount code left as heard (Days 306/307 precedent).
 
-Theologia in a way simple and insightful for anyone to understand. The Sumeir podcast is [music] brought to you by Think Catholic. Taking two questions of
+[00:04] Hello, my name is Austin Habash, the founder of Think Catholic, and you're listening to the Summa in a Year podcast, where we study St. Thomas Aquinas's Summa
+
+Theologiae in a way simple and insightful for anyone to understand. The Summa in a Year podcast is [music] brought to you by Think Catholic. Taking two questions of
 
 the Summa a day will seek to summarize St. Thomas's responses discovering the brilliance of Aquinas and his Catholic faith is day 256. So let's get started.
 
@@ -34,7 +36,7 @@ We're covering today questions 87 and 88 of the tertiary pars that is of the rem
 
 away by penance. The translation that I always use in these podcasts is the one generously provided to me by a Maria Press, a five volume set translated by
 
-the fathers of the English Dominican province, which you can now get at a discounted price from a Maria Press's site by typing in the code Summa 10. And
+the fathers of the English Dominican province, which you can now get at a discounted price from Ave Maria Press's site by typing in the code Summa 10. And
 
 so here we go. Article one, whether venial sin can be forgiven without penance. First of all, what do we mean by venial sin? St. Thomas will write a
 

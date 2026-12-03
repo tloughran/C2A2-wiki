@@ -17,8 +17,8 @@ length_ratio_to_target: 0.570
 mind_first_reframe: "Marriage is the covenantal, sacramental case of a higher-order individual genuinely emerging from two; the bond Aquinas calls real is real in the way that an organism is more than its cells."
 central_theme_thread: "Two radically partial perspectives undertake to form a single life in which each sees through the other what neither sees alone — union without erasure, the project's eschatological picture rendered at the scale of two."
 tags: [synthesis, day/278, theme/one-flesh-as-higher-individual]
-last_qc_at: "2026-11-24T12:18:17"
-last_qc_outcome: "pass"
+last_qc_at: "2026-12-02T14:18:13"
+last_qc_outcome: "rewrote"
 ---
 
 # Day 278 — Marriage (Contemporary Parallel)
@@ -46,7 +46,7 @@ This article sits at the heart of the project's claim. Conscious agents are indi
 ## Bridges
 
 - **Levin PRS-32 / PRS-09 / PRS-10 (empirical at biological scales, speculative for human dyads):** the science of how lower individuals become a real higher individual; the strongest naturalistic model of "one flesh."
-- **Friston PRS-06 / PRS-05 (formal / speculative):** the couple as two generative models sharing a Markov blanket, minimizing free energy as a unit — the dynamics of union.
+- **Friston PRS-06 / PRS-05 (formal-by-extension, dyadic application speculative; both Label (Implicit), Confidence Medium in the register):** the couple as two generative models sharing a Markov blanket, minimizing free energy as a unit — the dynamics of union.
 - **Rohr PRS-7 (theological):** relationship is ontologically prior to the related individuals — the direct answer to substance-bias.
 - **Wright PRS-8 (`wiki/traditions/wright/prs_triplets.md`; scriptural, Confidence High):** the "one new humanity" of Eph 2:11–22 as reconciliation-without-erasure — the record written to supply a scriptural account of how perspective-limited agents become one body without dissolving difference, which is the one-flesh question in its scriptural form. Eph 5 then places the union inside covenant and the Christ–Church mystery, not contract.
 - **Kastrup PRS-02 (`wiki/traditions/kastrup/prs_triplets.md`; metaphysical, Confidence High — a textual reading, pp.102–103) with PRS-25 (same file; Confidence Medium):** individuation within monism (PRS-02), and the sharpened two-level account of which features of selfhood are dashboard artifacts and which are ontologically real (PRS-25) — a monist substrate in which union of perspectives is natural. The two carry different grades and are badged separately; the *application* to a marital dyad is this synthesis's own extension and is speculative on either record.

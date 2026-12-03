@@ -15,8 +15,8 @@ fetched_at: 2026-06-16
 fetch_path: youtube-transcript-api (bash sandbox)
 synthesis: "[[Day-255 - Penance as a Virtue - Contemporary]]"
 fidelity_checked: true
-last_qc_at: "2026-11-16T00:17:52"
-last_qc_outcome: "pass"
+last_qc_at: "2026-12-02T04:18:53"
+last_qc_outcome: "rewrote"
 tags: [summa, day/255, pars/3, q/85]
 ---
 
@@ -24,9 +24,11 @@ tags: [summa, day/255, pars/3, q/85]
 
 > Aquinas's *Summa Theologiae*, Tertia Pars, III Q.85. Verbatim ASR captured 2026-06-16; light cleanup of common transcription errors (Summa, Aquinas, Theologiae, Damascene, narrator "Austin Habash"). Episode-intro name garble ("Summa in a Year") normalized.
 
-[00:04] Hello, my name is Austin Habash, the founder of Think Catholic, and you're listening to the Summa podcast, where we study St. Thomas Aquinas's suma
+> **Typo cleanup (QC pass 2026-12-02).** The header above asserted intro/name normalization that had only partly been applied; fixed against the live ASR: *Sumeir/Sumir/shortened 'Summa' podcast -> Summa in a Year podcast* x2; *suma -> Summa (opening line)* x1; *a Maria Press's -> Ave Maria Press's* x1. Discount code left as heard (Days 306/307 precedent).
 
-Theologiae in a way simple and insightful for anyone to understand. The Summa podcast is brought to you by Think Catholic. Taking two questions of the
+[00:04] Hello, my name is Austin Habash, the founder of Think Catholic, and you're listening to the Summa in a Year podcast, where we study St. Thomas Aquinas's Summa
+
+Theologiae in a way simple and insightful for anyone to understand. The Summa in a Year podcast is brought to you by Think Catholic. Taking two questions of the
 
 Summa a day will seek to summarize St. Thomas's responses discovering the brilliance of Aquinas and his Catholic faith. This is day 255.
 
@@ -34,7 +36,7 @@ So let's get started. We'll cover today questions 85 and 86 of the ters of pars 
 
 pardon of mortal sin. The translation that I always use in these podcasts is the one generously provided to me a Maria Press, the five volumes set
 
-translated by the fathers of the English Dominican province, which you can now get at a discounted price from a Maria Press's site by typing in the code suma
+translated by the fathers of the English Dominican province, which you can now get at a discounted price from Ave Maria Press's site by typing in the code suma
 
 10. And so here we go. Article one, whether penance is a virtue. Virtues make a man good in his work good. As we've said many times in this podcast,
 

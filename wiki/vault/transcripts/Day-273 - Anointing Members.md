@@ -15,15 +15,15 @@ fetched_at: 2026-06-19
 fetch_path: youtube-transcript-api (bash sandbox)
 synthesis: "[[Day-273 - Anointing Members - Contemporary]]"
 fidelity_checked: true
-last_qc_at: "2026-11-16T08:25:31"
-last_qc_outcome: "pass"
+last_qc_at: "2026-12-02T12:18:02"
+last_qc_outcome: "rewrote"
 tags: [summa, day/273, pars/suppl, q/31-32]
 ---
 
 # Day 273 — Anointing Members
 
 > Aquinas treats the minister of Extreme Unction, on whom it should be conferred, and on what parts of the body.
-> Typo cleanup: Habish → Habash; Sumanir → Summa in a Year; Aquinus → Aquinas; suma theologia → Summa theologia. (Audit line added by QC 2026-07-10; fixes were present but unlogged.)
+> Typo cleanup: Habish → Habash; Sumanir → Summa in a Year; Aquinus → Aquinas; suma theologia → Summa theologia. (Audit line added by QC 2026-07-10; fixes were present but unlogged.) QC 2026-12-02: a Maria → Ave Maria (×2); discount code left as heard.
 
 [00:05] Hello, my name is Austin Habash, the founder of Think Catholic, and you're listening to the Summa in a Year podcast, where we study St. Thomas Aquinas's Summa
 
@@ -33,9 +33,9 @@ the Summa a day will seek to summarize St. Thomas's responses discovering the br
 
 So let's get started with cover today questions 31 and 32 of the supplement to the Summa that is of the minister of this sacrament and on whom should this
 
-[00:39] sacrament be conferred and on what part of the body? The translation that I always use in these podcasts is the one generously provided to me a Maria Press,
+[00:39] sacrament be conferred and on what part of the body? The translation that I always use in these podcasts is the one generously provided to me Ave Maria Press,
 
-a five volume set translated by the fathers of the English Dominican province which you can now get at a discounted price from a Maria Press's
+a five volume set translated by the fathers of the English Dominican province which you can now get at a discounted price from Ave Maria Press's
 
 site by typing in the code sum 10. And so here we go. Article one, whether a layman can confer the sacrament. This sacrament refers to extreme unction or
 

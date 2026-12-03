@@ -15,8 +15,8 @@ fetched_at: 2026-06-16
 fetch_path: youtube-transcript-api (bash sandbox)
 synthesis: "[[Day-253 - Eucharistic Minister - Contemporary]]"
 fidelity_checked: true
-last_qc_at: "2026-11-16T00:17:52"
-last_qc_outcome: "pass"
+last_qc_at: "2026-12-02T04:18:52"
+last_qc_outcome: "rewrote"
 tags: [summa, day/253, pars/3, q/82]
 ---
 
@@ -24,9 +24,11 @@ tags: [summa, day/253, pars/3, q/82]
 
 > Aquinas's *Summa Theologiae*, Tertia Pars, III Q.82. Verbatim ASR captured 2026-06-16; light cleanup of common transcription errors (Summa, Aquinas, Theologiae, Damascene, narrator "Austin Habash"). Episode-intro name garble ("Summa in a Year") normalized.
 
+> **Typo cleanup (QC pass 2026-12-02).** The header above asserted intro/name normalization that had only partly been applied; fixed against the live ASR: *Sumeir/Sumir/shortened 'Summa' podcast -> Summa in a Year podcast* x1. Discount code left as heard (Days 306/307 precedent).
+
 > **Typo cleanup (QC pass 2026-08-10).** The header above asserted a cleanup that had only partly been applied; the following fixes were made against the live ASR (video 9ByS9ERE4ao) and every one corrects a real ASR token: *suma → Summa* (opening line, "Aquinas's Summa Theologiae"); *Sumanir → Summa in a Year* (the intro-name garble had been *shortened* to "the Summa podcast" rather than restored — the same half-measure recorded at Day 247); *Suma Day → Summa a day* (the ASR dropped the article; the identical boilerplate on Days 249/284/285/286 reads "Summa a day"); *tersoparus → Tertia Pars* in the opening and *tersia pars → Tertia Pars* in the closing recap (the episode's own structural locus, garbled two different ways); *eukarist → Eucharist* ×2; *Vave Maria Press → Ave Maria Press* and *a Maria Press's → Ave Maria Press's* (the sponsor name is garbled two *different* ways in this episode's ASR, three paragraphs apart); *leasized → laicized* (the technical term in the Q.82 a.8 discussion, same shape as Day 162's "leosized"). Left as heard and not guessed: the discount code (ASR "Suma 10"); note the pre-existing render had already normalized it to "Summa 10", which departs from the Days 306/307 leave-as-heard precedent and has been left in place rather than reverted, since reverting would reintroduce a garble. **Second pass, same run:** a dictionary-diff over the whole transcript found eight further garbles the pattern list could not see, several in the episode's core vocabulary: *gizmatics → schismatics* and *schizmatics → schismatics* and *hereticals → heretics* (Q.82 a.7 is *on* whether heretics and schismatics can consecrate); *prelets → prelates*; *prespit → presbyteros* and *prespitroy → presbyteroi* (Habash is transliterating the Greek he is expounding); *eldelders → priest-elders*; *co-ceelebrate → co-celebrate*.
 
-[00:05] Hello, my name is Austin Habash, the founder of Think Catholic, and you're listening to the Summa podcast, where we study St. Thomas Aquinas's Summa
+[00:05] Hello, my name is Austin Habash, the founder of Think Catholic, and you're listening to the Summa in a Year podcast, where we study St. Thomas Aquinas's Summa
 
 Theologiae in a way simple and insightful for anyone to understand. The Summa in a Year podcast is brought to you by Think Catholic. Taking two questions of the
 

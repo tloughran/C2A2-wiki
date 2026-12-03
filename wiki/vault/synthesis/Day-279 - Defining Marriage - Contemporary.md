@@ -16,8 +16,8 @@ length_ratio_to_target: 0.574
 mind_first_reframe: "The marriage bond is constituted by an act of mutual intentional adoption — two generative models electing to be one — which is why consent, not consummation, makes the marriage."
 central_theme_thread: "Marriage begins not with achieved union but with a vow to pursue it: two perspectives that cannot see the whole elect a shared whole and bind themselves to compute their lives from it together."
 tags: [synthesis, day/279, theme/consent-as-constitutive-act]
-last_qc_at: "2026-11-24T12:18:17"
-last_qc_outcome: "pass"
+last_qc_at: "2026-12-02T14:18:13"
+last_qc_outcome: "rewrote"
 ---
 
 # Day 279 — Defining Marriage (Contemporary Parallel)
@@ -44,7 +44,7 @@ Consent is the central theme's defining act in miniature. Two perspectives, each
 
 ## Bridges
 
-- **Friston PRS-06 (formal / speculative):** the dyadic unit is born when two models mutually adopt each other — a naturalistic reading of consent-makes-marriage.
+- **Friston PRS-06 (formal-by-extension, marital application speculative; Label (Implicit), Confidence Medium in the register):** the dyadic unit is born when two models mutually adopt each other — a naturalistic reading of consent-makes-marriage.
 - **Kastrup PRS-02 (`wiki/traditions/kastrup/prs_triplets.md`; metaphysical, Confidence High — a textual reading, pp.102–103) with PRS-25 (same file; Confidence Medium):** union as relaxed dissociative boundary, not merged substances — two remain distinct while constituting one. Badged separately because the grades differ; the reading of a marital "we" as a relaxed boundary is this synthesis's own extension and is speculative on either record.
 - **Rohr PRS-7 (theological):** relation is prior, so a constituting act produces something real, not a fiction.
 - **Levin PRS-32 (empirical at biological scale):** higher individuals are constituted by committed shared targets before characteristic behavior — the precedent for consent-before-consummation.

@@ -3,10 +3,10 @@ day: 258
 title: The Supplement (Contemporary)
 pairs_with: "[[Day-258 - The Supplement]]"
 length_target_words: 2200
-length_actual_words: 1077
+length_actual_words: 1080
 length_tier: medium
-length_ratio_to_target: 0.49
-length_note: "Compact by design: Suppl. Q.1 is a structural seam (distributed authorship completing an unfinished whole), not a doctrinal locus, so the parallel develops the single finitude-of-authorship motif rather than mirroring articles; substance complete per the five-question review. Counting boundary used: top frontmatter stripped, the Related-tradition-records auto-linker trailer excluded, bare horizontal-rule separator lines dropped, regex [A-Za-z']+. Decomposition: the stored 937 recounted EXACT on 2026-09-08 and the 65 added then were citation apparatus, being the bundled Hawkins PRS-03 and PRS-04 badge split into two bullets at their own register grades; the resulting 1002 recounted EXACT again on 2026-09-15 pre-edit, and the 50 added that day are likewise apparatus only, stating the Friston PRS-06 register grade in the bullet where it carries the argument rather than only in the evidence summary. New total 1052, ratio 0.478. Recount 2026-11-16 (reviewer): stored 1052 reproduced EXACTLY pre-edit under the same boundary; +25 is Frame article anchors only (Q(a)), new total 1077, ratio 0.49."
+length_ratio_to_target: 0.491
+length_note: "Compact by design: Suppl. Q.1 is a structural seam (distributed authorship completing an unfinished whole), not a doctrinal locus, so the parallel develops the single finitude-of-authorship motif rather than mirroring articles; substance complete per the five-question review. Counting boundary used: top frontmatter stripped, the Related-tradition-records auto-linker trailer excluded, bare horizontal-rule separator lines dropped, regex [A-Za-z']+. Decomposition: the stored 937 recounted EXACT on 2026-09-08 and the 65 added then were citation apparatus, being the bundled Hawkins PRS-03 and PRS-04 badge split into two bullets at their own register grades; the resulting 1002 recounted EXACT again on 2026-09-15 pre-edit, and the 50 added that day are likewise apparatus only, stating the Friston PRS-06 register grade in the bullet where it carries the argument rather than only in the evidence summary. New total 1052, ratio 0.478. Recount 2026-11-16 (reviewer): stored 1052 reproduced EXACTLY pre-edit under the same boundary; +25 is Frame article anchors only (Q(a)), new total 1077, ratio 0.49. Edit 2026-12-02 (reviewer): +3, criterion-M soften of a role phrase to a Wright work citation, new total 1080, ratio 0.491."
 karpathy_wiki_sources:
   - "traditions/friston/prs_triplets.md (PRS-06 individual agents forming coherent higher-order wholes without losing autonomy)"
   - "traditions/hawkins/prs_triplets.md (PRS-03 knowledge fragile in single minds; preservation/extension across agents; PRS-04 shared reference frames)"
@@ -16,8 +16,8 @@ evidence_strength_summary: "Distributed authorship completing an unfinished whol
 mind_first_reframe: "The Summa's completion after Aquinas's death by other hands reframes the work's incompleteness as an instance of the central claim — no single perspective completes the whole; wholes are completed by collaborating limited agents cohering around a shared model (Friston PRS-06), the seams of differing authorship marking that coherence is approximated, not guaranteed."
 central_theme_thread: "Finitude is the condition of all minds, even the greatest; loving unity is therefore inherently collaborative — limited perspectives, aware of their need for one another, compose into a larger agent that sees more than any one, the Summa confessing its own thesis."
 tags: [synthesis, day/258, theme/distributed-authorship-under-finitude]
-last_qc_at: "2026-11-24T04:17:56"
-last_qc_outcome: "pass"
+last_qc_at: "2026-12-02T06:19:19"
+last_qc_outcome: "rewrote"
 ---
 
 # Day 258 — The Supplement (Contemporary Parallel)
@@ -42,7 +42,7 @@ This day is also where the project's own *master* layer is most self-referential
 
 ## Solution (proposed, speculative)
 
-The contemporary-parallel response: **the Supplement shows that no single perspective completes the whole; wholes are completed by collaborating limited agents who cohere around a shared model — and the coherence is approximated, marked by the seams of differing authorship.** This *shares* nothing doctrinal with Aquinas here (the locus is structural), but it *reframes* the Summa's incompleteness from an accident of mortality into an *instance* of the project's central claim about finitude. It *firms up* the claim that distributed agents can complete a coherent whole (Friston PRS-06; Hawkins on knowledge-across-agents) while *marking honestly* that the completion is imperfect. The Supplement's lesser standing among scholars is a historical datum; reading it as the signature of tacit knowledge lost in transmission is an interpretation (McGilchrist PRS-06), and the register marks that entry (Implicit) at Confidence Medium, so the interpretation should not be carried at the strength of the datum. It *marks* that the *content* the Supplement carries (last things, resurrection) is theological, and that its scriptural ground truth will be Wright.
+The contemporary-parallel response: **the Supplement shows that no single perspective completes the whole; wholes are completed by collaborating limited agents who cohere around a shared model — and the coherence is approximated, marked by the seams of differing authorship.** This *shares* nothing doctrinal with Aquinas here (the locus is structural), but it *reframes* the Summa's incompleteness from an accident of mortality into an *instance* of the project's central claim about finitude. It *firms up* the claim that distributed agents can complete a coherent whole (Friston PRS-06; Hawkins on knowledge-across-agents) while *marking honestly* that the completion is imperfect. The Supplement's lesser standing among scholars is a historical datum; reading it as the signature of tacit knowledge lost in transmission is an interpretation (McGilchrist PRS-06), and the register marks that entry (Implicit) at Confidence Medium, so the interpretation should not be carried at the strength of the datum. It *marks* that the *content* the Supplement carries (last things, resurrection) is theological, and that its scriptural reading will come from Wright's *Surprised by Hope*.
 
 ## The central-theme thread
 

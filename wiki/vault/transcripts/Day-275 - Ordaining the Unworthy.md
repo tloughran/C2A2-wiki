@@ -15,14 +15,15 @@ fetched_at: 2026-06-19
 fetch_path: youtube-transcript-api (bash sandbox)
 synthesis: "[[Day-275 - Ordaining the Unworthy - Contemporary]]"
 fidelity_checked: true
-last_qc_at: "2026-11-16T08:25:32"
-last_qc_outcome: "pass"
+last_qc_at: "2026-12-02T12:18:02"
+last_qc_outcome: "rewrote"
 tags: [summa, day/275, pars/suppl, q/35-36]
 ---
 
 # Day 275 — Ordaining the Unworthy
 
 > Aquinas treats the effect of the sacrament of Order and the qualities required of those who receive it.
+> Typo cleanup: QC 2026-12-02: a Maria → Ave Maria (×2); discount code left as heard. (Typo-cleanup blockquote added by QC 2026-12-02; earlier fixes, if any, were unlogged.)
 
 [00:04] Hello, my name is Austin Habash, the founder of Think Catholic, and you're listening to the Summa in a Year podcast, where we study St. Thomas Aquinas's Summa
 
@@ -32,9 +33,9 @@ Summa a day will seek to summarize St. Thomas's responses, [music] discovering t
 
 So let's get started. We're covering today questions 35 and 36 of the supplement to the Summa that is of the effect of this sacrament and of the
 
-[00:39] qualities required of those who receive this sacrament. The translation that I always use in these podcasts is the one generously provided to me by a Maria
+[00:39] qualities required of those who receive this sacrament. The translation that I always use in these podcasts is the one generously provided to me by Ave Maria
 
-Press, the five volume set translated by the fathers of the English Dominican province, which you can now get at a discounted price from a Maria Press's
+Press, the five volume set translated by the fathers of the English Dominican province, which you can now get at a discounted price from Ave Maria Press's
 
 site by typing in the code Summa 10. And so here we go. Article one, whether sanctifying grace is conferred in the sacrament of order. St. Thomas's
 

@@ -15,8 +15,8 @@ fetched_at: 2026-06-16
 fetch_path: youtube-transcript-api (bash sandbox)
 synthesis: "[[Day-251 - Accidents Remaining - Contemporary]]"
 fidelity_checked: true
-last_qc_at: "2026-11-04T12:16:49"
-last_qc_outcome: "pass"
+last_qc_at: "2026-12-02T04:18:52"
+last_qc_outcome: "rewrote"
 tags: [summa, day/251, pars/3, q/77]
 ---
 
@@ -24,7 +24,9 @@ tags: [summa, day/251, pars/3, q/77]
 
 > Aquinas's *Summa Theologiae*, Tertia Pars, III Q.77. Verbatim ASR captured 2026-06-16; light cleanup of common transcription errors (Summa, Aquinas, Theologiae, Damascene, narrator "Austin Habash"). Episode-intro name garble ("Summa in a Year") normalized. Residual intro garbles fixed at QC 2026-07-09: Sumeir → Summa in a Year; Theologia → Theologiae.
 
-[00:05] Hello, my name is Austin Habash, the founder of Think Catholic, and you're listening to the Summa podcast, where we study St. Thomas Aquinas's Summa
+> **Typo cleanup (QC pass 2026-12-02).** The header above asserted intro/name normalization that had only partly been applied; fixed against the live ASR: *Sumeir/Sumir/shortened 'Summa' podcast -> Summa in a Year podcast* x1; *a Maria Press's -> Ave Maria Press's* x1. Discount code left as heard (Days 306/307 precedent).
+
+[00:05] Hello, my name is Austin Habash, the founder of Think Catholic, and you're listening to the Summa in a Year podcast, where we study St. Thomas Aquinas's Summa
 
 Theologiae in a way simple and insightful for anyone to understand. The Summa in a Year podcast is brought to you by Think Catholic. Taking two questions of the
 
@@ -34,7 +36,7 @@ So let's get started. We're covering today questions 77 and 78 of the tertiary p
 
 the form of this sacrament. The translation that I always use in these podcasts is the one generously provided to me. A Maria Press, the five volume
 
-set translated by the fathers of the English Dominican province, which you can now get at a discounted price from a Maria Press's site by typing in the code
+set translated by the fathers of the English Dominican province, which you can now get at a discounted price from Ave Maria Press's site by typing in the code
 
 suma 10. And so here we go. Article one, whether the accidents remain in the sacrament without a subject. And they have to because their original subject
 

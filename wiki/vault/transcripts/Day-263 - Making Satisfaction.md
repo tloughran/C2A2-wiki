@@ -5,7 +5,7 @@ url: https://www.youtube.com/watch?v=jNRi61SMLYs
 title: Making Satisfaction
 summa_ref: Supplement, Suppl. Q.11-12
 duration_seconds: 556
-word_count: 1589
+word_count: 1592
 raw_asr_word_count: 1578
 length_tier: short
 fidelity_checked: true
@@ -16,17 +16,17 @@ fetched_at: 2026-06-17
 fetch_path: youtube-transcript-api (bash sandbox)
 synthesis: "[[Day-263 - Making Satisfaction - Contemporary]]"
 tags: [summa, day/263, pars/supplement, q/penance]
-last_qc_at: "2026-11-16T04:18:07"
-last_qc_outcome: "pass"
+last_qc_at: "2026-12-02T08:18:12"
+last_qc_outcome: "rewrote"
 ---
 
 # Day 263 — Making Satisfaction
 
-> Austin Habash's daily walk through the *Summa* (Supplement, Suppl. Q.11-12). Verbatim ASR, lightly cleaned. Continuing the Supplement's treatment of the sacrament of Penance.
+> Austin Habash's daily walk through the *Summa* (Supplement, Suppl. Q.11-12). Verbatim ASR, lightly cleaned. Continuing the Supplement's treatment of the sacrament of Penance. Residual intro/outro garbles fixed at QC 2026-12-02 against ASR refetched 2026-12-02: Habish -> Habash x2; Sumeir -> Summa in a Year; a Maria -> Ave Maria (discount code left as heard).
 
-[00:05] Hello, my name is Austin Habish, the founder of Think Catholic, and you're listening [music] to the Summa in a Year podcast, where we study St. Thomas
+[00:05] Hello, my name is Austin Habash, the founder of Think Catholic, and you're listening [music] to the Summa in a Year podcast, where we study St. Thomas
 
-Aquinas's Summa Theologiae in a way simple and insightful for anyone to understand. The Sumeir podcast is brought to you by Think Catholic. Taking two questions of
+Aquinas's Summa Theologiae in a way simple and insightful for anyone to understand. The Summa in a Year podcast is brought to you by Think Catholic. Taking two questions of
 
 the Summa a day will seek to summarize St. Thomas's responses, discovering the brilliance of Aquinas and his Catholic faith. This is day 263.
 
@@ -34,7 +34,7 @@ So, let's get started. We're covering today questions 11 and 12 of the supplemen
 
 [00:40] as to its nature. The translation that I always use in these podcasts is the one generously provided to me. Mave Maria Press, the five volume set translated by
 
-the fathers of the English Dominican province, which you can now get at a discounted price from a Maria Press's site by typing in the code Summa 10. And
+the fathers of the English Dominican province, which you can now get at a discounted price from Ave Maria Press's site by typing in the code Summa 10. And
 
 so here we go. Article one. Whether in every case the priest is bound to hide the sins which he knows under the seal of confession. God does not reveal our
 
@@ -140,7 +140,7 @@ for an inflicted injury according to the equality of justice. And satisfaction c
 
 [08:53] another episode. We have just finished covering questions 11 and 12 of the supplement to the Summa. That is of the seal of confession and of satisfaction
 
-as to [music] its nature. My name is Austin Habish with Think Catholic, and I cannot wait to see you [music] tomorrow. >> [singing]
+as to [music] its nature. My name is Austin Habash with Think Catholic, and I cannot wait to see you [music] tomorrow. >> [singing]
 
 [music]
 

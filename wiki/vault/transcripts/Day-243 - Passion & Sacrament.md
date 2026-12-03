@@ -16,7 +16,7 @@ fetch_path: youtube-transcript-api (bash sandbox)
 synthesis: "[[Day-243 - Passion & Sacrament - Contemporary]]"
 fidelity_checked: true
 tags: [summa, day/243, pars/3, q/60]
-last_qc_at: "2026-11-15T20:18:16"
+last_qc_at: "2026-12-02T00:18:07"
 last_qc_outcome: "pass"
 ---
 

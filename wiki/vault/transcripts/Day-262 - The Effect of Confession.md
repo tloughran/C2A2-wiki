@@ -16,15 +16,15 @@ fetched_at: 2026-06-17
 fetch_path: youtube-transcript-api (bash sandbox)
 synthesis: "[[Day-262 - The Effect of Confession - Contemporary]]"
 tags: [summa, day/262, pars/supplement, q/penance]
-last_qc_at: "2026-11-16T04:18:06"
-last_qc_outcome: "pass"
+last_qc_at: "2026-12-02T08:18:12"
+last_qc_outcome: "rewrote"
 ---
 
 # Day 262 — The Effect of Confession
 
-> Austin Habash's daily walk through the *Summa* (Supplement, Suppl. Q.10-11). Verbatim ASR, lightly cleaned. Continuing the Supplement's treatment of the sacrament of Penance.
+> Austin Habash's daily walk through the *Summa* (Supplement, Suppl. Q.10-11). Verbatim ASR, lightly cleaned. Continuing the Supplement's treatment of the sacrament of Penance. Residual intro/outro garbles fixed at QC 2026-12-02 against ASR refetched 2026-12-02: Habish -> Habash x2; a Maria -> Ave Maria x2 (discount code left as heard).
 
-[00:04] Hello, my name is Austin Habish, the founder of Think Catholic, and you're listening to the Summa in a Year podcast, where [music] we study St. Thomas Aquinas's
+[00:04] Hello, my name is Austin Habash, the founder of Think Catholic, and you're listening to the Summa in a Year podcast, where [music] we study St. Thomas Aquinas's
 
 Summa Theologiae in a way simple and insightful for anyone to understand. The Summa in a Year podcast is brought to you by Think Catholic. Taking two questions of
 
@@ -32,9 +32,9 @@ the Summa a day will seek to summarize St. Thomas's responses discovering the br
 
 We're covering today questions 9 and 10 of the supplement to the Summa. That is of the quality of confession and of the effect of confession. The translation
 
-[00:39] that I always use in these podcasts is the one generously provided to me by a Maria Press. The five volume set translated by the fathers of the English
+[00:39] that I always use in these podcasts is the one generously provided to me by Ave Maria Press. The five volume set translated by the fathers of the English
 
-Dominican province which you can now get at a discounted price from a Maria Press's site by typing in the code Summa 10. And so here we go. Article one.
+Dominican province which you can now get at a discounted price from Ave Maria Press's site by typing in the code Summa 10. And so here we go. Article one.
 
 Whether confession can be lacking in form. If a man be lacking perfect contrition in his confession. This does not invalidate the confession because
 
@@ -120,7 +120,7 @@ has forgotten are loosed since it is wicked to hope for half a pardon. And with 
 
 finished covering questions 9 and 10 of the supplement to the Summa that is of the quality of confession [music] and of the effect of confession. My name is
 
-[07:20] Austin Habish with Think Catholic and I cannot wait to see you tomorrow.
+[07:20] Austin Habash with Think Catholic and I cannot wait to see you tomorrow.
 
 ## Notes
 - Q.9 quality of confession + Q.10 effect of confession. Attrition (imperfect contrition) suffices for the sacrament — minimal disposition crosses the threshold (Friston evidence-accumulation; echoes Day 260).

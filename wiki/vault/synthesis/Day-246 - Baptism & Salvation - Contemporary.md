@@ -3,7 +3,7 @@ day: 246
 title: Baptism & Salvation (Contemporary)
 pairs_with: "[[Day-246 - Baptism & Salvation]]"
 length_target_words: 2200
-length_actual_words: 1117
+length_actual_words: 1145
 length_tier: medium
 karpathy_wiki_sources:
   - "traditions/hoffman/prs_triplets.md (PRS-03 perception fitness-tracking / Interface Theory — interface rules vs. underlying reality; PRS-04 observer-dependent spacetime)"
@@ -12,13 +12,13 @@ karpathy_wiki_sources:
   - "traditions/wright/prs_triplets.md (PRS-34 justification as declaration of covenant membership, badge practices individuating not constituting; PRS-13 salvation as inclusion in the covenanted people)"
   - "traditions/rohr/prs_triplets.md (PRS-21 Universal-Christ-in-creation — creation as the first incarnation; PRS-26 election as role-conferral whose telos is its own universalization)"
 evidence_strength_summary: "Interface-rules vs. underlying-freedom formal (Hoffman); resource-bounded moral computation formal (Friston); necessity-of-baptism and its exceptions theological (Wright/Rohr); central-theme claim strongly aligned."
-length_ratio_to_target: 0.508
-length_note: "Concise by design — a single-focus III Q.68-69 (necessity of baptism and its exceptions) article in complete PRS form; brevity reflects the narrow article, not dropped substance. Tier/target calibration pending reviewer escalation (see QC log 2026-06-16)."
+length_ratio_to_target: 0.520
+length_note: "Concise by design — a single-focus III Q.68-69 (necessity of baptism and its exceptions) article in complete PRS form; brevity reflects the narrow article, not dropped substance. Tier/target calibration pending reviewer escalation (see QC log 2026-06-16). Reviewer 2026-12-02: stored 1117 reproduced exactly pre-edit; +28 to 1145 (0.520) is the Friston PRS-04 Bridges badge now reporting the record's Medium/Implicit grade, citation apparatus only."
 mind_first_reframe: "Necessity-of-baptism is reframed as interface-rules vs. underlying reality: the ordinary rule binds limited agents at the interface, while the underlying freedom of grace can reach the genuinely-disposed where the rule's resources are unavailable."
 central_theme_thread: "Salvation is the perspective-limited agent's inclusion in loving unity computed with the resources it perceives; the exceptions to baptism's necessity are where grace meets the agent whose resources cannot reach the rite."
 tags: [synthesis, day/246, theme/necessity-and-the-limited-perspective]
-last_qc_at: "2026-11-24T00:17:18"
-last_qc_outcome: "pass"
+last_qc_at: "2026-12-02T02:19:47"
+last_qc_outcome: "rewrote"
 ---
 
 # Day 246 — Baptism & Salvation (Contemporary Parallel)
@@ -53,7 +53,7 @@ This is the project's central claim in near-explicit form. Agents are individuat
 
 - **Hoffman PRS-03 (perception fitness-tracking; Interface Theory)** — *formal.* The interface/underlying distinction itself: necessity binding the interface-bound agent without binding the underlying reality.
 - **Hoffman PRS-04 (observer-dependent spacetime)** — *formal-speculative.* Mutually consistent interfaces across agents — why the rule is a public institution, not a private one.
-- **Friston PRS-04 (active modeler under resource limits)** — *formal.* Culpability tracks the computation the agent's resources permitted; "ignorance excuses" naturalized.
+- **Friston PRS-04 (active modeler under resource limits)** — *formal in kind; the record is Label "P4 (Implicit)" and Confidence **Medium**, a PRS-form reconstruction, so the badge reports the record rather than the wider active-inference literature.* Culpability tracks the computation the agent's resources permitted; "ignorance excuses" naturalized.
 - **Kastrup PRS-02 (identity within monism)** — *metaphysical.* Operative reality remains dispositional.
 - **Wright PRS-34 (`traditions/wright/prs_triplets.md`; "works of the law" as covenant badge practices)** — *scriptural, high within method.* Justification is God's declaration of covenant membership and the badge individuates rather than constitutes — so the exceptions are still membership, not a second mechanism. Guards against fiat-universalism.
 - **Wright PRS-13 (`traditions/wright/prs_triplets.md`; the people of God as the location of God's homecoming)** — *scriptural, high within method.* Salvation as inclusion in the covenanted people, which is what the ordinary means delivers.

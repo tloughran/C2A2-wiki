@@ -15,15 +15,15 @@ fetched_at: 2026-06-19
 fetch_path: youtube-transcript-api (bash sandbox)
 synthesis: "[[Day-272 - Extreme Unction - Contemporary]]"
 fidelity_checked: true
-last_qc_at: "2026-11-16T08:25:31"
-last_qc_outcome: "pass"
+last_qc_at: "2026-12-02T12:18:02"
+last_qc_outcome: "rewrote"
 tags: [summa, day/272, pars/suppl, q/29-30]
 ---
 
 # Day 272 — Extreme Unction
 
 > Aquinas treats Extreme Unction as to its essence and institution, and the effect of the sacrament.
-> Typo cleanup: Habish → Habash; Sumanir → Summa in a Year; Aquinus → Aquinas; Suma Theologia → Summa Theologia. (Audit line added by QC 2026-07-10; fixes were present but unlogged.) Audit line added by QC 2026-09-18, fix present but unlogged: uncction → unction (ASR mishearing, one occurrence).
+> Typo cleanup: Habish → Habash; Sumanir → Summa in a Year; Aquinus → Aquinas; Suma Theologia → Summa Theologia. (Audit line added by QC 2026-07-10; fixes were present but unlogged.) Audit line added by QC 2026-09-18, fix present but unlogged: uncction → unction (ASR mishearing, one occurrence). QC 2026-12-02: a Maria → Ave Maria (×2); discount code left as heard.
 
 [00:04] Hello, my name is Austin Habash, the founder of Think Catholic, and you're listening to the Summa in a Year podcast, where we study St. Thomas Aquinas's Summa
 
@@ -33,9 +33,9 @@ Summa Day will seek to summarize St. Thomas's responses discovering the brillian
 
 So let's get started. We're covering today questions 29 and 30 of the supplement to the Summa that is of extreme unction as regards its essence
 
-[00:37] and institution and of the effect of this sacrament. The translation that I always use in these podcasts is the one generously provided to me by a Maria
+[00:37] and institution and of the effect of this sacrament. The translation that I always use in these podcasts is the one generously provided to me by Ave Maria
 
-Press. It's a five volume set translated by the fathers of the English Dominican province which you can now get at a discounted price from a Maria Press's
+Press. It's a five volume set translated by the fathers of the English Dominican province which you can now get at a discounted price from Ave Maria Press's
 
 site by typing in the code sumat 10. And so here we go. Article one whether extreme unction as a sacrament. Within the article we receive the difference
 
