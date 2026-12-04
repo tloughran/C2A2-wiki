@@ -1,0 +1,200 @@
+{
+  "seed": false,
+  "generated": "2026-12-04",
+  "generated_at": "2026-12-04T19:29:48Z",
+  "window": "weekly",
+  "metrics": {
+    "sources_reached": 19,
+    "items_checked": 178,
+    "high_relevance": 3,
+    "primary_themes": "Capability Jump + Governance Policy"
+  },
+  "signals": [
+    {
+      "title": "Intelligence as a Resource",
+      "source": "arXiv cs.AI",
+      "url": "https://arxiv.org/abs/2612.04545",
+      "relevance": 3,
+      "tags": [
+        "capability_jump",
+        "governance_policy"
+      ],
+      "summary": "Much research and discourse norms on AI safety, economics, and governance remain heavily influenced by concepts and vocabulary developed over recent decades. Yet this dominant ontology occasionally primes researchers to analogize AI systems as creature or alien-like minds, or alternatively as singular unitary rational agents.",
+      "implication": "Reassess role boundaries and human override for community deployments. Update constitutional clauses and compliance mappings for community operators. High relevance to C2A2 operations; include in next leadership brief.",
+      "published_at": "Fri, 04 Dec 2026 00:00:00 -0500",
+      "first_seen_at": "2026-12-04T19:29:43.970753+00:00",
+      "long_summary": "Research and discussions surrounding AI safety, economics, and governance are often shaped by established concepts and language from previous decades. This prevailing framework sometimes leads to the tendency to view AI systems as resembling either creature-like or alien-like minds or as singular, rational agents. Such analogies may obscure the complexity and multifaceted nature of AI development and its implications. Understanding these frameworks is crucial for developing meaningful strategies and policies in AI governance. This matters for the community as it highlights the significance of recognizing and adapting our conceptual lenses when engaging with the evolving nature of AI technologies.",
+      "summary_provenance": {
+        "model": "openai/gpt-4o-mini",
+        "generated": "2026-12-04",
+        "kind": "machine-generated"
+      }
+    },
+    {
+      "title": "Decoder-Predicted Skip Alignment for Multiscale Dynamics with Advection",
+      "source": "arXiv cs.AI",
+      "url": "https://arxiv.org/abs/2612.04779",
+      "relevance": 2,
+      "tags": [],
+      "summary": "A central challenge in learning the dynamics of turbulence is its multiscale nature: accurate prediction requires accounting for interactions across features of vastly different scales. Hierarchical multiresolution encoder-decoder architectures, such as convolutional U-Nets or Swin U-Nets, efficiently learn multiscale interactions by processing features at corresponding scale levels while maintaining a computational cost that scales linearly with system size.",
+      "implication": "High relevance to C2A2 operations; include in next leadership brief.",
+      "published_at": "Fri, 04 Dec 2026 00:00:00 -0500",
+      "first_seen_at": "2026-12-04T19:29:43.991047+00:00",
+      "long_summary": "A central challenge in learning turbulence dynamics is addressing its multiscale nature, where accurate predictions must consider interactions across significantly varying scales. Hierarchical multiresolution encoder-decoder architectures, like convolutional U-Nets or Swin U-Nets, offer a solution by effectively learning multiscale interactions. These architectures process features relevant to corresponding scales, which helps maintain efficiency while keeping computational costs in check, scaling linearly with the system size. This development is important for the community as it highlights advancements in AI techniques that can enhance our understanding and modeling of complex phenomena like turbulence, underscoring the relevance of keeping pace with evolving AI methodologies.",
+      "summary_provenance": {
+        "model": "openai/gpt-4o-mini",
+        "generated": "2026-12-04",
+        "kind": "machine-generated"
+      }
+    },
+    {
+      "title": "The Impossibility of Universal Alignment: What Must be Sacrificed?",
+      "source": "arXiv cs.AI",
+      "url": "https://arxiv.org/abs/2612.04420",
+      "relevance": 2,
+      "tags": [
+        "capability_jump"
+      ],
+      "summary": "AI alignment is commonly framed as a fixed target: an AI system learns what people want and then optimizes for it. This framing breaks down when AI agents serve multiple stakeholders, interact with one another, and influence the preferences they are supposed to learn.",
+      "implication": "Reassess role boundaries and human override for community deployments. High relevance to C2A2 operations; include in next leadership brief.",
+      "published_at": "Fri, 04 Dec 2026 00:00:00 -0500",
+      "first_seen_at": "2026-12-04T19:29:43.959778+00:00",
+      "long_summary": "AI alignment is often viewed as a straightforward process where systems understand and optimize for human preferences. However, this perspective becomes problematic when considering scenarios where AI agents are required to cater to multiple stakeholders, engage with one another, and even influence the preferences they are designed to understand. These complexities challenge the notion of a universal target for alignment, suggesting that certain sacrifices may be necessary to achieve meaningful alignment. This discussion is critical for the community as it highlights the multifaceted nature of aligning AI systems with human values and the potential trade-offs involved in that process.",
+      "summary_provenance": {
+        "model": "openai/gpt-4o-mini",
+        "generated": "2026-12-04",
+        "kind": "machine-generated"
+      }
+    },
+    {
+      "title": "Google is forcing websites to upgrade their encryption by March 2027 or face full-screen Chrome warnings",
+      "source": "The Decoder",
+      "url": "https://the-decoder.com/google-is-forcing-websites-to-upgrade-their-encryption-by-march-2027-or-face-full-screen-chrome-warnings/",
+      "relevance": 1,
+      "tags": [],
+      "summary": "Starting March 15, 2027, Chrome plans to stop trusting certificate chains that use ECDSA P-256 keys in a root or intermediate certificate. Visitors to affected sites will see a full-page warning.",
+      "implication": "Track for context; no immediate governance action required.",
+      "published_at": "Fri, 04 Dec 2026 12:21:26 +0000",
+      "first_seen_at": "2026-12-04T19:29:45.462386+00:00",
+      "long_summary": "Beginning March 15, 2027, Google Chrome will no longer trust certificate chains that employ ECDSA P-256 keys in root or intermediate certificates. As a result, users visiting sites that have not upgraded will encounter a full-page warning indicating that these websites are not secure. This shift underscores an important deadline for website operators to ensure their encryption standards meet the upcoming requirements to maintain user trust and accessibility. Understanding these changes is crucial for the community as it highlights the ongoing evolution of web security standards and the importance of adapting to technological advancements.",
+      "summary_provenance": {
+        "model": "openai/gpt-4o-mini",
+        "generated": "2026-12-04",
+        "kind": "machine-generated"
+      }
+    },
+    {
+      "title": "Romanized Hindi Reveals a Model-Dependent Safety Asymmetry in Open-Weight Language Models",
+      "source": "arXiv cs.CL",
+      "url": "https://arxiv.org/abs/2612.05046",
+      "relevance": 1,
+      "tags": [
+        "governance_policy"
+      ],
+      "summary": "Safety evaluations in English do not guarantee that a language model will refuse the same harmful request in another language. Measuring this gap requires matched requests, but existing multilingual benchmarks often change prompt meaning during translation.",
+      "implication": "Update constitutional clauses and compliance mappings for community operators.",
+      "published_at": "Fri, 04 Dec 2026 00:00:00 -0500",
+      "first_seen_at": "2026-12-04T19:29:44.723391+00:00",
+      "long_summary": "Safety evaluations conducted in English for language models do not ensure that these models will reject harmful requests when presented in other languages, such as Romanized Hindi. To accurately measure this safety gap, it is necessary to have matched requests; however, current multilingual benchmarks frequently alter the meaning of prompts during the translation process. This finding highlights a model-dependent safety asymmetry that could lead to significant risks in multilingual applications of language models. Understanding this issue is crucial for communities working with AI, ensuring they recognize the limitations of safety evaluations across different languages.",
+      "summary_provenance": {
+        "model": "openai/gpt-4o-mini",
+        "generated": "2026-12-04",
+        "kind": "machine-generated"
+      }
+    },
+    {
+      "title": "MuddleBench: Benchmarking LLM Agents Across Surface Ambiguity and Information Completeness",
+      "source": "arXiv cs.CL",
+      "url": "https://arxiv.org/abs/2612.05041",
+      "relevance": 1,
+      "tags": [
+        "capability_jump"
+      ],
+      "summary": "Not every context-dependent request requires an LLM agent to ask for clarification, and not every clear request gives the agent enough information to act. This distinction reveals two properties of user requests---surface ambiguity and information completeness---that existing benchmarks do not independently vary within the same request.",
+      "implication": "Reassess role boundaries and human override for community deployments.",
+      "published_at": "Fri, 04 Dec 2026 00:00:00 -0500",
+      "first_seen_at": "2026-12-04T19:29:44.721541+00:00",
+      "long_summary": "MuddleBench introduces a framework for evaluating LLM agents based on two critical properties of user requests: surface ambiguity and information completeness. The study highlights that not all requests that depend on context require LLM agents to seek clarification, while some seemingly clear requests may lack sufficient information for action. Current benchmarks fail to independently assess these two characteristics within the same user request, which can impact how effectively LLM agents function. Understanding these properties can help improve how these systems interact with users and interpret requests. This matters for a community keeping up with AI as it sheds light on the limitations of current benchmarking methods, emphasizing the need for more nuanced evaluation criteria to enhance LLM performance and user experience.",
+      "summary_provenance": {
+        "model": "openai/gpt-4o-mini",
+        "generated": "2026-12-04",
+        "kind": "machine-generated"
+      }
+    },
+    {
+      "title": "Exploiting Symmetry in Low-Rank Decomposition for LoRA Fusion",
+      "source": "arXiv cs.CL",
+      "url": "https://arxiv.org/abs/2612.05001",
+      "relevance": 1,
+      "tags": [
+        "misuse_security"
+      ],
+      "summary": "Low-Rank Adaptation (LoRA) is widely used to fine-tune Large Language Models across diverse downstream tasks, motivating model fusion as a way to integrate multiple task-specific LoRA adapters into a single model without access to the original training data. Existing LoRA fusion methods, ranging from naive averaging to interference-resolution approaches, overlook a key geometric property of the LoRA parameter space: LoRA adapters admit multiple reparameterizations that are functionally equivalent, a property we refer to as low-rank decomposition (LRD) symmetry.",
+      "implication": "Prioritize provenance checks and misinformation/abuse response protocols.",
+      "published_at": "Fri, 04 Dec 2026 00:00:00 -0500",
+      "first_seen_at": "2026-12-04T19:29:44.715341+00:00",
+      "long_summary": "Low-Rank Adaptation (LoRA) is commonly utilized for fine-tuning Large Language Models for various tasks, and model fusion has emerged as a technique to combine different task-specific LoRA adapters into one model, even without the original training data. Current LoRA fusion techniques, from simple averaging to more complex interference-resolution methods, fail to consider a significant geometric characteristic of the LoRA parameter space: the presence of multiple reparameterizations that maintain functional equivalence, a phenomenon identified as low-rank decomposition (LRD) symmetry. Understanding this symmetry could enhance the effectiveness of LoRA fusion by taking advantage of these equivalent representations. This insight is relevant for the AI community as it highlights the potential for improved model performance and integration strategies in deploying fine-tuned models for diverse applications.",
+      "summary_provenance": {
+        "model": "openai/gpt-4o-mini",
+        "generated": "2026-12-04",
+        "kind": "machine-generated"
+      }
+    },
+    {
+      "title": "NaijaWeb: Advancing Pretraining for Low-Resource Nigerian Languages with a Quality-Filtered Web Corpus",
+      "source": "arXiv cs.CL",
+      "url": "https://arxiv.org/abs/2612.04941",
+      "relevance": 1,
+      "tags": [],
+      "summary": "To advance pretraining for low-resource languages, we construct NaijaWeb, a filtered and cleaned corpus of 527.4M tokens (856,317 documents) in Hausa, Igbo and Yor\\`ub\\'a. We process Common Crawl snapshots from 2024 to 2026, filter and deduplicate them, and remove machine-translated localisation sites, which we screen manually.",
+      "implication": "Track for context; no immediate governance action required.",
+      "published_at": "Fri, 04 Dec 2026 00:00:00 -0500",
+      "first_seen_at": "2026-12-04T19:29:44.713571+00:00",
+      "long_summary": "NaijaWeb is a newly constructed corpus aimed at enhancing pretraining for low-resource Nigerian languages such as Hausa, Igbo, and Yoruba. The corpus comprises 527.4 million tokens spread across 856,317 documents. It is built from Common Crawl snapshots taken between 2024 and 2026, which undergo a rigorous filtering and deduplication process. Additionally, the corpus excludes machine-translated localization sites through manual screening. This development is significant for a community keeping up with AI, as it addresses the data scarcity in training models for languages that are often underrepresented in natural language processing, ultimately contributing to more inclusive AI solutions.",
+      "summary_provenance": {
+        "model": "openai/gpt-4o-mini",
+        "generated": "2026-12-04",
+        "kind": "machine-generated"
+      }
+    },
+    {
+      "title": "When LLMs Speak for Groups: Demographic Misrepresentation in Synthetic Survey Responses",
+      "source": "arXiv cs.CL",
+      "url": "https://arxiv.org/abs/2612.04885",
+      "relevance": 1,
+      "tags": [
+        "governance_policy"
+      ],
+      "summary": "Large Language Models (LLMs) are increasingly used to simulate human attitudes, preferences, and behaviors. Previous research finds, however, that LLM-generated responses do not reliably reproduce the attitudinal distributions of real populations and distort them in ways that remain poorly understood.",
+      "implication": "Update constitutional clauses and compliance mappings for community operators.",
+      "published_at": "Fri, 04 Dec 2026 00:00:00 -0500",
+      "first_seen_at": "2026-12-04T19:29:44.709589+00:00",
+      "long_summary": "Large Language Models (LLMs) are being utilized more frequently to emulate human opinions, preferences, and behaviors. However, prior research indicates that responses generated by LLMs often fail to accurately reflect the attitudinal distributions of actual populations. This misrepresentation can distort data in ways that are not yet fully understood. Understanding these discrepancies is crucial as communities increasingly rely on AI to inform decisions and policies.",
+      "summary_provenance": {
+        "model": "openai/gpt-4o-mini",
+        "generated": "2026-12-04",
+        "kind": "machine-generated"
+      }
+    },
+    {
+      "title": "A Knowledge-Base-Grounded Framework for Task-Agnostic Semantic Communication via In-Context LLM Decoding",
+      "source": "arXiv cs.CL",
+      "url": "https://arxiv.org/abs/2612.04878",
+      "relevance": 1,
+      "tags": [
+        "capability_jump"
+      ],
+      "summary": "Existing semantic communication systems are powerful but limited by their task-specific design, requiring costly retraining for new applications and lacking the ability to interpret high-level instructions. The advent of large language models (LLMs) offers a path toward task-agnostic communication, yet these models cannot natively comprehend non-textual source messages or physical channel conditions.",
+      "implication": "Reassess role boundaries and human override for community deployments.",
+      "published_at": "Fri, 04 Dec 2026 00:00:00 -0500",
+      "first_seen_at": "2026-12-04T19:29:44.707280+00:00",
+      "long_summary": "Existing semantic communication systems face limitations due to their task-specific nature, necessitating expensive retraining for new applications and struggling to interpret high-level instructions. However, large language models (LLMs) present a potential solution for task-agnostic communication. Despite their capabilities, these models do not inherently understand non-textual source messages or the nuances of physical channel conditions. This advancement highlights the need for innovative frameworks that can integrate the strengths of LLMs while addressing their current limitations. Understanding these developments is vital for the community as it emphasizes the evolution of communication systems, shaping how AI can adapt to diverse applications and enhancing overall efficacy.",
+      "summary_provenance": {
+        "model": "openai/gpt-4o-mini",
+        "generated": "2026-12-04",
+        "kind": "machine-generated"
+      }
+    }
+  ],
+  "schema_ver": 1
+}
