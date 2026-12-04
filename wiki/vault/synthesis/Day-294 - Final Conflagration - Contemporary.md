@@ -16,8 +16,8 @@ length_ratio_to_target: 0.877
 mind_first_reframe: "The conflagration is the renewal of one conserved cosmos — matter changed in state, not destroyed; the same purifying process is felt differently by different perspectives according to what each contains to be purged."
 central_theme_thread: "One process, perspective-relative effect: the fire that is mere transformation 'from outside' is pain or peace 'from inside' depending on the perspective's own state — the project's individuation-by-limitation written across the whole cosmos at its renewal."
 tags: [synthesis, day/294, theme/cosmic-renewal-as-transformation-not-annihilation]
-last_qc_at: "2026-11-24T20:17:35"
-last_qc_outcome: "pass"
+last_qc_at: "2026-12-02T22:19:02"
+last_qc_outcome: "rewrote"
 ---
 
 # Day 294 — Final Conflagration (Contemporary Parallel)
@@ -44,7 +44,7 @@ The conflagration is the project's individuation-by-limitation written across th
 
 ## Bridges
 
-- **Carroll PRS-01 / PRS-11 / PRS-13 / PRS-15 (empirical/physical):** conservation and the thermodynamic arrow make "transformation not annihilation" and "the heavens set at rest" the natural modern readings.
+- **Carroll PRS-01 / PRS-11 / PRS-15 (physical; *Confidence: High*) + PRS-13 (speculative quantum cosmology; *Confidence: Medium*):** conservation and the thermodynamic arrow make "transformation not annihilation" and "the heavens set at rest" the natural modern readings.
 - **Wright PRS-04 (scriptural, *Confidence: Medium*; load-bearing here) + PRS-05 / PRS-06 (both *Confidence: High*):** new creation — renewal of the present cosmos, not escape from matter — recovers Aquinas's core intuition against the popular distortion. *Badge and anchoring note, body-verified at QC 2026-09-09:* this bullet previously stated no confidence grade at all, and PRS-04 is the file's only Medium record among a bridge list otherwise resting on High ones — the silence read as strength it does not have. PRS-04's own body is narrower than the use made of it: it argues that historical method must be willing to consider explanations exceeding naturalism, with "resurrection as historical *and cosmological*" supplying only the cosmic reach. The two records that carry "new creation" proper are **PRS-06** (the science/faith conflict dissolves once *new creation* replaces *miracle-as-law-violation*) and **PRS-05** (salvation is incorporation into the people among whom God comes home, *not relocation of souls* — which is precisely the "not escape from matter" clause). PRS-04 is kept because its cosmological reach is genuinely in play; the load it was silently carrying alone is redistributed to the two High records that hold it.
 - **Rohr PRS-02 (theological):** the disorder necessary for growth — conflagration as purgative transformation rather than punitive erasure. *Correction, body-verified:* this bullet previously also claimed **PRS-03** for "the renewed cosmos as the body in which Christ is all in all." Read at the body, PRS-03's Solution is a *warrant for multi-tradition inquiry* — the divine pattern present in all creation, so encountering truth through biology, mathematics and contemplation at once is not eclecticism. That is a methodological claim, not a cosmic-body Christology, and the cosmic-Christ reading here is canonical Rohr (*The Universal Christ*), not that triplet. The id is withdrawn rather than repointed; the Rohr register has no consummated-cosmos entry.
 - **Levin PRS-01 (empirical figure):** return to proper form after perturbation without loss of substance — the incandescent iron, biologized.

@@ -15,7 +15,7 @@ fetched_at: 2026-04-26
 fetch_path: chrome-mcp via tactiq.io (ad-blocker stripped direct timedtext fetch)
 synthesis: "[[Day-001 - Introduction - Contemporary]]"
 fidelity_checked: true
-last_qc_at: "2026-11-17T04:17:32"
+last_qc_at: "2026-12-03T08:17:03"
 last_qc_outcome: "pass"
 tags: [summa, day/001, pars/prologue, q/prologue]
 ---

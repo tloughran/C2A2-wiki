@@ -16,7 +16,7 @@ fetch_path: sandbox youtube-transcript-api (re-fetch; egress restored)
 synthesis: "[[Day-295 - The Necessity of Resurrection - Contemporary]]"
 fidelity_checked: true
 tags: [summa, day/295, pars/suppl, q/75-76]
-last_qc_at: "2026-10-28T00:16:36"
+last_qc_at: "2026-12-02T22:19:02"
 last_qc_outcome: "pass"
 ---
 
