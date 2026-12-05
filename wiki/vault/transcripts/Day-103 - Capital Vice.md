@@ -16,7 +16,7 @@ fetch_path: chrome-mcp via tactiq.io
 synthesis: "[[Day-103 - Capital Vice - Contemporary]]"
 tags: [summa, day/103, pars/I-II, q/84-85]
 fidelity_checked: true
-last_qc_at: "2026-11-26T16:16:58"
+last_qc_at: "2026-12-04T18:18:50"
 last_qc_outcome: "pass"
 ---
 # Day 103 — Capital Vice

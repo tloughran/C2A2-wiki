@@ -18,8 +18,8 @@ length_ratio_to_target: 1.081
 length_note: "2026-09-17 QC pass: the Wright and Rohr bullets were canonical-work-only anchors (the stale-fallback shape) and are now register-anchored where a record exists — Wright PRS-30 (High) for new-creation-as-telos, Rohr PRS-37 (Medium) + PRS-02 (High) for the Falling Upward descent — with a dated, radius-stated declination for the mis-located-goods diagnosis (Wright at 66 records, nearest PRS-58). The role word in the Wright badge was removed. Recounted on the same boundary (top-frontmatter split, auto-linked Related-records footer excluded): 2379/1.081 — inside ±10%; every added word is an id, a grade, or a declination radius. No claim was added, removed or reweighted. Earlier: recounted layout-aware 2026-09-09 (top-frontmatter split, auto-linked Related-records footer excluded). The stored 1688/0.768 was an understatement: the file measured 1843/0.838 before this pass touched it, and the prior note's stated '1690 words' was 153 short of the prose actually on disk. The 2026-09-09 QC pass then supplied register grades on the Stump and Kastrup bullets and corrected the evidence KIND on Levin PRS-40, taking it to 2043/0.929 — inside ±10%. Every added word is a grade, a register quotation, or the sentence separating this commentary's reach from the record's own standing; no claim was added, removed, or reweighted. The negative-arguments register over Q.2–Q.3's 16 exclusion articles remains structurally compact and needs no padding."
 mind_first_reframe: "Aquinas's exclusion arguments diagnose mis-located goods under perspective-limitation, and the contemplative-union conclusion preserves as the alter's integrative act of becoming-aligned with mind-at-large's own integrative dynamics — beatific vision under Kastrup is full-alignment with the substrate-source."
 central_theme_thread: "Each excluded candidate-good fails because flourishing is the alter's integrative act of union with the substrate-source's loving unity; the daily task is to recognize the diagnostic of mis-location through hedonic adaptation, narrowed openness, and dispositional fixity."
-last_qc_at: "2026-11-25T22:16:51"
-last_qc_outcome: "pass"
+last_qc_at: "2026-12-04T00:24:50"
+last_qc_outcome: "rewrote"
 tags: [synthesis, day/062, theme/happiness, theme/material-vs-formal-good]
 ---
 # Day 62 — Contemporary Parallel: *The Negative Argument — What Happiness Is Not, and Why That Matters*
@@ -42,7 +42,7 @@ The problem (P): the perspective-limited alter, working out its salvation, has a
 
 **Stump on faith as second-personal knowledge of God.** The *goods of the soul* exclusion (Q.2 a.7) — happiness is not just the soul's own state — preserves under Stump's frame: the second-personal mode of knowing requires an *other* to be known second-personally; happiness as relational-union cannot be reduced to the alter's own state.
 
-**Friston on terminal vs. instrumental goals.** The active-inference distinction between terminal goals (priors that ground policy-selection) and instrumental goals (sub-policies in service of terminal priors) maps onto Aquinas's *means-and-ends* analysis. Wealth, honor, fame, power, bodily goods, pleasure are all *instrumental* under correct prior-structure; only the universal good is *terminal*.
+**Friston on terminal vs. instrumental goals.** The active-inference split between prior preferences and policies, which this commentary reads as terminal goals (priors that ground policy-selection) and instrumental goals (sub-policies in service of terminal priors), maps onto Aquinas's *means-and-ends* analysis. Wealth, honor, fame, power, bodily goods, pleasure are all *instrumental* under correct prior-structure; only the universal good is *terminal*.
 
 **Kastrup on mind as ground.** The *no created good is happiness* conclusion (Q.2 a.8) preserves under analytic idealism: the alter is mind-at-large under dissociation, and the alter's full flourishing is its alignment with mind-at-large's own integrative dynamics — which no individual created good can reproduce.
 
@@ -60,7 +60,7 @@ What this *shares with Aquinas*: each exclusion preserves; the conclusion that h
 
 What it *reframes*: Aquinas's frame is hylomorphic-Aristotelian on the soul's act of contemplation; the contemporary frame distributes the analysis across multiple methodological vantages, each of which independently arrives at *integrative-act-of-union with substrate-source* as the substantive content of flourishing.
 
-What is *firm vs. speculative*: Fredrickson's hedonic-adaptation evidence is strong; Stump's second-personal-knowing argument is theological-philosophical with substantial book-length backing; Friston's terminal/instrumental distinction is mature formalism; Levin's integration-as-telos is empirically grounded at biological scales; the synthesis-claim that all converge on contemplative union with mind-at-large is speculative-philosophical-theological.
+What is *firm vs. speculative*: Fredrickson's hedonic-adaptation evidence is strong; Stump's second-personal-knowing argument is theological-philosophical with substantial book-length backing; Friston's expected-free-energy formalism is mature (PRS-16, High), but reading its prior-preference/policy split as *terminal vs. instrumental* is this commentary's mapping, and the supporting PRS-04 is (Implicit)/Medium; Levin's integration-as-telos is empirically grounded at biological scales; the synthesis-claim that all converge on contemplative union with mind-at-large is speculative-philosophical-theological.
 
 ## The central-theme thread
 

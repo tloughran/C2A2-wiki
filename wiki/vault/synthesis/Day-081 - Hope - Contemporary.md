@@ -83,10 +83,10 @@ karpathy_wiki_sources:
   - "traditions/wright/prs_triplets.md (PRS-03 inaugurated eschatology); *Surprised by Hope*"
   - "traditions/rohr/prs_triplets.md (PRS-01 contemplative epistemology; PRS-02 order-disorder-reorder; PRS-03 the Universal Christ); *Falling Upward*"
   - "traditions/stump/prs_triplets.md (PRS-05 union as final cause of permitted suffering; PRS-11 Franciscan second-person knowledge); *Wandering in Darkness*"
-evidence_strength_summary: "Active-inference and broaden-and-build are empirically robust; intolerance-of-uncertainty as the diagnostic core of clinical anxiety is empirically supported; hemispheric account is clinically grounded; the conscious-realist-monist reframe of appetite as policy-machinery is metaphysically speculative; Wright's inaugurated eschatology and Rohr's contemplative integration are theologically attested."
+evidence_strength_summary: "Active inference is firm as a formal account of policy selection (Friston PRS-01/PRS-16 High; PRS-04 (Implicit)/Medium), not an empirical finding about the passions — the passion-by-passion precision mapping is this commentary's; broaden-and-build effects are empirically robust; intolerance-of-uncertainty as the diagnostic core of clinical anxiety is empirically supported; hemispheric account is clinically grounded; the conscious-realist-monist reframe of appetite as policy-machinery is metaphysically speculative; Wright's inaugurated eschatology and Rohr's contemplative integration are theologically attested."
 tags: [synthesis, day/081, theme/hope, theme/despair, theme/irascible-passions, theme/policy-precision]
-last_qc_at: "2026-11-26T06:16:56"
-last_qc_outcome: "pass"
+last_qc_at: "2026-12-04T08:17:51"
+last_qc_outcome: "rewrote"
 
 ---
 **Related tradition records** (auto-linked 2026-06-11): [[traditions/friston/prs_triplets|Friston PRS]] · [[traditions/hawkins/prs_triplets|Hawkins PRS]] · [[traditions/fredrickson/prs_triplets|Fredrickson PRS]] · [[traditions/stump/prs_triplets|Stump PRS]] · [[traditions/rohr/prs_triplets|Rohr PRS]] · [[traditions/wright/prs_triplets|Wright PRS]]

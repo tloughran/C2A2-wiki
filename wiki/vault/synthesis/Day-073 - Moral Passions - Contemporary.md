@@ -18,8 +18,8 @@ evidence_strength_summary: "Synthesis written from Summa I-II Q.24-25 + C2A2 fra
 mind_first_reframe: "Aquinas's 'passions are neither good nor evil per se' (Q.24 a.1) and 'rectified passions add to the moral act' (Q.24 a.3) preserve under active-inference: affect is information-bearing signal that, when calibrated to the alter's formal-direction-toward-loving-unity, increases the precision and behavioral-bandwidth of moral action; affect-rectification is precision-weighting under formal-prior alignment. The order-of-passions (Q.25 — love first) recovers as the active-inference structural finding that valence-encoding (love/hate) is foundational to the policy-selection over which other affective registers (desire, joy, hope, fear, anger) compute."
 central_theme_thread: "Passions can be aligned with the formal direction toward universal-good (rectified) or misaligned (disordered); the work of moral life under perspective-limitation includes the cultivation of passions, not their suppression. Love-as-first-passion anchors the central-theme: every other affective register in the alter's life is downstream of the alter's primary valence-orientation, and salvation in fear and trembling includes the daily-task work of *retuning the primary valence* toward integrative-substrate-states through second-personal-knowing relationships, contemplative practice, and the substrate-source's grace-as-affective-rectification."
 tags: [synthesis, day/073, theme/passions, theme/moral-rectification, theme/order-of-passions, transcript-fetch-failed]
-last_qc_at: "2026-11-26T02:17:22"
-last_qc_outcome: "pass"
+last_qc_at: "2026-12-04T04:17:34"
+last_qc_outcome: "rewrote"
 ---
 # Day 73 — Contemporary Parallel: *The Moral Status of the Passions and the Order Anchored on Love*
 
@@ -63,7 +63,7 @@ What it *reframes*: where Aquinas's frame is faculty-psychological-virtue-theore
 
 What is *superseded*: Q.25 a.1's architecture — the division of the sensitive appetite into two really distinct powers, concupiscible and irascible, with the irascible defined by the *difficulty-of-attainment* register and the priority question settled between them. The **ordering** survives, and this commentary keeps it: love is first, anger is last, and the ranking recovers as a computational-complexity ordering. The **two-powers** claim does not. PRS-35 in the Fredrickson-tradition wiki is the record that retires it: affective conditions are distinguished by *network configuration* across five intrinsic networks, not by dedicated affect centres, and a decade of searching for stable region-to-emotion mappings is what motivated the move. There is no second appetitive power to be prior or posterior to the first; what Aquinas reads as two faculties is one configuration space with a difficulty-of-attainment parameter. *Empirical, with the paper's own stated limit — both reported discriminations involve the negative condition — so the retirement is well-motivated rather than settled.*
 
-What is *firm vs. speculative*: the neutral-passions and rectified-passions theses are theological-philosophical strong with active-inference and Fredrickson empirical support; Stump's willed-affect analysis is philosophical-theological with substantial book-length backing; Levin's bioelectric-substrate-of-affect is empirically suggestive though under-explored at affective-systems scale.
+What is *firm vs. speculative*: the neutral-passions and rectified-passions theses are theological-philosophical strong, with Fredrickson empirical support and active-inference support at the level of the precision-weighting programme only (the record cited, PRS-28, is Medium; see Bridges); Stump's willed-affect analysis is philosophical-theological with substantial book-length backing; Levin's bioelectric-substrate-of-affect is empirically suggestive though under-explored at affective-systems scale.
 
 ## The central-theme thread
 

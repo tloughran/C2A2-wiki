@@ -16,7 +16,7 @@ fetch_path: yt-dlp (auto-captions)
 synthesis: "[[Day-085 - Habits - Contemporary]]"
 fidelity_checked: true
 tags: [summa, day/085, pars/I-II, q/48, q/49]
-last_qc_at: "2026-11-26T08:18:42"
+last_qc_at: "2026-12-04T10:18:22"
 last_qc_outcome: "pass"
 ---
 

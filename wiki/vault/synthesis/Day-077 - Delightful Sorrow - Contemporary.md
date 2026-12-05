@@ -18,10 +18,10 @@ karpathy_wiki_sources:
   - "traditions/rohr/prs_triplets.md (PRS-02 order-disorder-reorder; PRS-32 the 'weeping mode' — grief as a distinct processing mode that metabolizes what blame-partitioning distorts). Canonical companion: Falling Upward, second-half-of-life integration of loss."
   - "traditions/wright/prs_triplets.md (PRS-03 inaugurated eschatology — the already/not-yet structure). Canonical companion: Romans 8 on suffering and hope."
   - "master/cross_program_index.md CROSS-005 (is love/positivity resonance/union a fundamental category? — Fredrickson, Stump, Kastrup)"
-evidence_strength_summary: "Q.32 a.4's claim that sorrow is the accidental cause of pleasure is empirically well-grounded — bittersweet emotional research (Frijda, Larsen) confirms mixed valence; Q.32 a.5 on praise/honor maps onto Fredrickson's high-quality listening evidence (PRS-08, high confidence); Q.33 a.3 on pleasure hindering reason is empirically supported (attentional narrowing). Theological move on universal participation in being is speculative-but-coherent."
+evidence_strength_summary: "Q.32 a.4's conclusion that sorrow and pleasure co-arise is empirically well-grounded — bittersweet emotional research (Frijda, Larsen) confirms mixed valence — while its per accidens routing is retired (body section b2); Q.32 a.5 on praise/honor maps onto Fredrickson's high-quality listening evidence (PRS-08, high confidence); Q.33 a.3 on pleasure hindering reason is empirically supported (attentional narrowing). Theological move on universal participation in being is speculative-but-coherent."
 tags: [synthesis, day/077, theme/delightful-sorrow, theme/mixed-valence]
-last_qc_at: "2026-11-26T04:17:14"
-last_qc_outcome: "pass"
+last_qc_at: "2026-12-04T06:19:08"
+last_qc_outcome: "rewrote"
 ---
 
 # Day 77 — Delightful Sorrow (Contemporary)

@@ -3,9 +3,9 @@ day: 57
 title: "Angels and Men (Contemporary)"
 pairs_with: "[[Day-057 - Angels and Men]]"
 length_target_words: 1500
-length_actual_words: 1707
-length_ratio_to_target: 1.138
-length_note: "Recount 2026-09-17: 1655 pre-edit EXACT, 1707 post = 1.138, outside plus-or-minus 10% and inside 25%; the +52 is citation apparatus only (Rohr PRS-03 to PRS-21 repoint note in one Bridges bullet, and a dated re-test of the CROSS-index declination), no argument changed. Boundary: body only, top YAML block and the auto-linked footer excluded, tokens matching letters and apostrophes. Prior note retained: Recounted 2026-09-01: 1414 pre-edit (the stored figure was exact), 1655 post-repair against a 1500 short-tier target, ratio 1.103 — just outside ±10%, well inside ±25%, and the whole increase is citation apparatus rather than argument. (This note previously certified from '1340 vs 1500, ratio 0.89', a pair of figures that reproduces from neither the stored count nor a recount; corrected rather than carried.) Q.111 + Q.112 spans 8 articles on substrate-network → embodied-creature channel architecture; the synthesis stays disciplined to the four channels Aquinas's gradient names (intellect, will-indirectly, imagination, body) with explicit reservation that will-orientation does not transmit. Concise rather than padded — extending further would require speculative angelological superstructure not warranted by the C2A2 wiki contact. Within the substantive-integrity-trumps-word-count policy clause."
+length_actual_words: 1777
+length_ratio_to_target: 1.185
+length_note: "Recount 2026-12-03: 1777 body words = 1.185, outside plus-or-minus 10% and inside 25%; the +70 is the criterion-(b) *supersedes* paragraph (humoral/vital-spirits mechanism of Q.111 a.3 and Q.110 a.3 retired), the one grading clause this file lacked against its siblings 56/58/59/60. Same boundary as below. Prior note retained: Recount 2026-09-17: 1655 pre-edit EXACT, 1707 post = 1.138, outside plus-or-minus 10% and inside 25%; the +52 is citation apparatus only (Rohr PRS-03 to PRS-21 repoint note in one Bridges bullet, and a dated re-test of the CROSS-index declination), no argument changed. Boundary: body only, top YAML block and the auto-linked footer excluded, tokens matching letters and apostrophes. Prior note retained: Recounted 2026-09-01: 1414 pre-edit (the stored figure was exact), 1655 post-repair against a 1500 short-tier target, ratio 1.103 — just outside ±10%, well inside ±25%, and the whole increase is citation apparatus rather than argument. (This note previously certified from '1340 vs 1500, ratio 0.89', a pair of figures that reproduces from neither the stored count nor a recount; corrected rather than carried.) Q.111 + Q.112 spans 8 articles on substrate-network → embodied-creature channel architecture; the synthesis stays disciplined to the four channels Aquinas's gradient names (intellect, will-indirectly, imagination, body) with explicit reservation that will-orientation does not transmit. Concise rather than padded — extending further would require speculative angelological superstructure not warranted by the C2A2 wiki contact. Within the substantive-integrity-trumps-word-count policy clause."
 length_tier: short
 karpathy_wiki_sources:
   - "wiki/traditions/hoffman/prs_triplets.md (PRS-03 Interface Theory of Perception)"
@@ -20,8 +20,8 @@ evidence_strength_summary: "Hoffman/Friston formal frameworks mature; angelic ac
 mind_first_reframe: "Angelic action on the embodied creature becomes substrate-network influence on the alter's apprehensive, affective, and bodily channels; Q.111's careful gradient (yes for intellect/imagination/body, no directly for will) preserves under interface theory, multi-agent active inference, multi-scale agency, and McGilchrist's hemispheric account, while reserving will-orientation strictly to the substrate-source itself."
 central_theme_thread: "The day reinforces the constitutive character of the alter's perspective-limitation — substrate-network influence reaches the alter through the apprehensive interface and the affective landscape, but the will-orientation that names the alter's working-out of salvation remains the alter's own; the mission-of-angels register adds that substrate-network agents are sent rather than autogenously projected, a contour of the substrate's care for embodied creatures under their limitation."
 tags: [synthesis, day/057, theme/multi-agent-influence, theme/imagination]
-last_qc_at: "2026-11-25T20:17:25"
-last_qc_outcome: "pass"
+last_qc_at: "2026-12-03T22:18:34"
+last_qc_outcome: "rewrote"
 ---
 # Day 57 — Contemporary Parallel: *Angelic Action on Man as Substrate-Network Influence on the Embodied Alter*
 
@@ -58,6 +58,8 @@ The substrate-network → embodied-creature channel of influence runs through (1
 What this *shares with Aquinas*: the strict reservation of will-orientation to the substrate-source itself; the channel-architecture of sensory-imaginative-affective-bodily influence; the asymmetry between high-coupling and low-coupling agents in influence-direction.
 
 What it *reframes*: where Aquinas reads the channels through medieval-Aristotelian psychology of the senses, imagination, common sense, and estimative power, the contemporary frame uses interface theory, predictive coding, multi-scale agency, and hemispheric attention.
+
+What it *supersedes*: the mechanism Aquinas gives for the imaginative and bodily channels — that angels change the imagination by the local motion of the vital spirits and humours (Q.111 a.3), and move bodies by local motion (Q.110 a.3). Humoral physiology is retired; the channel survives, but its carrier is now read as interface-and-prior modulation rather than a movement of spirits. *The retirement is empirical; the relocation is structural.*
 
 What is *firm vs. speculative*: Hoffman, Friston, Levin, McGilchrist all have substantial empirical and formal traction at the embodied-creature scale; the substrate-network agentic side of the channel is theological-traditional and the contemporary frame extends structurally rather than empirically.
 

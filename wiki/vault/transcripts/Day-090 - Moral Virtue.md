@@ -16,7 +16,7 @@ fetch_path: youtube-transcript-api (sandbox)
 synthesis: "[[Day-090 - Moral Virtue - Contemporary]]"
 fidelity_checked: true
 tags: [summa, day/090, pars/I-II, q/58_59]
-last_qc_at: "2026-11-18T08:22:23"
+last_qc_at: "2026-12-04T12:17:31"
 last_qc_outcome: "pass"
 ---
 

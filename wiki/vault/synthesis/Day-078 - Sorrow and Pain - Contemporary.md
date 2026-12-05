@@ -17,10 +17,10 @@ karpathy_wiki_sources:
   - "traditions/kastrup/prs_triplets.md (PRS-02 dissociated alters; PRS-07 disorders as disturbances in the dissociative boundary — the entry that makes 'constrained alter-state' a statable category)"
   - "traditions/rohr/prs_triplets.md (PRS-01 non-dual awareness; PRS-14 action grounded in contemplative consciousness). Canonical companion: Falling Upward."
   - "traditions/stump/prs_triplets.md (PRS-05 union as the final cause of permitted suffering, from Wandering in Darkness; PRS-08 suffering through narrative phenomenology, from Grains of Wheat)"
-evidence_strength_summary: "Q.35 a.7 (inward pain exceeds outward) has strong empirical/mathematical support from hierarchical predictive coding — higher-level errors have larger downstream effects. Q.35 a.8 four species of sorrow maps closely onto modern affective taxonomies (compassion, envy, anxiety, anhedonic withdrawal) — empirically supported. Q.34 a.3 on enjoyment of God is the speculative/theological claim — reframed as substrate-recovery under Kastrup."
+evidence_strength_summary: "Q.35 a.7 (inward pain exceeds outward) has formal support from hierarchical predictive coding — higher-level errors have larger downstream effects — via Friston PRS-20, a formal derivation graded Medium in the record, not an empirical replication. Q.35 a.8 four species of sorrow maps closely onto modern affective taxonomies (compassion, envy, anxiety, anhedonic withdrawal) — empirically supported. Q.34 a.3 on enjoyment of God is the speculative/theological claim — reframed as substrate-recovery under Kastrup."
 tags: [synthesis, day/078, theme/sorrow, theme/inward-pain]
-last_qc_at: "2026-11-26T04:17:14"
-last_qc_outcome: "pass"
+last_qc_at: "2026-12-04T06:19:09"
+last_qc_outcome: "rewrote"
 ---
 
 # Day 78 — Sorrow and Pain (Contemporary)

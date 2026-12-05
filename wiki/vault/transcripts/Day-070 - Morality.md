@@ -16,7 +16,7 @@ fetch_path: chrome-mcp via tactiq.io
 synthesis: "[[Day-070 - Morality - Contemporary]]"
 fidelity_checked: true
 tags: [summa, day/070, pars/I-II, q/18, q/19]
-last_qc_at: "2026-11-18T00:18:16"
+last_qc_at: "2026-12-04T04:17:34"
 last_qc_outcome: "pass"
 ---
 # Day 70 — Morality

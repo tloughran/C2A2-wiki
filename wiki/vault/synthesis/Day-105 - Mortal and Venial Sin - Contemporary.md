@@ -19,8 +19,8 @@ karpathy_wiki_sources:
   - "wiki/master/cross_program_index.md (CROSS-005 love as fundamental category; CROSS-076 Levin × Friston — Vmem-organization loss as bioelectric metastability collapse, whose Notes name Friston PRS-13 directly)"
 evidence_strength_summary: "Empirical: continuous spectrum of attractor-depth in active-inference paradigms (well-supported); practically important thresholds in clinical metastability work (mid evidence). Formal: phase-transition mathematics from one attractor regime to another (mid evidence in neural dynamics; high in statistical mechanics generally). Speculative: identification of the medieval 'loss of charity' with a phase-transition crossing in the agent's affective-relational coupling capacity. Theological: Wright on the Pauline 'in Christ / not in Christ' polarity (high); Rohr on the false self / True Self distinction (PRS-05 Medium, PRS-15 High). Register grades checked 2026-09-07: Kastrup PRS-07 Medium; Stump PRS-05 removed as an unused source."
 tags: [synthesis, day/105, theme/threshold, theme/phase-transition]
-last_qc_at: "2026-11-26T16:16:58"
-last_qc_outcome: "pass"
+last_qc_at: "2026-12-04T18:18:51"
+last_qc_outcome: "rewrote"
 ---
 
 # Day 105 — Mortal and Venial Sin (Contemporary)
@@ -59,7 +59,7 @@ Third, **Kastrup's dissociation-integration framework** — PRS-02 in the Kastru
 
 The contemporary-parallel response:
 
-1. *(Formal, mid-evidence)* The mortal/venial distinction tracks a real phase transition in the agent's dynamical regime, not merely a quantitative threshold on a continuous moral arithmetic. The medieval categorical character is preserved because continuous parameter drift can produce categorical regime change — the phase-transition mathematics is well-established in statistical mechanics, and the relevant biological analog (metastability collapse, vagal-tone threshold, dissociation-depth) is independently supported by current research.
+1. *(Formal, mid-evidence)* The mortal/venial distinction tracks a real phase transition in the agent's dynamical regime, not merely a quantitative threshold on a continuous moral arithmetic. The medieval categorical character is preserved because continuous parameter drift can produce categorical regime change — the phase-transition mathematics is well-established in statistical mechanics, and of the relevant biological analogs, metastability collapse is supported (Friston PRS-13, register High), while the vagal-tone threshold is this commentary's own speculative extension (see Resource) and dissociation-depth is interpretive.
 
 2. *(Speculative on the threshold; empirical only on the substrate)* The threshold's identity is the loss of the *coupling capacity* that broaden-and-build research names positivity resonance and that the tradition names *charity*. Below the threshold, the agent retains charity (and venial disorders weaken its operation without destroying it); above the threshold, the agent has lost the capacity itself (and ordinary growth in virtue cannot recover it because the recovery mechanism *is* charity). This is the empirical reading of Aquinas's "charity destroyed."
 

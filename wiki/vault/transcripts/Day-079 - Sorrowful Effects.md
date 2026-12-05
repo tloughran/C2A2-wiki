@@ -16,7 +16,7 @@ fetch_path: chrome-mcp via tactiq.io
 synthesis: "[[Day-079 - Sorrowful Effects - Contemporary]]"
 tags: [summa, day/079, pars/I-II, q/36, q/37]
 fidelity_checked: true
-last_qc_at: "2026-11-26T04:17:14"
+last_qc_at: "2026-12-04T06:19:09"
 last_qc_outcome: "pass"
 ---
 
