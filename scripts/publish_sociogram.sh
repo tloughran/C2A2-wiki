@@ -97,6 +97,17 @@ if [ "$before_end" != "none" ] && { [ "$after_end" = "none" ] || [ "$after_end" 
   fail "newest node date went backwards ($before_end -> $after_end). Restored from HEAD."
 fi
 
+# --- Guard: GitHub rejects any file over 100 MB. ------------------------------
+# The artifact was 63 MB at 5,287 nodes and grows with the vault. A commit that
+# carries an oversized blob cannot be pushed and is awkward to unwind, so stop
+# BEFORE committing, with room to spare.
+bytes=$(wc -c < "$ART" | tr -d ' ')
+log "artifact size: $(( bytes / 1048576 )) MB"
+if [ "$bytes" -gt $(( 95 * 1048576 )) ]; then
+  restore
+  fail "$ART is $(( bytes / 1048576 )) MB; GitHub's hard limit is 100 MB. Restored from HEAD. The Sociogram needs slimming before it can publish."
+fi
+
 # --- Nothing to publish? ------------------------------------------------------
 if git diff --quiet HEAD -- "$ART" "$META"; then
   done_ok "regen produced no change; nothing to publish."
