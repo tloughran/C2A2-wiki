@@ -3,10 +3,10 @@ day: 118
 title: Volume 3 — Merit and the Opening of II-II (Contemporary)
 pairs_with: "[[Day-118 - Volume 3]]"
 length_target_words: 3000
-length_actual_words: 2407
-length_ratio_to_target: 0.802
+length_actual_words: 2435
+length_ratio_to_target: 0.812
 length_tier: long
-length_note: "RECOUNTED 2026-09-17: pre-edit body 2361, EXACT against the stored field; this run's Rohr PRS-21 anchor (replacing a canonical-only citation) brought it to 2407 = ratio 0.802, apparatus only. Counting boundary: everything after the frontmatter block through the closing paragraph, the auto-linked trailer excluded, regex letters-and-apostrophes. Prior history retained: RECOUNTED 2026-09-09: pre-edit body 2284 words, EXACT against the stored field; this run's Wright PRS-45 provenance caveat brought it to 2361 = ratio 0.787. Both figures are recorded so the note cannot self-certify from a superseded number, and the added words are confidence apparatus, not new argument. Volume-transition episode pairing Q.114 (merit, 20 articles compressed) with II-II Q.1 (faith); commentary names the two load-bearing moves — collective-substance merit (Stump PRS-14/15/16); faith as relational-cognitive orientation toward First Truth — without expanding into each article. The transition shape calls for focused linkage, not article-by-article mirroring; substantively complete in this form."
+length_note: "RECOUNTED 2026-12-05: pre-edit 2416 (stored 2407, understated by 9), post-edit 2435 = 0.812; the +19 is the Fredrickson correlates-vs-mapping grade split, apparatus only. RECOUNTED 2026-09-17: pre-edit body 2361, EXACT against the stored field; this run's Rohr PRS-21 anchor (replacing a canonical-only citation) brought it to 2407 = ratio 0.802, apparatus only. Counting boundary: everything after the frontmatter block through the closing paragraph, the auto-linked trailer excluded, regex letters-and-apostrophes. Prior history retained: RECOUNTED 2026-09-09: pre-edit body 2284 words, EXACT against the stored field; this run's Wright PRS-45 provenance caveat brought it to 2361 = ratio 0.787. Both figures are recorded so the note cannot self-certify from a superseded number, and the added words are confidence apparatus, not new argument. Volume-transition episode pairing Q.114 (merit, 20 articles compressed) with II-II Q.1 (faith); commentary names the two load-bearing moves — collective-substance merit (Stump PRS-14/15/16); faith as relational-cognitive orientation toward First Truth — without expanding into each article. The transition shape calls for focused linkage, not article-by-article mirroring; substantively complete in this form."
 karpathy_wiki_sources:
   - "traditions/stump/wiki.md (Thomistic union as final cause; PRS-05, PRS-13 on suffering and union)"
   - "traditions/stump/prs_triplets.md (PRS-14 hylomorphic metaphysics of corporate substance, High — load-bearing; PRS-15 non-metaphorical body of Christ, Medium — the ecclesial extension; PRS-16 tradition as hylomorphic united-something-or-other, Speculative. CITATION CONSTRAINT: these three span High/Medium/Speculative and must not share one badge)"
@@ -23,8 +23,8 @@ evidence_strength_summary: "Merit as recursive divine self-gift: theological. Ch
 mind_first_reframe: "Merit is the agent-alter's contributive participation in the form of the larger composite (covenant people / body of Christ) that the embedding system is constituting through the agents; faith is the first virtue the installed wider prior makes available, the cognitive-affective state in which the alter is oriented toward the wider mind it cannot directly perceive."
 central_theme_thread: "Merit ramifies the central claim into community — loving unity is computed not just in the individual but in the form being built across individuals; faith is the entry condition; the cycle runs from installed prior through cooperative action to a real composite that includes its contributors."
 tags: [synthesis, day/118, theme/merit, theme/faith, theme/transition]
-last_qc_at: "2026-11-27T00:17:23"
-last_qc_outcome: "pass"
+last_qc_at: "2026-12-05T02:18:37"
+last_qc_outcome: "rewrote"
 ---
 
 # Day 118 — Volume 3: Merit and the Opening of Faith (Contemporary Parallel)
@@ -69,7 +69,7 @@ For faith: the contemporary parallel reads faith as the cognitive-affective stat
 
 Difference from Aquinas: where he treats merit through the substance-distinct framework (creature owes nothing strictly; God elevates creature to a household-justice within which merit becomes possible), the contemporary parallel treats it through the one-ground/many-alters framework (merit is the alter's contributive participation in the ground's self-knowing through the alter). The structural claims — first grace not meritable, charity as principle, hierarchy real, formal object of faith is First Truth — all hold. The metaphysics shifts.
 
-Evidence strength: Fredrickson positivity resonance — *empirical* (high). Stump collective-substance hylomorphism — *philosophical* (medium-speculative). Friston collective active inference — *formal* with empirical support in narrow domains. Hoffman interface theory — *formal* (high in math; speculative in metaphysical application). Kastrup idealism — *speculative metaphysics*. Wright's reading of pistis and covenant people — *historical-theological* (high in field). The synthesis claim that all of these together make Aquinas's merit + opening-of-faith intelligible without altering structure is the *speculative move under test*.
+Evidence strength: Fredrickson positivity resonance — *empirical* (high) for the measured correlates, some vagal findings contested; reading charity as positivity resonance is *structural-isomorphism*, not a measurement. Stump collective-substance hylomorphism — *philosophical* (medium-speculative). Friston collective active inference — *formal* with empirical support in narrow domains. Hoffman interface theory — *formal* (high in math; speculative in metaphysical application). Kastrup idealism — *speculative metaphysics*. Wright's reading of pistis and covenant people — *historical-theological* (high in field). The synthesis claim that all of these together make Aquinas's merit + opening-of-faith intelligible without altering structure is the *speculative move under test*.
 
 ## The central-theme thread
 

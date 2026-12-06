@@ -16,7 +16,7 @@ fetch_path: chrome-mcp via tactiq.io
 synthesis: "[[Day-150 - The Death Penalty - Contemporary]]"
 fidelity_checked: true
 tags: [summa, day/150, pars/2, q/64-65]
-last_qc_at: "2026-11-19T16:18:41"
+last_qc_at: "2026-12-05T20:17:44"
 last_qc_outcome: "pass"
 ---
 

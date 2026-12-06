@@ -3,10 +3,10 @@ day: 123
 title: Unbelievers (Contemporary)
 pairs_with: "[[Day-123 - Unbelievers]]"
 length_target_words: 2200
-length_actual_words: 1953
-length_ratio_to_target: 0.89
+length_actual_words: 1995
+length_ratio_to_target: 0.907
 length_tier: medium
-length_note: "Came in under the 2200 medium target (0.89 after the 2026-08-30 evidence-grade repair; 0.78 before it). The 12-article Q.10 plus 4-article Q.11 are consolidated around one fixed point (non-coercibility of assent) and one honest departure (the death-penalty article); breadth is high but the argument is single-threaded, so it resolves without padding. Per the project length policy, substantive integrity over word count."
+length_note: "QC 2026-12-05: stored count 1953 was stale; recount (body after frontmatter, Related-records footer excluded; method reproduces Days 118/119 exactly) gives 1995 = 0.907. No prose change. Came in under the 2200 medium target (0.89 after the 2026-08-30 evidence-grade repair; 0.78 before it). The 12-article Q.10 plus 4-article Q.11 are consolidated around one fixed point (non-coercibility of assent) and one honest departure (the death-penalty article); breadth is high but the argument is single-threaded, so it resolves without padding. Per the project length policy, substantive integrity over word count."
 karpathy_wiki_sources:
   - "traditions/levin/prs_triplets.md (PRS-02 cancer as defection from cooperative morphogenetic community; PRS-03 basins of attraction)"
   - "traditions/friston/prs_triplets.md (PRS-04 priors fix assent)"
@@ -20,8 +20,8 @@ evidence_strength_summary: "Non-coercibility of assent — formal (Friston/Hoffm
 mind_first_reframe: "Assent is internally fixed by an agent's priors and interface (Friston/Hoffman), so Aquinas's 'the intellect and will cannot be determined from the outside' (Q.10 a.8) is simply true of any model-based agent; this vindicates his non-coercion principle and, on his own better argument, forces the project to overrule his death-penalty article (Q.11 a.3) as a moral error, replacing avoid-the-unbeliever with weak-tie engagement that demonstrably builds intellectual humility (Fredrickson)."
 central_theme_thread: "Non-coercibility of assent is the central theme at its hardest angle: you cannot force a perspective to see more than it sees because the limitation is constitutive of the agent, and only the removal of the limitation (the vision of the whole) necessitates assent — which no human authority can administer; so 'working out salvation in fear and trembling' must be free, the computation toward loving unity run from inside each perspective, guided by those who see more but never overridden from outside."
 tags: [synthesis, day/123, theme/unbelief-coercion-toleration]
-last_qc_at: "2026-11-27T02:18:08"
-last_qc_outcome: "pass"
+last_qc_at: "2026-12-05T04:18:53"
+last_qc_outcome: "rewrote"
 ---
 
 # Day 123 — Contemporary Parallel: Why Belief Cannot Be Coerced (and Where Aquinas Must Be Left Behind)

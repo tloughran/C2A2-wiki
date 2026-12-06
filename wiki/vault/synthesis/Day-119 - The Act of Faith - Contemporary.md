@@ -3,10 +3,10 @@ day: 119
 title: The Act of Faith (Contemporary)
 pairs_with: "[[Day-119 - The Act of Faith]]"
 length_target_words: 3000
-length_actual_words: 2190
-length_ratio_to_target: 0.730
+length_actual_words: 2205
+length_ratio_to_target: 0.735
 length_tier: long
-length_note: "RECOUNTED 2026-09-09: pre-edit body 2139 words, EXACT against the stored field; this run's Wright PRS-45 provenance caveat brought it to 2190 = ratio 0.730. Both figures recorded so the note cannot self-certify from a superseded number; the added words are apparatus, not argument. Long-tier transcript (3602w) but Q.2 a.1-3 develops as a single integrated architecture-claim — one act with three aspects, intellect/will unified under active-inference, faith's necessity above natural reason as Hoffman-interface structural consequence; commentary follows that integration rather than spreading across articles. Substantively complete in focused form; padding would dilute the single move."
+length_note: "RECOUNTED 2026-12-05: pre-edit 2190 EXACT, post-edit 2205 = 0.735; the +15 is the McGilchrist data-vs-mapping grade split, apparatus only. RECOUNTED 2026-09-09: pre-edit body 2139 words, EXACT against the stored field; this run's Wright PRS-45 provenance caveat brought it to 2190 = ratio 0.730. Both figures recorded so the note cannot self-certify from a superseded number; the added words are apparatus, not argument. Long-tier transcript (3602w) but Q.2 a.1-3 develops as a single integrated architecture-claim — one act with three aspects, intellect/will unified under active-inference, faith's necessity above natural reason as Hoffman-interface structural consequence; commentary follows that integration rather than spreading across articles. Substantively complete in focused form; padding would dilute the single move."
 karpathy_wiki_sources:
   - "traditions/stump/prs_triplets.md (PRS-11 Franciscan/second-person knowing — faith-as-knowledge-of-persons)"
   - "traditions/hoffman/prs_triplets.md (PRS-03 perception fitness-tracking / Interface Theory of Perception — the interface cannot represent what it compresses)"
@@ -19,8 +19,8 @@ evidence_strength_summary: "Augustine's 'think with assent' read as joint intell
 mind_first_reframe: "Faith is a single integrated active-inference operation by which a generative model containing the wider mind as a high-precision node is held — 'thinking with assent' is cognitive engagement and volitional commitment as one model-based act rather than two faculties; the necessity above natural reason follows from the interface's structural insufficiency to deliver what it presupposes."
 central_theme_thread: "Faith is where the central claim becomes operational at the personal level — the structural opening of the perspective-limited agent to what its interface cannot deliver but presupposes, the entry condition for cooperation with the wider mind that grace installed."
 tags: [synthesis, day/119, theme/faith, theme/epistemology]
-last_qc_at: "2026-11-27T00:17:23"
-last_qc_outcome: "pass"
+last_qc_at: "2026-12-05T02:18:37"
+last_qc_outcome: "rewrote"
 ---
 
 # Day 119 — The Act of Faith (Contemporary Parallel)
@@ -70,7 +70,7 @@ The necessity of faith above natural reason: the interface cannot deliver its ow
 
 Difference from Aquinas: where he frames faith as the intellect's assent to revealed truth on the authority of God who reveals (a propositional-information frame, supplementary to natural reason), the contemporary parallel frames faith as the agent's relational-cognitive orientation toward the wider mind whose existence the agent's interface presupposes (a relational-structural frame, constitutive of the agent's complete cognitive functioning). The structural claims — firm without sight, intellect-and-will together, three aspects of one act, necessary above natural reason — all survive. The frame shifts from supplementary-information to constitutive-orientation.
 
-Evidence strength: the active-inference *formalism* — Friston PRS-10, **High**, and formally established. The claim that the organism *is* an active modeller — Friston PRS-04, **(Implicit), Medium**, individual-scale, and a well-posed research programme rather than a demonstrated result; the two must not be run together under one "empirically robust" heading. The application of active inference to faith specifically — *philosophical/speculative* (medium). Hoffman's interface argument for the structural insufficiency of natural reason — *formal* (high in math; speculative in theological application). Stump's relational reading of faith — *philosophical* (high within analytic Thomism). McGilchrist's right-hemisphere/left-hemisphere account — *empirical* with some neurological contestation. Wright's pistis-as-fidelity — *historical-theological* (high).
+Evidence strength: the active-inference *formalism* — Friston PRS-10, **High**, and formally established. The claim that the organism *is* an active modeller — Friston PRS-04, **(Implicit), Medium**, individual-scale, and a well-posed research programme rather than a demonstrated result; the two must not be run together under one "empirically robust" heading. The application of active inference to faith specifically — *philosophical/speculative* (medium). Hoffman's interface argument for the structural insufficiency of natural reason — *formal* (high in math; speculative in theological application). Stump's relational reading of faith — *philosophical* (high within analytic Thomism). McGilchrist's right-hemisphere/left-hemisphere account — *empirical* with some neurological contestation for the asymmetry data; mapping faith's act onto the right-hemisphere mode is *structural-isomorphism*. Wright's pistis-as-fidelity — *historical-theological* (high).
 
 ## The central-theme thread
 

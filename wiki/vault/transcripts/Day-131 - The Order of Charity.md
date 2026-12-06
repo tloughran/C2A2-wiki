@@ -16,8 +16,8 @@ fetch_path: youtube-transcript-api via bash sandbox
 synthesis: "[[Day-131 - The Order of Charity - Contemporary]]"
 fidelity_checked: true
 tags: [summa, day/131, pars/2, q/26-27]
-last_qc_at: "2026-11-19T04:17:00"
-last_qc_outcome: "pass"
+last_qc_at: "2026-12-05T08:18:47"
+last_qc_outcome: "rewrote"
 ---
 
 # Day 131 — The Order of Charity
@@ -104,6 +104,6 @@ last_qc_outcome: "pass"
 
 - Q.26 a.6 — the governing principle of the whole question: the affection of love increases in proportion to nearness to the two principles, God and oneself. Reframe: the order of charity as proportioned coupling within a nested whole (Friston PRS-06 multi-agent coherence; Levin nested agency) — but now with *two* centers, God (the whole) and self (the perspective), which maps directly onto the central theme's perspective-limitation / loving-unity poles.
 - Q.26 a.3 — we are bound by nature to love God, the common and universal good, above ourselves: the hand spends itself for the head, the soldier for his country. Part-for-whole / corporate hylomorphism (Tom's PRS-form record of Stump's work, PRS-14) and nested agency (Levin) — the limited part rightly orders itself to the whole without being erased.
-- Q.26 a.10 — father loved more than mother on Aquinas's generation-biology (father = active/formal principle, mother = passive/material). Habash explicitly flags it as dated. FLAG for synthesis: a conclusion that rode on Aristotelian substance-biology and does NOT survive the reframe; the structural insight (proportioning by nearness) does. The honest place to mark difference-from-Aquinas.
+- Q.26 a.10 — father loved more than mother on Aquinas's generation-biology (father = active/formal principle, mother = passive/material). Habash notes it rests on Aquinas's biology, calls it "not entirely off base" (the father determines the child's sex), and moves on without defending it (corrected 2026-12-05 QC: earlier note said he flagged it as dated; ASR at [08:54] does not support that). FLAG for synthesis: a conclusion that rode on Aristotelian substance-biology and does NOT survive the reframe; the structural insight (proportioning by nearness) does. The honest place to mark difference-from-Aquinas.
 - Q.27 a.2 — charity is not the same as goodwill: goodwill merely wishes another well; charity adds a real union of affection, tending toward the beloved as belonging to oneself. Reframe: actual coupling / synchrony (Fredrickson PRS-02, measurable vagal tone + neural phase-locking) versus a mere disposition. Coupling is co-active, not a wish.
 - Q.27 a.1, a.6-7 — to love is more proper to charity than to be loved (a.1: charity is the *active* coupling move = active inference); God is loved without measure (a.6: no ceiling — the unbounded spiral of Day 130 restated as the one love with no mode); and love of enemies is the greater proof, as a furnace throws its heat to the most distant objects (a.7). Reframe: the strength of the attractor measured by its reach (Fredrickson weak-tie / stranger / out-group love PRS-09/PRS-10; Friston global attractor with no fixed bound).

@@ -4,9 +4,9 @@ title: The Republic (Contemporary)
 pairs_with: "[[Day-113 - The Republic]]"
 length_tier: short
 length_target_words: 1500
-length_actual_words: 1550
-length_ratio_to_target: 1.033
-length_note: "Short tier (cleaned transcript 849 words); 1550 actual vs 1500 target = ratio 1.033, within ±10%, so no length justification is required. Covers Q.104-105 (judicial precepts, mixed-form government, war/slavery/herem) and deliberately defers the hardest herem material to sustained theological work rather than padding. (Corrected 2026-08-03: the prior note quoted medium-tier figures — 1880/2200, ratio 0.85 — that contradicted this file's own frontmatter and transcript word count.)"
+length_actual_words: 1894
+length_ratio_to_target: 1.263
+length_note: "RECOUNTED 2026-12-04: the stored 1550 / ratio 1.033 was stale — on the constitution's boundary (every word below the frontmatter and above the auto-linked footer, headings included; method reproduces Day 109's stored count exactly) the body is 1894 = ratio 1.263, just past the +25 pct line; the 2026-09-18 repoint apparatus in Resource and Bridges is the likely source of the drift, and this note previously self-certified 'within ±10%' from the stale figure. Over-length is justified: the day covers two dense questions (Q.104-105: judicial precepts, mixed government, war, Old-Law slavery, herem) and the Bridges section (390 words, about a fifth of the body) is largely register-provenance apparatus that cannot be cut without recreating untraceable repoints. Short tier (cleaned transcript 849 words). Covers Q.104-105 (judicial precepts, mixed-form government, war/slavery/herem) and deliberately defers the hardest herem material to sustained theological work rather than padding. (Corrected 2026-08-03: the prior note quoted medium-tier figures — 1880/2200, ratio 0.85 — that contradicted this file's own frontmatter and transcript word count.)"
 karpathy_wiki_sources:
   - "wiki/traditions/friston/prs_triplets.md (PRS-56 collective intelligence derived from belief sharing across agents' generative models, Confidence High, added 2026-09-02; PRS-22 the group-level Markov blanket that makes many agents one active-inference agent, High. Repointed 2026-09-18 from FLAG-05, an id from the invented per-tradition FLAG scheme of Days 108-114 with no target in any wiki file)"
   - "wiki/traditions/mcgilchrist/prs_triplets.md (PRS-01 hemispheric asymmetry and cultural impoverishment: left-hemisphere abstraction and fragmentation at the expense of relational engagement, High; PRS-07 division and union as creative synthesis, analytical division restored to its proper subordination under the integrating mode, High. Repointed 2026-09-18 from FLAG-09, same invented scheme)"
@@ -18,8 +18,8 @@ karpathy_wiki_sources:
 mind_first_reframe: "Institutional design under perspective-limitation: distributed structures that integrate many limited perspectives lower variance and approximate the common good better than concentrated power, which presupposes a perspective-rich ruler who is empirically rare."
 central_theme_thread: "No single perspective can see the common good fully, so the loving-unity telos is approached in the social-institutional space by mixed structures that allow many limited perspectives to inform one another — the Trinitarian relational archetype, instantiated politically."
 evidence_strength_summary: "Empirical: institutional-design work in political science and public choice on diffused power; psychology on cognitive limits of single rulers. Formal: mechanism-design and multi-agent inference. Theological: covenant-political theology. Hard: herem texts deserve theological work beyond what the host's harmonization supplies."
-last_qc_at: "2026-11-26T20:17:07"
-last_qc_outcome: "pass"
+last_qc_at: "2026-12-04T22:18:07"
+last_qc_outcome: "rewrote"
 tags: [synthesis, day/113, theme/mixed-form, theme/institutional-design]
 ---
 
