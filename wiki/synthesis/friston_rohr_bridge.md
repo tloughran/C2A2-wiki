@@ -89,3 +89,19 @@
 **Open question the wiki cannot yet answer:** Can a prior preference for union be distinguished from any other strong prior, by behaviour, or only by what the agent reports it wants?
 
 **Wikilinks (sewing, 2026-10-11):** [[2026-10-11_rohr_home-is-where-we-begin-alpha-omega-homesickness]]
+
+
+---
+
+## Chosen non-fulfillment as precision on priors
+*Sewing Agent, 2026-12-06*
+
+**Orphaned page at the intersection:** `inbox/proposals/pending/2026-12-06_rohr_awakening-in-advent-chosen-non-fulfillment.md` (0 backlinks).
+
+**Why it sits here:** Rohr defines hope as living "without full closure" and calls demanded closure a refusal of grace. Active inference treats premature closure as over-precise priors that stop the model learning.
+
+**Synthesis claim.** Contemplative hope and well-tuned inference share one structure: a system stays open to input it did not generate by not over-weighting its predictions about outcomes.
+
+**Open question the wiki cannot yet answer:** Is Rohr's hope lowered precision on outcome priors, or high precision on an exploratory policy? The two give different predictions about anxiety, and the wiki has no data either way.
+
+**Wikilinks (sewing, 2026-12-06):** [[2026-12-06_rohr_awakening-in-advent-chosen-non-fulfillment]]

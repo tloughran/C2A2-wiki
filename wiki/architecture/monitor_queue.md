@@ -26186,3 +26186,42 @@ MONITOR-730:
   Related: ASSUMPTION-2167; PRESUMPTION-1265 (untracked folders absent from bundle); REVISE-550; SYSTEMIC-RISK 2026-12-01
   PROVENANCE: Origin: 14b | Chain: [14b -> 15a, 15b -> 15c] | Original item: PRESUMPTION-1264 | Item type: PRESUMPTION (unstated - surfaced by inference) | Transform at this step: Net evaluation and disposition | Current status: MONITORING
   Results: wiki/architecture/lit_search_results/for/PRESUMPTION-1264_for.md ; wiki/architecture/lit_search_results/against/PRESUMPTION-1264_against.md
+
+
+## 2026-12-06 RUN — 15d Periodic Monitor (weekly + MONTHLY cycle; scheduled c2a2-periodic-monitor-weekly)
+
+**Run context.** 15d last ran 2026-11-29 (7 days). Day 6, a Sunday: the **monthly cycle FIRES**. `review/lit_pipeline.lock` last line RELEASED 2026-12-01T05:44:18Z (not held). Pre-write guard: no 2026-12-06 15d tags in any register and no `*.bak.20261206-pre-15d` at write time. Backups: `*.md.bak.20261206-pre-15d` (monitor_queue, for_lit_search, validated_premises). 15d does not evaluate evidence.
+
+### Monthly cycle — INCORPORATED premise re-checks
+- **78 ACTIVE premises** past `Re-check due` re-queued in `for_lit_search.md` (section dated 2026-12-06), `[RE-CHECK by 15d: 2026-12-06]`, oldest-due first (oldest 2026-11-13). 48 were the Monthly cohort advanced on 11-01 (due 12-06); 30 came due 11-13..11-30 between runs.
+- `Re-check due` advanced in validated_premises.md: Monthly -> 2027-01-03 (57); Quarterly -> 2027-03-07 (21). Each line tagged `[re-checked by 15d 2026-12-06 (was due ...)]`. Diff vs backup: exactly 78 lines changed; re-parse finds 0 premises still due. PREMISE-184/-185 had no cadence word (validated 08-25, due 11-23); read as Quarterly and tagged so. PREMISE-166/-167/-168 (no Re-check due field) and -182 (arithmetic limb, no re-check) untouched, as on 11-01.
+- **Dedup (11-01 question to Tom/15c, unanswered):** blocks were filed for all 78 (task spec + 10-04/11-01 precedent, Rule 7). 48 of the 78 already had 1-3 earlier unconsumed RE-CHECK blocks; each new block lists them as superseded, so 15c can work the newest block only. The other reading (file only the 30 with no prior block) is not applied; it stays open for Tom.
+- **RE-CHECK lane consumption: zero since 2026-07-05** (249 RE-CHECK blocks in the file before today, none tagged SEARCHED/DISPOSITIONED after that date). PREMISE-124/126 / ESCALATION 5 apply: this is a date re-stamp, not a re-test.
+
+### Weekly cycle — 0 new re-triggers
+- **All held cohorts unconsumed:** 15d RE-TRIGGER blocks dated 10-11..11-29 total 113; only 9 (from 10-11) carry SEARCHED/DISPOSITIONED tags. Latest consumption still 10-17. The lit pipeline ran 12-01 (new intake only: MONITOR-730, REVISE-550) and null runs since, re-trigger backlog "untouched per standing scope" (163 bare literature-lane items on 12-06).
+- 11-29 cohort (724..729), 11-22 (710..723), 11-15 (701..709, 687), 11-08 (697..700, 656), 11-01 (696, 548), 10-25/10-18/10-11: held, not duplicated; cycles held. Weekly cohort next_check -> 2026-12-13; monthly MONITOR-548, -656, -687 -> 2027-01-03 (cohort level, per-entry dates not rewritten).
+- **Not yet due:** MONITOR-730 (PRESUMPTION-1264; first check 2026-12-08). No new MONITOR items since (max MONITOR-730).
+- **Not re-verified (fail loud):** monthly/low-priority cohort MONITOR-001..344. Their later state lives in free-form run notes; a reparse is still owed and was not attempted, as on 10-04 and 11-01. Event-driven/bound -003, -041, -154, -544, -612 untouched.
+
+### MONITOR-688 and MONITOR-699
+- 688 (PRESUMPTION-991): terminating condition passed 2026-11-09 (27 days). No 15c re-disposition or closure note found. Closure into REVISE-472 owed by 15c/Tom.
+- 699: 15c's REVISE trigger fell ~11-29; still no insider review or 15c action recorded. Due for 15c.
+
+### STALE-MONITOR-FLAG
+- The 11-15 process-level ESCALATE (re-trigger lane has no consumer) **stands; fourth run without response.** 104 of 113 re-trigger blocks since 10-11 unconsumed; the 10-11 non-literature cohort is now held 8 weekly runs.
+- Recommendation added this run: if no scope change for 15abc, DOWNGRADE the held weekly cohorts to LOW-PRIORITY-MONITOR (monthly cadence), since weekly cycles no longer produce searches. 15d does not apply this on its own; decision is Tom's/15c's.
+- **MONITOR-403:** 10-11 ESCALATE stands. No response.
+- MONITOR-548: cycle 3, evidence unchanged since 08-25 (in-house vault count still unproduced). Not 4 cycles; no flag.
+- No new per-item flag: no item can reach 4 cycles while re-triggers are not consumed.
+
+### Trajectories
+- 730: not yet in a 15d cycle. 724-729, 710-723, 701-709, 697-700, 696, 656, 687, 548: unchanged, no new sources (no searches since filing). 688: expired, unclosed. 699: trigger past, unactioned.
+- Lanes: empirical lane still has no runner; RE-CHECK lane unconsumed since 07-05; RE-TRIGGER lane unconsumed since 10-17.
+
+**Run summary:** 78 premise re-checks queued and dates advanced (48 unconsumed-duplicate cases marked superseded); 0 weekly re-triggers (all due items already held); 0 new stale flags (process-level ESCALATE and MONITOR-403 stand; DOWNGRADE recommended); 688 still unclosed; 699 trigger unactioned; MONITOR-001..344 not re-verified. Budget: over the 4k/30k guideline (register size), as in prior runs.
+
+**Duplicate firing note (second 2026-12-06 firing of c2a2-periodic-monitor-weekly, ~08:40Z).** A second 15d instance parsed the registers on its own and found no 12-06 tags at start (08:40:10Z). Its pre-write guard then found the commit above (78 RE-CHECK tags), so it **wrote no re-queue, date change or flag**, and its backup step never ran. The `*.bak.20261206-pre-15d` files above are the committing run's.
+- The independent parse matched: the same 78 premises (0 only-in-one), the same split (57 Monthly -> 2027-01-03; 19 Quarterly + 184/185 no-cadence -> 2027-03-07), 0 weekly re-triggers, all cohorts held to 12-13, 548/656/687 to 2027-01-03, 730 not yet due, 001..344 not re-verified, the same 688/699 findings. Re-parse after the commit: 0 premises still due; validated_premises diff = 78 lines.
+- **One judgment difference:** this instance would have written the process-level flag as a fresh STALE-MONITOR-FLAG block (ESCALATE to Tom), not "stands", since it has gone four runs unanswered. The committed text adds the DOWNGRADE recommendation, which carries the same remedy. No edit made (Rule 7: first commit).
+- **For Tom:** eighth double firing (10-04, 10-25, 11-01, 11-08, 11-15, 11-22, 11-29, 12-06). The guard right before the write worked again. The two instances started within about a minute of each other, as before.

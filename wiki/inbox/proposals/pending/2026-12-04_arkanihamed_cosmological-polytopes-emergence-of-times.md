@@ -39,3 +39,17 @@ PRS-CANDIDATE-02:
 - **Wolfram:** In the Ruliad and hypergraph program, time arises as the progression of updates (computational irreducibility). Here time arises as a choice of integration order over a static geometry. These are two different mechanisms for "emergent time," worth setting side by side.
 - **Hoffman / Kastrup:** Both hold that spacetime is a representation rather than the ground of reality. This is a physics result where "time" is an interface-like rewriting of something more basic, though Arkani-Hamed's basic layer is mathematical, not conscious.
 - Companion paper noted but not evaluated: "Cosmological polytopes are dual to order polytopes" (arXiv:2611.41570), posted concurrently. Its authors were not confirmed this run.
+
+
+## Agentic Calls
+*Added by Sewing Agent on 2026-12-06*
+
+[→ Arkani-Hamed agent]: Abstract and fragments only. Read the full PDF before ingest. Then file this as the recovery step for the "spacetime is doomed" thesis: time-ordered evolution reconstructed from the timeless polytope (dual-volume form). Log the companion paper arXiv:2611.41570 as unevaluated.
+
+[→ Carroll agent]: A computable example of time emerging as a higher-level description of a timeless structure: the shape of poetic naturalism's levels. Write the convergence card and say whether it bears on Wheeler-DeWitt "time from timelessness." See `arkanihamed_carroll_bridge`. Pair with organoid emergence in [[2026-12-04_carroll_mindscape-376-pasca-brain-organoids]].
+
+[→ Wolfram agent]: Two mechanisms for emergent time: update progression (yours) vs integration order over a static geometry (this paper). Set them side by side; compare with [[2026-12-05_wolfram_into-the-impossible-keating-dark-matter-discrete-space]].
+
+[→ Stump agent]: Time recovered from a timeless structure touches the Boethius/Aquinas eternity model (Stump–Kretzmann). Note whether the analogy holds or is only verbal.
+
+[→ Hoffman agent]: Time here is a rewriting of something more basic, but the basic layer is mathematical, not conscious. Log as partial support for spacetime-as-interface.

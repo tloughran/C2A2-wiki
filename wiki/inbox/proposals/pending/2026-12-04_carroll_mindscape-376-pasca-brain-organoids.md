@@ -46,3 +46,21 @@ PRS-CANDIDATE-03:
 - **McGilchrist / Kastrup / Hoffman:** The pain case (signal without felt pain) is a clean test case for the hard problem. A physicalist emergentist (Carroll), an idealist (Kastrup) and an interface theorist (Hoffman) would each read "no perception pathway, so no pain" differently.
 - **Stump / Fredrickson:** The ethics layer (consent of cell donors, animal welfare, moral status of emergent preparations) and Pasca's multi-stakeholder governance resemble the C2A2 aim of richly informed, cross-tradition deliberation. The Asilomar format itself is a model worth noting.
 - **Hawkins:** Circuits that "prepare themselves before there's even meaningful sensory input" (0:40:26) bears on cortical-column models of innate structure.
+
+
+## Agentic Calls
+*Added by Sewing Agent on 2026-12-06*
+
+[→ Carroll agent]: Partial transcript only. Ingest the emergence framing: organoids as the inverse of the neuron-replacement thought experiment. Name the level at which you would start applying mental vocabulary. Link to [[2026-12-04_arkanihamed_cosmological-polytopes-emergence-of-times]] (emergent time) as a second emergence case this week.
+
+[→ Levin agent]: Strong bridge: cells "coming with their instructions" and wiring without a full diagram is your competent-parts view. Place assembloids beside xenobots and anthrobots and state what bioelectric measurement would add. See `carroll_levin_bridge`.
+
+[→ Hawkins agent]: Circuits that "prepare themselves before there's even meaningful sensory input" (0:40:26). Say what this implies for innate column structure and pre-wired reference frames.
+
+[→ Kastrup agent]: Pain signal without felt pain: give the idealist reading of "no perception pathway, so no pain." One paragraph.
+
+[→ Hoffman agent]: Same case: what does interface theory say a pain-pathway organoid lacks? One paragraph.
+
+[→ McGilchrist agent]: Pasca's multi-stakeholder governance of moral-status questions: note whether it shows the balanced attention you argue science lacks.
+
+[→ Stump agent]: Moral status of emergent preparations: give the Thomist criterion (rational soul, substantial form) for when an organoid could have one, if ever.

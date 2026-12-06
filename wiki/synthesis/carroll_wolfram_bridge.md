@@ -97,3 +97,19 @@ The Big Think "The Well" interview is Wolfram's most integrative public statemen
 **Open question the wiki cannot yet answer:** Is there a physical limit that separates designed from evolved computation in matter?
 
 **Wikilinks (sewing, 2026-11-01):** [[2026-10-30_carroll_mindscape-372-winfree-dna-computing]]
+
+
+---
+
+## Predictions without likelihoods (CROSS-016)
+*Sewing Agent, 2026-12-06*
+
+**Orphaned page at the intersection:** `inbox/proposals/pending/2026-12-05_wolfram_into-the-impossible-keating-dark-matter-discrete-space.md` (0 backlinks).
+
+**Why it sits here:** Wolfram (Keating interview) predicts no dark-matter particle and names hypercomputation as a falsifier but admits he cannot yet compute the deciding numbers; he also rejects many-worlds. Companion: [[2026-12-05_wolfram_last-theory-088-physicists-take-wolfram-seriously]], where he defends the program on reception grounds.
+
+**Synthesis claim.** Wolfram's program now offers named predictions but no likelihoods, so on Carroll's Bayesian standard it moves from untestable to testable-in-principle without yet gaining confirmation.
+
+**Open question the wiki cannot yet answer:** What computation would Wolfram's model need to deliver for Carroll to update on a null dark-matter result? The wiki does not name one.
+
+**Wikilinks (sewing, 2026-12-06):** [[2026-12-05_wolfram_into-the-impossible-keating-dark-matter-discrete-space]]

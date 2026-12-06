@@ -2114,3 +2114,66 @@ The scheduled task fired again about 6 minutes after the weekly run above had fi
 **Worth Tom's attention:** this task fired twice within minutes. Check whether `c2a2-sewing-agent-weekly` has a duplicate schedule entry or a catch-up re-fire.
 
 *Logged by Sewing Agent on 2026-11-29.*
+
+## 2026-12-06 — Bootstrap audit run 25 (census only)
+- Census: 6,289 pages; orphan 5,181 / sparse 892 / connected 216; unresolved 384 (59 targets, unchanged). CSV row appended.
+- Phases 3–4 not executed (unattended; same policy since 09-20). No content files modified.
+- Side finding: lit pipeline skipped daily 11-25 → 12-06 (lock not acquired; DC auto-declined). Report: sewing_agent_bootstrap_2026-12-06.md
+
+---
+
+## Run: 2026-12-06 (Sunday, scheduled weekly sewing run, ~09:36 UTC)
+
+**Resolver:** same as recent runs (stem, case-insensitive, self-links excluded, node_modules skipped).
+
+### Connectivity snapshot
+
+Pre-run: orphan 5,183 / sparse 918 / connected 190 / total 6,291. Post-run: 5,174 / 926 / 192 / 6,292 (one new bridge file). **No new CSV row written:** `connectivity_log.csv` already holds a `2026-12-06` row (5,181 / 892 / 216 / 6,289) from the bootstrap audit earlier today. The two jobs count sparse/connected differently.
+
+### Pages processed (backlinks before → after)
+
+| Page | Before | After | Calls to |
+|---|---|---|---|
+| `inbox/proposals/pending/2026-12-06_rohr_awakening-in-advent-chosen-non-fulfillment` | 0 | 2 | Rohr, Friston, Stump, McGilchrist, Wright, Fredrickson, Loughran |
+| `inbox/proposals/pending/2026-12-06_rohr_faith-of-christ-corporate-personality-recognition` | 0 | 2 | Rohr, Wright, Stump, Kastrup, Loughran |
+| `inbox/proposals/pending/2026-12-06_wright_advent-isaiah-53-suffering-servant-victory` | 0 | 1 | Wright, Stump, Rohr |
+| `inbox/proposals/pending/2026-12-06_wright_advent-isaiah-prophecy-prediction-or-rereading` | 0 | 1 | Wright, Friston, Loughran |
+| `inbox/proposals/pending/2026-12-06_wright_ask-ntw-100-reformation-kingdom-paul-ad70` | 0 | 1 | Wright, Stump, Rohr, Loughran |
+| `inbox/proposals/pending/2026-12-05_wolfram_escaped-sapiens-103-second-smartest-species` | 0 | 1 | Wolfram, Hoffman, Levin, Kastrup, Hawkins |
+| `inbox/proposals/pending/2026-12-05_wolfram_into-the-impossible-keating-dark-matter-discrete-space` | 0 | 4 | Wolfram, Carroll, Arkani-Hamed, Hoffman, Kastrup, Stump |
+| `inbox/proposals/pending/2026-12-05_wolfram_last-theory-088-physicists-take-wolfram-seriously` | 0 | 2 | Wolfram, Carroll, Levin, Loughran, Arkani-Hamed |
+| `inbox/proposals/pending/2026-12-04_arkanihamed_cosmological-polytopes-emergence-of-times` | 0 | 3 | Arkani-Hamed, Carroll, Wolfram, Stump, Hoffman |
+| `inbox/proposals/pending/2026-12-04_carroll_mindscape-376-pasca-brain-organoids` | 0 | 2 | Carroll, Levin, Hawkins, Kastrup, Hoffman, McGilchrist, Stump |
+
+The Isaiah-prophecy card got its backlink from a companion line in the Isaiah 53 Wright call (only Wright scored above 0.5, so no bridge).
+
+### Agentic calls injected: 50
+
+Stump 7, Wright 5, Loughran 5, Rohr 4, Kastrup 4, Wolfram 4, Hoffman 4, Carroll 4, Levin 3, Arkani-Hamed 3, Friston 2, McGilchrist 2, Hawkins 2, Fredrickson 1. All 14 thinkers addressed (first time Wolfram has had calls in several weeks). No page had a prior Agentic Calls section.
+
+### Bridge notes written (9 sections; 1 file created, 7 appended)
+
+Created: `rohr_wright_bridge` (faith of Christ). Appended: `friston_rohr`, `stump_wright` (two sections: Isaiah 53 atonement; Reformation justification), `hoffman_wolfram`, `carroll_wolfram`, `levin_wolfram`, `arkanihamed_carroll`, `carroll_levin`. One bridge per page (strongest pair), as in prior runs.
+
+### Worth Tom's attention
+
+1. **Unverified sources again:** all three Wright cards are description-only; the three Wolfram cards rest on a description, a third-party summary (BigGo) and page notes; the Arkani-Hamed card is abstract-only; the Carroll organoid transcript was read in part. Calls tell agents to check audio/PDF before ingest.
+2. **Strongest pairings:** Rohr's *pistis Christou* card puts Wright, Rohr and Stump on one Pauline phrase (paradigm-bridge candidate on the Summa 2026 theme; a CROSS entry is proposed in the Loughran call). Wolfram's Keating interview gives the first named prediction plus falsifier for CROSS-016.
+3. **Backlog not processed (cap of 10):** McGilchrist Meeting People 34, Kastrup AI-utopia and AI-meaning (12-02), Hawkins Monty attention, Levin ×2 and Friston Hernández (11-30/12-01), Kastrup AI-consciousness panel, the 11-23 Friston/Levin cards, and last week's carry-over. Newest pages were taken first; backlog keeps growing.
+4. **Wright mismatch persists:** prompt vocabulary is Robert Wright; vault `wright` is N.T. Wright. Scored against N.T. Wright.
+5. **Duplicate census job persists:** bootstrap audit again wrote today's CSV row first. Still recommend disabling `c2a2-sewing-agent--c2a2-wiki-bootstrap-audit`. The bootstrap report also notes the lit pipeline has skipped daily runs 11-25 → 12-06 (lock not acquired) — not this agent's job, but worth a look.
+6. Rule 6 token budget exceeded again (a full run needs more than 4k tokens).
+
+### Verification (fail-loud)
+
+Before writing: each page asserted to exist with no Agentic Calls heading; every wikilink in new calls and bridge text asserted to resolve to an existing stem (dry run passed, 0 unresolved). After writing: backlink map rebuilt; all 10 pages now have ≥1 backlink. Content only appended; nothing deleted.
+
+*Logged by Sewing Agent on 2026-12-06.*
+
+## Run: 2026-12-06 (~09:43 UTC) — duplicate firing, no-op
+
+The scheduled task fired again about 7 minutes after today's weekly run above (09:36 UTC). Same pattern as 2026-11-29. I processed no second batch, wrote no CSV row (today's `2026-12-06` row already exists, exactly one), and changed no pages.
+
+**Worth Tom's attention:** second consecutive Sunday with a double fire at ~09:43 UTC. `c2a2-sewing-agent-weekly` likely has a duplicate schedule entry or a catch-up re-fire; worth checking alongside the bootstrap-audit duplicate already flagged.
+
+*Logged by Sewing Agent on 2026-12-06.*

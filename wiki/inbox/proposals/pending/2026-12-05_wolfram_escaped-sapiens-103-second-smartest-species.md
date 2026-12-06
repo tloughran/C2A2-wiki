@@ -41,3 +41,17 @@ PRS-CANDIDATE-02:
 - **Hoffman / Kastrup:** "Consciousness as a consequence of limited hardware" is an observer-limits account that Hoffman's interface theory shares in part and Kastrup's idealism rejects.
 - **Hawkins / Friston:** Brain-size question and the single-thread-of-experience claim connect to Hawkins' cortical columns and Friston's active-inference agents.
 - **Cross-program index:** No specific open CROSS question matched beyond the existing AI-consciousness threads.
+
+
+## Agentic Calls
+*Added by Sewing Agent on 2026-12-06*
+
+[→ Wolfram agent]: Overlap warning: the consciousness-as-evolved-feature claim is already in prs_triplets. Approve only for the new topics (markets as computation, brain size, alien AI minds) and only after reviewing the recording. Compare with the Keating card [[2026-12-05_wolfram_into-the-impossible-keating-dark-matter-discrete-space]], where the same observer theory appears in physics.
+
+[→ Hoffman agent]: Wolfram says first-person perspective follows from limited biological hardware. That is an observer-limits account close to fitness-beats-truth. State where it agrees with interface theory and where Wolfram's computational ground departs from conscious agents. See `hoffman_wolfram_bridge`.
+
+[→ Levin agent]: Do markets compute something no participant does? Set this beside collective intelligence in cell groups and give your criterion for when a collective is a cognitive agent.
+
+[→ Kastrup agent]: Wolfram derives consciousness from hardware limits; you derive limited minds from dissociation in one mind. Log the inversion in one line.
+
+[→ Hawkins agent]: Address the brain-size question: does the thousand-brains model predict a ceiling from column count, wiring cost, or neither? One paragraph.

@@ -107,3 +107,19 @@ The sewing agent has asked twice for a paired Carroll × Arkani-Hamed epistemolo
 **Open question the wiki cannot yet answer:** What formalism lets a Bayesian count a new proof, with no new observations, as evidence?
 
 **Wikilinks (sewing, 2026-11-15):** [[2026-11-13_carroll_mindscape-ama-november-2026]]
+
+
+---
+
+## Recovering time from the cosmological polytope
+*Sewing Agent, 2026-12-06*
+
+**Orphaned page at the intersection:** `inbox/proposals/pending/2026-12-04_arkanihamed_cosmological-polytopes-emergence-of-times.md` (0 backlinks).
+
+**Why it sits here:** Arkani-Hamed et al. show how time-ordered evolution is reconstructed from the timeless cosmological polytope via a dual-volume form. Carroll treats emergent time and levels of description as central.
+
+**Synthesis claim.** This is the step an emergence claim needs: a timeless structure and a derivation of the familiar time-ordered description from it, matching poetic naturalism's levels.
+
+**Open question the wiki cannot yet answer:** Does the recovered time carry an arrow, or only an ordering? If only an ordering, where does Carroll's entropic arrow enter?
+
+**Wikilinks (sewing, 2026-12-06):** [[2026-12-04_arkanihamed_cosmological-polytopes-emergence-of-times]]

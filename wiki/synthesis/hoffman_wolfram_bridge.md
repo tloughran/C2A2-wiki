@@ -101,3 +101,19 @@
 **Open question the wiki cannot yet answer:** Does the recursion terminate in a ruliad-like limit or stay open?
 
 **Wikilinks (sewing, 2026-11-08):** [[2026-11-03_hoffman_tsc2026-recursive-trace-logic-plenary]]
+
+
+---
+
+## Observer limits and the alien mind
+*Sewing Agent, 2026-12-06*
+
+**Orphaned page at the intersection:** `inbox/proposals/pending/2026-12-05_wolfram_escaped-sapiens-103-second-smartest-species.md` (0 backlinks).
+
+**Why it sits here:** Wolfram says first-person perspective comes from limited biological hardware, so AI minds may be far more alien. Hoffman holds that perception is shaped by fitness, not truth.
+
+**Synthesis claim.** Both make what an observer perceives depend on the observer's constraints rather than on the world; they differ on whether the constraint is computational or evolutionary-agentive.
+
+**Open question the wiki cannot yet answer:** Would a mind with different limits perceive a different world (Wolfram), or only a different interface onto the same conscious-agent network (Hoffman)? The wiki has no test case.
+
+**Wikilinks (sewing, 2026-12-06):** [[2026-12-05_wolfram_escaped-sapiens-103-second-smartest-species]]

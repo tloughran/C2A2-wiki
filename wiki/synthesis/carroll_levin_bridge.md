@@ -65,3 +65,19 @@ Luis Bettencourt, on Mindscape 362, contrasts organisms — closed-ended, they a
 **Open question the wiki cannot yet answer:** Does poetic naturalism's "earns its keep" criterion have a non-quantitative form? Every operationalization in this wiki has a number behind it — a derived exponent for urban scaling, an intervention for causal emergence. History supplies neither. If the criterion reduces to "the attribution earns its keep when the outcome is counterfactually sensitive to the individual," then it has become a difference-making test and inherits every known problem with those. If it does not, the wiki cannot currently say what it is. **Carroll has never given the criterion a sustained technical exposition — PRS-83/84/85 record exactly this — and the gap is now load-bearing in three separate places.**
 
 **Wikilinks (sewing, 2026-09-13):** [[2026-09-11_carroll_mindscape-367-diamond-leaders]]
+
+
+---
+
+## Assembloids and competent parts
+*Sewing Agent, 2026-12-06*
+
+**Orphaned page at the intersection:** `inbox/proposals/pending/2026-12-04_carroll_mindscape-376-pasca-brain-organoids.md` (0 backlinks).
+
+**Why it sits here:** Pasca's assembloids wire themselves from cells "coming with their instructions," without a full diagram. Levin's competent-parts view says the same of xenobots and anthrobots; Carroll frames it as emergence from lower-level rules.
+
+**Synthesis claim.** Carroll's emergence and Levin's competent parts describe the same organoid data; they differ on whether goal-directedness is a real property of the parts or only a higher-level description.
+
+**Open question the wiki cannot yet answer:** At what point does an assembloid count as an agent on Levin's criteria, and is that the same point at which Carroll would apply mental vocabulary?
+
+**Wikilinks (sewing, 2026-12-06):** [[2026-12-04_carroll_mindscape-376-pasca-brain-organoids]]

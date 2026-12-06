@@ -30030,3 +30030,403 @@ Not re-filed (standing unconsumed blocks): MONITOR-710..723 (11-22); 701..709, 6
 *2026-12-04 (cloud-lit-2026-12-04): null run, queue empty for new intake. No 14a/14b registration since the 11-30 local pass (assumptions.md/presumptions.md unchanged since 2026-12-01T04:45Z; max ASSUMPTION-2169, PRESUMPTION-1267; changelog 2026-12-04_changes.md is a 14a run-status note, nothing registered). queue_scan.py: 163 bare literature-lane items (2026-07: 120, 2026-08: 6, 2026-10: 11, 2026-11: 26), all backlog or 15d re-trigger cohorts, untouched per standing scope; ASSUMPTION-2109 searched-not-dispositioned is the known parser artifact, not a real undispositioned item. Lock not taken; no searches run, no result files written, no 15c dispositions issued.*
 
 *2026-12-05 (cloud-lit-2026-12-05): null run, queue empty for new intake. No 14a/14b registration since the 11-30 local pass (assumptions.md/presumptions.md unchanged since 2026-12-01T04:45Z; max ASSUMPTION-2169, PRESUMPTION-1267; changelog 2026-12-05_changes.md is a 14a run-status note, nothing registered). queue_scan.py: 163 bare literature-lane items (2026-07: 120, 2026-08: 6, 2026-10: 11, 2026-11: 26), all backlog or 15d re-trigger cohorts, untouched per standing scope; ASSUMPTION-2109 searched-not-dispositioned is the known parser artifact, not a real undispositioned item. Lock not taken; no searches run, no result files written, no 15c dispositions issued.*
+
+*2026-12-06 (cloud-lit-2026-12-06): null run, queue empty for new intake. No 14a/14b registration since the 11-30 local pass (assumptions.md/presumptions.md unchanged since 2026-12-01T04:45Z; max ASSUMPTION-2169, PRESUMPTION-1267; changelog 2026-12-06_changes.md is a 14a run-status note, nothing registered). queue_scan.py: 163 bare literature-lane items (2026-07: 120, 2026-08: 6, 2026-10: 11, 2026-11: 26), all backlog or 15d re-trigger cohorts, untouched per standing scope; ASSUMPTION-2109 searched-not-dispositioned is the known parser artifact, not a real undispositioned item. Lock not taken; no searches run, no result files written, no 15c dispositions issued. A precautionary backup for_lit_search.md.bak.20261206-pre-15pipeline was made before the null result was confirmed; it is redundant and can be removed.*
+
+
+================================================================================
+## 2026-12-06 — 15d Periodic Monitor: MONTHLY INCORPORATED-premise re-check cohort (first Sunday; day 6) — no new weekly re-triggers
+
+*78 ACTIVE premises whose `Re-check due` had passed (oldest due 2026-11-13), queued oldest-due first. 15d re-trigger only; no evidence evaluated. Date re-stamp certifies "not yet expired", not "re-tested" (PREMISE-124/126). Filed for all due premises per the task spec and the committed 10-04/11-01 precedent (Rule 7). The 11-01 dedup question is still unanswered, so each block lists the premise's earlier RE-CHECK blocks that carry no SEARCHED/DISPOSITIONED tag: 15c can treat the newest block as the live one and the older ones as superseded. No RE-CHECK block has been consumed since 2026-07-05.*
+
+[PREMISE] PREMISE-156: (see validated_premises.md for the validated statement, evidence and caveats)
+  Status: [QUEUED] [RE-CHECK by 15d: 2026-12-06]
+  Provenance: source item PRESUMPTION-782; Cadence: Quarterly; was due 2026-11-13; new re_check_due 2027-03-07
+  Earlier unconsumed RE-CHECK blocks (superseded by this one): none
+
+[PREMISE] PREMISE-231: (see validated_premises.md for the validated statement, evidence and caveats)
+  Status: [QUEUED] [RE-CHECK by 15d: 2026-12-06]
+  Provenance: source item ASSUMPTION-1778 (DISPOSITION-1075); Cadence: Monthly; was due 2026-11-13; new re_check_due 2027-01-03
+  Earlier unconsumed RE-CHECK blocks (superseded by this one): none
+
+[PREMISE] PREMISE-232: (see validated_premises.md for the validated statement, evidence and caveats)
+  Status: [QUEUED] [RE-CHECK by 15d: 2026-12-06]
+  Provenance: source item PRESUMPTION-1124 (DISPOSITION-1076); Cadence: Monthly; was due 2026-11-13; new re_check_due 2027-01-03
+  Earlier unconsumed RE-CHECK blocks (superseded by this one): none
+
+[PREMISE] PREMISE-233: (see validated_premises.md for the validated statement, evidence and caveats)
+  Status: [QUEUED] [RE-CHECK by 15d: 2026-12-06]
+  Provenance: source item ASSUMPTION-1780 (DISPOSITION-1077); Cadence: Monthly; was due 2026-11-13; new re_check_due 2027-01-03
+  Earlier unconsumed RE-CHECK blocks (superseded by this one): none
+
+[PREMISE] PREMISE-234: (see validated_premises.md for the validated statement, evidence and caveats)
+  Status: [QUEUED] [RE-CHECK by 15d: 2026-12-06]
+  Provenance: source item PRESUMPTION-1125 (DISPOSITION-1078); Cadence: Monthly; was due 2026-11-13; new re_check_due 2027-01-03
+  Earlier unconsumed RE-CHECK blocks (superseded by this one): none
+
+[PREMISE] PREMISE-235: (see validated_premises.md for the validated statement, evidence and caveats)
+  Status: [QUEUED] [RE-CHECK by 15d: 2026-12-06]
+  Provenance: source item PRESUMPTION-1128 (DISPOSITION-1080); Cadence: Monthly; was due 2026-11-13; new re_check_due 2027-01-03
+  Earlier unconsumed RE-CHECK blocks (superseded by this one): none
+
+[PREMISE] PREMISE-017: (see validated_premises.md for the validated statement, evidence and caveats)
+  Status: [QUEUED] [RE-CHECK by 15d: 2026-12-06]
+  Provenance: source item ASSUMPTION-124; Cadence: Quarterly; was due 2026-11-14; new re_check_due 2027-03-07
+  Earlier unconsumed RE-CHECK blocks (superseded by this one): none
+
+[PREMISE] PREMISE-160: (see validated_premises.md for the validated statement, evidence and caveats)
+  Status: [QUEUED] [RE-CHECK by 15d: 2026-12-06]
+  Provenance: source item PRESUMPTION-789; Cadence: Quarterly; was due 2026-11-14; new re_check_due 2027-03-07
+  Earlier unconsumed RE-CHECK blocks (superseded by this one): none
+
+[PREMISE] PREMISE-161: (see validated_premises.md for the validated statement, evidence and caveats)
+  Status: [QUEUED] [RE-CHECK by 15d: 2026-12-06]
+  Provenance: source item PRESUMPTION-790; Cadence: Quarterly; was due 2026-11-14; new re_check_due 2027-03-07
+  Earlier unconsumed RE-CHECK blocks (superseded by this one): none
+
+[PREMISE] PREMISE-163: (see validated_premises.md for the validated statement, evidence and caveats)
+  Status: [QUEUED] [RE-CHECK by 15d: 2026-12-06]
+  Provenance: source item PRESUMPTION-793; Cadence: Quarterly; was due 2026-11-14; new re_check_due 2027-03-07
+  Earlier unconsumed RE-CHECK blocks (superseded by this one): none
+
+[PREMISE] PREMISE-164: (see validated_premises.md for the validated statement, evidence and caveats)
+  Status: [QUEUED] [RE-CHECK by 15d: 2026-12-06]
+  Provenance: source item PRESUMPTION-795; Cadence: Quarterly; was due 2026-11-14; new re_check_due 2027-03-07
+  Earlier unconsumed RE-CHECK blocks (superseded by this one): none
+
+[PREMISE] PREMISE-165: (see validated_premises.md for the validated statement, evidence and caveats)
+  Status: [QUEUED] [RE-CHECK by 15d: 2026-12-06]
+  Provenance: source item PRESUMPTION-797; Cadence: Quarterly; was due 2026-11-14; new re_check_due 2027-03-07
+  Earlier unconsumed RE-CHECK blocks (superseded by this one): none
+
+[PREMISE] PREMISE-236: (see validated_premises.md for the validated statement, evidence and caveats)
+  Status: [QUEUED] [RE-CHECK by 15d: 2026-12-06]
+  Provenance: source item ASSUMPTION-1796 (DISPOSITION-1081); Cadence: Monthly; was due 2026-11-14; new re_check_due 2027-01-03
+  Earlier unconsumed RE-CHECK blocks (superseded by this one): none
+
+[PREMISE] PREMISE-237: (see validated_premises.md for the validated statement, evidence and caveats)
+  Status: [QUEUED] [RE-CHECK by 15d: 2026-12-06]
+  Provenance: source item PRESUMPTION-1135 (DISPOSITION-1082); Cadence: Monthly; was due 2026-11-14; new re_check_due 2027-01-03
+  Earlier unconsumed RE-CHECK blocks (superseded by this one): none
+
+[PREMISE] PREMISE-238: (see validated_premises.md for the validated statement, evidence and caveats)
+  Status: [QUEUED] [RE-CHECK by 15d: 2026-12-06]
+  Provenance: source item ASSUMPTION-1693 (via 15d re-trigger of MONITOR-621) | DISPOSITION-1089; Cadence: Monthly; was due 2026-11-17; new re_check_due 2027-01-03
+  Earlier unconsumed RE-CHECK blocks (superseded by this one): none
+
+[PREMISE] PREMISE-239: (see validated_premises.md for the validated statement, evidence and caveats)
+  Status: [QUEUED] [RE-CHECK by 15d: 2026-12-06]
+  Provenance: source item PRESUMPTION-1100 (via 15d re-trigger of MONITOR-635) | DISPOSITION-1091; Cadence: Monthly; was due 2026-11-17; new re_check_due 2027-01-03
+  Earlier unconsumed RE-CHECK blocks (superseded by this one): none
+
+[PREMISE] PREMISE-176: (see validated_premises.md for the validated statement, evidence and caveats)
+  Status: [QUEUED] [RE-CHECK by 15d: 2026-12-06]
+  Provenance: source item ASSUMPTION-1129; Cadence: Quarterly; was due 2026-11-18; new re_check_due 2027-03-07
+  Earlier unconsumed RE-CHECK blocks (superseded by this one): none
+
+[PREMISE] PREMISE-177: (see validated_premises.md for the validated statement, evidence and caveats)
+  Status: [QUEUED] [RE-CHECK by 15d: 2026-12-06]
+  Provenance: source item ASSUMPTION-1126; Cadence: Quarterly; was due 2026-11-18; new re_check_due 2027-03-07
+  Earlier unconsumed RE-CHECK blocks (superseded by this one): none
+
+[PREMISE] PREMISE-178: (see validated_premises.md for the validated statement, evidence and caveats)
+  Status: [QUEUED] [RE-CHECK by 15d: 2026-12-06]
+  Provenance: source item ASSUMPTION-1131; Cadence: Quarterly; was due 2026-11-18; new re_check_due 2027-03-07
+  Earlier unconsumed RE-CHECK blocks (superseded by this one): none
+
+[PREMISE] PREMISE-041: (see validated_premises.md for the validated statement, evidence and caveats)
+  Status: [QUEUED] [RE-CHECK by 15d: 2026-12-06]
+  Provenance: source item ASSUMPTION-194; Cadence: Quarterly; was due 2026-11-20; new re_check_due 2027-03-07
+  Earlier unconsumed RE-CHECK blocks (superseded by this one): none
+
+[PREMISE] PREMISE-043: (see validated_premises.md for the validated statement, evidence and caveats)
+  Status: [QUEUED] [RE-CHECK by 15d: 2026-12-06]
+  Provenance: source item ASSUMPTION-206; Cadence: Quarterly; was due 2026-11-21; new re_check_due 2027-03-07
+  Earlier unconsumed RE-CHECK blocks (superseded by this one): none
+
+[PREMISE] PREMISE-184: (see validated_premises.md for the validated statement, evidence and caveats)
+  Status: [QUEUED] [RE-CHECK by 15d: 2026-12-06]
+  Provenance: source item PRESUMPTION-690 (14b); Cadence: Quarterly (inferred); was due 2026-11-23; new re_check_due 2027-03-07
+  Earlier unconsumed RE-CHECK blocks (superseded by this one): none
+
+[PREMISE] PREMISE-185: (see validated_premises.md for the validated statement, evidence and caveats)
+  Status: [QUEUED] [RE-CHECK by 15d: 2026-12-06]
+  Provenance: source item PRESUMPTION-724 (14b); Cadence: Quarterly (inferred); was due 2026-11-23; new re_check_due 2027-03-07
+  Earlier unconsumed RE-CHECK blocks (superseded by this one): none
+
+[PREMISE] PREMISE-188: (see validated_premises.md for the validated statement, evidence and caveats)
+  Status: [QUEUED] [RE-CHECK by 15d: 2026-12-06]
+  Provenance: source item PRESUMPTION-889 (14b); Cadence: Quarterly; was due 2026-11-28; new re_check_due 2027-03-07
+  Earlier unconsumed RE-CHECK blocks (superseded by this one): none
+
+[PREMISE] PREMISE-189: (see validated_premises.md for the validated statement, evidence and caveats)
+  Status: [QUEUED] [RE-CHECK by 15d: 2026-12-06]
+  Provenance: source item ASSUMPTION-497; Cadence: Quarterly; was due 2026-11-29; new re_check_due 2027-03-07
+  Earlier unconsumed RE-CHECK blocks (superseded by this one): none
+
+[PREMISE] PREMISE-190: (see validated_premises.md for the validated statement, evidence and caveats)
+  Status: [QUEUED] [RE-CHECK by 15d: 2026-12-06]
+  Provenance: source item ASSUMPTION-498; Cadence: Quarterly; was due 2026-11-29; new re_check_due 2027-03-07
+  Earlier unconsumed RE-CHECK blocks (superseded by this one): none
+
+[PREMISE] PREMISE-191: (see validated_premises.md for the validated statement, evidence and caveats)
+  Status: [QUEUED] [RE-CHECK by 15d: 2026-12-06]
+  Provenance: source item ASSUMPTION-493; Cadence: Quarterly; was due 2026-11-30; new re_check_due 2027-03-07
+  Earlier unconsumed RE-CHECK blocks (superseded by this one): none
+
+[PREMISE] PREMISE-192: (see validated_premises.md for the validated statement, evidence and caveats)
+  Status: [QUEUED] [RE-CHECK by 15d: 2026-12-06]
+  Provenance: source item ASSUMPTION-501; Cadence: Quarterly; was due 2026-11-30; new re_check_due 2027-03-07
+  Earlier unconsumed RE-CHECK blocks (superseded by this one): none
+
+[PREMISE] PREMISE-194: (see validated_premises.md for the validated statement, evidence and caveats)
+  Status: [QUEUED] [RE-CHECK by 15d: 2026-12-06]
+  Provenance: source item PRESUMPTION-894  (DISPOSITION-873 — REVISE for the design limb, INCORPORATE for this limb); Cadence: Quarterly; was due 2026-11-30; new re_check_due 2027-03-07
+  Earlier unconsumed RE-CHECK blocks (superseded by this one): none
+
+[PREMISE] PREMISE-197: (see validated_premises.md for the validated statement, evidence and caveats)
+  Status: [QUEUED] [RE-CHECK by 15d: 2026-12-06]
+  Provenance: source item PRESUMPTION-900  (DISPOSITION-885 — conditional form INCORPORATED, unconditional form; Cadence: Quarterly; was due 2026-11-30; new re_check_due 2027-03-07
+  Earlier unconsumed RE-CHECK blocks (superseded by this one): none
+
+[PREMISE] PREMISE-002: (see validated_premises.md for the validated statement, evidence and caveats)
+  Status: [QUEUED] [RE-CHECK by 15d: 2026-12-06]
+  Provenance: source item ASSUMPTION-009; Cadence: Monthly; was due 2026-12-06; new re_check_due 2027-01-03
+  Earlier unconsumed RE-CHECK blocks (superseded by this one): 2026-08-02, 2026-10-04, 2026-11-01
+
+[PREMISE] PREMISE-004: (see validated_premises.md for the validated statement, evidence and caveats)
+  Status: [QUEUED] [RE-CHECK by 15d: 2026-12-06]
+  Provenance: source item ASSUMPTION-024; Cadence: Monthly; was due 2026-12-06; new re_check_due 2027-01-03
+  Earlier unconsumed RE-CHECK blocks (superseded by this one): 2026-08-02, 2026-10-04, 2026-11-01
+
+[PREMISE] PREMISE-025: (see validated_premises.md for the validated statement, evidence and caveats)
+  Status: [QUEUED] [RE-CHECK by 15d: 2026-12-06]
+  Provenance: source item ASSUMPTION-165; Cadence: Monthly; was due 2026-12-06; new re_check_due 2027-01-03
+  Earlier unconsumed RE-CHECK blocks (superseded by this one): 2026-08-02, 2026-10-04, 2026-11-01
+
+[PREMISE] PREMISE-070: (see validated_premises.md for the validated statement, evidence and caveats)
+  Status: [QUEUED] [RE-CHECK by 15d: 2026-12-06]
+  Provenance: source item ASSUMPTION-337; Cadence: Monthly; was due 2026-12-06; new re_check_due 2027-01-03
+  Earlier unconsumed RE-CHECK blocks (superseded by this one): 2026-08-02, 2026-10-04, 2026-11-01
+
+[PREMISE] PREMISE-071: (see validated_premises.md for the validated statement, evidence and caveats)
+  Status: [QUEUED] [RE-CHECK by 15d: 2026-12-06]
+  Provenance: source item ASSUMPTION-340; Cadence: Monthly; was due 2026-12-06; new re_check_due 2027-01-03
+  Earlier unconsumed RE-CHECK blocks (superseded by this one): 2026-08-02, 2026-10-04, 2026-11-01
+
+[PREMISE] PREMISE-072: (see validated_premises.md for the validated statement, evidence and caveats)
+  Status: [QUEUED] [RE-CHECK by 15d: 2026-12-06]
+  Provenance: source item ASSUMPTION-341; Cadence: Monthly; was due 2026-12-06; new re_check_due 2027-01-03
+  Earlier unconsumed RE-CHECK blocks (superseded by this one): 2026-08-02, 2026-10-04, 2026-11-01
+
+[PREMISE] PREMISE-089: (see validated_premises.md for the validated statement, evidence and caveats)
+  Status: [QUEUED] [RE-CHECK by 15d: 2026-12-06]
+  Provenance: source item ASSUMPTION-390; Cadence: Monthly; was due 2026-12-06; new re_check_due 2027-01-03
+  Earlier unconsumed RE-CHECK blocks (superseded by this one): 2026-08-02, 2026-10-04, 2026-11-01
+
+[PREMISE] PREMISE-095: (see validated_premises.md for the validated statement, evidence and caveats)
+  Status: [QUEUED] [RE-CHECK by 15d: 2026-12-06]
+  Provenance: source item ASSUMPTION-429; Cadence: Monthly; was due 2026-12-06; new re_check_due 2027-01-03
+  Earlier unconsumed RE-CHECK blocks (superseded by this one): 2026-10-04, 2026-11-01
+
+[PREMISE] PREMISE-102: (see validated_premises.md for the validated statement, evidence and caveats)
+  Status: [QUEUED] [RE-CHECK by 15d: 2026-12-06]
+  Provenance: source item PRESUMPTION-495; Cadence: Monthly; was due 2026-12-06; new re_check_due 2027-01-03
+  Earlier unconsumed RE-CHECK blocks (superseded by this one): 2026-10-04, 2026-11-01
+
+[PREMISE] PREMISE-104: (see validated_premises.md for the validated statement, evidence and caveats)
+  Status: [QUEUED] [RE-CHECK by 15d: 2026-12-06]
+  Provenance: source item PRESUMPTION-498; Cadence: Monthly; was due 2026-12-06; new re_check_due 2027-01-03
+  Earlier unconsumed RE-CHECK blocks (superseded by this one): 2026-10-04, 2026-11-01
+
+[PREMISE] PREMISE-106: (see validated_premises.md for the validated statement, evidence and caveats)
+  Status: [QUEUED] [RE-CHECK by 15d: 2026-12-06]
+  Provenance: source item ASSUMPTION-478; Cadence: Monthly; was due 2026-12-06; new re_check_due 2027-01-03
+  Earlier unconsumed RE-CHECK blocks (superseded by this one): 2026-10-04, 2026-11-01
+
+[PREMISE] PREMISE-108: (see validated_premises.md for the validated statement, evidence and caveats)
+  Status: [QUEUED] [RE-CHECK by 15d: 2026-12-06]
+  Provenance: source item PRESUMPTION-502; Cadence: Monthly; was due 2026-12-06; new re_check_due 2027-01-03
+  Earlier unconsumed RE-CHECK blocks (superseded by this one): 2026-10-04, 2026-11-01
+
+[PREMISE] PREMISE-138: (see validated_premises.md for the validated statement, evidence and caveats)
+  Status: [QUEUED] [RE-CHECK by 15d: 2026-12-06]
+  Provenance: source item PRESUMPTION-616; Cadence: Monthly; was due 2026-12-06; new re_check_due 2027-01-03
+  Earlier unconsumed RE-CHECK blocks (superseded by this one): 2026-10-04, 2026-11-01
+
+[PREMISE] PREMISE-139: (see validated_premises.md for the validated statement, evidence and caveats)
+  Status: [QUEUED] [RE-CHECK by 15d: 2026-12-06]
+  Provenance: source item PRESUMPTION-621; Cadence: Monthly; was due 2026-12-06; new re_check_due 2027-01-03
+  Earlier unconsumed RE-CHECK blocks (superseded by this one): 2026-10-04, 2026-11-01
+
+[PREMISE] PREMISE-140: (see validated_premises.md for the validated statement, evidence and caveats)
+  Status: [QUEUED] [RE-CHECK by 15d: 2026-12-06]
+  Provenance: source item PRESUMPTION-624; Cadence: Monthly; was due 2026-12-06; new re_check_due 2027-01-03
+  Earlier unconsumed RE-CHECK blocks (superseded by this one): 2026-10-04, 2026-11-01
+
+[PREMISE] PREMISE-141: (see validated_premises.md for the validated statement, evidence and caveats)
+  Status: [QUEUED] [RE-CHECK by 15d: 2026-12-06]
+  Provenance: source item PRESUMPTION-664; Cadence: Monthly; was due 2026-12-06; new re_check_due 2027-01-03
+  Earlier unconsumed RE-CHECK blocks (superseded by this one): 2026-10-04, 2026-11-01
+
+[PREMISE] PREMISE-142: (see validated_premises.md for the validated statement, evidence and caveats)
+  Status: [QUEUED] [RE-CHECK by 15d: 2026-12-06]
+  Provenance: source item PRESUMPTION-666; Cadence: Monthly; was due 2026-12-06; new re_check_due 2027-01-03
+  Earlier unconsumed RE-CHECK blocks (superseded by this one): 2026-10-04, 2026-11-01
+
+[PREMISE] PREMISE-143: (see validated_premises.md for the validated statement, evidence and caveats)
+  Status: [QUEUED] [RE-CHECK by 15d: 2026-12-06]
+  Provenance: source item PRESUMPTION-668; Cadence: Monthly; was due 2026-12-06; new re_check_due 2027-01-03
+  Earlier unconsumed RE-CHECK blocks (superseded by this one): 2026-10-04, 2026-11-01
+
+[PREMISE] PREMISE-144: (see validated_premises.md for the validated statement, evidence and caveats)
+  Status: [QUEUED] [RE-CHECK by 15d: 2026-12-06]
+  Provenance: source item PRESUMPTION-678; Cadence: Monthly; was due 2026-12-06; new re_check_due 2027-01-03
+  Earlier unconsumed RE-CHECK blocks (superseded by this one): 2026-09-13, 2026-10-04, 2026-11-01
+
+[PREMISE] PREMISE-145: (see validated_premises.md for the validated statement, evidence and caveats)
+  Status: [QUEUED] [RE-CHECK by 15d: 2026-12-06]
+  Provenance: source item PRESUMPTION-685; Cadence: Monthly; was due 2026-12-06; new re_check_due 2027-01-03
+  Earlier unconsumed RE-CHECK blocks (superseded by this one): 2026-09-13, 2026-10-04, 2026-11-01
+
+[PREMISE] PREMISE-146: (see validated_premises.md for the validated statement, evidence and caveats)
+  Status: [QUEUED] [RE-CHECK by 15d: 2026-12-06]
+  Provenance: source item PRESUMPTION-689; Cadence: Monthly; was due 2026-12-06; new re_check_due 2027-01-03
+  Earlier unconsumed RE-CHECK blocks (superseded by this one): 2026-09-13, 2026-10-04, 2026-11-01
+
+[PREMISE] PREMISE-147: (see validated_premises.md for the validated statement, evidence and caveats)
+  Status: [QUEUED] [RE-CHECK by 15d: 2026-12-06]
+  Provenance: source item PRESUMPTION-691; Cadence: Monthly; was due 2026-12-06; new re_check_due 2027-01-03
+  Earlier unconsumed RE-CHECK blocks (superseded by this one): 2026-09-13, 2026-10-04, 2026-11-01
+
+[PREMISE] PREMISE-148: (see validated_premises.md for the validated statement, evidence and caveats)
+  Status: [QUEUED] [RE-CHECK by 15d: 2026-12-06]
+  Provenance: source item PRESUMPTION-695; Cadence: Monthly; was due 2026-12-06; new re_check_due 2027-01-03
+  Earlier unconsumed RE-CHECK blocks (superseded by this one): 2026-09-13, 2026-10-04, 2026-11-01
+
+[PREMISE] PREMISE-150: (see validated_premises.md for the validated statement, evidence and caveats)
+  Status: [QUEUED] [RE-CHECK by 15d: 2026-12-06]
+  Provenance: source item PRESUMPTION-729; Cadence: Monthly; was due 2026-12-06; new re_check_due 2027-01-03
+  Earlier unconsumed RE-CHECK blocks (superseded by this one): 2026-10-04, 2026-11-01
+
+[PREMISE] PREMISE-151: (see validated_premises.md for the validated statement, evidence and caveats)
+  Status: [QUEUED] [RE-CHECK by 15d: 2026-12-06]
+  Provenance: source item PRESUMPTION-731; Cadence: Monthly; was due 2026-12-06; new re_check_due 2027-01-03
+  Earlier unconsumed RE-CHECK blocks (superseded by this one): 2026-10-04, 2026-11-01
+
+[PREMISE] PREMISE-152: (see validated_premises.md for the validated statement, evidence and caveats)
+  Status: [QUEUED] [RE-CHECK by 15d: 2026-12-06]
+  Provenance: source item ASSUMPTION-814; Cadence: Monthly; was due 2026-12-06; new re_check_due 2027-01-03
+  Earlier unconsumed RE-CHECK blocks (superseded by this one): 2026-10-04, 2026-11-01
+
+[PREMISE] PREMISE-153: (see validated_premises.md for the validated statement, evidence and caveats)
+  Status: [QUEUED] [RE-CHECK by 15d: 2026-12-06]
+  Provenance: source item PRESUMPTION-776 (clause P1 only; clause P2 NOT incorporated — see below); Cadence: Monthly; was due 2026-12-06; new re_check_due 2027-01-03
+  Earlier unconsumed RE-CHECK blocks (superseded by this one): 2026-10-04, 2026-11-01
+
+[PREMISE] PREMISE-154: (see validated_premises.md for the validated statement, evidence and caveats)
+  Status: [QUEUED] [RE-CHECK by 15d: 2026-12-06]
+  Provenance: source item PRESUMPTION-779; Cadence: Monthly; was due 2026-12-06; new re_check_due 2027-01-03
+  Earlier unconsumed RE-CHECK blocks (superseded by this one): 2026-10-04, 2026-11-01
+
+[PREMISE] PREMISE-155: (see validated_premises.md for the validated statement, evidence and caveats)
+  Status: [QUEUED] [RE-CHECK by 15d: 2026-12-06]
+  Provenance: source item PRESUMPTION-780; Cadence: Monthly; was due 2026-12-06; new re_check_due 2027-01-03
+  Earlier unconsumed RE-CHECK blocks (superseded by this one): 2026-10-04, 2026-11-01
+
+[PREMISE] PREMISE-157: (see validated_premises.md for the validated statement, evidence and caveats)
+  Status: [QUEUED] [RE-CHECK by 15d: 2026-12-06]
+  Provenance: source item PRESUMPTION-784; Cadence: Monthly; was due 2026-12-06; new re_check_due 2027-01-03
+  Earlier unconsumed RE-CHECK blocks (superseded by this one): 2026-10-04, 2026-11-01
+
+[PREMISE] PREMISE-158: (see validated_premises.md for the validated statement, evidence and caveats)
+  Status: [QUEUED] [RE-CHECK by 15d: 2026-12-06]
+  Provenance: source item PRESUMPTION-786; Cadence: Monthly; was due 2026-12-06; new re_check_due 2027-01-03
+  Earlier unconsumed RE-CHECK blocks (superseded by this one): 2026-10-04, 2026-11-01
+
+[PREMISE] PREMISE-159: (see validated_premises.md for the validated statement, evidence and caveats)
+  Status: [QUEUED] [RE-CHECK by 15d: 2026-12-06]
+  Provenance: source item PRESUMPTION-787; Cadence: Monthly; was due 2026-12-06; new re_check_due 2027-01-03
+  Earlier unconsumed RE-CHECK blocks (superseded by this one): 2026-10-04, 2026-11-01
+
+[PREMISE] PREMISE-162: (see validated_premises.md for the validated statement, evidence and caveats)
+  Status: [QUEUED] [RE-CHECK by 15d: 2026-12-06]
+  Provenance: source item PRESUMPTION-792; Cadence: Monthly; was due 2026-12-06; new re_check_due 2027-01-03
+  Earlier unconsumed RE-CHECK blocks (superseded by this one): 2026-10-04, 2026-11-01
+
+[PREMISE] PREMISE-179: (see validated_premises.md for the validated statement, evidence and caveats)
+  Status: [QUEUED] [RE-CHECK by 15d: 2026-12-06]
+  Provenance: source item ASSUMPTION-1149; Cadence: Monthly; was due 2026-12-06; new re_check_due 2027-01-03
+  Earlier unconsumed RE-CHECK blocks (superseded by this one): 2026-10-04, 2026-11-01
+
+[PREMISE] PREMISE-180: (see validated_premises.md for the validated statement, evidence and caveats)
+  Status: [QUEUED] [RE-CHECK by 15d: 2026-12-06]
+  Provenance: source item ASSUMPTION-1150; Cadence: Monthly; was due 2026-12-06; new re_check_due 2027-01-03
+  Earlier unconsumed RE-CHECK blocks (superseded by this one): 2026-10-04, 2026-11-01
+
+[PREMISE] PREMISE-181: (see validated_premises.md for the validated statement, evidence and caveats)
+  Status: [QUEUED] [RE-CHECK by 15d: 2026-12-06]
+  Provenance: source item ASSUMPTION-1152; Cadence: Monthly; was due 2026-12-06; new re_check_due 2027-01-03
+  Earlier unconsumed RE-CHECK blocks (superseded by this one): 2026-10-04, 2026-11-01
+
+[PREMISE] PREMISE-187: (see validated_premises.md for the validated statement, evidence and caveats)
+  Status: [QUEUED] [RE-CHECK by 15d: 2026-12-06]
+  Provenance: source item ASSUMPTION-1226 (14a); Cadence: Monthly; was due 2026-12-06; new re_check_due 2027-01-03
+  Earlier unconsumed RE-CHECK blocks (superseded by this one): 2026-10-04, 2026-11-01
+
+[PREMISE] PREMISE-193: (see validated_premises.md for the validated statement, evidence and caveats)
+  Status: [QUEUED] [RE-CHECK by 15d: 2026-12-06]
+  Provenance: source item PRESUMPTION-515; Cadence: Monthly; was due 2026-12-06; new re_check_due 2027-01-03
+  Earlier unconsumed RE-CHECK blocks (superseded by this one): 2026-10-04, 2026-11-01
+
+[PREMISE] PREMISE-195: (see validated_premises.md for the validated statement, evidence and caveats)
+  Status: [QUEUED] [RE-CHECK by 15d: 2026-12-06]
+  Provenance: source item PRESUMPTION-895  (DISPOSITION-874 — REVISE for the design limb, INCORPORATE for this limb); Cadence: Monthly; was due 2026-12-06; new re_check_due 2027-01-03
+  Earlier unconsumed RE-CHECK blocks (superseded by this one): 2026-10-04, 2026-11-01
+
+[PREMISE] PREMISE-196: (see validated_premises.md for the validated statement, evidence and caveats)
+  Status: [QUEUED] [RE-CHECK by 15d: 2026-12-06]
+  Provenance: source item ASSUMPTION-1240  (DISPOSITION-878); Cadence: Monthly; was due 2026-12-06; new re_check_due 2027-01-03
+  Earlier unconsumed RE-CHECK blocks (superseded by this one): 2026-10-04, 2026-11-01
+
+[PREMISE] PREMISE-198: (see validated_premises.md for the validated statement, evidence and caveats)
+  Status: [QUEUED] [RE-CHECK by 15d: 2026-12-06]
+  Provenance: source item ASSUMPTION-071 (MONITOR-070, monthly re-check cycle 5) - DISPOSITION-895; Cadence: Monthly; was due 2026-12-06; new re_check_due 2027-01-03
+  Earlier unconsumed RE-CHECK blocks (superseded by this one): 2026-10-04, 2026-11-01
+
+[PREMISE] PREMISE-199: (see validated_premises.md for the validated statement, evidence and caveats)
+  Status: [QUEUED] [RE-CHECK by 15d: 2026-12-06]
+  Provenance: source item ASSUMPTION-1277 (14a) — DISPOSITION-913; Cadence: Monthly; was due 2026-12-06; new re_check_due 2027-01-03
+  Earlier unconsumed RE-CHECK blocks (superseded by this one): 2026-11-01
+
+[PREMISE] PREMISE-200: (see validated_premises.md for the validated statement, evidence and caveats)
+  Status: [QUEUED] [RE-CHECK by 15d: 2026-12-06]
+  Provenance: source item PRESUMPTION-925 (14b) — DISPOSITION-914; Cadence: Monthly; was due 2026-12-06; new re_check_due 2027-01-03
+  Earlier unconsumed RE-CHECK blocks (superseded by this one): 2026-11-01
+
+[PREMISE] PREMISE-202: (see validated_premises.md for the validated statement, evidence and caveats)
+  Status: [QUEUED] [RE-CHECK by 15d: 2026-12-06]
+  Provenance: source item PRESUMPTION-941 (DISPOSITION-926); Cadence: Monthly; was due 2026-12-06; new re_check_due 2027-01-03
+  Earlier unconsumed RE-CHECK blocks (superseded by this one): 2026-11-01
+
+[PREMISE] PREMISE-203: (see validated_premises.md for the validated statement, evidence and caveats)
+  Status: [QUEUED] [RE-CHECK by 15d: 2026-12-06]
+  Provenance: source item PRESUMPTION-944 (DISPOSITION-927); Cadence: Monthly; was due 2026-12-06; new re_check_due 2027-01-03
+  Earlier unconsumed RE-CHECK blocks (superseded by this one): 2026-11-01
+
+[PREMISE] PREMISE-205: (see validated_premises.md for the validated statement, evidence and caveats)
+  Status: [QUEUED] [RE-CHECK by 15d: 2026-12-06]
+  Provenance: source item raised by 15c from the aggregate of the 2026-09-14 cycle (DISPOSITION-963); not routed by; Cadence: Monthly; was due 2026-12-06; new re_check_due 2027-01-03
+  Earlier unconsumed RE-CHECK blocks (superseded by this one): 2026-11-01
+
+[PREMISE] PREMISE-216: (see validated_premises.md for the validated statement, evidence and caveats)
+  Status: [QUEUED] [RE-CHECK by 15d: 2026-12-06]
+  Provenance: source item PRESUMPTION-1072; Cadence: Monthly; was due 2026-12-06; new re_check_due 2027-01-03
+  Earlier unconsumed RE-CHECK blocks (superseded by this one): 2026-11-01
+
+[PREMISE] PREMISE-229: (see validated_premises.md for the validated statement, evidence and caveats)
+  Status: [QUEUED] [RE-CHECK by 15d: 2026-12-06]
+  Provenance: source item PRESUMPTION-1101 (DISPOSITION-1071; supersedes MONITOR-636); Cadence: Monthly; was due 2026-12-06; new re_check_due 2027-01-03
+  Earlier unconsumed RE-CHECK blocks (superseded by this one): 2026-11-01
+
+Weekly: no new re-trigger filed. Every MONITOR item due on or before 2026-12-06 already has a 15d block with no SEARCHED/DISPOSITIONED tag (cohorts 10-11..11-29, incl. monthly MONITOR-548, -656, -687); not duplicated, cycles held. MONITOR-730 first due 2026-12-08. See monitor_queue.md run log.

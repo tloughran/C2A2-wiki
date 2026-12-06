@@ -228,3 +228,35 @@ If the church is a real corporate substance whose members retain their distinct 
 **Open question the wiki cannot yet answer:** Can something that is not a full person (a separated soul) be a full member of a praying community? The wiki has no Stump or Wright text on this.
 
 **Wikilinks (sewing, 2026-11-29):** [[2026-11-29_wright_ask-ntw-nov29-dead-pray-bible-idolatry-baptism]]
+
+
+---
+
+## Atonement: Servant victory and union
+*Sewing Agent, 2026-12-06*
+
+**Orphaned page at the intersection:** `inbox/proposals/pending/2026-12-06_wright_advent-isaiah-53-suffering-servant-victory.md` (0 backlinks).
+
+**Why it sits here:** Wright's Isaiah 53 reading (Advent special) puts substitution inside a victory-and-new-creation story. Stump's *Atonement* rejects penal models for union with God.
+
+**Synthesis claim.** Both move atonement away from a transaction for individuals toward a change in relationship and creation. Wright keeps a substitutionary element that Stump's union account does not need.
+
+**Open question the wiki cannot yet answer:** Does Wright's retained substitution do work that Stump's union account cannot, or is it redundant once union is in place?
+
+**Wikilinks (sewing, 2026-12-06):** [[2026-12-06_wright_advent-isaiah-53-suffering-servant-victory]]
+
+
+---
+
+## Justification across the Reformation divide
+*Sewing Agent, 2026-12-06*
+
+**Orphaned page at the intersection:** `inbox/proposals/pending/2026-12-06_wright_ask-ntw-100-reformation-kingdom-paul-ad70.md` (0 backlinks).
+
+**Why it sits here:** Wright's 100th Ask NTW episode calls the lasting Catholic–Protestant hostility "a tragedy" and argues Kingdom–Paul continuity. Stump reads Aquinas on infused grace.
+
+**Synthesis claim.** If justification is inclusion in a united people (Wright) and grace forms that people into one composite (Stump), the Thomist and Wrightian accounts describe the same event at different levels.
+
+**Open question the wiki cannot yet answer:** Where exactly would a Thomist and Wright still disagree on justification once both are stated in terms of union? Verification pending audio.
+
+**Wikilinks (sewing, 2026-12-06):** [[2026-12-06_wright_ask-ntw-100-reformation-kingdom-paul-ad70]]

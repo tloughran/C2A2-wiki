@@ -69,7 +69,7 @@ Displacement vectors in semantic space, validated by Mikolov's vector arithmetic
 - Embedding-based inference
 - Vector space comparisons
 
-**Re-check due:** 2026-12-06 (Monthly) [re-checked by 15d 2026-07-05; re-confirmed ACTIVE by 15c 2026-07-06, DISPOSITION-408 — new caveats: per-space similarity calibration required; control document length (embedding collapse)] [re-checked by 15d 2026-08-02; re-queued in for_lit_search.md] [re-checked by 15d 2026-10-04 (was due 2026-09-06); re-queued in for_lit_search.md] [re-checked by 15d 2026-11-01 (was due 2026-11-01); re-queued in for_lit_search.md]
+**Re-check due:** 2027-01-03 (Monthly) [re-checked by 15d 2026-07-05; re-confirmed ACTIVE by 15c 2026-07-06, DISPOSITION-408 — new caveats: per-space similarity calibration required; control document length (embedding collapse)] [re-checked by 15d 2026-08-02; re-queued in for_lit_search.md] [re-checked by 15d 2026-10-04 (was due 2026-09-06); re-queued in for_lit_search.md] [re-checked by 15d 2026-11-01 (was due 2026-11-01); re-queued in for_lit_search.md] [re-checked by 15d 2026-12-06 (was due 2026-12-06); re-queued in for_lit_search.md]
 
 **Status:** ACTIVE
 
@@ -142,7 +142,7 @@ Convergence of independent lines of evidence (triangulation/overdetermination) i
 - Design of validation protocols requiring independent evidence streams
 - Future finding evaluation criteria
 
-**Re-check due:** 2026-12-06 (Monthly — monitor independence of C2A2 findings) [re-checked by 15d 2026-07-05; re-confirmed ACTIVE by 15c 2026-07-06, DISPOSITION-409 — independence proviso sharpened: correlated LLM errors (Kim et al. ICML 2025) mean same-model-family convergence is NOT independent evidence; count same-mechanism/same-family lines as one; binds REVISE-174] [re-checked by 15d 2026-08-02; re-queued in for_lit_search.md] [re-checked by 15d 2026-10-04 (was due 2026-09-06); re-queued in for_lit_search.md] [re-checked by 15d 2026-11-01 (was due 2026-11-01); re-queued in for_lit_search.md]
+**Re-check due:** 2027-01-03 (Monthly — monitor independence of C2A2 findings) [re-checked by 15d 2026-07-05; re-confirmed ACTIVE by 15c 2026-07-06, DISPOSITION-409 — independence proviso sharpened: correlated LLM errors (Kim et al. ICML 2025) mean same-model-family convergence is NOT independent evidence; count same-mechanism/same-family lines as one; binds REVISE-174] [re-checked by 15d 2026-08-02; re-queued in for_lit_search.md] [re-checked by 15d 2026-10-04 (was due 2026-09-06); re-queued in for_lit_search.md] [re-checked by 15d 2026-11-01 (was due 2026-11-01); re-queued in for_lit_search.md] [re-checked by 15d 2026-12-06 (was due 2026-12-06); re-queued in for_lit_search.md]
 
 **Status:** ACTIVE (with standing independence caveat)
 
@@ -688,7 +688,7 @@ The generative-canvas library set (D3 + three.js + Plotly + bare canvas/WebGL) c
 - All generative-visualization codegen paths
 - C2A2 dashboard and reporting surfaces
 
-**Re-check due:** 2026-11-14 (Quarterly via 15d — library ecosystem is stable; longer re-check appropriate)
+**Re-check due:** 2027-03-07 (Quarterly via 15d — library ecosystem is stable; longer re-check appropriate) [re-checked by 15d 2026-12-06 (was due 2026-11-14); re-queued in for_lit_search.md]
 
 **Status:** ACTIVE (with explicit operational caveat: library-set comparison audit recommended via PRESUMPTION-157 MONITOR-136; additive selection of Vega-Lite / Observable Plot for LLM-codegen-heavy paths may be considered without disturbing core)
 
@@ -970,7 +970,7 @@ c2a2-self-awareness-daily missed 2 consecutive cycles on 2026-05-15 and 2026-05-
 
 **Applicable to:** OPEN-047; pipeline-reliability audit; substrate-decomposition cluster; pipeline-fault-classification protocol
 
-**Re-check due:** 2026-12-06 (Monthly) [re-confirmed ACTIVE by 15c 2026-07-06, DISPOSITION-410 — caveats: time-box classification ahead of reversible fixes; severity-filter miss alerts (2026 alert-fatigue data)] [re-checked by 15d 2026-08-02; re-queued in for_lit_search.md] [re-checked by 15d 2026-10-04 (was due 2026-09-06); re-queued in for_lit_search.md] [re-checked by 15d 2026-11-01 (was due 2026-11-01); re-queued in for_lit_search.md]
+**Re-check due:** 2027-01-03 (Monthly) [re-confirmed ACTIVE by 15c 2026-07-06, DISPOSITION-410 — caveats: time-box classification ahead of reversible fixes; severity-filter miss alerts (2026 alert-fatigue data)] [re-checked by 15d 2026-08-02; re-queued in for_lit_search.md] [re-checked by 15d 2026-10-04 (was due 2026-09-06); re-queued in for_lit_search.md] [re-checked by 15d 2026-11-01 (was due 2026-11-01); re-queued in for_lit_search.md] [re-checked by 15d 2026-12-06 (was due 2026-12-06); re-queued in for_lit_search.md]
 
 **Status:** ACTIVE
 
@@ -1421,7 +1421,7 @@ The prs_3d generator is non-idempotent and must consume the source template, nev
 
 **Applicable to:** prs_3d generation; mirrors wiki_narration; couples PRESUMPTION-216 (point-guard consolidation).
 
-**Re-check due:** 2026-11-20 (Quarterly; low-medium stakes)
+**Re-check due:** 2027-03-07 (Quarterly; low-medium stakes) [re-checked by 15d 2026-12-06 (was due 2026-11-20); re-queued in for_lit_search.md]
 
 **Status:** ACTIVE
 
@@ -1476,7 +1476,7 @@ Precision-first lexical/string-matching detection is a sound v1 baseline for gen
 
 **Applicable to:** Coil-detection pipeline; OPEN-059; couples PREMISE-042 (the vocabulary problem implies undercount of literal overlap).
 
-**Re-check due:** 2026-11-21 (Quarterly; low-medium stakes)
+**Re-check due:** 2027-03-07 (Quarterly; low-medium stakes) [re-checked by 15d 2026-12-06 (was due 2026-11-21); re-queued in for_lit_search.md]
 
 **Status:** ACTIVE
 
@@ -1889,7 +1889,7 @@ PREMISE-070:
   Challenges noted: 15b PARTIALLY-CHALLENGED (Weak-Moderate) — TOC caution that a stage where WIP shows can be downstream of the true constraint (review latency could be readiness- not throughput-driven). Folded as the scope guard: confirm review latency is capacity- not rework-limited.
   Confidence: Moderate
   Applicable to: proposal-review workflow design; intake/WIP policy; 15-pipeline and self-awareness intake cadence.
-  Re-check due: 2026-12-06 (Monthly; via 15d) [re-checked by 15d 2026-08-02; re-queued in for_lit_search.md] [re-checked by 15d 2026-10-04 (was due 2026-09-06); re-queued in for_lit_search.md] [re-checked by 15d 2026-11-01 (was due 2026-11-01); re-queued in for_lit_search.md]
+  Re-check due: 2027-01-03 (Monthly; via 15d) [re-checked by 15d 2026-08-02; re-queued in for_lit_search.md] [re-checked by 15d 2026-10-04 (was due 2026-09-06); re-queued in for_lit_search.md] [re-checked by 15d 2026-11-01 (was due 2026-11-01); re-queued in for_lit_search.md] [re-checked by 15d 2026-12-06 (was due 2026-12-06); re-queued in for_lit_search.md]
   Status: ACTIVE
   Rationale: SUPPORTED (Moderate) + only weak-moderate conditional challenge -> INCORPORATE with scope guard. Directly grounds workflow design and entails-against PRESUMPTION-372 (intake-as-progress -> REVISE-133): if review is the binding constraint, added intake is WIP, not progress. Consistency-checked vs PREMISE-001..069: no conflict.
 
@@ -1903,7 +1903,7 @@ PREMISE-071:
   Challenges noted: 15b PARTIALLY-CHALLENGED (Weak-Moderate): hubs maximize degree but often have LOW betweenness; the high-leverage integrators are bridge nodes (sometimes 'leaves'). Folded as the scope guard (select by bridging value, not degree).
   Confidence: Moderate
   Applicable to: graph-repair prioritization; sewing-agent reconnection policy; OPEN-088 seeding policy.
-  Re-check due: 2026-12-06 (Monthly; via 15d) [re-checked by 15d 2026-08-02; re-queued in for_lit_search.md] [re-checked by 15d 2026-10-04 (was due 2026-09-06); re-queued in for_lit_search.md] [re-checked by 15d 2026-11-01 (was due 2026-11-01); re-queued in for_lit_search.md]
+  Re-check due: 2027-01-03 (Monthly; via 15d) [re-checked by 15d 2026-08-02; re-queued in for_lit_search.md] [re-checked by 15d 2026-10-04 (was due 2026-09-06); re-queued in for_lit_search.md] [re-checked by 15d 2026-11-01 (was due 2026-11-01); re-queued in for_lit_search.md] [re-checked by 15d 2026-12-06 (was due 2026-12-06); re-queued in for_lit_search.md]
   Status: ACTIVE
   Rationale: Moderate support + only weak-moderate conditional challenge -> INCORPORATE with scope guard. Consistency-checked vs PREMISE-001..070: no conflict.
 
@@ -1916,7 +1916,7 @@ PREMISE-072:
   Challenges noted: 15b PARTIALLY-CHALLENGED (Weak): skew magnitude unknown until recomputed (could be near-null if no collisions); the replacement resolver must itself be verified (routed to REVISE-139).
   Confidence: Moderate
   Applicable to: connectivity_log.csv weekly series; any connectivity/orphan metric; OPEN-087 recompute task.
-  Re-check due: 2026-12-06 (Monthly; via 15d) [re-checked by 15d 2026-08-02; re-queued in for_lit_search.md] [re-checked by 15d 2026-10-04 (was due 2026-09-06); re-queued in for_lit_search.md] [re-checked by 15d 2026-11-01 (was due 2026-11-01); re-queued in for_lit_search.md]
+  Re-check due: 2027-01-03 (Monthly; via 15d) [re-checked by 15d 2026-08-02; re-queued in for_lit_search.md] [re-checked by 15d 2026-10-04 (was due 2026-09-06); re-queued in for_lit_search.md] [re-checked by 15d 2026-11-01 (was due 2026-11-01); re-queued in for_lit_search.md] [re-checked by 15d 2026-12-06 (was due 2026-12-06); re-queued in for_lit_search.md]
   Status: ACTIVE
   Rationale: SUPPORTED principle + weak magnitude/boundary challenge -> INCORPORATE the measurement RULE. SCOPE GUARD (load-bearing): incorporates the principle that connectivity must be measured path-aware; does NOT certify the audit's own replacement resolver (uncross-checked self-trust -> PRESUMPTION-379/REVISE-139) and does NOT assert the skew magnitude (pending recompute). Same failure class as PREMISE-049/369/373; no conflict vs PREMISE-001..070.
 
@@ -2144,7 +2144,7 @@ PREMISE-089:
   Challenges noted: 15b (Weak/NO-CHALLENGE): no source disputes the claim; only refinement is that shared upstream schedulers create common-mode failure (captured in the Statement).
   Confidence: Moderate
   Applicable to: metabolism/heartbeat display, approval-axis dashboards, any multi-feed visualization. Complements PREMISE-086 (fail-loud / verify-completeness). Binds P-422 (per-axis as-of marking, REVISE-158) and P-421 (freshness watchdog, REVISE-157).
-  Re-check due: 2026-12-06 (Monthly) [re-checked by 15d 2026-08-02; re-queued in for_lit_search.md] [re-checked by 15d 2026-10-04 (was due 2026-09-06); re-queued in for_lit_search.md] [re-checked by 15d 2026-11-01 (was due 2026-11-01); re-queued in for_lit_search.md]
+  Re-check due: 2027-01-03 (Monthly) [re-checked by 15d 2026-08-02; re-queued in for_lit_search.md] [re-checked by 15d 2026-10-04 (was due 2026-09-06); re-queued in for_lit_search.md] [re-checked by 15d 2026-11-01 (was due 2026-11-01); re-queued in for_lit_search.md] [re-checked by 15d 2026-12-06 (was due 2026-12-06); re-queued in for_lit_search.md]
   Status: ACTIVE
   PROVENANCE: Origin 14a; Chain [14a -> 15a, 15b -> 15c]; DISPOSITION-366
 
@@ -2236,7 +2236,7 @@ PREMISE-095:
   Challenges noted: 15b PARTIALLY-CHALLENGED (Moderate) — scoped to the wording, not the arithmetic: "structural" overstates if provisioning is variable. Folded into the Statement.
   Confidence: Moderate (QUEUED-EMPIRICAL residue: precise lambda/mu instrumentation still recommended)
   Applicable to: OPEN-115/OPEN-116 (cadence/cap decision); 15d re-trigger design; A-428/MONITOR-420 (deferral acceptability); A-430/MONITOR-423 (triage); run scheduling. Consistency: consonant with the validated human-review-capacity-as-binding-constraint premise; CONTRADICTS P-462 as held — dispositioned REVISE-195 rather than silently coexisting.
-  Re-check due: 2026-12-06 (Monthly) [re-checked by 15d 2026-10-04 (was due 2026-08-09); re-queued in for_lit_search.md] [re-checked by 15d 2026-11-01 (was due 2026-11-01); re-queued in for_lit_search.md]
+  Re-check due: 2027-01-03 (Monthly) [re-checked by 15d 2026-10-04 (was due 2026-08-09); re-queued in for_lit_search.md] [re-checked by 15d 2026-11-01 (was due 2026-11-01); re-queued in for_lit_search.md] [re-checked by 15d 2026-12-06 (was due 2026-12-06); re-queued in for_lit_search.md]
   Status: ACTIVE
   PROVENANCE: Origin 14a; Chain [14a -> 15a, 15b -> 15c]; DISPOSITION-431
 
@@ -2333,7 +2333,7 @@ PREMISE-102:
   Challenges noted: see lit_search_results/against/PRESUMPTION-495_against.md (15b: PARTIALLY-CHALLENGED, Moderate)
   Confidence: High
   Applicable to: All EOD pipeline runs; the lit-search and self-awareness queues; the 29-proposal approval backlog; any agent convention of flagging in lieu of acting.
-  Re-check due: 2026-12-06 (Monthly) [re-checked by 15d 2026-10-04 (was due 2026-08-19); re-queued in for_lit_search.md] [re-checked by 15d 2026-11-01 (was due 2026-11-01); re-queued in for_lit_search.md]
+  Re-check due: 2027-01-03 (Monthly) [re-checked by 15d 2026-10-04 (was due 2026-08-19); re-queued in for_lit_search.md] [re-checked by 15d 2026-11-01 (was due 2026-11-01); re-queued in for_lit_search.md] [re-checked by 15d 2026-12-06 (was due 2026-12-06); re-queued in for_lit_search.md]
   Status: ACTIVE
 
 PREMISE-103:
@@ -2357,7 +2357,7 @@ PREMISE-104:
   Challenges noted: see lit_search_results/against/PRESUMPTION-498_against.md (15b: PARTIALLY-CHALLENGED, Moderate)
   Confidence: Moderate
   Applicable to: assumptions.md, presumptions.md, for_lit_search.md, lit_search_returns.md, monitor_queue.md, watch_list.md; every agent that reads a registry whole.
-  Re-check due: 2026-12-06 (Monthly) [re-checked by 15d 2026-10-04 (was due 2026-08-19); re-queued in for_lit_search.md] [re-checked by 15d 2026-11-01 (was due 2026-11-01); re-queued in for_lit_search.md]
+  Re-check due: 2027-01-03 (Monthly) [re-checked by 15d 2026-10-04 (was due 2026-08-19); re-queued in for_lit_search.md] [re-checked by 15d 2026-11-01 (was due 2026-11-01); re-queued in for_lit_search.md] [re-checked by 15d 2026-12-06 (was due 2026-12-06); re-queued in for_lit_search.md]
   Status: ACTIVE
   Novelty note: 15a found no literature budgeting read cost for agents ingesting monolithic state files under a queryable-history constraint. Potential original contribution — carried to 15d.
 
@@ -2402,7 +2402,7 @@ PREMISE-106:
   Challenges noted: see lit_search_results/against/ASSUMPTION-478_against.md (15b: PARTIALLY-CHALLENGED, Moderate — the stability claim is uncontradicted; challenged is the inference that the budget is the single lever)
   Confidence: High
   Applicable to: c2a2-lit-search-pipeline scheduling and budget; 15d re-trigger cadence; the 147-item standing backlog and the 7th-consecutive BACKLOG-FLAG in monitor_queue.md; any future EOD batch enqueued into this queue.
-  Re-check due: 2026-12-06 (Monthly — the queue state is live and moves weekly) [re-checked by 15d 2026-10-04 (was due 2026-08-20); re-queued in for_lit_search.md] [re-checked by 15d 2026-11-01 (was due 2026-11-01); re-queued in for_lit_search.md]
+  Re-check due: 2027-01-03 (Monthly — the queue state is live and moves weekly) [re-checked by 15d 2026-10-04 (was due 2026-08-20); re-queued in for_lit_search.md] [re-checked by 15d 2026-11-01 (was due 2026-11-01); re-queued in for_lit_search.md] [re-checked by 15d 2026-12-06 (was due 2026-12-06); re-queued in for_lit_search.md]
   Status: ACTIVE
   Consistency note: This premise extends, and does not conflict with, the existing premise on the 15d weekly re-trigger queue (validated_premises.md, "structural-under-current-provisioning"). Both hold that arrival exceeds service and that the remedy space includes cadence, admission cap AND provisioning. A-478's phrasing implied the budget was the fault; that implication is explicitly NOT incorporated, per 15b.
   Novelty note: 15a raised a NOVELTY-FLAG on the item's second clause (the 30,000-token budget is inconsistent with the specified scope by ~6x). No literature was found on sizing a token budget against a declared agent scope, or on characteristic mismatch factors. The general form — "the resource budget and the specification were set by different processes and never reconciled" — may be an original contribution. That clause is NOT incorporated here; it is carried as a novelty item and is the load-bearing input to MONITOR-457 (PRESUMPTION-504), where the calibration-versus-norm-decay question is decided.
@@ -2453,7 +2453,7 @@ PREMISE-108:
   Challenges noted: see lit_search_results/against/PRESUMPTION-502_against.md (15b: PARTIALLY-CHALLENGED, Moderate — AHRQ grades SBAR low-certainty; only I-PASS reaches moderate and does so via receiver read-back; the best-supported effect is conditioned on a synchronous live receiver, which asynchronous file-mediated agent flagging does not provide; n=1 with no base rate)
   Confidence: Moderate
   Applicable to: Every cross-agent "flagged for X" in the record; the connector-health -> morning-system-health handoff; the cost-tracker gap; 14a/14b routing to 15a/15b/15c; 15d escalations to Tom; MONITOR-420's fired auto-escalate trigger, which is an instance of a flag that was raised seven consecutive times and never received.
-  Re-check due: 2026-12-06 (Monthly) [re-checked by 15d 2026-10-04 (was due 2026-08-20); re-queued in for_lit_search.md] [re-checked by 15d 2026-11-01 (was due 2026-11-01); re-queued in for_lit_search.md]
+  Re-check due: 2027-01-03 (Monthly) [re-checked by 15d 2026-10-04 (was due 2026-08-20); re-queued in for_lit_search.md] [re-checked by 15d 2026-11-01 (was due 2026-11-01); re-queued in for_lit_search.md] [re-checked by 15d 2026-12-06 (was due 2026-12-06); re-queued in for_lit_search.md]
   Status: ACTIVE
   Consistency note: This is the agent-to-agent generalisation of PREMISE-102 ("Fail-loud is an act of reporting, not an act of remediation") and does not conflict with it. PREMISE-102 covers the agent-to-human channel; PREMISE-108 covers agent-to-agent. Confidence is set one grade lower than PREMISE-102 because the in-house evidence is a single traced instance and the strong external evidence is from synchronous human teams, a transfer 15b showed to be unwarranted for the remedy even though the diagnosis carries.
   Base-rate obligation: the base rate is obtainable with no protocol change — enumerate the last thirty days of cross-agent flags and search each named recipient's subsequent output for the flagged content. It has not been obtained. This premise licenses the claim that transmission is not delivery; it does NOT license any claim about how often delivery fails.
@@ -2921,7 +2921,7 @@ PREMISE-138:
   Applicable to: Agent 15b SYSTEMIC-RISK-FLAG delivery; the lit-pipeline and 14a/14b run footers;
     revision_flags.md as a channel; MONITOR-420's auto-escalate; any agent that raises a flag it
     cannot itself act on.
-  Re-check due: 2026-12-06 (Monthly) [re-checked by 15d 2026-10-04 (was due 2026-09-02); re-queued in for_lit_search.md] [re-checked by 15d 2026-11-01 (was due 2026-11-01); re-queued in for_lit_search.md]
+  Re-check due: 2027-01-03 (Monthly) [re-checked by 15d 2026-10-04 (was due 2026-09-02); re-queued in for_lit_search.md] [re-checked by 15d 2026-11-01 (was due 2026-11-01); re-queued in for_lit_search.md] [re-checked by 15d 2026-12-06 (was due 2026-12-06); re-queued in for_lit_search.md]
   Status: ACTIVE
 
 PREMISE-139:
@@ -2963,7 +2963,7 @@ PREMISE-139:
   Applicable to: every "checks performed" line in the 14a/14b and 15a/15b/15c run footers;
     REFRESH_STATUS.md; the nightly verification suites; PREMISE-137's mutation-validation
     requirement, which this premise supplies the motive for.
-  Re-check due: 2026-12-06 (Monthly) [re-checked by 15d 2026-10-04 (was due 2026-09-02); re-queued in for_lit_search.md] [re-checked by 15d 2026-11-01 (was due 2026-11-01); re-queued in for_lit_search.md]
+  Re-check due: 2027-01-03 (Monthly) [re-checked by 15d 2026-10-04 (was due 2026-09-02); re-queued in for_lit_search.md] [re-checked by 15d 2026-11-01 (was due 2026-11-01); re-queued in for_lit_search.md] [re-checked by 15d 2026-12-06 (was due 2026-12-06); re-queued in for_lit_search.md]
   Status: ACTIVE
 
 PREMISE-140:
@@ -3000,7 +3000,7 @@ PREMISE-140:
   Applicable to: the daily 14a/14b intake footers; the autonomy-day counter wherever it appears;
     PRS yield-per-tradition figures; any count over `wiki/` mtimes; the systemic-risk flag's
     central inference, which currently rests on the autonomy count.
-  Re-check due: 2026-12-06 (Monthly) [re-checked by 15d 2026-10-04 (was due 2026-09-02); re-queued in for_lit_search.md] [re-checked by 15d 2026-11-01 (was due 2026-11-01); re-queued in for_lit_search.md]
+  Re-check due: 2027-01-03 (Monthly) [re-checked by 15d 2026-10-04 (was due 2026-09-02); re-queued in for_lit_search.md] [re-checked by 15d 2026-11-01 (was due 2026-11-01); re-queued in for_lit_search.md] [re-checked by 15d 2026-12-06 (was due 2026-12-06); re-queued in for_lit_search.md]
   Status: ACTIVE
 
 PREMISE-141:
@@ -3077,7 +3077,7 @@ PREMISE-141:
     watchdog's placement; the daily health report's run-outcome section; PREMISE-086's alarm
     implementation; any reliability, streak or coverage figure computed over runs; the redundancy
     argument in PREMISE-142.
-  Re-check due: 2026-12-06 (Monthly) [re-checked by 15d 2026-10-04 (was due 2026-09-05); re-queued in for_lit_search.md] [re-checked by 15d 2026-11-01 (was due 2026-11-01); re-queued in for_lit_search.md]
+  Re-check due: 2027-01-03 (Monthly) [re-checked by 15d 2026-10-04 (was due 2026-09-05); re-queued in for_lit_search.md] [re-checked by 15d 2026-11-01 (was due 2026-11-01); re-queued in for_lit_search.md] [re-checked by 15d 2026-12-06 (was due 2026-12-06); re-queued in for_lit_search.md]
   Status: ACTIVE
   PROVENANCE:
     Origin: 14b
@@ -3165,7 +3165,7 @@ PREMISE-142:
     output; the run-verified counts in the daily report; any agent asserting the state of another
     agent; the 14a/14b/15a/15b/15c/15d run footers; streak and autonomy metrics that consume a
     green status line (interlocks with PREMISE-140).
-  Re-check due: 2026-12-06 (Monthly) [re-checked by 15d 2026-10-04 (was due 2026-09-05); re-queued in for_lit_search.md] [re-checked by 15d 2026-11-01 (was due 2026-11-01); re-queued in for_lit_search.md]
+  Re-check due: 2027-01-03 (Monthly) [re-checked by 15d 2026-10-04 (was due 2026-09-05); re-queued in for_lit_search.md] [re-checked by 15d 2026-11-01 (was due 2026-11-01); re-queued in for_lit_search.md] [re-checked by 15d 2026-12-06 (was due 2026-12-06); re-queued in for_lit_search.md]
   Status: ACTIVE
   PROVENANCE:
     Origin: 14b
@@ -3264,7 +3264,7 @@ PREMISE-143:
     counts wherever they appear in run footers or health reports; the twice-failing false-positive
     sweep and its prior accepted outputs; PREMISE-118's outstanding retrospective-assessment
     obligation; the correction records issued on 2026-08-04, none of which was reviewed.
-  Re-check due: 2026-12-06 (Monthly) [re-checked by 15d 2026-10-04 (was due 2026-09-05); re-queued in for_lit_search.md] [re-checked by 15d 2026-11-01 (was due 2026-11-01); re-queued in for_lit_search.md]
+  Re-check due: 2027-01-03 (Monthly) [re-checked by 15d 2026-10-04 (was due 2026-09-05); re-queued in for_lit_search.md] [re-checked by 15d 2026-11-01 (was due 2026-11-01); re-queued in for_lit_search.md] [re-checked by 15d 2026-12-06 (was due 2026-12-06); re-queued in for_lit_search.md]
   Status: ACTIVE
   PROVENANCE:
     Origin: 14b
@@ -3386,7 +3386,7 @@ PREMISE-144:
     and whether detection was internal or external. If (i) is large and every entry in (iii) is
     "external," the class claim is confirmed in-system and clause (5)'s representation problem
     becomes the next question. NOT RUN this session.
-  Re-check due: 2026-12-06 (Monthly) [re-checked by 15d 2026-09-13 — BOUNDED CATCH-UP for the missed 2026-09-06 monthly run; re-queued in for_lit_search.md. Status left ACTIVE; 15d does not disposition.] [re-checked by 15d 2026-10-04 (was due 2026-10-04); re-queued in for_lit_search.md] [re-checked by 15d 2026-11-01 (was due 2026-11-01); re-queued in for_lit_search.md]
+  Re-check due: 2027-01-03 (Monthly) [re-checked by 15d 2026-09-13 — BOUNDED CATCH-UP for the missed 2026-09-06 monthly run; re-queued in for_lit_search.md. Status left ACTIVE; 15d does not disposition.] [re-checked by 15d 2026-10-04 (was due 2026-10-04); re-queued in for_lit_search.md] [re-checked by 15d 2026-11-01 (was due 2026-11-01); re-queued in for_lit_search.md] [re-checked by 15d 2026-12-06 (was due 2026-12-06); re-queued in for_lit_search.md]
   Status: ACTIVE
   PROVENANCE:
     Origin: 14b
@@ -3510,7 +3510,7 @@ PREMISE-145:
     the bandwagon signature; (iii) for every instance where a run withheld its own figure citing an
     instrument fault, check whether the fault was documented BEFORE or AFTER the disagreement was
     observed. NOT RUN this session.
-  Re-check due: 2026-12-06 (Monthly) [re-checked by 15d 2026-09-13 — BOUNDED CATCH-UP for the missed 2026-09-06 monthly run; re-queued in for_lit_search.md. Status left ACTIVE; 15d does not disposition.] [re-checked by 15d 2026-10-04 (was due 2026-10-04); re-queued in for_lit_search.md] [re-checked by 15d 2026-11-01 (was due 2026-11-01); re-queued in for_lit_search.md]
+  Re-check due: 2027-01-03 (Monthly) [re-checked by 15d 2026-09-13 — BOUNDED CATCH-UP for the missed 2026-09-06 monthly run; re-queued in for_lit_search.md. Status left ACTIVE; 15d does not disposition.] [re-checked by 15d 2026-10-04 (was due 2026-10-04); re-queued in for_lit_search.md] [re-checked by 15d 2026-11-01 (was due 2026-11-01); re-queued in for_lit_search.md] [re-checked by 15d 2026-12-06 (was due 2026-12-06); re-queued in for_lit_search.md]
   Status: ACTIVE
   PROVENANCE:
     Origin: 14b
@@ -3658,7 +3658,7 @@ PREMISE-146:
     class (i) dominating quantifies the misattribution; no change across all disclosures confirms
     there is no feedback channel and the disclosures are ritual in the normalisation sense. NOT RUN
     this session.
-  Re-check due: 2026-12-06 (Monthly) [re-checked by 15d 2026-09-13 — BOUNDED CATCH-UP for the missed 2026-09-06 monthly run; re-queued in for_lit_search.md. Status left ACTIVE; 15d does not disposition.] [re-checked by 15d 2026-10-04 (was due 2026-10-04); re-queued in for_lit_search.md] [re-checked by 15d 2026-11-01 (was due 2026-11-01); re-queued in for_lit_search.md]
+  Re-check due: 2027-01-03 (Monthly) [re-checked by 15d 2026-09-13 — BOUNDED CATCH-UP for the missed 2026-09-06 monthly run; re-queued in for_lit_search.md. Status left ACTIVE; 15d does not disposition.] [re-checked by 15d 2026-10-04 (was due 2026-10-04); re-queued in for_lit_search.md] [re-checked by 15d 2026-11-01 (was due 2026-11-01); re-queued in for_lit_search.md] [re-checked by 15d 2026-12-06 (was due 2026-12-06); re-queued in for_lit_search.md]
   Status: ACTIVE
   PROVENANCE:
     Origin: 14b
@@ -3801,7 +3801,7 @@ PREMISE-147:
     is confirmed exactly and the Goodhart risk is live. (iii) Check whether any item has been in the
     queue longer than the oldest item was when the queue stood at 34 — if so the growth is not
     turnover, it is sedimentation. NOT RUN this session.
-  Re-check due: 2026-12-06 (Monthly) [re-checked by 15d 2026-09-13 — BOUNDED CATCH-UP for the missed 2026-09-06 monthly run; re-queued in for_lit_search.md. Status left ACTIVE; 15d does not disposition.] [re-checked by 15d 2026-10-04 (was due 2026-10-04); re-queued in for_lit_search.md] [re-checked by 15d 2026-11-01 (was due 2026-11-01); re-queued in for_lit_search.md]
+  Re-check due: 2027-01-03 (Monthly) [re-checked by 15d 2026-09-13 — BOUNDED CATCH-UP for the missed 2026-09-06 monthly run; re-queued in for_lit_search.md. Status left ACTIVE; 15d does not disposition.] [re-checked by 15d 2026-10-04 (was due 2026-10-04); re-queued in for_lit_search.md] [re-checked by 15d 2026-11-01 (was due 2026-11-01); re-queued in for_lit_search.md] [re-checked by 15d 2026-12-06 (was due 2026-12-06); re-queued in for_lit_search.md]
   Status: ACTIVE
   PROVENANCE:
     Origin: 14b
@@ -3939,7 +3939,7 @@ PREMISE-148:
     machinery-directed or content-directed to confirm the ~1,460-to-few ratio, then compute the same
     ratio for ERRORS ACTUALLY FOUND — if machinery audits find errors at a far lower rate per item
     than the content sample, audit effort is demonstrably misallocated. NOT RUN this session.
-  Re-check due: 2026-12-06 (Monthly) [re-checked by 15d 2026-09-13 — BOUNDED CATCH-UP for the missed 2026-09-06 monthly run; re-queued in for_lit_search.md. Status left ACTIVE; 15d does not disposition.] [re-checked by 15d 2026-10-04 (was due 2026-10-04); re-queued in for_lit_search.md] [re-checked by 15d 2026-11-01 (was due 2026-11-01); re-queued in for_lit_search.md]
+  Re-check due: 2027-01-03 (Monthly) [re-checked by 15d 2026-09-13 — BOUNDED CATCH-UP for the missed 2026-09-06 monthly run; re-queued in for_lit_search.md. Status left ACTIVE; 15d does not disposition.] [re-checked by 15d 2026-10-04 (was due 2026-10-04); re-queued in for_lit_search.md] [re-checked by 15d 2026-11-01 (was due 2026-11-01); re-queued in for_lit_search.md] [re-checked by 15d 2026-12-06 (was due 2026-12-06); re-queued in for_lit_search.md]
   Status: ACTIVE
   PROVENANCE:
     Origin: 14b
@@ -4062,7 +4062,7 @@ PREMISE-150:
   Applicable to: every QC/fidelity/detector metric in this system, including the janitor and
     fidelity_check.py; and to any future claim that a batch "passed".
   Operational consequence: adequacy claims require SEEDED defects, not observed pass rates.
-  Re-check due: 2026-12-06 (Monthly) [re-checked by 15d 2026-10-04 (was due 2026-09-10); re-queued in for_lit_search.md] [re-checked by 15d 2026-11-01 (was due 2026-11-01); re-queued in for_lit_search.md]
+  Re-check due: 2027-01-03 (Monthly) [re-checked by 15d 2026-10-04 (was due 2026-09-10); re-queued in for_lit_search.md] [re-checked by 15d 2026-11-01 (was due 2026-11-01); re-queued in for_lit_search.md] [re-checked by 15d 2026-12-06 (was due 2026-12-06); re-queued in for_lit_search.md]
   Status: ACTIVE
 
 PREMISE-151:
@@ -4085,7 +4085,7 @@ PREMISE-151:
     cost — is supported but is a separate claim, and is NOT incorporated here.
   Reflexive note, per the premise itself: THIS RUN discloses a token-budget breach and an independence
     limitation. Under PREMISE-151 those disclosures do not make the conditions managed.
-  Re-check due: 2026-12-06 (Monthly) [re-checked by 15d 2026-10-04 (was due 2026-09-10); re-queued in for_lit_search.md] [re-checked by 15d 2026-11-01 (was due 2026-11-01); re-queued in for_lit_search.md]
+  Re-check due: 2027-01-03 (Monthly) [re-checked by 15d 2026-10-04 (was due 2026-09-10); re-queued in for_lit_search.md] [re-checked by 15d 2026-11-01 (was due 2026-11-01); re-queued in for_lit_search.md] [re-checked by 15d 2026-12-06 (was due 2026-12-06); re-queued in for_lit_search.md]
   Status: ACTIVE
 
 PREMISE-152:
@@ -4108,7 +4108,7 @@ PREMISE-152:
     proposal to add debate rounds.
   OPEN and NOT settled by this premise: whether C2A2's tradition ensemble is in fact heterogeneous and
     guided in the sense the literature means. Carried at MONITOR-512.
-  Re-check due: 2026-12-06 (Monthly) [re-checked by 15d 2026-10-04 (was due 2026-09-10); re-queued in for_lit_search.md] [re-checked by 15d 2026-11-01 (was due 2026-11-01); re-queued in for_lit_search.md]
+  Re-check due: 2027-01-03 (Monthly) [re-checked by 15d 2026-10-04 (was due 2026-09-10); re-queued in for_lit_search.md] [re-checked by 15d 2026-11-01 (was due 2026-11-01); re-queued in for_lit_search.md] [re-checked by 15d 2026-12-06 (was due 2026-12-06); re-queued in for_lit_search.md]
   Status: ACTIVE
 
   Consistency check performed against this register: NO CONTRADICTIONS FOUND. PREMISE-152 is the first
@@ -4169,7 +4169,7 @@ PREMISE-153:
     days earlier.
   OPEN and NOT settled by this premise: whether the 191 paths named in the originating item are in
     fact on ephemeral storage. Carried at MONITOR-520.
-  Re-check due: 2026-12-06 (Monthly) [re-checked by 15d 2026-10-04 (was due 2026-09-12); re-queued in for_lit_search.md] [re-checked by 15d 2026-11-01 (was due 2026-11-01); re-queued in for_lit_search.md]
+  Re-check due: 2027-01-03 (Monthly) [re-checked by 15d 2026-10-04 (was due 2026-09-12); re-queued in for_lit_search.md] [re-checked by 15d 2026-11-01 (was due 2026-11-01); re-queued in for_lit_search.md] [re-checked by 15d 2026-12-06 (was due 2026-12-06); re-queued in for_lit_search.md]
   Status: ACTIVE
 
   Consistency check performed against this register: NO CONTRADICTIONS FOUND, but SIX NEAR-DUPLICATES
@@ -4280,7 +4280,7 @@ PREMISE-154:
     those, the fraction whose condition has already changed. Statable conditions present and few
     changed -> the remedy is annotation and this premise is cheap to satisfy. Conditions largely
     absent -> the placement defect is confirmed directly. In-house, bounded.
-  Re-check due: 2026-12-06 (Monthly) [re-checked by 15d 2026-10-04 (was due 2026-09-13); re-queued in for_lit_search.md] [re-checked by 15d 2026-11-01 (was due 2026-11-01); re-queued in for_lit_search.md]
+  Re-check due: 2027-01-03 (Monthly) [re-checked by 15d 2026-10-04 (was due 2026-09-13); re-queued in for_lit_search.md] [re-checked by 15d 2026-11-01 (was due 2026-11-01); re-queued in for_lit_search.md] [re-checked by 15d 2026-12-06 (was due 2026-12-06); re-queued in for_lit_search.md]
   Status: ACTIVE
 
 PREMISE-155:
@@ -4337,7 +4337,7 @@ PREMISE-155:
     resolve to different files — is already queued as ASSUMPTION-1024 in the same 2026-08-12 intake.
     It is not re-queued as a MONITOR. Answering it confirms or refutes the incident; it does not bear
     on the premise, which is architectural.
-  Re-check due: 2026-12-06 (Monthly) [re-checked by 15d 2026-10-04 (was due 2026-09-13); re-queued in for_lit_search.md] [re-checked by 15d 2026-11-01 (was due 2026-11-01); re-queued in for_lit_search.md]
+  Re-check due: 2027-01-03 (Monthly) [re-checked by 15d 2026-10-04 (was due 2026-09-13); re-queued in for_lit_search.md] [re-checked by 15d 2026-11-01 (was due 2026-11-01); re-queued in for_lit_search.md] [re-checked by 15d 2026-12-06 (was due 2026-12-06); re-queued in for_lit_search.md]
   Status: ACTIVE
 
 PREMISE-156:
@@ -4411,7 +4411,7 @@ PREMISE-156:
     is no IS the exposure and is measurable today. Sharper variant: corrupt one such key in a scratch
     copy and run the full static-check suite; the number of checks that still pass is the empirical
     measure of how much of this system's verification sits downstream of a single unverified claim.
-  Re-check due: 2026-11-13 (Quarterly)
+  Re-check due: 2027-03-07 (Quarterly) [re-checked by 15d 2026-12-06 (was due 2026-11-13); re-queued in for_lit_search.md]
   Status: ACTIVE
 
 PREMISE-157:
@@ -4475,7 +4475,7 @@ PREMISE-157:
     the useful measurement is WHEN, which localises the failure to a run rather than to a policy. Run
     the same test on the last twenty changes that produced no DECISION; that fraction is the real size
     of the gap and is almost certainly far smaller than "every change requiring no new tooling."
-  Re-check due: 2026-12-06 (Monthly — monthly rather than quarterly because the sequencing condition [re-checked by 15d 2026-10-04 (was due 2026-09-13); re-queued in for_lit_search.md] [re-checked by 15d 2026-11-01 (was due 2026-11-01); re-queued in for_lit_search.md]
+  Re-check due: 2027-01-03 (Monthly — monthly rather than quarterly because the sequencing condition [re-checked by 15d 2026-10-04 (was due 2026-09-13); re-queued in for_lit_search.md] [re-checked by 15d 2026-11-01 (was due 2026-11-01); re-queued in for_lit_search.md] [re-checked by 15d 2026-12-06 (was due 2026-12-06); re-queued in for_lit_search.md]
     above depends on the unresolved state of REVISE-323)
   Status: ACTIVE
 
@@ -4552,7 +4552,7 @@ PREMISE-158:
     claims — a COUPLING between directional remedies — and is worth pursuing on its own terms. Note
     per PREMISE-140/777 that the counts "four" and "four" are unmarked agent self-reports; nothing
     above depends on the numbers, only on the opposite polarity of the two findings.
-  Re-check due: 2026-12-06 (Monthly) [re-checked by 15d 2026-10-04 (was due 2026-09-13); re-queued in for_lit_search.md] [re-checked by 15d 2026-11-01 (was due 2026-11-01); re-queued in for_lit_search.md]
+  Re-check due: 2027-01-03 (Monthly) [re-checked by 15d 2026-10-04 (was due 2026-09-13); re-queued in for_lit_search.md] [re-checked by 15d 2026-11-01 (was due 2026-11-01); re-queued in for_lit_search.md] [re-checked by 15d 2026-12-06 (was due 2026-12-06); re-queued in for_lit_search.md]
   Status: ACTIVE
 
   Consistency check performed against this register for all five: NO CONTRADICTIONS FOUND. ONE TENSION
@@ -4623,7 +4623,7 @@ PREMISE-159:
     service rate as ZERO, which is blockage, not starvation. Aging must NOT be recommended here.
     (c) 15a's sources for sensor self-diagnostics are patent- and trade-grade; the standards line is the
     load-bearing one.
-  Re-check due: 2026-12-06 (Monthly — instrument-directed premises are re-checked monthly per 15d) [re-checked by 15d 2026-10-04 (was due 2026-09-14); re-queued in for_lit_search.md] [re-checked by 15d 2026-11-01 (was due 2026-11-01); re-queued in for_lit_search.md]
+  Re-check due: 2027-01-03 (Monthly — instrument-directed premises are re-checked monthly per 15d) [re-checked by 15d 2026-10-04 (was due 2026-09-14); re-queued in for_lit_search.md] [re-checked by 15d 2026-11-01 (was due 2026-11-01); re-queued in for_lit_search.md] [re-checked by 15d 2026-12-06 (was due 2026-12-06); re-queued in for_lit_search.md]
   Status: ACTIVE
 
 PREMISE-160:
@@ -4663,7 +4663,7 @@ PREMISE-160:
     searched — the clinical-to-software transfer underpinning its lead sources is assumed, not shown.
   NAMED TEST, one command: re-run one failing fixture with a WARM cache. If it still fails, the account
     is refuted; if it passes, the account is discharged. Either outcome closes the item.
-  Re-check due: 2026-11-14 (Quarterly)
+  Re-check due: 2027-03-07 (Quarterly) [re-checked by 15d 2026-12-06 (was due 2026-11-14); re-queued in for_lit_search.md]
   Status: ACTIVE
 
 PREMISE-161:
@@ -4711,7 +4711,7 @@ PREMISE-161:
   CROSS-ITEM LEAD, from 15b's 797 file: check whether the four DB sizings and seven queue counts were
     taken at DIFFERENT TIMES OF DAY. If so the disagreement may be TEMPORAL rather than instrumental
     and this premise's remedy changes to the as-of stamp of PREMISE-165.
-  Re-check due: 2026-11-14 (Quarterly)
+  Re-check due: 2027-03-07 (Quarterly) [re-checked by 15d 2026-12-06 (was due 2026-11-14); re-queued in for_lit_search.md]
   Status: ACTIVE
 
 PREMISE-162:
@@ -4759,7 +4759,7 @@ PREMISE-162:
   CHEAPEST REMEDY, both directions converge: SEEDED DEFECTS — the only residual-defect estimator that
     works with a single auditor. Second choice, one independent reader working ALONE (not in a meeting),
     whose overlap with the self-audit would produce this project's first capture-recapture estimate.
-  Re-check due: 2026-12-06 (Monthly — the quantitative half is expected to move) [re-checked by 15d 2026-10-04 (was due 2026-09-14); re-queued in for_lit_search.md] [re-checked by 15d 2026-11-01 (was due 2026-11-01); re-queued in for_lit_search.md]
+  Re-check due: 2027-01-03 (Monthly — the quantitative half is expected to move) [re-checked by 15d 2026-10-04 (was due 2026-09-14); re-queued in for_lit_search.md] [re-checked by 15d 2026-11-01 (was due 2026-11-01); re-queued in for_lit_search.md] [re-checked by 15d 2026-12-06 (was due 2026-12-06); re-queued in for_lit_search.md]
   Status: ACTIVE
 
 PREMISE-163:
@@ -4799,7 +4799,7 @@ PREMISE-163:
   Related: PREMISE-026 (unowned work is an accountability defect), PREMISE-118 (a named defect triggers
     a retrospective obligation — which retirement without a successor would ORPHAN), PREMISE-143.3 (an
     instrument-defect record is not closable by the run that filed it).
-  Re-check due: 2026-11-14 (Quarterly)
+  Re-check due: 2027-03-07 (Quarterly) [re-checked by 15d 2026-12-06 (was due 2026-11-14); re-queued in for_lit_search.md]
   Status: ACTIVE
 
 PREMISE-164:
@@ -4844,7 +4844,7 @@ PREMISE-164:
     Four "no"s confirms the addressing claim in-system and makes the remedy a task-file edit.
   DO NOT PROPAGATE: arXiv:2605.24579 ("WhenLoss"), cited in 15b's 795 file, is UNVERIFIED — title seen
     only in a result listing and the abstract fetch was blocked. It is quarantined here.
-  Re-check due: 2026-11-14 (Quarterly)
+  Re-check due: 2027-03-07 (Quarterly) [re-checked by 15d 2026-12-06 (was due 2026-11-14); re-queued in for_lit_search.md]
   Status: ACTIVE
 
 PREMISE-165:
@@ -4889,7 +4889,7 @@ PREMISE-165:
   IN-HOUSE TEST (15a): for each scheduled run, list which other run's output it reads and whether its
     trigger is that run's completion or the clock. Every "clock" entry is a place where a daily
     assertion is true by construction rather than by measurement.
-  Re-check due: 2026-11-14 (Quarterly)
+  Re-check due: 2027-03-07 (Quarterly) [re-checked by 15d 2026-12-06 (was due 2026-11-14); re-queued in for_lit_search.md]
   Status: ACTIVE
 
 --------------------------------------------------------------------------------
@@ -5574,7 +5574,7 @@ PREMISE-176:
     review is a filter of unknown and probably poor sensitivity against a by-construction defect that
     looks correct on its face. PREMISE-073 remains ACTIVE and citable; any agent citing it for an
     IRREVERSIBLE action must cite PREMISE-176 alongside it. Flagged for Tom under REVISE-348.
-  Re-check due: 2026-11-18 (Quarterly)
+  Re-check due: 2027-03-07 (Quarterly) [re-checked by 15d 2026-12-06 (was due 2026-11-18); re-queued in for_lit_search.md]
   Status: ACTIVE
 
 PREMISE-177:
@@ -5606,7 +5606,7 @@ PREMISE-177:
   Confidence: Moderate
   Applicable to: the diagnosis fields of every register; incident and streak records; any agent that
     reads a recorded cause instead of re-deriving it; 14a/14b intake.
-  Re-check due: 2026-11-18 (Quarterly)
+  Re-check due: 2027-03-07 (Quarterly) [re-checked by 15d 2026-12-06 (was due 2026-11-18); re-queued in for_lit_search.md]
   Status: ACTIVE
 
 PREMISE-178:
@@ -5644,7 +5644,7 @@ PREMISE-178:
     different axis: it holds whatever the lexical instrument's error profile turns out to be, because a
     perfectly-recalled, perfectly-precise lexical match still carries no sign. Any agent citing
     PREMISE-178 near PREMISE-042 or PREMISE-043 must cite the notice as well.
-  Re-check due: 2026-11-18 (Quarterly)
+  Re-check due: 2027-03-07 (Quarterly) [re-checked by 15d 2026-12-06 (was due 2026-11-18); re-queued in for_lit_search.md]
   Status: ACTIVE
 
 --------------------------------------------------------------------------------
@@ -5722,7 +5722,7 @@ PREMISE-179:
   Confidence: Moderate
   Applicable to: for_lit_search.md intake accounting; every backlog figure this pipeline reports; any
     regex-defined reader used as a coordination interface between agents.
-  Re-check due: 2026-12-06 (Monthly, 15d) [re-checked by 15d 2026-10-04 (was due 2026-09-19); re-queued in for_lit_search.md] [re-checked by 15d 2026-11-01 (was due 2026-11-01); re-queued in for_lit_search.md]
+  Re-check due: 2027-01-03 (Monthly, 15d) [re-checked by 15d 2026-10-04 (was due 2026-09-19); re-queued in for_lit_search.md] [re-checked by 15d 2026-11-01 (was due 2026-11-01); re-queued in for_lit_search.md] [re-checked by 15d 2026-12-06 (was due 2026-12-06); re-queued in for_lit_search.md]
   Status: ACTIVE
   Filed from: lit_search_results/for/ASSUMPTION-1149_for.md and against/ASSUMPTION-1149_against.md
   Related: G1 systemic flag; REVISE-362 (PRESUMPTION-841, absence-recording).
@@ -5762,7 +5762,7 @@ PREMISE-180:
     ("evidential weight of agreement scales with formational INDEPENDENCE; same-formation agreement is
     redundant-but-real signal — a smaller effective N — NOT near-chance noise"). That premise already
     carries the discount-not-nullity correction. No existing premise contradicted or overwritten.
-  Re-check due: 2026-12-06 (Monthly, 15d) [re-checked by 15d 2026-10-04 (was due 2026-09-19); re-queued in for_lit_search.md] [re-checked by 15d 2026-11-01 (was due 2026-11-01); re-queued in for_lit_search.md]
+  Re-check due: 2027-01-03 (Monthly, 15d) [re-checked by 15d 2026-10-04 (was due 2026-09-19); re-queued in for_lit_search.md] [re-checked by 15d 2026-11-01 (was due 2026-11-01); re-queued in for_lit_search.md] [re-checked by 15d 2026-12-06 (was due 2026-12-06); re-queued in for_lit_search.md]
   Status: ACTIVE
   Filed from: lit_search_results/for/ASSUMPTION-1150_for.md and against/ASSUMPTION-1150_against.md
   Related: REVISE-350; G3 systemic flag; PREMISE at ASSUMPTION-294.
@@ -5795,7 +5795,7 @@ PREMISE-181:
   Confidence: Moderate
   Applicable to: every agent script redirecting to a fixed /tmp path; fidelity_check.py and its class —
     this EXTENDS PREMISE minted from ASSUMPTION-1126 (2026-08-18) from one script to the general case.
-  Re-check due: 2026-12-06 (Monthly, 15d) [re-checked by 15d 2026-10-04 (was due 2026-09-19); re-queued in for_lit_search.md] [re-checked by 15d 2026-11-01 (was due 2026-11-01); re-queued in for_lit_search.md]
+  Re-check due: 2027-01-03 (Monthly, 15d) [re-checked by 15d 2026-10-04 (was due 2026-09-19); re-queued in for_lit_search.md] [re-checked by 15d 2026-11-01 (was due 2026-11-01); re-queued in for_lit_search.md] [re-checked by 15d 2026-12-06 (was due 2026-12-06); re-queued in for_lit_search.md]
   Status: ACTIVE
   Filed from: lit_search_results/for/ASSUMPTION-1152_for.md and against/ASSUMPTION-1152_against.md
   Related: REVISE-359 (PRESUMPTION-837, path-as-identity — the deeper form of the same defect);
@@ -6225,7 +6225,7 @@ PREMISE-184:
   Applicable to: all NOVELTY-FLAGs in the register and the agents that raise them (15a, 15b) and
     dispose of them (15c, 15d); MONITOR-502, whose flag is retracted and whose decision rule needs
     the repair recorded in DISPOSITION-799; the scheduler and its recurring tasks; metabolism regen.
-  Re-check due: 2026-11-23
+  Re-check due: 2027-03-07 [re-checked by 15d 2026-12-06 (was due 2026-11-23); re-queued in for_lit_search.md] [cadence word absent; read as Quarterly (validated 2026-08-25, first due 2026-11-23)]
   Status: ACTIVE
 
 --------------------------------------------------------------------------------
@@ -6302,7 +6302,7 @@ PREMISE-185:
   Confidence: Moderate (High on the existence of prior art; Moderate on transfer).
   Applicable to: the watchdog/task instrument pair; any future joint-state, reconciliation or
     disagreement field; MONITOR-511; agents that record cross-instrument findings in prose.
-  Re-check due: 2026-11-23
+  Re-check due: 2027-03-07 [re-checked by 15d 2026-12-06 (was due 2026-11-23); re-queued in for_lit_search.md] [cadence word absent; read as Quarterly (validated 2026-08-25, first due 2026-11-23)]
   Status: ACTIVE
 
 --------------------------------------------------------------------------------
@@ -6637,7 +6637,7 @@ PREMISE-187:
     readers) and the correlated-input premise at validated_premises ~4360 (a downstream check is
     structurally blind to an upstream fault); does not contradict any existing premise located in
     the consistency pass.
-  Re-check due: 2026-12-06 (Monthly — held short because the excluded limb is moving fast) [re-checked by 15d 2026-10-04 (was due 2026-09-28); re-queued in for_lit_search.md] [re-checked by 15d 2026-11-01 (was due 2026-11-01); re-queued in for_lit_search.md]
+  Re-check due: 2027-01-03 (Monthly — held short because the excluded limb is moving fast) [re-checked by 15d 2026-10-04 (was due 2026-09-28); re-queued in for_lit_search.md] [re-checked by 15d 2026-11-01 (was due 2026-11-01); re-queued in for_lit_search.md] [re-checked by 15d 2026-12-06 (was due 2026-12-06); re-queued in for_lit_search.md]
   Status: ACTIVE
 
 PREMISE-188:
@@ -6683,7 +6683,7 @@ PREMISE-188:
     grade. The 2026-08-26 run's 198 SNIPPET-ONLY markings are the ready case.
   Consistency: complements PREMISE-078 (register-then-look honesty) and PREMISE-133; no contradiction
     found with any existing premise in the consistency pass.
-  Re-check due: 2026-11-28 (Quarterly)
+  Re-check due: 2027-03-07 (Quarterly) [re-checked by 15d 2026-12-06 (was due 2026-11-28); re-queued in for_lit_search.md]
   Status: ACTIVE
 
 
@@ -6722,7 +6722,7 @@ PREMISE-189:
   Consistency check: run 2026-08-29 against validated_premises.md; no contradiction with any ACTIVE premise.
     DENOMINATOR DECLARED: check covered 78 of 118 premise IDs. PREMISE-001..043 are absent from the
     register (REVISE-242, open 39 days), so a contradiction with a missing premise would not be seen.
-  Re-check due: 2026-11-29 (Quarterly)
+  Re-check due: 2027-03-07 (Quarterly) [re-checked by 15d 2026-12-06 (was due 2026-11-29); re-queued in for_lit_search.md]
   Status: ACTIVE
   Disposition record: DISPOSITION-845 (lit_search_returns.md, 2026-08-29)
 
@@ -6757,7 +6757,7 @@ PREMISE-190:
     that places an action control beside a record.
   Consistency check: run 2026-08-29; no contradiction with any ACTIVE premise. Same declared denominator
     caveat as PREMISE-189 (78 of 118).
-  Re-check due: 2026-11-29 (Quarterly)
+  Re-check due: 2027-03-07 (Quarterly) [re-checked by 15d 2026-12-06 (was due 2026-11-29); re-queued in for_lit_search.md]
   Status: ACTIVE
   Disposition record: DISPOSITION-846 (lit_search_returns.md, 2026-08-29)
 
@@ -6781,7 +6781,7 @@ PREMISE-191:
   Applicable to:
     Any reported network/PRS count; morning email figures; ASSUMPTION-493/510, PRESUMPTION-514/528;
       outbound artifacts that quote a total.
-  Re-check due: 2026-11-30 (Quarterly via 15d)
+  Re-check due: 2027-03-07 (Quarterly via 15d) [re-checked by 15d 2026-12-06 (was due 2026-11-30); re-queued in for_lit_search.md]
   Status: ACTIVE
   PROVENANCE: Origin 14a · Chain [14a → 15a, 15b → 15c] · DISPOSITION-851 · Evidence grade: snippet-level only
 
@@ -6801,7 +6801,7 @@ PREMISE-192:
   Applicable to:
     Agent 15c disposition procedure; all cross-agent conflict resolution; the disposition records in this
       file, including those written today.
-  Re-check due: 2026-11-30 (Quarterly via 15d)
+  Re-check due: 2027-03-07 (Quarterly via 15d) [re-checked by 15d 2026-12-06 (was due 2026-11-30); re-queued in for_lit_search.md]
   Status: ACTIVE
   PROVENANCE: Origin 14a · Chain [14a → 15a, 15b → 15c] · DISPOSITION-853 · Evidence grade: snippet-level only
 
@@ -6821,7 +6821,7 @@ PREMISE-193:
   Applicable to:
     Phase 0 and all agent intake channels; ASSUMPTION-492/PRESUMPTION-515; monitor design generally;
       relates to open systemic-risk flags G1 and G2.
-  Re-check due: 2026-12-06 (Monthly via 15d) [re-checked by 15d 2026-10-04 (was due 2026-09-30); re-queued in for_lit_search.md] [re-checked by 15d 2026-11-01 (was due 2026-11-01); re-queued in for_lit_search.md]
+  Re-check due: 2027-01-03 (Monthly via 15d) [re-checked by 15d 2026-10-04 (was due 2026-09-30); re-queued in for_lit_search.md] [re-checked by 15d 2026-11-01 (was due 2026-11-01); re-queued in for_lit_search.md] [re-checked by 15d 2026-12-06 (was due 2026-12-06); re-queued in for_lit_search.md]
   Status: ACTIVE
   PROVENANCE: Origin 14b · Chain [14b → 15a, 15b → 15c] · DISPOSITION-862 · Evidence grade: snippet-level only
 
@@ -6862,7 +6862,7 @@ PREMISE-194:
     LOSSY and DERIVATIVE precisely because of this premise. The premise was applied to its own minting run.
   Applicable to: incident narratives; 14a/14b extraction from recollection rather than artefact; any
     disposition citing "the agent reported that..."; Agent 16's follow-through verification.
-  Re-check due: 2026-11-30 (Quarterly)
+  Re-check due: 2027-03-07 (Quarterly) [re-checked by 15d 2026-12-06 (was due 2026-11-30); re-queued in for_lit_search.md]
   Status: ACTIVE
 
 PREMISE-195:
@@ -6894,7 +6894,7 @@ PREMISE-195:
     legitimately change every run a naive checksum baseline alarms constantly. The transfer requires design
     work the sources do not supply. See REVISE-417 for the specific proposal (per-run manifest + diff).
   Applicable to: all register writes; the daily/weekly scheduled agents; any run that reports success.
-  Re-check due: 2026-12-06 (Monthly — elevated cadence; this is the estate's highest-rated open risk) [re-checked by 15d 2026-10-04 (was due 2026-09-30); re-queued in for_lit_search.md] [re-checked by 15d 2026-11-01 (was due 2026-11-01); re-queued in for_lit_search.md]
+  Re-check due: 2027-01-03 (Monthly — elevated cadence; this is the estate's highest-rated open risk) [re-checked by 15d 2026-10-04 (was due 2026-09-30); re-queued in for_lit_search.md] [re-checked by 15d 2026-11-01 (was due 2026-11-01); re-queued in for_lit_search.md] [re-checked by 15d 2026-12-06 (was due 2026-12-06); re-queued in for_lit_search.md]
   Status: ACTIVE
 
 PREMISE-196:
@@ -6921,7 +6921,7 @@ PREMISE-196:
     nothing about whether the boundary is drawable, which is PRESUMPTION-902 (CHALLENGED Strong, REVISE-420).
   Applicable to: agent tool-grant design estate-wide; ASSUMPTION-1235's remedy (REVISE-419); scheduled-agent
     configuration for Agents 15d and 16.
-  Re-check due: 2026-12-06 (Monthly — flagged for 15d because the sourcing is thin and recent; if [re-checked by 15d 2026-10-04 (was due 2026-09-30); re-queued in for_lit_search.md] [re-checked by 15d 2026-11-01 (was due 2026-11-01); re-queued in for_lit_search.md]
+  Re-check due: 2027-01-03 (Monthly — flagged for 15d because the sourcing is thin and recent; if [re-checked by 15d 2026-10-04 (was due 2026-09-30); re-queued in for_lit_search.md] [re-checked by 15d 2026-11-01 (was due 2026-11-01); re-queued in for_lit_search.md] [re-checked by 15d 2026-12-06 (was due 2026-12-06); re-queued in for_lit_search.md]
     arXiv:2605.18414 fails verification, drop confidence to Weak and re-open)
   Status: ACTIVE
 
@@ -6962,7 +6962,7 @@ PREMISE-197:
     (ASSUMPTION-1246 / MONITOR-590); the 2/3 consensus machinery; the 15a/15b independence discount itself;
     and the accelerator's core measurement problem — what counts as evidence that richly-informed
     perspectives have genuinely converged rather than shared a prior.
-  Re-check due: 2026-11-30 (Quarterly)
+  Re-check due: 2027-03-07 (Quarterly) [re-checked by 15d 2026-12-06 (was due 2026-11-30); re-queued in for_lit_search.md]
   Status: ACTIVE
 
 
@@ -7039,7 +7039,7 @@ PREMISE-198:
     environments BioShocking compromised, and LayerX reports that Anthropic's patch to the Claude
     extension did not hold. This premise is not a precaution against a modelled risk; it is the
     standing posture for a demonstrated one.
-  Re-check due: 2026-12-06 (Monthly - justified by the pace of change in this literature, which [re-checked by 15d 2026-10-04 (was due 2026-10-04); re-queued in for_lit_search.md] [re-checked by 15d 2026-11-01 (was due 2026-11-01); re-queued in for_lit_search.md]
+  Re-check due: 2027-01-03 (Monthly - justified by the pace of change in this literature, which [re-checked by 15d 2026-10-04 (was due 2026-10-04); re-queued in for_lit_search.md] [re-checked by 15d 2026-11-01 (was due 2026-11-01); re-queued in for_lit_search.md] [re-checked by 15d 2026-12-06 (was due 2026-12-06); re-queued in for_lit_search.md]
     rendered the April-2026 baseline materially out of date within four months, NOT by weakness in
     the premise)
   Status: ACTIVE
@@ -7127,7 +7127,7 @@ PREMISE-199:
     negative fixture derived from the guard's STATED PURPOSE without reading its implementation, and run
     it. The fraction that fail is the escape rate the pair missed. Above ~10% the pair is a wiring check,
     not an adoption gate.
-  Re-check due: 2026-12-06 (Monthly) [re-checked by 15d 2026-11-01 (was due 2026-10-08); re-queued in for_lit_search.md]
+  Re-check due: 2027-01-03 (Monthly) [re-checked by 15d 2026-11-01 (was due 2026-10-08); re-queued in for_lit_search.md] [re-checked by 15d 2026-12-06 (was due 2026-12-06); re-queued in for_lit_search.md]
   Status: ACTIVE
   PROVENANCE: Origin 14a; Chain [14a -> 15a, 15b -> 15c]; DISPOSITION-913
 
@@ -7205,7 +7205,7 @@ PREMISE-200:
     vault now and again after the next daily run; compare (a) mtime-changed, (b) hash-changed, (c) their
     intersection. |a \ b| / |a| is the false-positive rate of every "Changes Detected" line the changelog
     has printed. Run it against the 09-07 22:00 batch specifically using any pre-batch snapshot.
-  Re-check due: 2026-12-06 (Monthly) [re-checked by 15d 2026-11-01 (was due 2026-10-08); re-queued in for_lit_search.md]
+  Re-check due: 2027-01-03 (Monthly) [re-checked by 15d 2026-11-01 (was due 2026-10-08); re-queued in for_lit_search.md] [re-checked by 15d 2026-12-06 (was due 2026-12-06); re-queued in for_lit_search.md]
   Status: ACTIVE
   PROVENANCE: Origin 14b; Chain [14b -> 15a, 15b -> 15c]; DISPOSITION-914
 
@@ -7338,7 +7338,7 @@ PREMISE-202:
   Applicable to: ASSUMPTION-1294 and the class of unguarded destructive operations (see REVISE-446);
     14b's intake criteria; any future incident-rate claim made by this estate; PREMISE-195's in-house
     series.
-  Re-check due: 2026-12-06 (Monthly — elevated from the default because a live exposure is attached). [re-checked by 15d 2026-11-01 (was due 2026-10-10); re-queued in for_lit_search.md]
+  Re-check due: 2027-01-03 (Monthly — elevated from the default because a live exposure is attached). [re-checked by 15d 2026-11-01 (was due 2026-10-10); re-queued in for_lit_search.md] [re-checked by 15d 2026-12-06 (was due 2026-12-06); re-queued in for_lit_search.md]
   Status: ACTIVE
 
 PREMISE-203:
@@ -7396,7 +7396,7 @@ PREMISE-203:
   Applicable to: the morning report and every spoken or chat-delivered status summary; PREMISE-109's
     health-claim rule, which this extends to speech; PREMISE-194 and PREMISE-195, whose channel scope
     this settles; any agent terminal report.
-  Re-check due: 2026-12-06 (Monthly — matching PREMISE-195's elevated cadence, with which it is jointly [re-checked by 15d 2026-11-01 (was due 2026-10-10); re-queued in for_lit_search.md]
+  Re-check due: 2027-01-03 (Monthly — matching PREMISE-195's elevated cadence, with which it is jointly [re-checked by 15d 2026-11-01 (was due 2026-10-10); re-queued in for_lit_search.md] [re-checked by 15d 2026-12-06 (was due 2026-12-06); re-queued in for_lit_search.md]
     re-triggered).
   Status: ACTIVE
 
@@ -7619,7 +7619,7 @@ PREMISE-205:
   Applicable to: Agents 14a and 14b (intake schema); Agents 15a, 15b and 15c (every item received
     carrying a pre-check claim); `for_lit_search.md`; every standing "no covering premise found" claim
     in the queue, all of which are uncalibrated until re-run under clause (3).
-  Re-check due: 2026-12-06 (Monthly — the rate is expected to move quickly once the schema changes, and [re-checked by 15d 2026-11-01 (was due 2026-10-14); re-queued in for_lit_search.md]
+  Re-check due: 2027-01-03 (Monthly — the rate is expected to move quickly once the schema changes, and [re-checked by 15d 2026-11-01 (was due 2026-10-14); re-queued in for_lit_search.md] [re-checked by 15d 2026-12-06 (was due 2026-12-06); re-queued in for_lit_search.md]
     a premise about an instrument should be re-checked as soon as the instrument is altered)
   Status: ACTIVE
 
@@ -7913,7 +7913,7 @@ PREMISE-216:
   Confidence: Moderate
   Applicable to: 15a/15b design; REVISE-483; PREMISE-004 as applied to this pipeline; any same-model
     reviewer/QC pair.
-  Re-check due: 2026-12-06 (Monthly — structural to the pipeline) [re-checked by 15d 2026-11-01 (was due 2026-10-23); re-queued in for_lit_search.md]
+  Re-check due: 2027-01-03 (Monthly — structural to the pipeline) [re-checked by 15d 2026-11-01 (was due 2026-10-23); re-queued in for_lit_search.md] [re-checked by 15d 2026-12-06 (was due 2026-12-06); re-queued in for_lit_search.md]
   Status: ACTIVE
   Consistency flag: in tension with PREMISE-004's use for 15a/15b convergence. Not overwritten; flagged
     with REVISE-483 for Tom.
@@ -8175,7 +8175,7 @@ PREMISE-229:
   Challenges noted: Lykouris & Weng arXiv:2402.12237 [abstract] (review delay is endogenous to admission; the control belongs upstream); M/M/1+M reneging results arXiv:1903.06870 [search-result; 15b's inference] (silent loss, not unbounded depth); Parasuraman & Manzey 2010 Hum Factors [abstract summaries] and Skitka et al. 1999 [figures second-hand] ("reviewer present" is not itself safe). Folded in as the scope guard. No source measures an agent-to-human escalation queue directly; all support is analogical.
   Confidence: Moderate
   Applicable to: every "the hold is yours" / AWAITING TOM path; revision_flags.md intake; MONITOR entries that "need Tom" (e.g. MONITOR-688/OPEN-208, MONITOR-629, -669, -670); REVISE-516 (uptake line), REVISE-517 (deferred check = NOT-DONE); OPEN-259; PREMISE-183 (a filed flag is a live obligation).
-  Re-check due: 2026-12-06 (Monthly; via 15d) [re-checked by 15d 2026-11-01 (was due 2026-11-01); re-queued in for_lit_search.md]
+  Re-check due: 2027-01-03 (Monthly; via 15d) [re-checked by 15d 2026-11-01 (was due 2026-11-01); re-queued in for_lit_search.md] [re-checked by 15d 2026-12-06 (was due 2026-12-06); re-queued in for_lit_search.md]
   Status: ACTIVE
   Consistency: checked against PREMISE-183, PREMISE-165 (wait-and-escalate on absence), PREMISE-100, REVISE-516, REVISE-517. No contradiction. It generalises PREMISE-165's "escalate on absence" to the case where the escalation target is itself absent.
   PROVENANCE: Origin: 14b | Chain: [14b → 15a, 15b → 15c → 15d → 15a, 15b (re-trigger cycle 1) → 15c] | Original item: PRESUMPTION-1101 | Item type: PRESUMPTION (unstated — surfaced by inference) | Transform at this step: Net evaluation and disposition | Current status: INCORPORATED (supersedes MONITOR-636)
@@ -8206,7 +8206,7 @@ PREMISE-231:
   Challenges noted: Huang et al. 2018 Panorama (heartbeat detectors caught 1/15 gray failures in 300 s) [abstract/snippet]; heartbeat is itself a proxy (SYSTEMIC-RISK 2026-10-13)
   Confidence: Moderate
   Applicable to: health checks across the estate; the false-alarm inbox check (ASSUMPTION-1779); daily_sync and metabolism monitors; PREMISE-208, -221
-  Re-check due: 2026-11-13 (Monthly); via 15d
+  Re-check due: 2027-01-03 (Monthly); via 15d [re-checked by 15d 2026-12-06 (was due 2026-11-13); re-queued in for_lit_search.md]
   Status: ACTIVE
   Consistency: checked against PREMISE-100, -159, -200, -208, -221. No contradiction; makes the ladder explicit.
   PROVENANCE: Origin: 14a | Chain: [14a → 15a, 15b → 15c] | Original item: ASSUMPTION-1778 | Item type: ASSUMPTION (stated) | Transform at this step: Net evaluation and disposition | Current status: INCORPORATED
@@ -8221,7 +8221,7 @@ PREMISE-232:
   Challenges noted: Prasad et al. 2015 (52% of surrogate–survival correlations weak) [abstract]; 15b steelman: validation is mechanism-bound and decays
   Confidence: Moderate
   Applicable to: every remedy named in today's SYSTEMIC-RISK flag; PREMISE-231, -233; REVISE-493 carry-forward conditions; PREMISE-124
-  Re-check due: 2026-11-13 (Monthly); via 15d
+  Re-check due: 2027-01-03 (Monthly); via 15d [re-checked by 15d 2026-12-06 (was due 2026-11-13); re-queued in for_lit_search.md]
   Status: ACTIVE
   Consistency: checked against PREMISE-124 (external baseline), PREMISE-230. No contradiction; generalises PREMISE-124 from self-measurement to any proxy.
   PROVENANCE: Origin: 14b | Chain: [14b → 15a, 15b → 15c] | Original item: PRESUMPTION-1124 | Item type: PRESUMPTION (unstated — surfaced by inference) | Transform at this step: Net evaluation and disposition | Current status: INCORPORATED
@@ -8236,7 +8236,7 @@ PREMISE-233:
   Challenges noted: Abstracts are adequate for screening (one comparison: 100% recall) [snippet, 15b]; evidence mostly biomedical; Thelwall 2026 finds less overstatement in humanities/social science; talk outlines not searched
   Confidence: Moderate
   Applicable to: carding pipeline; paper-response skill; research-suggestion agents; PREMISE-188
-  Re-check due: 2026-11-13 (Monthly); via 15d
+  Re-check due: 2027-01-03 (Monthly); via 15d [re-checked by 15d 2026-12-06 (was due 2026-11-13); re-queued in for_lit_search.md]
   Status: ACTIVE
   Consistency: checked against PREMISE-188 (qualifier travels with claim). No contradiction.
   PROVENANCE: Origin: 14a | Chain: [14a → 15a, 15b → 15c] | Original item: ASSUMPTION-1780 | Item type: ASSUMPTION (stated) | Transform at this step: Net evaluation and disposition | Current status: INCORPORATED
@@ -8251,7 +8251,7 @@ PREMISE-234:
   Challenges noted: Strong form ('erases') contradicted by Cymek & Manzey 2022; Cymek, Jahn & Manzey parallel-monitoring study found no significant gain in one setup; LLM-agent replication unverified
   Confidence: Moderate
   Applicable to: 15a/15b independence; any two-agent check; 'second opinion' passes by the same model; PREMISE-125, -166, -222
-  Re-check due: 2026-11-13 (Monthly); via 15d
+  Re-check due: 2027-01-03 (Monthly); via 15d [re-checked by 15d 2026-12-06 (was due 2026-11-13); re-queued in for_lit_search.md]
   Status: ACTIVE
   Consistency: checked against PREMISE-125, -166, -222 and the generator-agreement premise. No contradiction.
   PROVENANCE: Origin: 14b | Chain: [14b → 15a, 15b → 15c] | Original item: PRESUMPTION-1125 | Item type: PRESUMPTION (unstated — surfaced by inference) | Transform at this step: Net evaluation and disposition | Current status: INCORPORATED
@@ -8266,7 +8266,7 @@ PREMISE-235:
   Challenges noted: Sumner et al. 2016 (caveats survived into news, no uptake loss) [abstract]; Greenberg is one network; Small, Boyack & Klavans 2019 (citing sentences hedge newer claims more)
   Confidence: Moderate
   Applicable to: registers, returns summaries, index/narration tracks, paper-response outputs; PREMISE-188
-  Re-check due: 2026-11-13 (Monthly); via 15d
+  Re-check due: 2027-01-03 (Monthly); via 15d [re-checked by 15d 2026-12-06 (was due 2026-11-13); re-queued in for_lit_search.md]
   Status: ACTIVE
   Consistency: checked against PREMISE-188. No contradiction; corroborates and narrows it. Proposed (not applied): merge into PREMISE-188.
   PROVENANCE: Origin: 14b | Chain: [14b → 15a, 15b → 15c] | Original item: PRESUMPTION-1128 | Item type: PRESUMPTION (unstated — surfaced by inference) | Transform at this step: Net evaluation and disposition | Current status: INCORPORATED
@@ -8281,7 +8281,7 @@ PREMISE-236:
   Challenges noted: Buyse, Molenberghs et al. 2000 Biostatistics (validated surrogates do reduce error); Reason 2000 BMJ (layered imperfect barriers work); qualified by Knight & Leveson 1986 (correlated failure common) [abstracts]
   Confidence: Moderate
   Applicable to: health checks, monitors, REVISE remedies that swap one signal for another; PREMISE-231, -232, -234
-  Re-check due: 2026-11-14 (Monthly); via 15d
+  Re-check due: 2027-01-03 (Monthly); via 15d [re-checked by 15d 2026-12-06 (was due 2026-11-14); re-queued in for_lit_search.md]
   Status: ACTIVE
   Consistency: checked against PREMISE-232 (adds independence; no contradiction) and PREMISE-234 (same-model re-check = one vote; consistent). Proposed (not applied): merge with PREMISE-232.
   PROVENANCE: Origin: 14a | Chain: [14a → 15a, 15b → 15c] | Original item: ASSUMPTION-1796 | Item type: ASSUMPTION (stated) | Transform at this step: Net evaluation and disposition | Current status: INCORPORATED
@@ -8296,7 +8296,7 @@ PREMISE-237:
   Challenges noted: Landau 1969 PAR; Bendor 1985 (independent redundancy raises detection); central aggregation = single point of failure and alarm-flood risk (engineering/alarm-management practice) [abstracts/secondary]
   Confidence: Moderate
   Applicable to: morning project status, scheduler health, system health, telemetry reports; PREMISE-229, -230; MONITOR-689
-  Re-check due: 2026-11-14 (Monthly); via 15d
+  Re-check due: 2027-01-03 (Monthly); via 15d [re-checked by 15d 2026-12-06 (was due 2026-11-14); re-queued in for_lit_search.md]
   Status: ACTIVE
   Consistency: checked against PREMISE-229/230 (silence is not evidence) and PREMISE-234. No contradiction.
   PROVENANCE: Origin: 14b | Chain: [14b → 15a, 15b → 15c] | Original item: PRESUMPTION-1135 | Item type: PRESUMPTION (unstated — surfaced by inference) | Transform at this step: Net evaluation and disposition | Current status: INCORPORATED
@@ -8319,7 +8319,7 @@ PREMISE-238:
   Challenges noted: 15b (Weak): GRADE treats small n as an input to imprecision, not a grade-setter; Llanos et al. 2020 Cochrane audit finds "small sample" downgrades the most common and least justified. Folded into the wording (ceiling + stated rationale).
   Confidence: Moderate
   Applicable to: confidence grading of evidence across tradition wikis and lit-search returns; PREMISE-224 (Speculative grade for title/venue-only sources)
-  Re-check due: 2026-11-17 (Monthly); via 15d
+  Re-check due: 2027-01-03 (Monthly); via 15d [re-checked by 15d 2026-12-06 (was due 2026-11-17); re-queued in for_lit_search.md]
   Status: ACTIVE
   Consistency: checked against PREMISE-224 — compatible. No contradiction.
   PROVENANCE: Origin: 14a | Chain: [14a → 15a, 15b → 15c → 15d → 15a, 15b → 15c] | Original item: ASSUMPTION-1693 | Item type: ASSUMPTION (stated) | Transform at this step: Net evaluation and disposition | Current status: INCORPORATED
@@ -8334,7 +8334,7 @@ PREMISE-239:
   Challenges noted: 15b: none found against the claim (cycle 0 and cycle 1); boundary only — added fields without consumers go stale.
   Confidence: Moderate
   Applicable to: run records, health checks, pipeline status files, lock/audit trails; PREMISE-100
-  Re-check due: 2026-11-17 (Monthly); via 15d
+  Re-check due: 2027-01-03 (Monthly); via 15d [re-checked by 15d 2026-12-06 (was due 2026-11-17); re-queued in for_lit_search.md]
   Status: ACTIVE
   Consistency: checked against PREMISE-100 (liveness ≠ correctness) — same family, consistent. Proposed (not applied): cross-reference or merge with PREMISE-100.
   PROVENANCE: Origin: 14b | Chain: [14b → 15a, 15b → 15c → 15d → 15a, 15b → 15c] | Original item: PRESUMPTION-1100 | Item type: PRESUMPTION (unstated — surfaced by inference) | Transform at this step: Net evaluation and disposition | Current status: INCORPORATED
