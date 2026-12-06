@@ -235,22 +235,40 @@ function showPair(){
 
 // ---- source-material vintage (dual encoding: different clock) ----
 function drawVintage(){
-  const rows=filtered().filter(s=>s.source==='card' && s.source_date && /^\d{4}-\d{2}/.test(s.source_date));
+  // Bins are months while the span is short and YEARS once it passes 10 years.
+  // Why: one 1995 paper (2026-10-15) stretched the monthly axis to 374 bins, each
+  // 1.27px wide; minus the 1.5px gap that is a negative width, which SVG will not
+  // draw -- every bar vanished. Year-only dates ("2025", "2020 (Society...)") were
+  // also dropped silently; they are counted in year mode and reported in month mode.
+  const card=filtered().filter(s=>s.source==='card' && s.source_date && /^\d{4}/.test(s.source_date));
   const svg=$('#srcvintage'); const W=520,H=96,m={l:34,r:10,t:8,b:22};
-  if(!rows.length){svg.innerHTML='<text class="tl-tick" x="34" y="40">no card-backed signals in filter</text>';return;}
-  const bins={}; rows.forEach(s=>{const k=s.source_date.slice(0,7); bins[k]=(bins[k]||0)+1;});
-  const keys=Object.keys(bins).sort();
-  const months=[]; let [y0,m0]=keys[0].split('-').map(Number); const [y1,m1]=keys[keys.length-1].split('-').map(Number);
-  while(y0<y1||(y0===y1&&m0<=m1)){months.push(`${y0}-${String(m0).padStart(2,'0')}`); m0++; if(m0>12){m0=1;y0++;}}
+  if(!card.length){svg.innerHTML='<text class="tl-tick" x="34" y="40">no card-backed signals in filter</text>';return;}
+  const hasMonth=s=>/^\d{4}-\d{2}/.test(s.source_date);
+  const ym=card.filter(hasMonth).map(s=>s.source_date.slice(0,7)).sort();
+  const ys=card.map(s=>+s.source_date.slice(0,4));
+  const spanMonths=ym.length? (ym[ym.length-1].slice(0,4)-ym[0].slice(0,4))*12+(ym[ym.length-1].slice(5,7)-ym[0].slice(5,7))+1 : 0;
+  const byYear=!ym.length || spanMonths>120;
+  const bins={}, slots=[]; let dropped=0;
+  if(byYear){
+    card.forEach(s=>{const k=s.source_date.slice(0,4); bins[k]=(bins[k]||0)+1;});
+    for(let y=Math.min(...ys);y<=Math.max(...ys);y++) slots.push(String(y));
+  }else{
+    card.forEach(s=>{if(!hasMonth(s)){dropped++;return;} const k=s.source_date.slice(0,7); bins[k]=(bins[k]||0)+1;});
+    let [y0,m0]=ym[0].split('-').map(Number); const [y1,m1]=ym[ym.length-1].split('-').map(Number);
+    while(y0<y1||(y0===y1&&m0<=m1)){slots.push(`${y0}-${String(m0).padStart(2,'0')}`); m0++; if(m0>12){m0=1;y0++;}}
+  }
   const max=Math.max(...Object.values(bins));
-  const bw=(W-m.l-m.r)/months.length;
+  const bw=(W-m.l-m.r)/slots.length, gap=Math.min(1.5,bw*0.2);
+  const labelEvery=byYear? (slots.length>12?5:1) : 0;
   let h=`<line class="tl-axis" x1="${m.l}" y1="${H-m.b}" x2="${W-m.r}" y2="${H-m.b}"/>`;
-  months.forEach((mo,i)=>{
-    const v=bins[mo]||0, bh=(H-m.t-m.b)*v/max, x=m.l+i*bw;
-    if(v) h+=`<rect x="${(x+1).toFixed(1)}" y="${(H-m.b-bh).toFixed(1)}" width="${(bw-1.5).toFixed(1)}" height="${bh.toFixed(1)}" fill="rgba(90,142,175,0.55)"><title>${mo}: ${v}</title></rect>`;
-    if(mo.endsWith('-01')||i===0) h+=`<text class="tl-tick" x="${(x).toFixed(1)}" y="${H-m.b+12}">${mo.slice(0,4)}</text>`;
+  slots.forEach((k,i)=>{
+    const v=bins[k]||0, bh=(H-m.t-m.b)*v/max, x=m.l+i*bw;
+    if(v) h+=`<rect x="${(x+gap/2).toFixed(1)}" y="${(H-m.b-Math.max(bh,1)).toFixed(1)}" width="${(bw-gap).toFixed(1)}" height="${Math.max(bh,1).toFixed(1)}" fill="rgba(90,142,175,0.55)"><title>${k}: ${v}</title></rect>`;
+    const lab=byYear? (i===0||(+k)%labelEvery===0) : (k.endsWith('-01')||i===0);
+    if(lab) h+=`<text class="tl-tick" x="${(x).toFixed(1)}" y="${H-m.b+12}">${k.slice(0,4)}</text>`;
   });
   [0,max].forEach(v=>{const yy=H-m.b-(H-m.t-m.b)*v/max; h+=`<text class="tl-tick" x="2" y="${yy+3}">${v}</text>`;});
+  h+=`<text class="tl-tick" x="${W-m.r}" y="${m.t+6}" text-anchor="end">${byYear?'by year':'by month'}${dropped?` · ${dropped} year-only dates not shown`:''}</text>`;
   svg.innerHTML=h;
 }
 
