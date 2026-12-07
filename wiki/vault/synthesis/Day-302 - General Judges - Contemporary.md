@@ -3,8 +3,8 @@ day: 302
 title: General Judges (Contemporary)
 pairs_with: "[[Day-302 - General Judges]]"
 length_target_words: 2200
-length_actual_words: 1546
-length_ratio_to_target: 0.703
+length_actual_words: 1553
+length_ratio_to_target: 0.706
 length_tier: medium
 length_note: "Held tight to the PRS argument rather than padded — substantive elements (central response, difference-from-Aquinas, evidence strength, bridges) all present per length policy. RECOUNTED 2026-09-22: 1402 EXACT pre-edit against the stored field, then 1546 (ratio 0.640 -> 0.703, i.e. -30% against the ~2200 medium guideline) after this run's citation-apparatus repair, which split a single kind-only badge over Carroll PRS-04 ((Implicit)/Medium) and Carroll PRS-18 (High) into one grade per record; +144 words, all apparatus, no prose added for length and no argument changed. Counting boundary: every word outside the YAML block and above any auto-linked trailer, section headings included, regex letters-and-apostrophes. Tier re-verified: paired transcript cleaned word_count 2434 falls in 2000-3500, so medium/2200 is correct."
 karpathy_wiki_sources:
@@ -17,7 +17,7 @@ evidence_strength_summary: "End-directedness under free-energy (active inference
 mind_first_reframe: "To have an end is to carry a preference structure (a generative model's priors) that makes some outcomes count as success; rightly judging an agent is reading it against the true end — loving union — it actually computes toward, and fitness to judge is alignment of preference structures across a shared interface."
 central_theme_thread: "No finite agent yet holds the true end completely; each computes toward loving unity from its own limited perspective, and legible judgment is possible only between agents who share enough nature/interface to make the verdict intelligible."
 tags: [synthesis, day/302, theme/right-end-of-agency]
-last_qc_at: "2026-11-28T06:18:53"
+last_qc_at: "2026-12-06T08:18:48"
 last_qc_outcome: "rewrote"
 ---
 
@@ -31,7 +31,7 @@ The contemporary version of Aquinas's question is about **what orients an agent 
 
 ## Problem
 
-The shared inquiry-problem is **the evaluability of agency by its end**. Aquinas's whole apparatus assumes that an act's worth is fixed primarily by the *end for which it is done*, not merely by its external character — paying a fair price at the market is just, but it is not meritorious unless ordered to the true final good. The contemporary sciences of agency face the same problem from below: how do you distinguish a system that is merely behaving adaptively from one that is genuinely *aiming* — and by what standard does any modeler judge whether another agent's policy is well-directed?
+The shared inquiry-problem is **the evaluability of agency by its end**. Aquinas's whole apparatus assumes that an act's worth is fixed primarily by the *end for which it is done*, not merely by its external character — Habash's example: exchanging five dollars for a five-dollar item at the grocery store is just, but it is not meritorious unless ordered to the true final good. The contemporary sciences of agency face the same problem from below: how do you distinguish a system that is merely behaving adaptively from one that is genuinely *aiming* — and by what standard does any modeler judge whether another agent's policy is well-directed?
 
 ## Resource
 

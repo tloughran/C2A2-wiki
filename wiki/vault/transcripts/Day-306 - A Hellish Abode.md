@@ -16,7 +16,7 @@ fetch_path: youtube-transcript-api (bash sandbox)
 fidelity_checked: true
 synthesis: "[[Day-306 - A Hellish Abode - Contemporary]]"
 tags: [summa, day/306, pars/supplement, q/97]
-last_qc_at: "2026-11-05T12:16:40"
+last_qc_at: "2026-12-06T12:17:04"
 last_qc_outcome: "pass"
 ---
 

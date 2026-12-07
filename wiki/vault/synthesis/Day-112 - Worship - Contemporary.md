@@ -4,9 +4,9 @@ title: Worship (Contemporary)
 pairs_with: "[[Day-112 - Worship]]"
 length_tier: short
 length_target_words: 1500
-length_actual_words: 1502
-length_ratio_to_target: 1.001
-length_note: "Short tier (cleaned transcript 961 words). Covers two dense questions, Q.102 on the causes of the ceremonial precepts and Q.103 on their duration and cessation, without padding. Recounted 2026-09-15 at 1502 body words, ratio 1.001 against the 1500 target. Counting boundary used: top frontmatter stripped, the Related-tradition-records auto-linker trailer excluded, bare horizontal-rule separator lines dropped, regex [A-Za-z']+. The stored figure was 1429, a 73-word understatement with no edit in this file's history to attribute it to; the file was pass-marked on 2026-09-07 without a recount, so the residual predates that mark. No prose was added or removed on 2026-09-15; the field is corrected, not grown. The earlier note's conclusion survives its premise: the ratio was stated as 0.953 and is in fact 1.001, and the file is comfortably within plus-or-minus 10 percent under both figures."
+length_actual_words: 1560
+length_ratio_to_target: 1.040
+length_note: "Short tier (cleaned transcript 961 words). Covers two dense questions, Q.102 on the causes of the ceremonial precepts and Q.103 on their duration and cessation, without padding. Recounted 2026-09-15 at 1502 body words, ratio 1.001 against the 1500 target. Counting boundary used: top frontmatter stripped, the Related-tradition-records auto-linker trailer excluded, bare horizontal-rule separator lines dropped, regex [A-Za-z']+. The stored figure was 1429, a 73-word understatement with no edit in this file's history to attribute it to; the file was pass-marked on 2026-09-07 without a recount, so the residual predates that mark. No prose was added or removed on 2026-09-15; the field is corrected, not grown. The earlier note's conclusion survives its premise: the ratio was stated as 0.953 and is in fact 1.001, and the file is comfortably within plus-or-minus 10 percent under both figures. 2026-12-06 QC sweep: plus 58 words (one Solution sentence making the mind-first reading explicit in the body, so it matches the mind_first_reframe field) gives 1560, ratio 1.040, still within plus-or-minus 10 percent."
 karpathy_wiki_sources:
   - "wiki/traditions/hoffman/wiki.md -- claimed as FLAG-02, but no FLAG-02 exists; the wiki's only two paradigm flags are FLAG-001 and FLAG-002 in master/paradigm_flags.md, neither on interface theory. Hoffman's interface theory itself is real and carried elsewhere in this vault under PRS-ids; this specific citation is unanchored. (Found and corrected 2026-09-24 by QC sweep.)"
   - "wiki/traditions/friston/wiki.md -- claimed as FLAG-05, but no FLAG-05 exists (same defect as above). The embodied-practice-updates-priors claim is this commentary's own extension, unanchored in the wiki. (Found and corrected 2026-09-24 by QC sweep.)"
@@ -18,8 +18,8 @@ karpathy_wiki_sources:
 mind_first_reframe: "Worship is the embodied practice through which limited-perspective agents re-cognize the deeper pattern their interface obscures; sign and signified are layered access to one underlying mind."
 central_theme_thread: "Perspective-limited agents cannot directly see the eternal pattern, so worship trains the recognition; ceremonial precepts scaffold formation, sacraments enact participation, and both progressively bring the agent into the loving-unity end."
 evidence_strength_summary: "Empirical: anthropological work on sacrifice and worship cross-culturally; costly-signaling theory; ritual-effects on group cohesion and individual self-regulation. Formal: predictive-processing accounts of embodied practice. Theological: Wright on supersession and Rohr's sacramental ontology."
-last_qc_at: "2026-11-27T22:17:40"
-last_qc_outcome: "pass"
+last_qc_at: "2026-12-06T00:18:18"
+last_qc_outcome: "rewrote"
 tags: [synthesis, day/112, theme/sacrifice, theme/sign-and-signified]
 ---
 
@@ -49,7 +49,7 @@ The shared problem: worship is *neither* arbitrary cultural decoration *nor* pur
 
 ## Solution (proposed, speculative)
 
-Worship is *the practice through which limited-perspective agents re-cognize the deeper structure their interface obscures*. Sacrifice is the grammar of giving-back, which trains the recognition that what we have is not self-grounded. Ritual is the embodied right-hemispheric formation that installs durable generative-model priors. Costly-signaling is the social mechanism that makes these practices group-stabilizing. Sacramental ontology is the metaphysical claim that the practice *participates in* the reality it signifies — not merely indicates it.
+Worship is *the practice through which limited-perspective agents re-cognize the deeper structure their interface obscures*. Sacrifice is the grammar of giving-back, which trains the recognition that what we have is not self-grounded. Ritual is the embodied right-hemispheric formation that installs durable generative-model priors. Costly-signaling is the social mechanism that makes these practices group-stabilizing. Sacramental ontology is the metaphysical claim that the practice *participates in* the reality it signifies — not merely indicates it. Read mind-first, the layering is ontological rather than merely semiotic: if mind is the primitive and the perceived world is interface, then sign and signified are not two kinds of stuff but two depths of access to one underlying mind, and the practice is a reorientation within that mind rather than a gesture across a gap (speculative).
 
 ### What this shares with Aquinas
 

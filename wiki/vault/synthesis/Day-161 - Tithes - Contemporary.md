@@ -3,8 +3,8 @@ day: 161
 title: Tithes (Contemporary)
 pairs_with: "[[Day-161 - Tithes]]"
 length_target_words: 1500
-length_actual_words: 1832
-length_ratio_to_target: 1.221
+length_actual_words: 1833
+length_ratio_to_target: 1.222
 length_tier: short
 length_note: "Body recount at reviewer pass 2026-10-04 (H1 through the line before the auto-linked footer, frontmatter excluded, regex letters-and-apostrophes): 1831 words, ratio 1.221 against the 1500 short-tier target — outside the plus-or-minus 10 percent band, inside the 25 percent band, informational. The growth since the original draft is reviewer apparatus (grade disclosures, id anchoring), not argument; no padding warranted. Coverage: Q.86 a.1-a.4 and Q.87 a.1-a.3; Q.87 a.4 — the clergy remitting upward so that whoever has charge of the common estate can meet the common welfare — is not covered, and is the article closest to this day's own scale-coordination thesis. (An earlier version of this note carried two contradictory ratios, 1.221 and 1.040; superseded.)"
 mind_first_reframe: "Tithes are the symbolic protocol by which a perspective-limited agent participates in the larger composite agent it is already part of. The medieval church specified precept-plus-positive-determination; cooperation-or-defection in a multi-scale morphogenetic field (Levin) and the conditions under which coupled agents constitute one inferring collective (Friston) describe the same scale-coordination problem at the level of any composite agent, with Pauline koinōnia (Wright) and the Universal Christ (Rohr) supplying the theological reading of religious giving as participation rather than transaction."
@@ -19,8 +19,8 @@ karpathy_wiki_sources:
   - "wiki/master/cross_program_index.md (CROSS-069 Stump x Friston x Fredrickson — corporate substance as the ontological status of collective free-energy minimization / positivity resonance)"
 evidence_strength_summary: "Empirical on cooperation-and-defection in the morphogenetic field (Levin PRS-02/07, both High) and on prosocial neurobiology (Fredrickson PRS-03). Formal on the conditions for collective agency (Friston PRS-22 High, PRS-06 Medium); the narrower reading of the tithe-fraction as precision released upward is this synthesis's own extension of the formalism and is marked speculative rather than carried by the register. Theological on Pauline koinōnia and cosmic-body sharing (Wright, Rohr). The PRS solution itself is speculative-integrative — a proposal about what religious giving *is* under a monist ontology, not a settled finding."
 tags: [synthesis, day/161, theme/resource-flow, theme/collective-agency, pars/II-II, q/86-87]
-last_qc_at: "2026-11-28T02:18:27"
-last_qc_outcome: "pass"
+last_qc_at: "2026-12-06T04:17:56"
+last_qc_outcome: "rewrote"
 ---
 
 # Day 161 — Tithes & Oblations (Contemporary Parallel)
@@ -61,7 +61,7 @@ The contemporary-parallel response: *tithing is the symbolic protocol by which a
 
 ## The central-theme thread
 
-Notice Q.86 a.3 — whether a man may make oblations of whatever he lawfully possesses: an oblation is *not* lawful when it sabotages a prior natural-law duty to parents or dependents. The agent's perspective on her own household is *protected* even from the demands of the higher body. This is not an exception to the perspective-limitation principle — it is the principle made explicit. Each limited perspective has a domain in which it sees more clearly than the levels above; the loving unity toward which the whole computes does not require obliterating the local view, it requires the local view to give *only what it can spare without becoming derelict to what is directly entrusted to it*. The corban reproach in Mark 7, which Aquinas cites, is the Lord himself protecting limited-perspective duties against ecclesial overreach. Salvation — inclusion in the people united with God — is worked out in fear and trembling precisely because the agent has to judge, from inside her limits, what is hers to release and what is hers to keep.
+Notice Q.86 a.3 — whether a man may make oblations of whatever he lawfully possesses: an oblation is *not* lawful when it sabotages a prior natural-law duty to parents or dependents. The agent's perspective on her own household is *protected* even from the demands of the higher body. This is not an exception to the perspective-limitation principle — it is the principle made explicit. Each limited perspective has a domain in which it sees more clearly than the levels above; the loving unity toward which the whole computes does not require obliterating the local view, it requires the local view to give *only what it can spare without becoming derelict to what is directly entrusted to it*. The corban reproach in Mark 7, whose Matthew 15:5 parallel Aquinas cites, is the Lord himself protecting limited-perspective duties against ecclesial overreach. Salvation — inclusion in the people united with God — is worked out in fear and trembling precisely because the agent has to judge, from inside her limits, what is hers to release and what is hers to keep.
 
 ## Bridges
 
