@@ -2762,3 +2762,9 @@ No [C2A2-review-decision] email (unread or newer_than:2d = 0). 0 files ingested,
 
 ### 2026-12-06 second orchestrator firing (04:37 local, verification only)
 Started ~04:37, about 70s after the primary run's last write (PROCESSED_LOG 04:36:39, master 04:36:38; review page 04:35). Tree quiet through 04:37:53. No pipeline writes by this firing: no Phase 0 moves (Gmail [C2A2-review-decision] unread or newer_than:2d = 0), no ingest, no searches, no second review page, no second Gmail draft, no review_log or level2 rebuild. Verified: pending = 13 (PROP-2026-12-02-001..003, -12-04-001..002, -12-05-001..003, -12-06-001..005); review pages kept 12-03..12-06; review_log.html address-clean (0 matches); no .git lock present. Phase 6: no git.
+
+### 2026-12-07 orchestrator run (Monday)
+No [C2A2-review-decision] email (unread or newer_than:2d = 0). 0 files ingested, 0 triplets; legacy backlog left under standing deferral. Phase 2: Levin + Friston carded by specialists (PROP-2026-12-07-001..004); 9 other traditions searched, 0 orchestrator proposals (nothing new from the thinkers themselves in the window). Pending: 17 -> review/2026-12-07_review.html (opened). Gmail draft r-3909099100377600595. Retired 2026-12-03_review.html to review/_trash. 5.5 OK address-clean (cards 660, responses 33, 35 scrubbed); 5.6 OK 2143 signals / 92 pairs / span to 2026-12-01, stale_days 6 (no WARN). Network 1259 PRS / 179 CROSS / 119 FINDING. Phase 6: no git.
+
+### 2026-12-07 second orchestrator firing (04:36 local, verification only)
+Fired seconds after the primary run's last write (PROCESSED_LOG + master 04:36:33; review page 04:35:55). No pipeline writes by this firing: Gmail [C2A2-review-decision] unread or newer_than:2d = 0, so no Phase 0 moves; no ingest; no searches (primary already covered all 11 traditions); no second review page, no second Gmail draft, no 5.5/5.6 re-run. Phase 6: no git. Same precedent as the 2026-12-06 second firing.
