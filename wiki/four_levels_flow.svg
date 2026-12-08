@@ -1,6 +1,6 @@
 <svg viewBox="0 0 880 700" xmlns="http://www.w3.org/2000/svg" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif">
   <title>Four Levels of Dialogue and the movement toward rich information flow</title>
-  <desc>Four stacked bands — intrapersonal, small-group tradition, inter-tradition, meta-traditional — each brightening left to right from thin facts toward rich presence, with coherence, stability and fecundity marked at every level and an ascending health vector.</desc>
+  <desc>Four stacked bands — intrapersonal, small group interaction, inter-tradition, meta-traditional — each brightening left to right from thin facts toward rich presence, with coherence, stability and fecundity marked at every level and an ascending health vector.</desc>
   <defs>
     <linearGradient id="g1" x1="0" x2="1" y1="0" y2="0"><stop offset="0" stop-color="#5A8EAF" stop-opacity="0.05"/><stop offset="1" stop-color="#5A8EAF" stop-opacity="0.26"/></linearGradient>
     <linearGradient id="g2" x1="0" x2="1" y1="0" y2="0"><stop offset="0" stop-color="#3D9E89" stop-opacity="0.05"/><stop offset="1" stop-color="#3D9E89" stop-opacity="0.26"/></linearGradient>
@@ -58,7 +58,7 @@
     <rect x="56" y="360" width="744" height="104" rx="9" fill="url(#g2)"/>
     <rect x="56" y="360" width="4" height="104" fill="#3D9E89"/>
     <circle cx="96" cy="396" r="19" fill="#3D9E89"/><text x="96" y="402" fill="#0a0a0f" font-family="Georgia, serif" font-size="15" font-weight="700" text-anchor="middle">II</text>
-    <text x="128" y="394" fill="#e6e6ee" font-family="Georgia, serif" font-size="18.5" font-weight="600">Small-Group Tradition</text>
+    <text x="128" y="394" fill="#e6e6ee" font-family="Georgia, serif" font-size="18.5" font-weight="600">Small Group Interaction</text>
     <text x="128" y="416" fill="#8a8a9a" font-size="12.5" font-style="italic">within a research collective</text>
     <text x="128" y="444" fill="#3D9E89" font-size="12.5">eager, honest listening, learning &amp; teaching</text>
     <text x="372" y="398" fill="#c4c4d0" font-size="13">shared inquiry;</text>

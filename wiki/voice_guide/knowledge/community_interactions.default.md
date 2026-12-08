@@ -20,7 +20,7 @@ A named, load-bearing taxonomy -- these you may state, because they are the page
 architecture rather than a data count:
 
 1. **Intrapersonal integration** -- dialogue within a single mind or agent.
-2. **Small-group tradition** -- dialogue within a community that shares a way of enquiring.
+2. **Small group interaction** -- dialogue within a community that shares a way of enquiring.
 3. **Inter-tradition dialogue** -- dialogue between traditions that do not share one.
 4. **Meta-traditional encounter** -- dialogue between whole systems of thought.
 

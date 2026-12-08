@@ -54,13 +54,13 @@
     font-size:11.5px; color:#f0f0f6; white-space:nowrap; box-shadow:0 6px 20px rgba(0,0,0,.5);
     opacity:0; transition:opacity .15s; max-width:400px; overflow:hidden; text-overflow:ellipsis; }
   .tip.show{ opacity:1; }
-  .tip::after{ content:""; position:absolute; left:50%; bottom:-5px; transform:translateX(-50%) rotate(45deg);
+  .tip::after{ content:""; position:absolute; left:var(--ax,50%); bottom:-5px; transform:translateX(-50%) rotate(45deg);
     width:8px; height:8px; background:#1b1b27; border-right:1px solid var(--c,var(--gold)); border-bottom:1px solid var(--c,var(--gold)); }
 
   .rowlab{ display:flex; align-items:baseline; gap:9px; margin:0 0 9px; }
   .rowlab .big{ font-family:Georgia,serif; font-size:13.5px; font-weight:700; color:var(--ink); }
   .rowlab .small{ font-size:12px; color:var(--mut); }
-  .timeline{ display:flex; gap:0; align-items:center; overflow-x:auto; padding:20px 2px 6px; }
+  .timeline{ display:flex; gap:0; align-items:center; overflow-x:auto; padding:40px 8px 8px; }
   .pnode{ position:relative; flex:0 0 auto; width:22px; height:22px; border-radius:6px;
     background:var(--panel2); border:1px solid var(--line2); border-bottom:3px solid var(--c,#444);
     color:var(--ink2); font-size:10.5px; font-weight:700; display:flex; align-items:center; justify-content:center;
@@ -80,16 +80,16 @@
   .sv-gate{ fill:var(--panel2); stroke:var(--line2); stroke-width:1.5; cursor:pointer; transition:fill .2s, stroke .2s; }
   .sv-gate.done{ stroke:var(--build); }
   .sv-gate.on{ fill:#1a2a36; stroke:var(--build); stroke-width:2.5; }
-  .sv-gnum{ fill:var(--ink2); font-size:10px; font-weight:700; text-anchor:middle; dominant-baseline:central; pointer-events:none; }
-  .sv-lab{ fill:var(--mut); font-size:8.5px; text-anchor:middle; pointer-events:none; }
-  .sv-arm{ fill:var(--mut); font-size:11px; font-weight:600; }
+  .sv-gnum{ fill:var(--ink2); font-size:11.5px; font-weight:700; text-anchor:middle; dominant-baseline:central; pointer-events:none; }
+  .sv-lab{ fill:var(--mut); font-size:11px; text-anchor:middle; pointer-events:none; }
+  .sv-arm{ fill:var(--mut); font-size:12.5px; font-weight:600; }
   .mma-bar{ fill:none; stroke:var(--gold); stroke-width:1.5; rx:5; opacity:.5; transition:fill .25s, opacity .25s; }
   .mma-bar.green{ fill:rgba(61,158,137,.22); stroke:var(--chan); opacity:1; }
-  .mma-lab{ fill:var(--mut); font-size:9.5px; }
+  .mma-lab{ fill:var(--mut); font-size:11.5px; }
   .mma-lab.green{ fill:var(--chan); }
   .sv-node{ fill:var(--panel2); stroke:var(--line2); stroke-width:1.5; cursor:pointer; transition:fill .2s, stroke .2s; }
   .sv-node.on{ fill:#1a2a36; stroke:var(--build); stroke-width:2.5; }
-  .sv-nlab{ fill:var(--ink2); font-size:9.5px; text-anchor:middle; pointer-events:none; }
+  .sv-nlab{ fill:var(--ink2); font-size:11px; text-anchor:middle; pointer-events:none; }
   #armB circle{ cursor:pointer; }
   #armB.on circle{ fill:#1a2a36; stroke:var(--build); stroke-width:2.5; }
 
@@ -97,17 +97,17 @@
   .ip.on{ fill:#3a2030; stroke:var(--warn); stroke-width:2.5; }
   .ring{ fill:none; stroke:#33333f; stroke-width:2; cursor:pointer; transition:stroke .2s, stroke-width .2s; }
   .ring.on{ stroke:var(--read); stroke-width:3.5; }
-  .ring-lab{ fill:var(--mut); font-size:9px; pointer-events:none; }
+  .ring-lab{ fill:var(--mut); font-size:11px; pointer-events:none; }
   .ring-lab.on{ fill:var(--read); }
   .wedge{ fill:#15151f; stroke:#2a2a3a; stroke-width:1.5; cursor:pointer; transition:fill .18s, stroke .18s; }
   .wedge:hover{ fill:#1d1d29; }
   .wedge.lit{ fill:rgba(61,158,137,.30); stroke:var(--chan); stroke-width:2.5; }
   .wedge.certified{ fill:rgba(61,158,137,.16); stroke:var(--chan); }
-  .wlabel{ font-size:9.5px; fill:var(--ink2); pointer-events:none; }
+  .wlabel{ font-size:11.5px; fill:var(--ink2); pointer-events:none; }
   .wlabel.lit{ fill:#dff0ea; font-weight:700; }
   .qmark{ fill:var(--gold); font-size:11px; font-weight:700; text-anchor:middle; dominant-baseline:central; pointer-events:none; }
   .qdot{ fill:#1b1b27; stroke:var(--gold); stroke-width:1.2; cursor:pointer; }
-  .outcaption{ fill:var(--mut); font-size:9px; text-anchor:middle; font-style:italic; }
+  .outcaption{ fill:var(--mut); font-size:11px; text-anchor:middle; font-style:italic; }
   .outcaption.on{ fill:var(--chan); font-style:normal; }
   .certtag{ font-size:10px; font-weight:700; fill:var(--mut); text-anchor:middle; transition:fill .2s; }
   .certtag.on{ fill:var(--chan); }
@@ -575,6 +575,9 @@ function positionOverlay(){
   tip.style.setProperty('--c', s.act===1?'var(--build)':'var(--read)');
   tip.textContent='#'+s.n+'  '+s.t.replace(/&amp;/g,'&').replace(/<[^>]*>/g,'');
   tip.classList.add('show');
+  // keep the tip inside the stage: clamp its centre, and move the arrow so it still points at the step
+  const tw=tip.offsetWidth, cx=Math.min(Math.max(from.x, tw/2+2), sr.width-tw/2-2);
+  tip.style.left=cx+'px'; tip.style.setProperty('--ax', Math.min(Math.max(from.x-(cx-tw/2), 10), tw-10)+'px');
   const tr=targetRect(s);
   if(!tr){ cpath.style.opacity=0; return; }
   const t={x:tr.left-sr.left+tr.width/2, yTop:tr.top-sr.top};

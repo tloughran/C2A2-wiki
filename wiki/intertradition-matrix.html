@@ -8,8 +8,9 @@
   *{ margin:0; padding:0; box-sizing:border-box; }
   body{ background:#0a0a0f; color:#e8e8ef; font:14px/1.5 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif; }
   .wrap{ max-width:1240px; margin:0 auto; padding:22px; }
-  h1{ font-size:21px; font-weight:600; color:#f3f3f8; }
-  .sub{ color:#9a9aa6; font-size:13px; margin:5px 0 2px; }
+  .eyebrow{ color:#6a604e; font-size:11px; letter-spacing:2px; text-transform:uppercase; margin-bottom:9px; }
+  h1{ font-family:Georgia,"Times New Roman",serif; color:#C9A84C; font-size:24px; font-weight:700; margin-bottom:8px; }
+  .sub{ color:#9a9aa6; font-size:14.5px; margin:5px 0 2px; max-width:900px; }
   .thesis{ color:#cdcdd6; font-size:12.5px; margin:8px 0 0; max-width:880px; }
   .thesis b{ color:#f0f0f6; }
 
@@ -39,7 +40,7 @@
 
   .chead{ font-weight:600; font-size:13px; color:#f0f0f6; text-align:center; }
   .chead .let{ color:#9a9aa6; font-weight:500; font-size:11px; }
-  .clabel{ font-size:10.5px; color:#c4c4cf; line-height:1.25; text-align:center; min-height:30px; overflow-wrap:break-word; }
+  .clabel{ font-size:10.5px; color:#c4c4cf; line-height:1.25; text-align:center; min-height:30px; overflow-wrap:break-word; -webkit-hyphens:auto; hyphens:auto; hyphenate-limit-chars:9 3 3; }
   .ctype{ font-size:9.5px; text-transform:uppercase; letter-spacing:.4px; text-align:center; color:#cfcfda;
           border-radius:4px; padding:2px 0; }
   .cmma{ text-align:center; min-height:18px; font-size:9px; color:#b8a0a0; }
@@ -47,8 +48,8 @@
         font-size:10px; font-weight:700; color:#0a0a0f; margin:0 1px; vertical-align:middle; }
   .cai{ text-align:center; }
   .chip{ display:inline-block; font-size:9.5px; font-weight:700; letter-spacing:.3px; color:#0a0a0f;
-         border-radius:5px; padding:2px 6px; white-space:normal; max-width:100%; word-break:break-word; }
-  .cai .ext{ display:block; font-size:9px; color:#9a9aa6; font-weight:400; margin-top:3px; line-height:1.2; }
+         border-radius:5px; padding:2px 6px; white-space:normal; max-width:100%; word-break:normal; overflow-wrap:normal; -webkit-hyphens:manual; hyphens:manual; }
+  .cai .ext{ display:block; font-size:9px; color:#9a9aa6; font-weight:400; margin-top:3px; line-height:1.2; overflow-wrap:break-word; -webkit-hyphens:auto; hyphens:auto; hyphenate-limit-chars:9 3 3; }
 
   .card{ margin:16px 2px 0; background:#15151d; border:1px solid #34344a; border-radius:10px; padding:15px 17px; min-height:60px; }
   .card .tag{ display:inline-block; font-size:11px; font-weight:700; color:#0a0a0f; border-radius:5px; padding:2px 7px; margin-right:7px; }
@@ -62,6 +63,7 @@
 </head>
 <body>
 <div class="wrap">
+  <div class="eyebrow">C2A2 &middot; Dialectical Engagement of Traditions</div>
   <h1>DET 40-Step Structure Matrix</h1>
   <div class="sub">Dialectical Engagement of Traditions &mdash; the algorithm as structure (static view). Companion to the 1&ndash;18 interaction readout (dynamic view).</div>
   <div class="thesis">Read the <b>mature-member action</b> and <b>AI</b> rows together. Mature members act in three ways: <b>model</b> (exemplar an apprentice becomes), <b>collaborate</b> (rival traditions jointly producing the best account — incl. the interaction), and <b>certify</b> (agreement as the measure). Humans are irreducible in <b>model</b> and <b>certify</b>; AI can genuinely join <b>collaborate</b> (the PROBE core). So the 40 steps aren't 40 human-paced steps: PARALLEL recursions collapse, collaboration is AI-shareable, and only modeling + certifying hold humans fast.</div>
@@ -221,6 +223,11 @@ var BANDS = [
 
 var cur = 0, sel = null;
 
+// Chip labels are single ALL-CAPS words in narrow columns. Browsers do not auto-hyphenate
+// capitals, so the break points are given by hand: soft hyphens inside the long words, and
+// a break allowed after '+' so compound labels split between whole words.
+var HY={INSTRUMENT:"IN\u00ADSTRU\u00ADMENT",PARALLEL:"PAR\u00ADAL\u00ADLEL",recursion:"recur\u00ADsion",Constitute:"Con\u00ADsti\u00ADtute"};
+function hy(t){ return String(t).replace(/[A-Za-z]+/g,function(w){return HY[w]||w;}).replace(/([+\/])/g,"$1\u200B"); }
 function el(tag, cls, txt){ var e=document.createElement(tag); if(cls) e.className=cls; if(txt!=null) e.textContent=txt; return e; }
 
 function buildLegend(){
@@ -271,13 +278,13 @@ function render(){
   M.appendChild(el("div","rowlab","Description"));
   cells.forEach(function(s,ix){
     var c=el("div","cell"); c.dataset.ix=ix; bindCell(c,s,cells);
-    c.appendChild(el("div","clabel",s.label)); M.appendChild(c);
+    c.appendChild(el("div","clabel",hy(s.label))); M.appendChild(c);
   });
   // type row (tint)
   M.appendChild(el("div","rowlab","Type"));
   cells.forEach(function(s,ix){
     var c=el("div","cell"); c.dataset.ix=ix; bindCell(c,s,cells);
-    var t=el("div","ctype",s.kind); t.style.background=TYPE[s.kind]||"#23232b"; c.appendChild(t); M.appendChild(c);
+    var t=el("div","ctype",hy(s.kind)); t.style.background=TYPE[s.kind]||"#23232b"; c.appendChild(t); M.appendChild(c);
   });
   // Mature-member action row (up to three markers, unranked)
   M.appendChild(el("div","rowlab","Mature-member action"));
@@ -292,7 +299,7 @@ function render(){
   M.appendChild(el("div","rowlab","AI acceleration"));
   cells.forEach(function(s,ix){
     var c=el("div","cell"); c.dataset.ix=ix; bindCell(c,s,cells);
-    var a=el("div","cai"); var chip=el("span","chip",s.aiL); chip.style.background=AI[s.ai].c; a.appendChild(chip);
+    var a=el("div","cai"); var chip=el("span","chip",hy(s.aiL)); chip.style.background=AI[s.ai].c; a.appendChild(chip);
     a.appendChild(el("span","ext",s.ait)); c.appendChild(a); M.appendChild(c);
   });
 

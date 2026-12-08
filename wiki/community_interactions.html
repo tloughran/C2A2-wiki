@@ -69,6 +69,7 @@
     cursor: pointer;
     padding: 18px 22px;
     display: flex;
+    flex-wrap: wrap;
     align-items: baseline;
     gap: 14px;
   }
@@ -342,16 +343,16 @@
     <details class="level" style="--accent:#3D9E89">
       <summary class="level-head">
         <span class="lv-num">Level Two</span>
-        <span class="lv-title">Small-Group Tradition</span>
+        <span class="lv-title">Small Group Interaction</span>
         <span class="chev">&#9656;</span>
         <span class="lv-where">&hellip;in working things out with others.</span>
       </summary>
       <div class="level-body">
         <div class="row"><span class="k">What it means</span><span class="v">A community bound by common inquiry, learning together, building shared solutions over time.</span></div>
         <div class="row"><span class="k">Why it matters</span><span class="v">Traditions <em>are</em> communities. They endure, they solve problems, they grow.</span></div>
-        <div class="row"><span class="k">In practice</span><span class="v">Builders becoming mutually informed: each signal below is a dated moment when one tradition&rsquo;s agent, reading another&rsquo;s work, registered a connection &mdash; the cross-lineage reading through which a tradition gets built. 743 such signals to date.</span></div>
+        <div class="row"><span class="k">In practice</span><span class="v">Builders becoming mutually informed: each signal below is a dated moment when one tradition&rsquo;s agent, reading another&rsquo;s work, registered a connection &mdash; the cross-lineage reading through which a tradition gets built.</span></div>
         <div style="margin-top:14px">
-          <iframe id="l2-signal-embed" data-src="level2_signal_stream.html" title="Level 2 cross-tradition signal stream" loading="lazy" style="width:100%;height:1080px;border:1px solid #2a2a38;border-radius:10px;background:#0a0a0f"></iframe>
+          <iframe id="l2-signal-embed" data-src="level2_signal_stream.html" title="Level 2 cross-tradition signal stream" loading="lazy" style="width:100%;height:92vh;min-height:640px;border:1px solid #2a2a38;border-radius:10px;background:#0a0a0f"></iframe>
         </div>
         <script>(function(){var f=document.getElementById('l2-signal-embed');if(f)f.src=f.dataset.src+'?v='+Date.now();})();</script>
       </div>
@@ -390,7 +391,11 @@
         <div style="margin-top:14px">
           <iframe id="l4-matrix-embed" data-src="intertradition-matrix.html" title="DET 40-step structure matrix &mdash; step kind, mature-member action, and AI acceleration" loading="lazy" style="width:100%;height:1000px;border:1px solid #2a2a38;border-radius:10px;background:#0a0a0f"></iframe>
         </div>
-        <script>(function(){var f=document.getElementById('l4-matrix-embed');if(f)f.src=f.dataset.src+'?v='+Date.now();})();</script>
+        <script>(function(){var f=document.getElementById('l4-matrix-embed');if(!f)return;
+          /* fit the frame to its content, so a short stage tab is not followed by a tall empty box */
+          function fit(){try{f.style.height=(f.contentDocument.body.offsetHeight+48)+'px';}catch(e){}}
+          f.addEventListener('load',function(){fit();try{f.contentDocument.addEventListener('click',function(){setTimeout(fit,80);});}catch(e){}});
+          f.src=f.dataset.src+'?v='+Date.now();})();</script>
         <div class="row coming"><span class="coming-tag">Coming</span><span class="v">Frameworks for C2A2&rsquo;s dialogue with mature alternative traditions &mdash; taking Sean Carroll&rsquo;s physicalism as an exemplar rival worldview. (Hoffman&rsquo;s conscious realism is foundational <em>within</em> C2A2, not an outside interlocutor.)</span></div>
       </div>
     </details>
