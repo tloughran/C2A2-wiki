@@ -1,0 +1,50 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <key>Label</key>
+    <string>com.c2a2.sociogram-publish</string>
+
+    <key>ProgramArguments</key>
+    <array>
+        <string>/bin/bash</string>
+        <string>/Users/tomloughran/Documents/Claude/Projects/RC Karpathy Wiki Project/scripts/publish_sociogram.sh</string>
+    </array>
+
+    <!-- Weekly, Monday 03:30 local. Monday because the Since slider steps by
+         weeks that start on Mondays, so each new stop appears the day it opens.
+         03:30 because the daily thinker run writes the vault ~02:11 and the
+         connectome publish polls at 04:30; nothing else is scheduled between.
+         A full regen takes minutes and rewrites a ~63 MB file, which is why
+         this is weekly and not a daily poll. -->
+    <key>StartCalendarInterval</key>
+    <dict>
+        <key>Weekday</key>
+        <integer>1</integer>
+        <key>Hour</key>
+        <integer>3</integer>
+        <key>Minute</key>
+        <integer>30</integer>
+    </dict>
+
+    <!-- The Mac sleeps. A missed Monday 03:30 fires once on wake, which is the
+         desired behaviour: the regen runs late instead of skipping a week. -->
+    <key>RunAtLoad</key>
+    <false/>
+
+    <!-- launchd starts with a bare PATH; add the dirs git/node/python3 live in. -->
+    <key>EnvironmentVariables</key>
+    <dict>
+        <key>PATH</key>
+        <string>/opt/homebrew/bin:/usr/local/bin:/usr/bin:/bin:/usr/sbin:/sbin</string>
+    </dict>
+
+    <key>WorkingDirectory</key>
+    <string>/Users/tomloughran/Documents/Claude/Projects/RC Karpathy Wiki Project</string>
+
+    <key>StandardOutPath</key>
+    <string>/Users/tomloughran/Library/Logs/c2a2-sociogram-publish.log</string>
+    <key>StandardErrorPath</key>
+    <string>/Users/tomloughran/Library/Logs/c2a2-sociogram-publish.log</string>
+</dict>
+</plist>
