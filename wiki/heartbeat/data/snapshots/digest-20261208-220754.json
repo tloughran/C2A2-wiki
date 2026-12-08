@@ -1,0 +1,197 @@
+{
+  "seed": false,
+  "generated": "2026-12-08",
+  "generated_at": "2026-12-08T22:07:54Z",
+  "window": "weekly",
+  "metrics": {
+    "sources_reached": 19,
+    "items_checked": 175,
+    "high_relevance": 2,
+    "primary_themes": "Governance Policy + Market Platform"
+  },
+  "signals": [
+    {
+      "title": "Socio-Technical Alignment of Language Models and Society",
+      "source": "arXiv cs.CL",
+      "url": "https://arxiv.org/abs/2612.08754",
+      "relevance": 2,
+      "tags": [],
+      "summary": "Language models now mediate how hundreds of millions of people search, write, and learn, yet they routinely misjudge what a given person, in a given context, would consider appropriate. Making a model behave as people expect is the problem of alignment, and its hardest part is that expectations are not shared: what counts as appropriate in one community, culture, or language may not in another.",
+      "implication": "High relevance to C2A2 operations; include in next leadership brief.",
+      "published_at": "Tue, 08 Dec 2026 00:00:00 -0500",
+      "first_seen_at": "2026-12-08T22:07:41.296622+00:00",
+      "long_summary": "Language models significantly influence how people engage with information, yet they often fail to accurately gauge what individuals deem appropriate in various contexts. The challenge of aligning these models with societal expectations is complicated by the fact that notions of appropriateness vary widely across different communities, cultures, and languages. This misalignment highlights the importance of understanding diverse perspectives and tailoring models to better reflect these differences. For communities keeping up with AI, recognizing the nuances in alignment issues is crucial for fostering responsible and inclusive use of language technologies.",
+      "summary_provenance": {
+        "model": "openai/gpt-4o-mini",
+        "generated": "2026-12-08",
+        "kind": "machine-generated"
+      }
+    },
+    {
+      "title": "DECAL: A Consistency and Decomposition Theory for Aspect-Level Alignment Evaluation of Multi-Modal Image Generation",
+      "source": "arXiv cs.CL",
+      "url": "https://arxiv.org/abs/2612.07999",
+      "relevance": 2,
+      "tags": [],
+      "summary": "Multi-modal image generation models are increasingly evaluated by vision-language model (VLM) judges that score the alignment between a generated image and its conditioning prompt. While recent benchmarks report strong human correlation for such judges, the theoretical status of these estimators has remained opaque: no formal consistency guarantee exists, the empirical advantage of aspect-level decomposition over holistic scoring lacks an explanation, and the stability of generator rankings under judge perturbation is unknown.",
+      "implication": "High relevance to C2A2 operations; include in next leadership brief.",
+      "published_at": "Tue, 08 Dec 2026 00:00:00 -0500",
+      "first_seen_at": "2026-12-08T22:07:41.132052+00:00",
+      "long_summary": "The paper discusses the challenges in evaluating multi-modal image generation models by vision-language model judges, focusing on the alignment between generated images and their corresponding prompts. While recent benchmarks indicate a significant correlation between human evaluations and these judges, the theoretical foundations of their scoring methodologies are unclear. Specifically, there is a lack of formal guarantees regarding consistency, an unexplained empirical advantage for using aspect-level decomposition instead of holistic scoring, and uncertainty about the stability of generator rankings when judges' evaluations are altered. This matter is important for a community engaged in AI as it underscores the need for clearer evaluation criteria and consistency in assessing AI-generated content.",
+      "summary_provenance": {
+        "model": "openai/gpt-4o-mini",
+        "generated": "2026-12-08",
+        "kind": "machine-generated"
+      }
+    },
+    {
+      "title": "FoundationLoc: Decision-Anchored Output-Space Fusion of Heterogeneous Foundations for AI-Text Localization",
+      "source": "arXiv cs.CL",
+      "url": "https://arxiv.org/abs/2612.08630",
+      "relevance": 1,
+      "tags": [],
+      "summary": "AI-text localization must combine a semantic sentence decision with token-level generation evidence, although the two signals use different representations and resolutions. FoundationLoc keeps a frozen semantic sentence logit as the output anchor and learns a contextual additive correction from surprisal, entropy, and rank traces produced by a causal language model.",
+      "implication": "Track for context; no immediate governance action required.",
+      "published_at": "Tue, 08 Dec 2026 00:00:00 -0500",
+      "first_seen_at": "2026-12-08T22:07:41.285122+00:00",
+      "long_summary": "FoundationLoc presents a novel approach to AI-text localization by integrating a semantic sentence decision with token-level generation evidence, acknowledging that these signals operate on differing representations and resolutions. The method involves maintaining a stable semantic sentence logit as the output anchor while learning an additive contextual correction derived from factors such as surprisal, entropy, and rank traces produced by a causal language model. This technique enhances the localization process, enabling a more cohesive understanding between different levels of text representation. Understanding approaches like FoundationLoc is crucial for a community engaged in AI, as it illustrates innovative methods that enhance the precision and effectiveness of AI understanding and generation in text-based applications.",
+      "summary_provenance": {
+        "model": "openai/gpt-4o-mini",
+        "generated": "2026-12-08",
+        "kind": "machine-generated"
+      }
+    },
+    {
+      "title": "UDGames v1: Verifying the Grammar of User and LLM-Generated Text with Universal Dependencies for Low-Resource Language-Learning Games",
+      "source": "arXiv cs.CL",
+      "url": "https://arxiv.org/abs/2612.08544",
+      "relevance": 1,
+      "tags": [
+        "market_platform"
+      ],
+      "summary": "LLMs are fluent in high-resource languages but linguistically unreliable in low-resource ones, which limits applications that depend on correct grammar. We present UDGames v1, an open-source framework that uses Universal Dependencies (UD) as a common layer for verifying LLM-generated and player text.",
+      "implication": "Monitor adoption pressure and revise formation cadence for tool onboarding.",
+      "published_at": "Tue, 08 Dec 2026 00:00:00 -0500",
+      "first_seen_at": "2026-12-08T22:07:41.251241+00:00",
+      "long_summary": "UDGames v1 is an open-source framework designed to improve grammar verification for both user and LLM-generated text in low-resource languages, where language models often struggle. By utilizing Universal Dependencies (UD) as a common layer, this framework aims to address the linguistic challenges faced in these languages that hinder their application in language-learning games. Since LLMs typically exhibit fluency in high-resource languages, the development of this tool signifies a step toward the inclusion and support of low-resource languages in natural language processing applications. Understanding such advancements is crucial for the community, as it highlights ongoing efforts to make AI technologies more inclusive and functional across diverse languages.",
+      "summary_provenance": {
+        "model": "openai/gpt-4o-mini",
+        "generated": "2026-12-08",
+        "kind": "machine-generated"
+      }
+    },
+    {
+      "title": "What LLM Agreement Can and Cannot Do for Grammatical Error Correction: Corpus Construction and Reference-Based Evaluation",
+      "source": "arXiv cs.CL",
+      "url": "https://arxiv.org/abs/2612.08502",
+      "relevance": 1,
+      "tags": [],
+      "summary": "Multiple large language models (LLMs) can now correct the same learner text at little cost. When they agree, how useful is that agreement for building grammatical error correction corpora and the references used to evaluate systems?",
+      "implication": "Track for context; no immediate governance action required.",
+      "published_at": "Tue, 08 Dec 2026 00:00:00 -0500",
+      "first_seen_at": "2026-12-08T22:07:41.247265+00:00",
+      "long_summary": "Multiple large language models (LLMs) are now capable of correcting the same learner text at minimal expense. The focus of this study is on the implications of the agreement among LLMs when correcting grammatical errors, specifically how this agreement can aid in constructing grammatical error correction corpora and in evaluating reference systems. The findings suggest considerations regarding the utility of LLM consensus for these applications. Understanding the strengths and limitations of LLM agreement in grammatical error correction is crucial for developing reliable educational resources and assessment tools. This information is relevant as it helps the community navigate the complexities of integrating AI in language learning and assessment.",
+      "summary_provenance": {
+        "model": "openai/gpt-4o-mini",
+        "generated": "2026-12-08",
+        "kind": "machine-generated"
+      }
+    },
+    {
+      "title": "Sufficient Before Necessary: Redundant Visual Pathways in Vision-Language Models",
+      "source": "arXiv cs.CL",
+      "url": "https://arxiv.org/abs/2612.08358",
+      "relevance": 1,
+      "tags": [],
+      "summary": "How do vision-language models (VLMs) use information from images? In this paper, we run a suite of interpretability experiments on three VLMs (Emu3-Chat, Janus-Pro, and Qwen2.5-VL) doing an object recognition task to investigate how information from images becomes verbalizable in models.",
+      "implication": "Track for context; no immediate governance action required.",
+      "published_at": "Tue, 08 Dec 2026 00:00:00 -0500",
+      "first_seen_at": "2026-12-08T22:07:41.243046+00:00",
+      "long_summary": "This paper runs a series of interpretability experiments on three vision-language models (Emu3-Chat, Janus-Pro, and Qwen2.5-VL) to explore how these models utilize information from images, specifically in the context of an object recognition task. The focus is on understanding how visual information is translated into verbal form, shedding light on the mechanisms through which vision-language models operate. The research aims to clarify the pathways involved in converting visual data into language, contributing to the broader understanding of VLM functionality. This is relevant for a community keeping up with AI, as it highlights the underlying processes of multimodal models that bridge visual and linguistic comprehension.",
+      "summary_provenance": {
+        "model": "openai/gpt-4o-mini",
+        "generated": "2026-12-08",
+        "kind": "machine-generated"
+      }
+    },
+    {
+      "title": "Measuring Systems Frailty in LLM-Based Clinical Tools: A Label-Free Framework for Detecting Interpretive Instability, Applied to ARDS Factor Extraction",
+      "source": "arXiv cs.CL",
+      "url": "https://arxiv.org/abs/2612.08335",
+      "relevance": 1,
+      "tags": [
+        "governance_policy"
+      ],
+      "summary": "Large language models (LLMs) increasingly extract structured clinical information from free text using domain expert-authored natural-language specifications, yet repeated application of the same specification to the same text may yield different categorical interpretations. We developed a label-free framework for auditing the repeatability of LLM interpretations of clinician-authored factor specifications.",
+      "implication": "Update constitutional clauses and compliance mappings for community operators.",
+      "published_at": "Tue, 08 Dec 2026 00:00:00 -0500",
+      "first_seen_at": "2026-12-08T22:07:41.240974+00:00",
+      "long_summary": "Large language models (LLMs) are becoming more prominent in extracting structured clinical information from free text, utilizing specifications authored by domain experts. However, challenges arise as the same specifications applied to identical text can lead to varied categorical interpretations. To address this issue, a label-free framework has been developed aimed at auditing the repeatability of LLM interpretations based on clinician-authored factor specifications. This framework is relevant to ensuring consistency and reliability in the use of LLMs for clinical tools, highlighting the importance of interpretive stability in AI applications within healthcare settings. Understanding these developments is crucial for a community seeking to navigate the complexities of AI in medical contexts.",
+      "summary_provenance": {
+        "model": "openai/gpt-4o-mini",
+        "generated": "2026-12-08",
+        "kind": "machine-generated"
+      }
+    },
+    {
+      "title": "prompt2adapter: From a Task Description to a System 1.5 Adapter",
+      "source": "arXiv cs.CL",
+      "url": "https://arxiv.org/abs/2612.08325",
+      "relevance": 1,
+      "tags": [
+        "capability_jump"
+      ],
+      "summary": "We present prompt2adapter, a system that turns a task's description and a handful of labeled examples into a LoRA and an activated LoRA on the model an LLM application already serves. Such tasks are usually done by prompting a small model, which decides well only after reasoning at hundreds of tokens (System 2), or by a general decision model, a second model to serve (System 1).",
+      "implication": "Reassess role boundaries and human override for community deployments.",
+      "published_at": "Tue, 08 Dec 2026 00:00:00 -0500",
+      "first_seen_at": "2026-12-08T22:07:41.236803+00:00",
+      "long_summary": "prompt2adapter is a new system designed to transform a task's description and a few labeled examples into a LoRA and an activated LoRA for use in existing large language model (LLM) applications. Traditionally, tasks like these are managed by prompting a smaller model that typically requires extensive reasoning over numerous tokens (System 2), or by utilizing a separate general decision model (System 1). This innovation enhances the efficiency of integrating specific tasks into LLMs, potentially streamlining workflows and improving performance in task execution. Understanding such advancements is crucial for a community keeping up with AI developments, as they illustrate how new tools can enhance existing LLM functionality and application.",
+      "summary_provenance": {
+        "model": "openai/gpt-4o-mini",
+        "generated": "2026-12-08",
+        "kind": "machine-generated"
+      }
+    },
+    {
+      "title": "What Do Language Models and Web Agents Reconstruct About Health and Living Conditions? Temporal Provenance and Multimodal Mapping in Africa",
+      "source": "arXiv cs.CL",
+      "url": "https://arxiv.org/abs/2612.08248",
+      "relevance": 1,
+      "tags": [
+        "capability_jump",
+        "governance_policy",
+        "market_platform"
+      ],
+      "summary": "Because household surveys cover Africa sparsely, researchers have started using satellites, language models, and web agents to estimate local health and living conditions. Yet a model can perform well on held-out locations without measuring local conditions: it might extrapolate from regional geography, fetch web pages published after the survey, or recite memorized training data.",
+      "implication": "Reassess role boundaries and human override for community deployments. Update constitutional clauses and compliance mappings for community operators. Monitor adoption pressure and revise formation cadence for tool onboarding.",
+      "published_at": "Tue, 08 Dec 2026 00:00:00 -0500",
+      "first_seen_at": "2026-12-08T22:07:41.214807+00:00",
+      "long_summary": "Researchers are utilizing satellites, language models, and web agents to estimate local health and living conditions in Africa, as traditional household surveys offer sparse coverage. However, the ability of these models to accurately reflect local conditions is questioned. They might achieve good performance on data from different locations without actually measuring local factors, as they could be extrapolating from broader regional data, accessing web content published after initial surveys, or relying on previously memorized information. This highlights the potential limitations in the reliability of these models and the complexity involved in interpreting their outputs. Understanding these nuances is crucial for our community, as it underscores the importance of critically assessing AI tools and their implications in real-world applications.",
+      "summary_provenance": {
+        "model": "openai/gpt-4o-mini",
+        "generated": "2026-12-08",
+        "kind": "machine-generated"
+      }
+    },
+    {
+      "title": "How we measure alignment",
+      "source": "OpenAI Blog",
+      "url": "https://openai.com/index/how-we-measure-alignment",
+      "relevance": 1,
+      "tags": [
+        "governance_policy"
+      ],
+      "summary": "We measure alignment through static evals, monitoring during training and deployment, and adversarial auditing. We explain what each approach can reveal and where it falls short.",
+      "implication": "Update constitutional clauses and compliance mappings for community operators.",
+      "published_at": "Thu, 03 Dec 2026 12:00:00 GMT",
+      "first_seen_at": "2026-12-08T22:07:39.677054+00:00",
+      "long_summary": "Alignment is measured using three main approaches: static evaluations, continuous monitoring during training and deployment, and adversarial auditing. Each method provides insights into alignment but also has its limitations. This understanding of alignment measurement is critical for ensuring that AI systems operate as intended and adhere to ethical standards. This matters for our community as keeping abreast of alignment measurement helps inform how we develop and govern responsible AI technologies.",
+      "summary_provenance": {
+        "model": "openai/gpt-4o-mini",
+        "generated": "2026-12-08",
+        "kind": "machine-generated"
+      }
+    }
+  ],
+  "schema_ver": 1
+}

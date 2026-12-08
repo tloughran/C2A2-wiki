@@ -4,6 +4,19 @@
   "snapshots": [
     {
       "date": "2026-12-08",
+      "time": "22:07 UTC",
+      "sort_key": "20261208220754",
+      "generated_at": "2026-12-08T22:07:54Z",
+      "file": "digest-20261208-220754.json",
+      "window": "weekly",
+      "signals": 10,
+      "items_checked": 175,
+      "sources_reached": 19,
+      "high_relevance": 2,
+      "primary_themes": "Governance Policy + Market Platform"
+    },
+    {
+      "date": "2026-12-08",
       "time": "00:06 UTC",
       "sort_key": "20261208000658",
       "generated_at": "2026-12-08T00:06:58Z",
@@ -768,19 +781,6 @@
       "sources_reached": 19,
       "high_relevance": 3,
       "primary_themes": "Governance Policy + Capability Jump"
-    },
-    {
-      "date": "2026-10-07",
-      "time": "17:34 UTC",
-      "sort_key": "20261007173428",
-      "generated_at": "2026-10-07T17:34:28Z",
-      "file": "digest-20261007-173428.json",
-      "window": "weekly",
-      "signals": 10,
-      "items_checked": 203,
-      "sources_reached": 19,
-      "high_relevance": 4,
-      "primary_themes": "Governance Policy + Market Platform"
     },
     {
       "date": "2026-06-25",
