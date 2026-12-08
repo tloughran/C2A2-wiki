@@ -2768,3 +2768,9 @@ No [C2A2-review-decision] email (unread or newer_than:2d = 0). 0 files ingested,
 
 ### 2026-12-07 second orchestrator firing (04:36 local, verification only)
 Fired seconds after the primary run's last write (PROCESSED_LOG + master 04:36:33; review page 04:35:55). No pipeline writes by this firing: Gmail [C2A2-review-decision] unread or newer_than:2d = 0, so no Phase 0 moves; no ingest; no searches (primary already covered all 11 traditions); no second review page, no second Gmail draft, no 5.5/5.6 re-run. Phase 6: no git. Same precedent as the 2026-12-06 second firing.
+
+### 2026-12-08 orchestrator run (Tuesday)
+No [C2A2-review-decision] email (unread or newer_than:2d = 0). 0 files ingested, 0 triplets; legacy backlog (343 unlogged files) left under standing deferral. Phase 2: Hoffman carded by Tuesday specialist (PROP-2026-12-08-001); Hawkins specialist produced no card; Hawkins + 9 other traditions searched, 0 orchestrator proposals. Pending: 18 -> review/2026-12-08_review.html (opened). Gmail draft r-6035839895548853085. Retired 2026-12-04_review.html to review/_trash. 5.5 OK address-clean (cards 661, responses 33, 35 scrubbed); 5.6 OK 2143 signals / 92 pairs / span to 2026-12-01, stale_days 7 (no WARN). Network 1259 PRS / 179 CROSS / 119 FINDING. Phase 6: no git.
+
+### 2026-12-08 second orchestrator firing (04:37 local, verification only)
+Fired ~25s after the primary run's last write (PROCESSED_LOG + master 04:36:41; review page 04:36:01). No pipeline writes by this firing: Gmail [C2A2-review-decision] unread or newer_than:2d = 0, so no Phase 0 moves; no ingest; no searches (primary already covered all 11 traditions); no second review page, no second Gmail draft, no 5.5/5.6 re-run. Verified: pending = 18; review pages kept 12-05..12-08; review_log.html address-clean (0 matches); no .git lock present. Phase 6: no git. Same precedent as the 12-06 and 12-07 second firings.
