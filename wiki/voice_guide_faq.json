@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-08-28 14:22",
+  "generated_at": "2026-12-08 13:24",
   "feature_count": 19,
-  "qa_count": 81,
+  "qa_count": 100,
   "target_total": 100,
   "features": [
     {
@@ -19,6 +19,18 @@
         {
           "q": "Which traditions are in it, and what do they argue about?",
           "a": "Levin, Friston, Hoffman, Kastrup, McGilchrist, Hawkins, Wolfram, Carroll, Arkani-Hamed, Fredrickson, Stump, Rohr, Wright and Loughran. The questions that recur across programs are whether consciousness is substrate-independent, whether spacetime is fundamental, and the role of attention in constructing reality."
+        },
+        {
+          "q": "What does C2A2 stand for?",
+          "a": "Community Context for AI Alignment. The project aims to give consensus-sized communities AI acceleration tools, so there is a meaningful, measurable context for aligning AI with the goals a community shares."
+        },
+        {
+          "q": "How does the search box at the top of the page work?",
+          "a": "Type into it on any page and press Enter: it lights up matches on the page and gives you an LLM-driven answer. Each user has a limited number of free semantic questions, and when they run out the box still lights up matches."
+        },
+        {
+          "q": "What is a bridge essay?",
+          "a": "A synthesis note on one pair of thinker-traditions, like the Friston-Levin bridge, written by the weekly Sewing Agent where two traditions meet. They are agent-written working synthesis, not Tom's own statement of the connections, and open to correction."
         }
       ]
     },
@@ -67,6 +79,10 @@
         {
           "q": "What is happening in AI right now?",
           "a": "I should not answer that from my own knowledge and let it read as the Heartbeat's content. Open the tab and the digest will tell you what it has compiled."
+        },
+        {
+          "q": "Does a high score on an item mean it is important or good?",
+          "a": "No. The scheduled runs score items for salience, not merit, so a score or tag is not an editorial endorsement."
         }
       ]
     },
@@ -115,6 +131,10 @@
         {
           "q": "How many communities are in the graph?",
           "a": "That is a curation figure that moves, and this tab does not report its state to me, so I would be guessing. Open the tab and it will show you."
+        },
+        {
+          "q": "Are the communities in this graph partners of C2A2?",
+          "a": "No. Including a community is a curation decision made here, not a relationship it has claimed or agreed to."
         }
       ]
     },
@@ -207,6 +227,14 @@
         {
           "q": "Does a flat stretch mean the swarm was idle?",
           "a": "Not necessarily. It may equally mean ingest was broken. A gap is not by itself a fact about work done."
+        },
+        {
+          "q": "What is Vault Life?",
+          "a": "The second sub-view of this tab: the vault as a time-lapse, with the traditions as hubs, every file appearing as a dot on the day git first saw it, agent runs as sparks and cross-tradition signals as flashes between hubs. Say 'go vault life' to open it, and 'go charts' to come back."
+        },
+        {
+          "q": "Can you play the Vault Life time-lapse for me?",
+          "a": "Not yet by voice. It is paused until you press Play, and the Play, Pause, scrubber and speed controls are on the page itself."
         }
       ]
     },
@@ -233,6 +261,10 @@
         {
           "q": "Why is it in 3D?",
           "a": "So you can rotate and zoom through it. A flat graph collapses the bridging relationships the coils exist to show."
+        },
+        {
+          "q": "Does a coil mean both traditions accept the connection?",
+          "a": "No. A coil is a structural relationship detected in the PRS data, where one tradition's solution answers another's problem. Neither tradition has endorsed it."
         }
       ]
     },
@@ -255,6 +287,10 @@
         {
           "q": "Do I need an API key to ask it something?",
           "a": "No. Ask a physics question and it runs on the shared C2A2 pipeline; unchecking Ask AI turns it into plain keyword search."
+        },
+        {
+          "q": "When the assistant answers my physics question, is that what the Explorer says?",
+          "a": "Not quite. The assistant is reasoning over your question, not reading an answer off the page, so treat its explanation as generated rather than as something the Explorer asserts."
         }
       ]
     },
@@ -315,6 +351,18 @@
         {
           "q": "Can I hold the layout still?",
           "a": "Yes -- use Hold Forces to freeze the graph, and Fit All to recenter everything in view."
+        },
+        {
+          "q": "What does the depth strip do, and what do its options mean?",
+          "a": "It lifts the graph into 2.5D, with the height encoding a measure you choose. The options are an epistemic ladder: judged reach is the strongest claim, wikilinks are what a person asserted, mentions and references are what a process inferred, and the metabolic layer is a control axis, not a finding."
+        },
+        {
+          "q": "What is the Plots panel?",
+          "a": "A live panel over the graph that charts the edges of whatever is in view, as a 3D lego chart, heatmap, totals, timeline, signal-strength mix, or flow diagram. It follows your current cut and filters, and clicking a cell or bar cuts the graph to it."
+        },
+        {
+          "q": "Why does the view keep re-fitting when I search or filter, and how do I stop it?",
+          "a": "Every change to what is shown re-fits the view automatically. Tick the Hold box to mean 'leave my view alone': it stops the re-fitting and freezes the layout forces."
         }
       ]
     },
@@ -333,6 +381,10 @@
         {
           "q": "How do I get back to the full graph from here?",
           "a": "Dismiss, and you are back to the plain graph. Clicking a different edge or node re-selects instead of returning."
+        },
+        {
+          "q": "Does an edge mean the two thinkers agree?",
+          "a": "No. An edge is a wikilink, a mention, or a shared reference between two articles in the wiki, a connection between pages rather than an agreement between people."
         }
       ]
     },
@@ -351,6 +403,10 @@
         {
           "q": "How do I get back to the full graph?",
           "a": "Dismiss the panel and you are back to the plain graph. Clicking a different node or an edge re-selects rather than returning."
+        },
+        {
+          "q": "Can I make the article panel bigger or move it out of the way?",
+          "a": "You can pop the panel out, or dismiss it to go back to the plain graph."
         }
       ]
     },
@@ -403,6 +459,10 @@
         {
           "q": "Why this book?",
           "a": "MacIntyre's Gifford Lectures are the argument C2A2 is a response to -- that rival traditions of enquiry must be made answerable to one another."
+        },
+        {
+          "q": "Are Stump and Wright writing commentary on MacIntyre's book?",
+          "a": "Not necessarily. Their views are companion perspectives assembled alongside the text, not necessarily responses to MacIntyre; the marginal commentary itself is Tom Loughran's."
         }
       ]
     },
@@ -421,6 +481,14 @@
         {
           "q": "What is the difference between a structure claim and a function claim here?",
           "a": "The structure claim names what kind of arrangement the thing is; the function claim says what that arrangement makes possible, in the form 'so it can...'. Same two moves, every framing, without exception."
+        },
+        {
+          "q": "What are some of the framings on the Doing page?",
+          "a": "In page order they begin with Forum, an Accelerator and Detector System for Traditions, and a High-Information-Flow Network of Rich Communities, and run through to Mind, Brain and Living Entity, then an open card. The list keeps growing, so I would rather walk them with you than give a total."
+        },
+        {
+          "q": "Can you open the vault links on this page for me?",
+          "a": "Those raw vault links open in a new browser window that I cannot see into, so I can name them for you but I will not follow one."
         }
       ]
     },
@@ -439,6 +507,14 @@
         {
           "q": "Why these readings, and what is the open card at the end?",
           "a": "They are simultaneous readings of one thing, not a ranking and not a league table. The final card is open on purpose, and the page's own claim is that the list cannot close where it stands -- so the list is open-ended, and I would rather walk it with you than give you a number."
+        },
+        {
+          "q": "Why does the page say it goes to eleven?",
+          "a": "That closing footnote is a Spinal Tap joke played inverted, and the number is the joke itself. It is not a count of the cards, which stay open-ended."
+        },
+        {
+          "q": "What is the memory card about?",
+          "a": "Card four, 'A memory that can bear a tradition', is the least-finished card on the page and is still being worked, so I would not treat its reading as settled."
         }
       ]
     }
