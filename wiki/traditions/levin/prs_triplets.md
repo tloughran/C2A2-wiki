@@ -1613,7 +1613,61 @@ PRS-178:
   Confidence: Medium (overlaps approved 2026-11-23 Mombot card; adds the explicit claim about LLM limits)
   Evidence: t=2647s 'This is a communications device.'; t=2760s 'not something that language models is just going to sort of reason themselves to'
 
-*Total PRS triplets: 178*
+PRS-179:
+  Problem: Stimuli applied to cells have no fixed linguistic meaning, and every instruction–outcome pair costs a wet-lab experiment, so there is no language interface to living matter.
+  Resource: An existing archive of 155 xenobot recordings, re-tracked by two methods, plus a blind multimodal LLM critic scoring behaviour against 176 instructions.
+  Solution: A prompt-to-intervention model trained on critic scores alone generalizes to unseen instructions and bots as well as one trained on measured labels — language control from archived data, no new experiments.
+  Date Added: 2026-12-10
+  Source: Toward Controlling Biology with Language: Offline Learning of Prompt-Conditioned Interventions for Cells, O... (paper, 2026-09-30 (v1); v2 revised 2026-11-09); PROP-2026-12-07-002
+  Confidence: High (preprint; quantitative claims stated in abstract)
+  Evidence: arXiv abstract, v2.
+
+PRS-180:
+  Problem: Interfaces to biological agents risk over-claiming control ("hiding" what an intervention cannot do).
+  Resource: Dose-response decomposition into controllable vs. uncontrollable behaviours for a single-pulse stimulus.
+  Solution: A "calibrated, refusing" interface that identifies the three behaviours a pulse can set and declines the rest — an empirical map of the agent's persuadability under one tool.
+  Date Added: 2026-12-10
+  Source: Toward Controlling Biology with Language: Offline Learning of Prompt-Conditioned Interventions for Cells, O... (paper, 2026-09-30 (v1); v2 revised 2026-11-09); PROP-2026-12-07-002
+  Confidence: High
+  Evidence: Abstract's final sentence and controllable/uncontrollable findings.
+
+PRS-181:
+  Problem: Humans are "mind-blind" to intelligence in unfamiliar embodiments, so the organism/machine binary goes unchallenged.
+  Resource: The machine–organism continuum; bow-tie communication architectures and markets as candidate collective minds.
+  Solution: Replace the binary with a continuum on which agency is assessed empirically across substrates, including social and economic systems.
+  Date Added: 2026-12-10
+  Source: Intelligence Everywhere: Michael Levin on Overcoming Mind-Blindness (podcast, 2026-12-03); PROP-2026-12-07-003
+  Confidence: Speculative (show notes are host-written; content not yet verified from audio or transcript)
+  Evidence: Episode description and chapter list (organism/machine binary, basal cognition debate, markets/bow-tie as collective minds).
+
+PRS-182:
+  Problem: "Goal" talk in biology is usually dismissed as storytelling; there is no operational, testable definition of a goal that applies across substrates.
+  Resource: Operational definition of a goal as an attractive set point in a problem space that serves as a target of behavior, in the Jamesian sense of reaching the same end by different means.
+  Solution: Goal-claims become empirical hypotheses, settled by functional perturbation experiments (does the system return to the set point by novel routes?) rather than by interpretation.
+  Date Added: 2026-12-10
+  Source: New Living Beings as Mirrors and Periscopes: a research program to understand goals (origins, disorders, an... (talk, 2026-12-05); PROP-2026-12-07-001
+  Confidence: High
+  Evidence: Show notes and opening transcript of the talk state the definition and the perturbation-testing criterion.
+
+PRS-183:
+  Problem: How to decide how much intelligence or agency to attribute to an unfamiliar system (cells, tissues, synthetic beings).
+  Resource: The "persuadability" scale — a claim about a system's intelligence is a claim about which interaction tools (rewiring, setpoint editing, training, reasoning) suit it.
+  Solution: Agency attribution is reframed as an engineering-empirical question: try the tools and see which work.
+  Date Added: 2026-12-10
+  Source: New Living Beings as Mirrors and Periscopes: a research program to understand goals (origins, disorders, an... (talk, 2026-12-05); PROP-2026-12-07-001
+  Confidence: High (restatement of an established Levin framework, now placed as the backbone of the grant program)
+  Evidence: Talk positions persuadability as the test of goal-directedness claims.
+
+PRS-184:
+  Problem: What does it mean for a goal to be "disordered," and can disease be modeled that way?
+  Resource: Cancer as a disorder of goal-scale (cells shrinking their goal-space from organ-level anatomy to single-cell agendas); bioelectric memory in planaria/frog embryos as rewritable goal records.
+  Solution: A "disorders of goals" research aim that treats some pathologies as problems of goal-scale or goal-content, addressable by editing bioelectric set points rather than micromanaging genes.
+  Date Added: 2026-12-10
+  Source: New Living Beings as Mirrors and Periscopes: a research program to understand goals (origins, disorders, an... (talk, 2026-12-05); PROP-2026-12-07-001
+  Confidence: Medium (aim of a research program, not a new result)
+  Evidence: Talk's stated three aims and its cancer and planaria examples.
+
+*Total PRS triplets: 184*
 ## Agentic Calls
 *Added by Sewing Agent on 2026-05-18*
 

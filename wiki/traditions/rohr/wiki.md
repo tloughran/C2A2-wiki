@@ -261,3 +261,17 @@ Ingested 2 triplet(s): PRS-120, PRS-121. See prs_triplets.md. Confidence labels 
 
 ### Update 2026-11-25 — Our Life's Call (CAC Daily Meditation, 'What Is Mine to Do?' week) (PROP-2026-11-22-004)
 Ingested 2 triplet(s): PRS-122, PRS-123. See prs_triplets.md. Confidence labels preserved from the card; Speculative/locator items await primary-source verification per the card's Agentic Calls.
+
+
+## Ingestion — 2026-12-10 (approved via [C2A2-review-decision] 2026-12-09)
+
+- PROP-2026-12-06-005 (`2026-12-06_rohr_awakening-in-advent-chosen-non-fulfillment.md`) -> PRS-124..PRS-125
+- PROP-2026-12-06-004 (`2026-12-06_rohr_faith-of-christ-corporate-personality-recognition.md`) -> PRS-126..PRS-128
+
+**Open questions added (speculative or unresolved triplets):**
+- [PRS-124] What is theological hope, psychologically and spiritually, beyond optimism?
+
+**Solved / advanced (High-confidence triplets):**
+- [PRS-124] What is theological hope, psychologically and spiritually, beyond optimism?
+- [PRS-126] Is Christian faith an individual's belief state, or participation in something already accomplished on everyone's behalf?
+- [PRS-127] If union with God is already the case, what does contemplative practice add?

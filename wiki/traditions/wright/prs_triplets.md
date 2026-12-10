@@ -920,4 +920,13 @@ PRS-99:
   Confidence: Speculative (episode description only; matches Scripture and the Authority of God, episode wording unchecked)
   Evidence: Episode description, question (b)
 
-*Total PRS triplets: 99*
+PRS-100:
+  Problem: When network syntheses cite "end of the world" texts, are they citing predictions about the cosmos or about Jerusalem?
+  Resource: Wright's reading of Jesus's Temple predictions as fulfilled in AD 70, distinct from the Parousia.
+  Solution: Treat Mark 13 / Matt 24 language as covenant-history language first; the cosmic hope rests on resurrection and new creation (Rom 8, 1 Cor 15), not on the Olivet discourse.
+  Date Added: 2026-12-10
+  Source: Was the Reformation a Mistake? N.T. Wright on Catholics, Protestants and the End Times (podcast, 2026-12-06); PROP-2026-12-06-001
+  Confidence: Speculative (description-only)
+  Evidence: Episode description, question (c).
+
+*Total PRS triplets: 100*

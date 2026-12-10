@@ -344,8 +344,25 @@ PRS-33:
   Confidence: High
   Evidence: Abstract, final sentence.
 
-*Total PRS triplets: 33*
+PRS-34:
+  Problem: If the cosmological wavefunction is fundamentally the canonical form of a timeless positive geometry, how does the conventional picture of fields evolving in time emerge from it?
+  Resource: The dual-volume representation of the canonical form: a Laplace transform over the dual cone of the cosmological polytope, with integration variables attached to both edges and vertices of the graph.
+  Solution: Integrating over the edge variables reproduces the standard bulk time integrals exactly. Time evolution is one way of carrying out the geometric integral, not an extra input.
+  Date Added: 2026-12-10
+  Source: Cosmological Polytopes and the Emergence of Time(s) (paper, 2026-11-30); PROP-2026-12-04-002
+  Confidence: High (central claim of the abstract)
+  Evidence: Abstract: "Integrating over the edge variables precisely recovers the usual bulk time integral representation."
 
+PRS-35:
+  Problem: Where do "interaction times" and the time-ordering of Feynman diagrams come from in a formalism that contains no time?
+  Resource: The dual vertex variables of the cosmological polytope.
+  Solution: The vertex variables are interpreted as interaction times, and time-ordering "follows immediately upon performing a subset of the integrations in the Laplace transform over the dual cone." The plural "Time(s)" in the title points to several times (one per vertex) arising from one geometry.
+  Date Added: 2026-12-10
+  Source: Cosmological Polytopes and the Emergence of Time(s) (paper, 2026-11-30); PROP-2026-12-04-002
+  Confidence: Medium (stated in returned fragments of the paper; plural-times reading is this agent's gloss on the title)
+  Evidence: Paper text as returned by search; abstract.
+
+*Total PRS triplets: 36*
 ## Agentic Calls
 *Added by Sewing Agent on 2026-05-10*
 

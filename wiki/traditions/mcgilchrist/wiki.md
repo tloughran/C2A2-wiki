@@ -255,3 +255,12 @@ Ingested 4 triplet(s): PRS-94..PRS-97, from the published Big Think transcript: 
 Open questions (no triplet minted; both approved cards had Solution 'to be extracted'):
 - Jung and the Brain (PROP-2026-11-25-005): what is McGilchrist's specific mapping of Jung's four functions and introversion/extraversion onto the hemispheres? Needs the 1:56 recording (YouTube EVUbfxyqyJ4). First Jung material in this tradition wiki.
 - No Small Endeavor (PROP-2026-11-25-001): content and original air date unverified (titles and runtimes only). Pull the transcript and confirm it is not a repost before minting.
+
+
+## Ingestion — 2026-12-10 (approved via [C2A2-review-decision] 2026-12-09)
+
+- PROP-2026-12-02-001 (`2026-12-02_mcgilchrist_meeting-people-34-taming-the-emissary.md`) -> PRS-98..PRS-100
+
+**Open questions added (speculative or unresolved triplets):**
+- [PRS-98] Why do modern institutions drift toward bureaucratic rigidity, risk aversion and degraded everyday products, even when nobody wants that?
+- [PRS-100] How should a culture in decline respond?

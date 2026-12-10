@@ -627,5 +627,32 @@ PRS-66:
   Confidence: Speculative (event listing only; restates the existing essay's thesis)
   Evidence: Listing: "Drawing from mathematical models of conscious agents, Markov matrices, and non-Boolean logic, he will explore how deeper structures of consciousness may provide new insights into perception, agency, and the possible construction of spacetime itself."
 
-*Total PRS triplets: 66*
+PRS-67:
+  Problem: What would count as failure for conscious realism's claim that spacetime and QFT can be derived from conscious-agent dynamics?
+  Resource: A finite list of "eight or nine mathematical conjectures and theorems" (in the unpublished essay "Consciousness and Its Spacetime Headset") about constructing curved spacetime and quantum field theory.
+  Solution: Hoffman makes these theorems the falsification condition ("we must prove, or we're wrong") and gives a timeline ("publishable answers within a year or two," as of June 2026, so a check date of roughly mid-2027 to mid-2028).
+  Date Added: 2026-12-10
+  Source: Turning the Psychedelic Experience into a Math Problem (interview, 2026-06-11); PROP-2026-12-08-001
+  Confidence: High (that he said it) / Speculative (that the theorems will be proven)
+  Evidence: Direct quotes in the Q&A. The list itself is not enumerated in the article; the essay is already in the vault (PROP-2026-07-28 spacetime-headset essay), so the reviewer can check whether the essay enumerates them.
+
+PRS-68:
+  Problem: How could the claim that DMT entities are real conscious agents (not hallucinations) be tested at all?
+  Resource: The "deposit and retrieval" design: one subject under DMT "deposits information" and another retrieves it, with DMT levels held steady by target-controlled intravenous infusion (said to be validated at Imperial College London).
+  Solution: A proposed intersubjective test of agent reality. This is a design, not a result, and the article states no pass/fail criteria.
+  Date Added: 2026-12-10
+  Source: Turning the Psychedelic Experience into a Math Problem (interview, 2026-06-11); PROP-2026-12-08-001
+  Confidence: Medium (that this is the programme's intended direction) / Speculative (validity)
+  Evidence: Gallimore's answers in the Q&A. **Attribution caution:** the protocol is Gallimore's statement, not Hoffman's. It belongs here as a Trace × Noonautics programme statement, and the reviewer may prefer to record it as co-programme rather than as Hoffman's own claim.
+
+PRS-69:
+  Problem: Is conscious realism just panpsychism?
+  Resource: Hoffman's distinction: an electron "is part of the spacetime headset. It's absolutely not fundamental," so it has no consciousness of its own.
+  Solution: Conscious realism differs "completely" from panpsychism, because physical micro-entities are interface icons, not bearers of experience.
+  Date Added: 2026-12-10
+  Source: Turning the Psychedelic Experience into a Math Problem (interview, 2026-06-11); PROP-2026-12-08-001
+  Confidence: High
+  Evidence: Direct quote. Gallimore separately calls conscious realism "really a form of idealism" (with a Brahman genealogy). Hoffman does not say this himself.
+
+*Total PRS triplets: 69*
 *(Note: an earlier run left the running total at 26 while PRS-27 was already present, and PRS-27 sits out of sequence higher in this file alongside a stale "Total PRS triplets: 16" line. Neither existing entry has been renumbered or edited; only the closing total is corrected here.)*

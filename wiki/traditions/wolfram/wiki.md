@@ -235,3 +235,18 @@ Ingested 3 triplet(s): PRS-89, PRS-90, PRS-91. See prs_triplets.md. Confidence l
 
 ### Update 2026-11-25 — Stephen Wolfram Just Revealed That AI Might Have "FEELINGS", and Could Experience Pain (The Roman Forum, with Roman Yampolskiy) (PROP-2026-11-21-001)
 Ingested 3 triplet(s): PRS-92, PRS-93, PRS-94. See prs_triplets.md. Confidence labels preserved from the card; Speculative/locator items await primary-source verification per the card's Agentic Calls.
+
+
+## Ingestion — 2026-12-10 (approved via [C2A2-review-decision] 2026-12-09)
+
+- PROP-2026-12-05-003 (`2026-12-05_wolfram_escaped-sapiens-103-second-smartest-species.md`) -> PRS-95..PRS-96
+- PROP-2026-12-05-002 (`2026-12-05_wolfram_into-the-impossible-keating-dark-matter-discrete-space.md`) -> PRS-97..PRS-101
+- PROP-2026-12-05-001 (`2026-12-05_wolfram_last-theory-088-physicists-take-wolfram-seriously.md`) -> PRS-102..PRS-104
+
+**Open questions added (speculative or unresolved triplets):**
+- [PRS-96] Can collective social systems compute things no individual participant understands?
+- [PRS-97] What is dark matter, and why have particle searches failed to find it?
+- [PRS-104] How should an originator relate to their own revolutionary framework before the community accepts it?
+
+**Solved / advanced (High-confidence triplets):**
+- [PRS-101] In an age of AI theorem provers, what is the human role in mathematics?

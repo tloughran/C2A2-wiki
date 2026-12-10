@@ -907,7 +907,34 @@ PRS-97:
   Evidence: Chapter 7, 'How can human life flourish?'
 
 
-*Total PRS triplets: 97*
+PRS-98:
+  Problem: Why do modern institutions drift toward bureaucratic rigidity, risk aversion and degraded everyday products, even when nobody wants that?
+  Resource: Hemisphere hypothesis applied to economics and institutions: left-hemisphere attention favours control, quantification and procedure over context and living judgment
+  Solution: Reads institutional decline as a predictable effect of a left-hemisphere-dominant mode of attention, not as a set of separate policy failures
+  Date Added: 2026-12-10
+  Source: #34 Taming The Emissary With Iain McGilchrist (podcast, 2026-11-25); PROP-2026-12-02-001
+  Confidence: Speculative
+  Evidence: Host description: hemisphere hypothesis as "the most compelling explanation I've found for the shallowness of modern culture, bureaucratic rigidity, risk aversion, creative drought, mechanistic thinking." These are the host's words. McGilchrist's own claims are not verified.
+
+PRS-99:
+  Problem: Is the split between objective fact and subjective value judgment a real one?
+  Resource: Chapters "Facts Or Value Judgments?" and "Subjective Versus Objective Truth - False Dichotomy?"; "The War Raged Against Intuition"
+  Solution: Re-runs McGilchrist's established view that the fact/value and subjective/objective splits are artefacts of left-hemisphere abstraction, and that intuition is a legitimate route to truth
+  Date Added: 2026-12-10
+  Source: #34 Taming The Emissary With Iain McGilchrist (podcast, 2026-11-25); PROP-2026-12-02-001
+  Confidence: Medium (it matches his published position; this particular telling is not verified)
+  Evidence: Chapter titles at 00:30:49, 00:36:24, 00:43:05.
+
+PRS-100:
+  Problem: How should a culture in decline respond?
+  Resource: Chapters "A Sense Of The Sacred" (01:49:10, about 26 min, the longest segment) and "What Can We Do About It" (02:15:49)
+  Solution: Probably his recurring prescription: recover the sacred and a right-hemisphere mode of attention, rather than a technical policy fix. If confirmed, this adds nothing new to PROP-2026-11-11-001 (Cassidy Lecture) and PROP-2026-11-18-001.
+  Date Added: 2026-12-10
+  Source: #34 Taming The Emissary With Iain McGilchrist (podcast, 2026-11-25); PROP-2026-12-02-001
+  Confidence: Speculative
+  Evidence: Chapter titles and lengths only.
+
+*Total PRS triplets: 100*
 ---
 
 ## CORRECTION — 2026-09-02: Ralston symposium delivery date

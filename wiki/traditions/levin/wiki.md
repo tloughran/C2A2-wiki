@@ -281,3 +281,19 @@ Ingested 1 triplet(s): PRS-174. See prs_triplets.md. Confidence labels preserved
 ### Update 2026-12-02 — State of the World Forum Day 2 (PROP-2026-11-30-001) and ERA Minicon 'Building Your Compass' (PROP-2026-11-30-002)
 Ingested 4 triplets: PRS-175, PRS-176 (mind:body :: math:physics; bodies as thin clients for ingressing patterns; Speculative, secondhand summary), PRS-177 (publication gated on experimental tractability), PRS-178 (morphogenetic code via closed-loop experiment, not LLM reasoning).
 Open question: is the 'server' behind the thin client mind-like (idealism: Kastrup, Hoffman) or mathematical (Platonism: Wolfram, Arkani-Hamed)? Logged as CROSS-178.
+
+
+## Ingestion — 2026-12-10 (approved via [C2A2-review-decision] 2026-12-09)
+
+- PROP-2026-12-07-002 (`2026-12-07_levin_controlling-biology-with-language-xenobots.md`) -> PRS-179..PRS-180
+- PROP-2026-12-07-003 (`2026-12-07_levin_humans-on-the-loop-overcoming-mind-blindness.md`) -> PRS-181
+- PROP-2026-12-07-001 (`2026-12-07_levin_mirrors-and-periscopes-goals-research-program.md`) -> PRS-182..PRS-184
+
+**Open questions added (speculative or unresolved triplets):**
+- [PRS-181] Humans are "mind-blind" to intelligence in unfamiliar embodiments, so the organism/machine binary goes unchallenged.
+
+**Solved / advanced (High-confidence triplets):**
+- [PRS-179] Stimuli applied to cells have no fixed linguistic meaning, and every instruction–outcome pair costs a wet-lab experiment, so there is no language interface to living matter.
+- [PRS-180] Interfaces to biological agents risk over-claiming control ("hiding" what an intervention cannot do).
+- [PRS-182] "Goal" talk in biology is usually dismissed as storytelling; there is no operational, testable definition of a goal that applies across substrates.
+- [PRS-183] How to decide how much intelligence or agency to attribute to an unfamiliar system (cells, tissues, synthetic beings).

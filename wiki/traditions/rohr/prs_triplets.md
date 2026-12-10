@@ -1140,4 +1140,49 @@ PRS-123:
   Confidence: Medium
   Evidence: Opening paragraph and the Palmer quotation.
 
-*Total PRS triplets: 123*
+PRS-124:
+  Problem: What is theological hope, psychologically and spiritually, beyond optimism?
+  Resource: Rohr: hope is "the patient and trustful willingness to live without full closure."
+  Solution: Hope is a trained capacity to hold an unresolved model of one's life and history open, with contentment grounded outside the self.
+  Date Added: 2026-12-10
+  Source: Awakening in Advent (blog, 2026-12-04); PROP-2026-12-06-005
+  Confidence: High (Rohr's stated definition)
+  Evidence: Paragraph 3.
+
+PRS-125:
+  Problem: Why does Rohr treat demands for satisfaction or the removal of anxiety as spiritual failure?
+  Resource: Rohr: demanding completion "on our terms" is refusing to say "Come, Lord Jesus."
+  Solution: Premature closure narrows what can be received; wakefulness keeps the system open to input it did not generate.
+  Date Added: 2026-12-10
+  Source: Awakening in Advent (blog, 2026-12-04); PROP-2026-12-06-005
+  Confidence: Medium
+  Evidence: Paragraph 2.
+
+PRS-126:
+  Problem: Is Christian faith an individual's belief state, or participation in something already accomplished on everyone's behalf?
+  Resource: Rohr's subjective-genitive reading plus Paul's "Corporate Personality" of Christ.
+  Solution: Faith is participation in Christ's own faithfulness; the individual's work is consent and awareness, not producing the relationship.
+  Date Added: 2026-12-10
+  Source: Letters to the Early Church: Weekly Summary (Week Forty-Seven Practice: Having the Faith of Christ) (blog, 2026-11-28); PROP-2026-12-06-004
+  Confidence: High (as a statement of Rohr's position; explicit in text)
+  Evidence: "we are all participating ... in the faith journey that Jesus has already walked."
+
+PRS-127:
+  Problem: If union with God is already the case, what does contemplative practice add?
+  Resource: Rohr: "All we can do now is make what is objectively true fully conscious for us."
+  Solution: Practice changes awareness, not ontological status; salvation-as-inclusion is given, and its conscious appropriation is the developmental path.
+  Date Added: 2026-12-10
+  Source: Letters to the Early Church: Weekly Summary (Week Forty-Seven Practice: Having the Faith of Christ) (blog, 2026-11-28); PROP-2026-12-06-004
+  Confidence: High (Rohr's position); Medium as a frame for Summa 2026.
+  Evidence: Practice paragraph 2.
+
+PRS-128:
+  Problem: How can a finite knower know or love God at all?
+  Resource: "It's Christ in you that recognizes Christ ... all true cognition is really recognition."
+  Solution: Knowledge of God is like-knowing-like: the divine in the knower recognizes the divine outside. Perspective-limited agents know God through what they share with God, not by stepping outside their perspective.
+  Date Added: 2026-12-10
+  Source: Letters to the Early Church: Weekly Summary (Week Forty-Seven Practice: Having the Faith of Christ) (blog, 2026-11-28); PROP-2026-12-06-004
+  Confidence: Medium
+  Evidence: Practice paragraph 3.
+
+*Total PRS triplets: 128*

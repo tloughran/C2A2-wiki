@@ -234,3 +234,12 @@ Open questions added: (1) Is abductive inference from small clues a repeatable s
 ### Update 2026-12-02 — Mindscape 375, Spencer on dying (PROP-2026-11-27-001)
 Ingested 2 triplets: PRS-118 (poetic naturalism applied to dying), PRS-119 (medicalization vs advance directives). Only Carroll's own turns used. Continues the November medical-humanities thread with [[2026-11-20_carroll_mindscape-374-fitzharris-sleuth-hound]].
 Open question (no triplet minted, card CANDIDATE-03): Carroll's Millian harm-principle default for end-of-life autonomy (0:50:41) and its failure case, cognitive decline. Who decides when the chooser can no longer choose? Carroll leaves it unresolved.
+
+
+## Ingestion — 2026-12-10 (approved via [C2A2-review-decision] 2026-12-09)
+
+- PROP-2026-12-04-001 (`2026-12-04_carroll_mindscape-376-pasca-brain-organoids.md`) -> PRS-120..PRS-122
+
+**Solved / advanced (High-confidence triplets):**
+- [PRS-120] How much of the brain's circuit structure must be designed by the experimenter, and how much do the parts supply on their own?
+- [PRS-122] How should science govern experiments that might produce morally significant emergent properties (in vitro, or after transplant into animals)?

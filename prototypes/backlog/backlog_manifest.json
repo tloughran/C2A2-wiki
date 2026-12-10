@@ -2000,6 +2000,14 @@
   "processed": false
  },
  {
+  "card": "PROP-2026-12-08-001",
+  "tradition": "hoffman",
+  "source_date": "2026-06-11",
+  "title": "Turning the Psychedelic Experience into a Math Problem",
+  "file": "inbox/proposals/approved/2026-12-08_hoffman_nautilus-qa-psychedelic-math-problem.md",
+  "processed": false
+ },
+ {
   "card": "PROP-2026-06-27-001",
   "tradition": "wolfram",
   "source_date": "2026-06-12",
@@ -3632,6 +3640,14 @@
   "processed": false
  },
  {
+  "card": "PROP-2026-12-02-003",
+  "tradition": "kastrup",
+  "source_date": "2026-09-27",
+  "title": "The best time to be alive? (With Reality in Mind recording; free preview titled 'AI utopia",
+  "file": "inbox/proposals/approved/2026-12-02_kastrup_best-time-to-be-alive-ai-utopia.md",
+  "processed": false
+ },
+ {
   "card": "PROP-2026-10-07-001",
   "tradition": "kastrup",
   "source_date": "2026-09-27",
@@ -3685,6 +3701,14 @@
   "source_date": "2026-09-30",
   "title": "The Trace Podcast, Episode 1: Traces of Consciousness",
   "file": "inbox/proposals/approved/2026-10-13_hoffman_trace-podcast-ep1-traces-of-consciousness.md",
+  "processed": false
+ },
+ {
+  "card": "PROP-2026-12-07-002",
+  "tradition": "levin",
+  "source_date": "2026-09-30",
+  "title": "Toward Controlling Biology with Language: Offline Learning of Prompt-Conditioned Intervent",
+  "file": "inbox/proposals/approved/2026-12-07_levin_controlling-biology-with-language-xenobots.md",
   "processed": false
  },
  {
@@ -4472,6 +4496,14 @@
   "processed": false
  },
  {
+  "card": "PROP-2026-12-05-003",
+  "tradition": "wolfram",
+  "source_date": "2026-11-24",
+  "title": "Our First Day as the Second Smartest Species | Stephen Wolfram | Escaped Sapiens #103",
+  "file": "inbox/proposals/approved/2026-12-05_wolfram_escaped-sapiens-103-second-smartest-species.md",
+  "processed": false
+ },
+ {
   "card": "PROP-2026-12-01-001",
   "tradition": "hawkins",
   "source_date": "2026-11-24",
@@ -4480,11 +4512,131 @@
   "processed": false
  },
  {
+  "card": "PROP-2026-12-02-001",
+  "tradition": "mcgilchrist",
+  "source_date": "2026-11-25",
+  "title": "#34 Taming The Emissary With Iain McGilchrist",
+  "file": "inbox/proposals/approved/2026-12-02_mcgilchrist_meeting-people-34-taming-the-emissary.md",
+  "processed": false
+ },
+ {
+  "card": "PROP-2026-12-06-003",
+  "tradition": "wright",
+  "source_date": "2026-11-27",
+  "title": "Did Jesus really fulfil the prophecies of Isaiah? Tom Wright Explains",
+  "file": "inbox/proposals/approved/2026-12-06_wright_advent-isaiah-prophecy-prediction-or-rereading.md",
+  "processed": false
+ },
+ {
+  "card": "PROP-2026-12-05-001",
+  "tradition": "wolfram",
+  "source_date": "2026-11-28",
+  "title": "The Last Theory #088 - Are physicists starting to take Wolfram seriously?",
+  "file": "inbox/proposals/approved/2026-12-05_wolfram_last-theory-088-physicists-take-wolfram-seriously.md",
+  "processed": false
+ },
+ {
+  "card": "PROP-2026-12-06-004",
+  "tradition": "rohr",
+  "source_date": "2026-11-28",
+  "title": "Letters to the Early Church: Weekly Summary (Week Forty-Seven Practice: Having the Faith o",
+  "file": "inbox/proposals/approved/2026-12-06_rohr_faith-of-christ-corporate-personality-recognition.md",
+  "processed": false
+ },
+ {
+  "card": "PROP-2026-12-02-002",
+  "tradition": "kastrup",
+  "source_date": "2026-11-29",
+  "title": "AI, Meaning & Mind at Large \u2014 The anomalous implications of AI in Mind at Large (With Real",
+  "file": "inbox/proposals/approved/2026-12-02_kastrup_ai-meaning-mind-at-large.md",
+  "processed": false
+ },
+ {
   "card": "PROP-2026-11-29-001",
   "tradition": "wright",
   "source_date": "2026-11-29",
   "title": "Who can baptise a baby? Can the dead pray for us? | N.T. Wright",
   "file": "inbox/proposals/approved/2026-11-29_wright_ask-ntw-nov29-dead-pray-bible-idolatry-baptism.md",
+  "processed": false
+ },
+ {
+  "card": "PROP-2026-12-04-001",
+  "tradition": "carroll",
+  "source_date": "2026-11-30",
+  "title": "376 | Sergiu Pasca on What We Can Learn from Artificial Brain Organoids",
+  "file": "inbox/proposals/approved/2026-12-04_carroll_mindscape-376-pasca-brain-organoids.md",
+  "processed": false
+ },
+ {
+  "card": "PROP-2026-12-04-002",
+  "tradition": "arkanihamed",
+  "source_date": "2026-11-30",
+  "title": "Cosmological Polytopes and the Emergence of Time(s)",
+  "file": "inbox/proposals/approved/2026-12-04_arkanihamed_cosmological-polytopes-emergence-of-times.md",
+  "processed": false
+ },
+ {
+  "card": "PROP-2026-12-07-004",
+  "tradition": "friston",
+  "source_date": "2026-12-01",
+  "title": "SPM 26: Advances in neuroimaging analysis and computational modelling",
+  "file": "inbox/proposals/approved/2026-12-07_friston_spm-26-neuroimaging-computational-modelling.md",
+  "processed": false
+ },
+ {
+  "card": "PROP-2026-12-05-002",
+  "tradition": "wolfram",
+  "source_date": "2026-12-01",
+  "title": "The Question Matters More Than the Proof: Stephen Wolfram (Into the Impossible with Brian ",
+  "file": "inbox/proposals/approved/2026-12-05_wolfram_into-the-impossible-keating-dark-matter-discrete-space.md",
+  "processed": false
+ },
+ {
+  "card": "PROP-2026-12-09-001",
+  "tradition": "kastrup",
+  "source_date": "2026-12-02",
+  "title": "Do cells get bored to death? (With Reality in Mind recording: Michael Levin in dialogue wi",
+  "file": "inbox/proposals/approved/2026-12-09_kastrup_levin-do-cells-get-bored-to-death.md",
+  "processed": false
+ },
+ {
+  "card": "PROP-2026-12-07-003",
+  "tradition": "levin",
+  "source_date": "2026-12-03",
+  "title": "Intelligence Everywhere: Michael Levin on Overcoming Mind-Blindness",
+  "file": "inbox/proposals/approved/2026-12-07_levin_humans-on-the-loop-overcoming-mind-blindness.md",
+  "processed": false
+ },
+ {
+  "card": "PROP-2026-12-06-005",
+  "tradition": "rohr",
+  "source_date": "2026-12-04",
+  "title": "Awakening in Advent",
+  "file": "inbox/proposals/approved/2026-12-06_rohr_awakening-in-advent-chosen-non-fulfillment.md",
+  "processed": false
+ },
+ {
+  "card": "PROP-2026-12-06-002",
+  "tradition": "wright",
+  "source_date": "2026-12-04",
+  "title": "Have We Misunderstood Why Jesus Had to Die? N.T. Wright on Isaiah's Suffering Servant",
+  "file": "inbox/proposals/approved/2026-12-06_wright_advent-isaiah-53-suffering-servant-victory.md",
+  "processed": false
+ },
+ {
+  "card": "PROP-2026-12-07-001",
+  "tradition": "levin",
+  "source_date": "2026-12-05",
+  "title": "New Living Beings as Mirrors and Periscopes: a research program to understand goals (origi",
+  "file": "inbox/proposals/approved/2026-12-07_levin_mirrors-and-periscopes-goals-research-program.md",
+  "processed": false
+ },
+ {
+  "card": "PROP-2026-12-06-001",
+  "tradition": "wright",
+  "source_date": "2026-12-06",
+  "title": "Was the Reformation a Mistake? N.T. Wright on Catholics, Protestants and the End Times",
+  "file": "inbox/proposals/approved/2026-12-06_wright_ask-ntw-100-reformation-kingdom-paul-ad70.md",
   "processed": false
  }
 ]

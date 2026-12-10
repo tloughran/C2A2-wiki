@@ -1024,3 +1024,21 @@ Arkani-Hamed (amplituhedron, positive geometry): direct. Carroll: opposition on 
 [forwarded by orchestrator; bridge signal] [EVALUATED: 2026-12-02 -> FINDING-119]
 - **Hawkins x Friston x Fredrickson**: decaying weights plus goal filter as engineered precision; broaden setting of the filter.
 - **Friston x C2A2**: alignment as community-acquired priors (watch only, chapter titles).
+
+
+### 2026-12-10 — PROP-2026-12-04-002 (arkanihamed) + PROP-2026-12-05-001..003 (wolfram) + PROP-2026-12-08-001 (hoffman): emergent time; the ruliad as a third answer on the thin-client server
+[forwarded by orchestrator; explanatory-bridge signal] [EVALUATED: 2026-12-10 -> FINDING-120]
+- **Arkani-Hamed x Wolfram x Carroll** (CROSS-180): time as integration order versus time as update progression.
+- **Wolfram x Hoffman x Kastrup x Arkani-Hamed** (CROSS-181): the server is mind, mathematics, or the ruliad.
+
+### 2026-12-10 — PROP-2026-12-02-002/-003 + PROP-2026-12-09-001 (kastrup) + PROP-2026-12-07-002 (levin): AI as contributor, not member; honest capability disclosure
+[forwarded by orchestrator; paradigm-shift candidate, C2A2 core] [EVALUATED: 2026-12-10 -> FINDING-121 -> FLAG-026]
+- **Kastrup x McGilchrist x Levin** (CROSS-182): what an AI agent may and may not be, inside a tradition.
+
+### 2026-12-10 — PROP-2026-12-06-001..005 (wright, rohr): pistis Christou; atonement tension; chosen non-fulfillment
+[forwarded by orchestrator; bridge + tension signals] [EVALUATED: 2026-12-10 -> FINDING-122]
+- **Rohr x Wright x Stump** (CROSS-183, CROSS-184); **Rohr x Friston x Wright** (CROSS-185, speculative).
+
+### 2026-12-10 — PROP-2026-12-07-001/-003 (levin) + PROP-2026-12-09-001 (kastrup) + PROP-2026-12-04-001 (carroll): teleology as a research program; organoid pain case
+[forwarded by orchestrator; bridge signal, ISME-relevant] [EVALUATED: 2026-12-10 -> FINDING-123]
+- **Levin x Friston x Stump x Kastrup** (CROSS-186); **Carroll x Levin x Kastrup x Hoffman** (CROSS-187).

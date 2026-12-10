@@ -217,3 +217,12 @@ Ingested 3 triplet(s): PRS-63, PRS-64, PRS-65. See prs_triplets.md. Confidence l
 
 ### Update 2026-11-25 — Consciousness and Its Spacetime Headset (IONS ConnectIONS Live webinar) (PROP-2026-11-24-003)
 Ingested 1 triplet(s): PRS-66. See prs_triplets.md. Confidence labels preserved from the card; Speculative/locator items await primary-source verification per the card's Agentic Calls.
+
+
+## Ingestion — 2026-12-10 (approved via [C2A2-review-decision] 2026-12-09)
+
+- PROP-2026-12-08-001 (`2026-12-08_hoffman_nautilus-qa-psychedelic-math-problem.md`) -> PRS-67..PRS-69
+
+**Solved / advanced (High-confidence triplets):**
+- [PRS-67] What would count as failure for conscious realism's claim that spacetime and QFT can be derived from conscious-agent dynamics?
+- [PRS-69] Is conscious realism just panpsychism?

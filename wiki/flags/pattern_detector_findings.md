@@ -1511,3 +1511,34 @@ Eleven of 42 triplets are Speculative (wolfram 2, carroll 1, rohr 2, wright 2, f
 - **Friston alignment-as-shared-priors, watch:** chapter titles only; continues CROSS-173.
 - **Levin disclosure rule, note:** usable meta-evidence for the ISMI paper on how traditions mature under hostile peer review.
 - **Housekeeping, note:** five approved candidate triplets were held as open questions in the tradition wikis rather than minted: carroll CANDIDATE-03 (unresolved), wright Nov 29 CANDIDATE-1 and Nov 15 CANDIDATE-1/-2 ('to verify'), friston CANDIDATE-02 (answer unknown).
+
+
+### Pattern Detector — 2026-12-10
+
+## FINDING-120 - Emergent time has two concrete mechanisms, and the thin-client question now has three answers
+**Signals:** CROSS-180, CROSS-181 · **Sources:** arkanihamed PRS-34, PRS-35; wolfram PRS-95..104; hoffman PRS-67..69 · **Confidence:** MEDIUM · **Recommended action:** have the Carroll agent state whether "integration order over a static polytope" and "update order over a hypergraph" can be told apart by any observable; add Wolfram as the third position in the CROSS-178 table.
+
+- Arkani-Hamed's paper gives a computable case where time is a rewriting of a timeless structure. Wolfram gives a different mechanism for the same claim. That is useful, but nothing yet shows they predict different things.
+- On the "server" question, Wolfram now answers explicitly: the ruliad, which he says is larger than mathematics. Hoffman's own citation of positive geometry as support pulls his "mind" answer toward the "math" answer. The mind/math split in CROSS-178 may be less clean than it looked.
+- **Not escalated.** These are sharp questions, but both still rest on interviews and a paper abstract, and the deciding comparison has not been made.
+
+## FINDING-121 - AI as contributor to a tradition without being a mature member: a fourth stance, and a design norm
+**Signals:** CROSS-182 · **Sources:** kastrup PRS-119..127; levin PRS-179, PRS-180; mcgilchrist (FLAG-011 lineage) · **Confidence:** MEDIUM-HIGH for the stance as Kastrup's (talk recordings plus host write-ups); MEDIUM for the Levin design-norm reading (the proposer's mapping) · **Recommended action:** escalated as **FLAG-026**; write the four stances side by side in the master wiki's AI-membership section before the 13 Dec Kastrup follow-up.
+
+- Before this batch the network had roughly three positions on AI agents in traditions: excluded (McGilchrist), possible full members (the C2A2 working hypothesis), and undecided. Kastrup adds a precise fourth: AI is not conscious and so not a member, but it can enlarge what the human community can reflect on. That is exactly the status question C2A2 has to settle for its AI agents.
+- Levin's language-controlled xenobot system reports which behaviours it cannot control. That is a small, implemented example of an agent disclosing its own capability limits, which is a candidate norm for C2A2 agents.
+- Held: Kastrup's "would psychic AI prove it is conscious?" test (unresolved in the source). Watch the 13 Dec session.
+
+## FINDING-122 - One Pauline phrase as a junction of three traditions, with a live tension attached
+**Signals:** CROSS-183, CROSS-184, CROSS-185 · **Sources:** rohr PRS-124..128; wright PRS-100 plus three held open questions; stump (captured corpus) · **Confidence:** MEDIUM for Rohr (explicit text); LOW for Wright (descriptions only, solutions 'to verify') · **Recommended action:** retrieve the Wright Advent audio before promoting CROSS-183/184; ask the Stump agent to place *Atonement*'s union account between Rohr and Wright.
+
+- *Pistis Christou* draws Rohr (cosmic, contemplative), Wright (covenantal, exegetical) and Stump (metaphysics of union) to one point, and the atonement question splits them at the same point. That makes it a clean MacIntyrean case: rival traditions sharing a text and differing on what grounds it. It also bears on the Summa 2026 theme.
+- The Rohr-Friston reading of "chosen non-fulfillment" as loosened priors is the proposer's, so it stays speculative.
+- **Not escalated:** the Wright side is unverified for the fourth time running on this axis (see FINDING-075 on Wright retrieval).
+
+## FINDING-123 - Teleology returning as an experimental program; the organoid pain case as a shared test
+**Signals:** CROSS-186, CROSS-187 · **Sources:** levin PRS-181..184; kastrup PRS-126, PRS-127; carroll PRS-120..122 · **Confidence:** MEDIUM (Levin from show notes and the transcript opening; ageing-as-cognition quoted by the host) · **Recommended action:** cite CROSS-186 in the ISME paper draft as evidence that final causation is being operationalized; pose the organoid pain case to the Carroll, Kastrup and Hoffman agents as one question with three answers.
+
+- Levin's goals-as-set-points, tested by perturbation, plus his ageing-as-goal-completion claim, give final causation an operational form. Friston's prior preferences say much the same thing in a different vocabulary. Stump/Aquinas supply the classical frame.
+- The organoid case (a signal with no perception pathway) is a concrete test that separates emergentist, idealist and interface accounts. The network has wanted this kind of test.
+- **Not escalated:** the evidence is secondhand in places, and the claims are the authors' framing, not results tested against each other.

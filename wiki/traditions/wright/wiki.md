@@ -217,3 +217,21 @@ Ingested 2 triplet(s): PRS-97, PRS-98. See prs_triplets.md. Confidence labels pr
 ### Update 2026-12-02 — Ask NTW Nov 29 (PROP-2026-11-29-001) and Nov 15 (PROP-2026-11-29-002)
 Ingested 1 triplet: PRS-99 (Scripture's authority as delegated from Jesus; Speculative, description only).
 Open questions (approved, no triplet minted because the card Solutions read 'to verify'): (1) Does Wright affirm that the dead in Christ pray for us, i.e. the covenant people acting across death before the resurrection? (2) Is memory kept and transfigured in new creation (Rev 21, Lewis's Great Divorce), so grief is healed rather than deleted? (3) Reign as active vocation (Rev 5:10) in new creation; pair with [[2026-11-22_wright_glory-romans-5-becoming-fully-human]]. All three await the audio.
+
+
+## Ingestion — 2026-12-10 (approved via [C2A2-review-decision] 2026-12-09)
+
+- PROP-2026-12-06-002 (`2026-12-06_wright_advent-isaiah-53-suffering-servant-victory.md`) -> held as open question (solution marked 'To verify')
+- PROP-2026-12-06-003 (`2026-12-06_wright_advent-isaiah-prophecy-prediction-or-rereading.md`) -> held as open question (solution marked 'To verify')
+- PROP-2026-12-06-001 (`2026-12-06_wright_ask-ntw-100-reformation-kingdom-paul-ad70.md`) -> PRS-100 (CANDIDATE-B); CANDIDATE-A held as open question ('To verify')
+
+**Open questions added (speculative or unresolved triplets):**
+- [held, not minted] What does Isaiah 53 say the Servant's death accomplishes, read in its own setting?
+- [held, not minted] Should the network treat prophetic fulfilment as prediction-verified, or as retrospective reading?
+- [held, not minted] Is Paul's gospel of justification a different message from Jesus's Kingdom proclamation?
+- [PRS-100] When network syntheses cite "end of the world" texts, are they citing predictions about the cosmos or about Jerusalem?
+
+**Held as open questions, not minted (prior-run convention for 'to verify' / unresolved solutions):**
+- What does Isaiah 53 say the Servant's death accomplishes, read in its own setting?
+- Should the network treat prophetic fulfilment as prediction-verified, or as retrospective reading?
+- Is Paul's gospel of justification a different message from Jesus's Kingdom proclamation?

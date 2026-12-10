@@ -129,3 +129,11 @@ Processed 2 source file(s); minted PRS-28 - PRS-30.
 
 ### Update 2026-11-07 — Configuration Spaces of Finite Representation Type Algebras (PROP-2026-11-06-002)
 Ingested 3 triplet(s): PRS-31, PRS-32, PRS-33. See prs_triplets.md. Confidence labels preserved from the card; Speculative/locator items await primary-source verification per the card's Agentic Calls.
+
+
+## Ingestion — 2026-12-10 (approved via [C2A2-review-decision] 2026-12-09)
+
+- PROP-2026-12-04-002 (`2026-12-04_arkanihamed_cosmological-polytopes-emergence-of-times.md`) -> PRS-34..PRS-35
+
+**Solved / advanced (High-confidence triplets):**
+- [PRS-34] If the cosmological wavefunction is fundamentally the canonical form of a timeless positive geometry, how does the conventional picture of fields evolving in time emerge from it?

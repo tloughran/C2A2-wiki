@@ -2780,3 +2780,33 @@ No [C2A2-review-decision] email (newer_than:3d = 0; unread = 0). 0 files ingeste
 
 ### 2026-12-09 second orchestrator firing (04:36:42 local, verification only)
 Fired ~24s after the primary run's last write (PROCESSED_LOG + master 04:36:18; review page 04:36:01; digest draft 09:36:29Z present). No pipeline writes by this firing: Gmail [C2A2-review-decision] unread or newer_than:2d = 0, so no Phase 0 moves; no ingest; no searches (primary already covered all 11 traditions); no second review page, draft, 5.5 or 5.6 rebuild. Phase 6: no git.
+
+
+### 2026-12-10 orchestrator run (Thursday)
+Decision email 1a25c4c824f94aeb ([C2A2-review-decision] 2026-12-09, read, no UNREAD label) applied: 19 APPROVE. No card carries a `prop_id:` line, so every one was located by the `proposal_id` fallback; each resolved to exactly one file. Moved to approved/, copied to inbox/; archive review/archive/2026-12-10_decisions.md; email stored in provenance/decision_emails.json (34 emails); review/2026-12-09_review.html deleted.
+Ingested (approved cards, filename / PROP -> triplets):
+- 2026-12-02_kastrup_ai-meaning-mind-at-large.md / PROP-2026-12-02-002 -> kastrup PRS-119..122
+- 2026-12-02_kastrup_best-time-to-be-alive-ai-utopia.md / PROP-2026-12-02-003 -> kastrup PRS-123..125
+- 2026-12-09_kastrup_levin-do-cells-get-bored-to-death.md / PROP-2026-12-09-001 -> kastrup PRS-126..127 (CANDIDATE-03 held: unresolved in source)
+- 2026-12-02_mcgilchrist_meeting-people-34-taming-the-emissary.md / PROP-2026-12-02-001 -> mcgilchrist PRS-98..100
+- 2026-12-04_arkanihamed_cosmological-polytopes-emergence-of-times.md / PROP-2026-12-04-002 -> arkanihamed PRS-34..35
+- 2026-12-04_carroll_mindscape-376-pasca-brain-organoids.md / PROP-2026-12-04-001 -> carroll PRS-120..122
+- 2026-12-05_wolfram_escaped-sapiens-103-second-smartest-species.md / PROP-2026-12-05-003 -> wolfram PRS-95..96
+- 2026-12-05_wolfram_into-the-impossible-keating-dark-matter-discrete-space.md / PROP-2026-12-05-002 -> wolfram PRS-97..101
+- 2026-12-05_wolfram_last-theory-088-physicists-take-wolfram-seriously.md / PROP-2026-12-05-001 -> wolfram PRS-102..104
+- 2026-12-06_rohr_awakening-in-advent-chosen-non-fulfillment.md / PROP-2026-12-06-005 -> rohr PRS-124..125
+- 2026-12-06_rohr_faith-of-christ-corporate-personality-recognition.md / PROP-2026-12-06-004 -> rohr PRS-126..128
+- 2026-12-06_wright_advent-isaiah-53-suffering-servant-victory.md / PROP-2026-12-06-002 -> held as open question ('To verify'), +0
+- 2026-12-06_wright_advent-isaiah-prophecy-prediction-or-rereading.md / PROP-2026-12-06-003 -> held as open question ('To verify'), +0
+- 2026-12-06_wright_ask-ntw-100-reformation-kingdom-paul-ad70.md / PROP-2026-12-06-001 -> wright PRS-100 (CANDIDATE-A held)
+- 2026-12-07_friston_spm-26-neuroimaging-computational-modelling.md / PROP-2026-12-07-004 -> friston PRS-102..103
+- 2026-12-07_levin_controlling-biology-with-language-xenobots.md / PROP-2026-12-07-002 -> levin PRS-179..180
+- 2026-12-07_levin_humans-on-the-loop-overcoming-mind-blindness.md / PROP-2026-12-07-003 -> levin PRS-181
+- 2026-12-07_levin_mirrors-and-periscopes-goals-research-program.md / PROP-2026-12-07-001 -> levin PRS-182..184
+- 2026-12-08_hoffman_nautilus-qa-psychedelic-math-problem.md / PROP-2026-12-08-001 -> hoffman PRS-67..69
+Total new triplets: 44 (48 candidates; 4 held as open questions in the tradition wiki.md files). Method note: the ingest script first minted all 48. Following the earlier convention (12-02 Wright, 11-20 Carroll), it then removed the 4 unresolved or 'to verify' items and renumbered wright PRS-103 to PRS-100 in the same run, before anything cited them. Header counts checked after the repair; arkanihamed and hoffman insertions went before the last (real) total line, and the stale mid-file totals were left untouched.
+Cross/flags: CROSS-180..187; FINDING-120..123; FLAG-026 (from FINDING-121). Legacy unlogged backlog left under standing deferral.
+Phase 2: Stump carded by specialist (PROP-2026-12-10-001); Fredrickson, Hawkins, McGilchrist searched, 0 orchestrator proposals; other traditions not re-searched (carded this week, searched through 12-09). Pending: 1 -> review/2026-12-10_review.html (opened). Gmail draft r-2461303051518270704. Retired 2026-12-06_review.html to review/_trash. 5.5 OK address-clean (cards 663, responses 34, 36 scrubbed, triplets 1303); 5.6 OK 2217 signals / 92 pairs / span to 2026-12-09, stale_days 1 (no WARN). Network 1303 PRS / 187 CROSS / 123 FINDING. Phase 6: no git.
+
+### 2026-12-10 second orchestrator firing (04:37 local, verification only)
+Fired ~2 min after the primary run began Phase 0 (decisions archive 04:35:46); waited for the primary to finish (PROCESSED_LOG 04:40:54) before writing anything. No pipeline writes by this firing: the one [C2A2-review-decision] email (thread 1a25c4c824f94aeb, 19 APPROVE) was already processed by the primary, so no Phase 0 moves; no ingest; no searches; no second review page, draft, 5.5 or 5.6 rebuild. Verified: pending = 1; review pages kept 12-07,12-08,12-10; review_log.html address-clean (0 matches); no .git lock present. Phase 6: no git. Same precedent as the 12-06..12-09 second firings.

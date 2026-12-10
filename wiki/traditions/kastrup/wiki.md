@@ -217,3 +217,22 @@ Ingested 2 triplet(s): PRS-112, PRS-113. See prs_triplets.md. Confidence labels 
 ### Update 2026-11-26 — Meditation & Enlightenment: resonance (PROP-2026-11-25-006), Mystical & shadow experiences (PROP-2026-11-25-007), AI panel (PROP-2026-11-25-003)
 Ingested 5 triplet(s): PRS-114..PRS-118. New to the wiki: the oscillating-membrane / resonance model of how a dissociated alter changes itself (ego 'freely won't' restructure; meditation as cumulative resonance; 'no things, only doings'), and the practice side (shadow preparation; a strong ego aids integration; logic useful but not fundamental). PRS-118 is Speculative (chapter titles only).
 Open question (no triplet minted, PROP-2026-11-25-003, approved): did Kastrup's 22 Nov 2026 AI-consciousness panel hold, refine or soften the 'no dissociative boundary in silicon' position after his Oct 2026 Claude dialogue? The card's Solution was 'to be extracted' and its date conflicts with the 22 Nov shadow-experiences recording; check the WRiM schedule and any recording before minting.
+
+
+## Ingestion — 2026-12-10 (approved via [C2A2-review-decision] 2026-12-09)
+
+- PROP-2026-12-02-002 (`2026-12-02_kastrup_ai-meaning-mind-at-large.md`) -> PRS-119..PRS-122
+- PROP-2026-12-02-003 (`2026-12-02_kastrup_best-time-to-be-alive-ai-utopia.md`) -> PRS-123..PRS-125
+- PROP-2026-12-09-001 (`2026-12-09_kastrup_levin-do-cells-get-bored-to-death.md`) -> PRS-126..PRS-127 (CANDIDATE-03 held as open question: solution unresolved in source)
+
+**Open questions added (speculative or unresolved triplets):**
+- [PRS-122] Does a large language model understand what its words mean?
+- [PRS-125] What will human worth and meaning consist in if AI takes over productive and creative work?
+- [PRS-127] Does a biology of goal-directed cells imply a metaphysics, or can it stay metaphysically neutral?
+- [held, not minted] What empirical sign, if any, could show that an AI is conscious?
+
+**Solved / advanced (High-confidence triplets):**
+- [PRS-121] How can a person find meaning in a deterministic, uncomputably complex world?
+
+**Held as open questions, not minted (prior-run convention for 'to verify' / unresolved solutions):**
+- What empirical sign, if any, could show that an AI is conscious?

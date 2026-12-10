@@ -925,7 +925,25 @@ PRS-101:
   Confidence: Speculative (chapter title only, 00:36:53)
   Evidence: Chapter 'Digital Twins in Psychiatry'; continuous with Embodied DCM card (2026-11-12)
 
-*Total PRS triplets: 101*
+PRS-102:
+  Problem: Generative-model (variational Bayesian) accounts of brain dynamics and behaviour need reliable, widely available inference tools to be tested empirically.
+  Resource: SPM 26's extended DCM and DEM toolboxes for inference with generative models of brain dynamics, learning and behaviour.
+  Solution: New released methods that put active-inference and predictive-coding generative models within reach of standard neuroimaging labs.
+  Date Added: 2026-12-10
+  Source: SPM 26: Advances in neuroimaging analysis and computational modelling (paper, 2026-12-01); PROP-2026-12-07-004
+  Confidence: Medium (software release paper; the abstract does not specify which new DCM/DEM methods)
+  Evidence: arXiv abstract on DCM/DEM extensions.
+
+PRS-103:
+  Problem: A 30+-year research tool must stay reproducible as it grows.
+  Resource: Expanded numerical regression testing, Julia interoperability, containerised distributions.
+  Solution: Infrastructure that sustains the program's empirical arm, supporting the argument that FEP is a research program with a track record and not only a formalism.
+  Date Added: 2026-12-10
+  Source: SPM 26: Advances in neuroimaging analysis and computational modelling (paper, 2026-12-01); PROP-2026-12-07-004
+  Confidence: High
+  Evidence: arXiv abstract.
+
+*Total PRS triplets: 103*
 ## Agentic Calls
 *Added by Sewing Agent on 2026-06-07*
 

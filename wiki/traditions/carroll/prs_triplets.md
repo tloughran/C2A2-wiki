@@ -1082,4 +1082,31 @@ PRS-119:
   Confidence: Medium (institutional account is the guest's; Carroll's contribution is the closing question)
   Evidence: Transcript 0:09:53-0:10:35, 0:15:13, 0:58:25
 
-*Total PRS triplets: 119*
+PRS-120:
+  Problem: How much of the brain's circuit structure must be designed by the experimenter, and how much do the parts supply on their own?
+  Resource: Pasca's first assembloid (reported ~10 years ago at Society for Neuroscience): an inhibitory-neuron cluster and an excitatory-neuron cluster placed together in a tube fuse within 24 hours; inhibitory neurons then migrate toward the "cortex" and form connections.
+  Solution: Self-organization does much of the work. Pasca: "the cells are coming really with their instructions... we actually don't really need to know everything about how the cells are connecting with each other to really build this." Carroll (0:23:42): "the cells wanna do that anyway, and they know how."
+  Date Added: 2026-12-10
+  Source: 376 | Sergiu Pasca on What We Can Learn from Artificial Brain Organoids (podcast, 2026-11-30); PROP-2026-12-04-001
+  Confidence: High (stated directly by both speakers)
+  Evidence: Transcript 0:22:29-0:23:42.
+
+PRS-121:
+  Problem: Does a circuit that carries pain signals feel pain? Where does the higher-level description "experiences pain" start to apply?
+  Resource: Pasca's sensory-to-cortex assembloid that transmits a capsaicin signal, plus the clinical distinction between sensory processing of pain and its perception (patients with insula or cingulate lesions report the needle but not the hurt).
+  Solution: Pasca's answer "from a neurological point of view is very clear: they're not" feeling pain, because perception runs on a different pathway. Tag: a worked case of Carroll-style level distinctions. The lower-level process (signal transmission) is present while the higher-level property (felt pain) is absent.
+  Date Added: 2026-12-10
+  Source: 376 | Sergiu Pasca on What We Can Learn from Artificial Brain Organoids (podcast, 2026-11-30); PROP-2026-12-04-001
+  Confidence: Medium (Pasca's claim; Carroll does not argue the point, and whether pathway absence settles the question of experience is a philosophical step the episode does not defend)
+  Evidence: Transcript 0:41:24-0:42:32.
+
+PRS-122:
+  Problem: How should science govern experiments that might produce morally significant emergent properties (in vitro, or after transplant into animals)?
+  Resource: Carroll's closing question (1:07:25), "at what point are you building something that has rights?"; the Asilomar meeting co-organized with law professor Hank Greely (scientists, ethicists, legal scholars, philosophers, cognitive neuroscientists, patient advocates, journalists) and its recently released report; an external ethics committee that reviewed the xenocortication (human cortical tissue in animals) experiments as they ran.
+  Solution: Ethics review runs alongside the experiments rather than after them, and stopping decisions should rest with a global, multi-stakeholder body rather than the investigator ("Certainly should not be me"). The meeting's conclusion: in-vitro preparations are far from problematic experience; animal transplants are where concern concentrates. Patient advocates add a counterweight: a moral impetus to continue if therapies are near.
+  Date Added: 2026-12-10
+  Source: 376 | Sergiu Pasca on What We Can Learn from Artificial Brain Organoids (podcast, 2026-11-30); PROP-2026-12-04-001
+  Confidence: High (that these are Pasca's stated positions)
+  Evidence: Transcript 1:08:00-1:11:54.
+
+*Total PRS triplets: 122*

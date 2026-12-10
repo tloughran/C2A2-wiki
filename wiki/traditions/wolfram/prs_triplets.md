@@ -858,7 +858,97 @@ PRS-94:
   Confidence: Speculative
   Evidence: Chapters "Are AI Systems Already Conscious?" (34:21) and "Can Machines Actually Feel Pain?" (37:51); Substack summary. Note the episode title ("AI might have FEELINGS") is clickbait by the channel and may overstate whatever Wolfram conceded. Not entered as a candidate: "Is There a God Outside the Ruliad?" (1:41:02) and "Can We Travel Through the Ruliad?" (2:00:37). The secondary source says nothing usable about Wolfram's actual answer. Flagged below as a must-listen segment instead.
 
-*Total PRS triplets: 94*
+PRS-95:
+  Problem: Would an intelligence not shaped by biological evolution have anything like human conscious experience?
+  Resource: Observer theory (observers are computationally bounded and keep a single thread of experience); human consciousness as a consequence of limited hardware
+  Solution: Human-style consciousness is one specific case produced by evolutionary needs; AI with different speed, senses, or multiple selves could have radically different inner experience, or something we would not recognise as such.
+  Date Added: 2026-12-10
+  Source: Our First Day as the Second Smartest Species | Stephen Wolfram | Escaped Sapiens #103 (podcast, 2026-11-24); PROP-2026-12-05-003
+  Confidence: Medium
+  Evidence: Chapters "Is Human Consciousness a Consequence of Our Limited Hardware?" and "Could Society Develop a Truly Alien Form of Intelligence?"; description: features of consciousness "arise from the evolved needs of biological organisms."
+
+PRS-96:
+  Problem: Can collective social systems compute things no individual participant understands?
+  Resource: Computational irreducibility applied to economies
+  Solution: Raises free markets as an example of collective computation whose results may be beyond human understanding.
+  Date Added: 2026-12-10
+  Source: Our First Day as the Second Smartest Species | Stephen Wolfram | Escaped Sapiens #103 (podcast, 2026-11-24); PROP-2026-12-05-003
+  Confidence: Speculative (chapter title only; his answer is not known)
+  Evidence: Chapter "Do Free Markets Perform Computations Beyond Human Understanding?"
+
+PRS-97:
+  Problem: What is dark matter, and why have particle searches failed to find it?
+  Resource: Discrete-space picture from the Physics Project; analogy to the 19th-century "caloric fluid," which turned out to be molecular motion
+  Solution: Dark matter is a large-scale effect of the discrete structure of space, not a new kind of matter. Predicts that direct-detection experiments (e.g. LUX-ZEPLIN) will not find a dark-matter particle, while allowing particle-like excitations. Wolfram concedes the theory cannot yet compute the relevant quantities, so even a confirmed detection would not refute it yet.
+  Date Added: 2026-12-10
+  Source: The Question Matters More Than the Proof: Stephen Wolfram (Into the Impossible with Brian Keating) (podcast, 2026-12-01 (approx; listing showed "4 days ago" when read on 2026-12-05)); PROP-2026-12-05-002
+  Confidence: Speculative (claim is asserted, not derived, in the interview)
+  Evidence: "I think if you look for the particles that are dark matter, I don't think you'll find them... It's a feature of the microscopic structure of space." / "just as the experiments are hard, the theory is hard, too."
+
+PRS-98:
+  Problem: What would falsify the computational-universe thesis?
+  Resource: Principle of computational equivalence; the idea of hypercomputation (computing what no discrete computer can)
+  Solution: Names a single breaking result: a physical device that computes beyond any discrete computer. Notes the catch that humans might need to be hypercomputational themselves to recognise one.
+  Date Added: 2026-12-10
+  Source: The Question Matters More Than the Proof: Stephen Wolfram (Into the Impossible with Brian Keating) (podcast, 2026-12-01 (approx; listing showed "4 days ago" when read on 2026-12-05)); PROP-2026-12-05-002
+  Confidence: Medium
+  Evidence: Summary reports Wolfram naming hypercomputation as "the one experimental result that would break the framework."
+
+PRS-99:
+  Problem: Is physical reality identical to mathematics (Tegmark), and does many-worlds branching hold?
+  Resource: The ruliad as the limit of all possible rules; discreteness of rules
+  Solution: Rejects Tegmark: the ruliad is vastly larger than mathematics, and human mathematics is a tiny high-level corner of it. Rejects many-worlds on technical grounds: with real-number amplitudes branches never re-merge, but with discrete rules "these branches always merge," giving an entangled structure of histories (branchial space) instead of separate worlds.
+  Date Added: 2026-12-10
+  Source: The Question Matters More Than the Proof: Stephen Wolfram (Into the Impossible with Brian Keating) (podcast, 2026-12-01 (approx; listing showed "4 days ago" when read on 2026-12-05)); PROP-2026-12-05-002
+  Confidence: Medium
+  Evidence: "This is crazy... it's just not doesn't make sense" (on Tegmark); "these branches always merge."
+
+PRS-100:
+  Problem: Why is there something rather than nothing?
+  Resource: Ruliad as necessarily existing (like 2 + 2 = 4); observer theory
+  Solution: Splits the question: the ruliad exists abstractly and necessarily; what needs explaining is why observers like us exist inside it, which he treats as a scientific (unsolved) question. Belief in objective reality comes from extrapolating to many similar, self-replicating, communicating entities — a biological stack under the physics we perceive, though not requiring biological substrate.
+  Date Added: 2026-12-10
+  Source: The Question Matters More Than the Proof: Stephen Wolfram (Into the Impossible with Brian Keating) (podcast, 2026-12-01 (approx; listing showed "4 days ago" when read on 2026-12-05)); PROP-2026-12-05-002
+  Confidence: Medium
+  Evidence: Summary section "The Ruliad exists abstractly; observers are what actualize it."
+
+PRS-101:
+  Problem: In an age of AI theorem provers, what is the human role in mathematics?
+  Resource: Mathematica 1988 precedent; 2000 simplest-Boolean-axiom proof (long, machine-found, still not understood 26 years later)
+  Solution: The bottleneck has moved from answering to asking; a proof without a concept is of limited value. Also flags a verification problem: whether a proof assistant's certificate proves the theorem you meant to ask. (Overlaps the Sept 2026 essay "What's the Future for Pure Math Research in the Age of AI?" — the new material here is the Boolean-axiom case and the question-specification point.)
+  Date Added: 2026-12-10
+  Source: The Question Matters More Than the Proof: Stephen Wolfram (Into the Impossible with Brian Keating) (podcast, 2026-12-01 (approx; listing showed "4 days ago" when read on 2026-12-05)); PROP-2026-12-05-002
+  Confidence: High (consistent with his published essay)
+  Evidence: "the real skill is what question do you want to ask?"
+
+PRS-102:
+  Problem: Why has the Wolfram Physics Project had slow uptake in mainstream physics despite claimed overlaps with established theory?
+  Resource: Wolfram's diagnosis of field sociology — "proud" vs. "broken" fields; generational difference in openness to computation as relevant to physics
+  Solution: Reframes slow reception as a feature of a mature field's resistance to a new paradigm, not as evidence against the model; predicts uptake via younger researchers and via the accumulating "points of contact" with mainstream physics/math
+  Date Added: 2026-12-10
+  Source: The Last Theory #088 - Are physicists starting to take Wolfram seriously? (podcast, 2026-11-28); PROP-2026-12-05-001
+  Confidence: Medium
+  Evidence: Episode notes: many points of contact between hypergraph model and mainstream physics/math; easier to introduce ideas into a broken field than a proud one; younger physicists show no resistance to computation
+
+PRS-103:
+  Problem: What institutional conditions make a paradigm-level research program possible?
+  Resource: Wolfram's account of the tension between industrialized academia and "a new kind of science"; his independent (company-based) path
+  Solution: Claims the Physics Project depended on working outside academia — an existence claim about where paradigm-shifting programs can be incubated
+  Date Added: 2026-12-10
+  Source: The Last Theory #088 - Are physicists starting to take Wolfram seriously? (podcast, 2026-11-28); PROP-2026-12-05-001
+  Confidence: Medium
+  Evidence: Episode notes: had he stayed an academic, the Wolfram Physics Project would never have happened
+
+PRS-104:
+  Problem: How should an originator relate to their own revolutionary framework before the community accepts it?
+  Resource: Wolfram's reading of Kuhn's structure of scientific revolutions
+  Solution: Commitment norm — a revolutionary must "believe your own paradigm" and develop it fully rather than hedge toward the incumbent framework
+  Date Added: 2026-12-10
+  Source: The Last Theory #088 - Are physicists starting to take Wolfram seriously? (podcast, 2026-11-28); PROP-2026-12-05-001
+  Confidence: Speculative (only the headline phrase is attested on the page; the argument itself is unreviewed)
+  Evidence: Episode page quotes "You've gotta believe your own paradigm"
+
+*Total PRS triplets: 104*
 ## Agentic Calls
 *Added by Sewing Agent on 2026-06-07*
 

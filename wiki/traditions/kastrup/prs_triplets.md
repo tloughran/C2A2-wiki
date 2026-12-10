@@ -1076,4 +1076,85 @@ PRS-118:
   Evidence: Chapters 1:05:19 'Logic isn't fundamental (but it is useful)' and 1:10:28 'Why reductionism holds even under intuitionistic logic'
 
 
-*Total PRS triplets: 118*
+PRS-119:
+  Problem: If AI is not conscious, does building it matter to mind at large at all, under idealism?
+  Resource: Cosmic-brain thought experiment: creatures inside a brain the size of the cosmos rearrange some neurons into a computer. No new consciousness appears, and the rearranged neurons have no separate consciousness, but new thoughts and experiences can arise in the larger mind.
+  Solution: AI is treated as a reorganisation of mind at large's own "neurons," not a new subject. Complex enough, it might push mind at large toward self-awareness, so AI could serve as a way for nature to reflect on itself.
+  Date Added: 2026-12-10
+  Source: AI, Meaning & Mind at Large — The anomalous implications of AI in Mind at Large (With Reality in Mind recor... (talk, 2026-11-29); PROP-2026-12-02-002
+  Confidence: Medium
+  Evidence: Write-up section "Could AI awaken metacognition in nature?"; chapter 0:17:15 "Could building AI give nature a way to reflect on itself?" The write-up frames this as a question explored, not a firm claim.
+
+PRS-120:
+  Problem: Could a technology pick up "anomalous" information (information outside ordinary causal channels)?
+  Resource: An engineer's account of randomness: "God really does not play dice," but most events have causes beyond our access, practically or in principle; reliable machines are engineered to suppress this. Faggin's proposal that quantum computers access the anomalous is mentioned.
+  Solution: There is no need for special hardware. "Talk to another human being. You don't get much more anomalous than that." "We do not need to learn how to pick out the anomalous. We only need to relax our obsession with keeping it away."
+  Date Added: 2026-12-10
+  Source: AI, Meaning & Mind at Large — The anomalous implications of AI in Mind at Large (With Reality in Mind recor... (talk, 2026-11-29); PROP-2026-12-02-002
+  Confidence: Medium
+  Evidence: Quotations in the write-up; chapters 1:38:48, 1:45:53, 1:53:53.
+
+PRS-121:
+  Problem: How can a person find meaning in a deterministic, uncomputably complex world?
+  Resource: First-principles reasoning that everyone plays a causal role in "how this whole thing is unfolding." The butterfly-effect image.
+  Solution: Faith means trusting a line of reasoning that meaning is there without knowing what it is. "To be of service without knowing what it is for." No AI can compute the specific answer.
+  Date Added: 2026-12-10
+  Source: AI, Meaning & Mind at Large — The anomalous implications of AI in Mind at Large (With Reality in Mind recor... (talk, 2026-11-29); PROP-2026-12-02-002
+  Confidence: High (direct quotations)
+  Evidence: "we are all little butterflies, flapping our wings without the faintest clue how far the causal chains ... But it ought to be enough for all of us in faith that we can't know what exactly it is, but it is." Continues PROP-2026-11-18-002 (determinism and meaning).
+
+PRS-122:
+  Problem: Does a large language model understand what its words mean?
+  Resource: Chapter 1:21:32 "Does AI understand what its words mean?"
+  Solution: Not verifiable from the write-up. Probably the intelligence-vs-consciousness distinction Kastrup already holds.
+  Date Added: 2026-12-10
+  Source: AI, Meaning & Mind at Large — The anomalous implications of AI in Mind at Large (With Reality in Mind recor... (talk, 2026-11-29); PROP-2026-12-02-002
+  Confidence: Speculative
+  Evidence: Chapter title only.
+
+PRS-123:
+  Problem: Where does the existential risk from AI actually lie, if AI is not conscious?
+  Resource: The distinction between superhuman intelligence and simulated creativity on one hand, and having its own agenda or inner life on the other. Under analytic idealism, computation is not a locus of experience (chapters 0:47:10 "What does 'AI is not conscious' mean?" and 0:59:30 "Does computation depend on interpretation?").
+  Solution: Move the risk away from the "rogue AI" scenario and toward human misuse and value misalignment in training. AI stays "our tool, not a tyrant," and alignment becomes a question about human values rather than machine motives (0:11:28 "How to get AI to align with our values"; 1:12:26 "Where does the existential risk lie?").
+  Date Added: 2026-12-10
+  Source: The best time to be alive? (With Reality in Mind recording; free preview titled 'AI utopia—and the question... (talk, 2026-09-27); PROP-2026-12-02-003
+  Confidence: Medium
+  Evidence: The host's summary paraphrases Kastrup: the rogue AI is a distraction, and the main risk is humans.
+
+PRS-124:
+  Problem: Why do materialist cultures treat AI with religious expectation, as a coming god or transcendence?
+  Resource: Kastrup's reading of transhumanism as a projection of divinity onto AI ("womb envy" and the Chinese Room are also listed in the chapters). AI is read as "a manifestation of a deep archetype in nature" that might "feed back into metacognition in Mind at Large" (0:34:21 "Why materialists make AI a religion"; 0:54:21 "AI: invention or archetypal manifestation?").
+  Solution: Idealism absorbs the religious longing that materialism displaces onto machines and moves it back to Mind at Large. Hence the claim that "the utopia will need idealism" (1:47:17).
+  Date Added: 2026-12-10
+  Source: The best time to be alive? (With Reality in Mind recording; free preview titled 'AI utopia—and the question... (talk, 2026-09-27); PROP-2026-12-02-003
+  Confidence: Medium
+  Evidence: Host's summary plus chapter titles; continuous with the approved "AI as Archetypal Urge" (2026-10-07).
+
+PRS-125:
+  Problem: What will human worth and meaning consist in if AI takes over productive and creative work?
+  Resource: A post-scarcity scenario (climate and cancer cures, universal provision); a warning that "language and abstraction can be destructive," using the Tower of Babel as image (1:39:14, 1:53:51, 1:56:11).
+  Solution: Human worth must be grounded in something other than usefulness or productive output, which is a metaphysical rather than economic question. Kastrup leaves it open whether that grounding will actually happen.
+  Date Added: 2026-12-10
+  Source: The best time to be alive? (With Reality in Mind recording; free preview titled 'AI utopia—and the question... (talk, 2026-09-27); PROP-2026-12-02-003
+  Confidence: Speculative
+  Evidence: Chapter titles and the host's summary only. The specific argument needs checking against the recording.
+
+PRS-126:
+  Problem: Why do organisms age and die when the germline shows that bodies can produce young cells indefinitely ("the same germplasm… has been around for a billion and a half years")?
+  Resource: Levin's goal-seeking (cybernetic) model of cell collectives; human young-vs-old tissue gene-expression data showing loss of consensus and drift toward evolutionarily ancient genes; fly lifespan extension from adding one ion-channel gene (with Mitch McVey's lab, Tufts).
+  Solution: Ageing is reframed as fundamentally cognitive rather than physical (wear-and-tear) or evolutionary (programmed death). A system that has met its goal loses collective agreement. Kastrup's gloss (host's words): death is "not a disease to be cured, but an archetype to cherish."
+  Date Added: 2026-12-10
+  Source: Do cells get bored to death? (With Reality in Mind recording: Michael Levin in dialogue with Bernardo Kastr... (talk, 2026-12-02); PROP-2026-12-09-001
+  Confidence: Medium (Levin's empirical claims are quoted; Kastrup's archetypal reading comes from the host's announcement, not a verbatim quote)
+  Evidence: Host write-up quotes Levin: "the problem is not fundamentally physics… it's fundamentally cognitive"; "If you are in fact a goal-seeking system, what do you do after you've met your goal?" Chapter 0:06:59 "is death the result of achieving all goals?"
+
+PRS-127:
+  Problem: Does a biology of goal-directed cells imply a metaphysics, or can it stay metaphysically neutral?
+  Resource: Levin's "we *are* the patterns… ingress through what we think of as physical bodies, which are basically just… filters on the rest of the platonic space," together with Kastrup's analytic idealism.
+  Solution: Kastrup claims Levin's research orientation "is idealist: it assumes mind as fundamental to nature, and not even restricted to bodies or cells." Levin's ingression model (bodies as filters on a Platonic space of agential patterns) lines up with Kastrup's dissociation model (bodies as the extrinsic appearance of dissociated alters of mind-at-large).
+  Date Added: 2026-12-10
+  Source: Do cells get bored to death? (With Reality in Mind recording: Michael Levin in dialogue with Bernardo Kastr... (talk, 2026-12-02); PROP-2026-12-09-001
+  Confidence: Speculative (Kastrup's segment is members-only; the convergence is the host's framing plus the chapter title)
+  Evidence: Write-up: "as Bernardo points out, the whole orientation is idealist." Chapter 0:59:57 "Bernardo on what Levin's work suggests about mind and matter."
+
+*Total PRS triplets: 127*

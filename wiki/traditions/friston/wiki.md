@@ -264,3 +264,11 @@ Ingested 2 triplet(s): PRS-98, PRS-99. See prs_triplets.md. Confidence labels pr
 ### Update 2026-12-02 — Where Is AI Taking Us? (Hernandez interview, PROP-2026-11-30-003)
 Ingested 2 triplets: PRS-100 (alignment as shared priors acquired in community), PRS-101 (psychiatric digital twins). Both Speculative, chapter titles only.
 Open question (no triplet minted, CANDIDATE-02): can market selection favour safer AI (cf. FEP-and-free-markets, Medrano, Verbelen, Friston 2026)? Friston's actual answer is unknown until the recording is checked.
+
+
+## Ingestion — 2026-12-10 (approved via [C2A2-review-decision] 2026-12-09)
+
+- PROP-2026-12-07-004 (`2026-12-07_friston_spm-26-neuroimaging-computational-modelling.md`) -> PRS-102..PRS-103
+
+**Solved / advanced (High-confidence triplets):**
+- [PRS-103] A 30+-year research tool must stay reproducible as it grows.
