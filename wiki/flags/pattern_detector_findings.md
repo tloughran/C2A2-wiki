@@ -1542,3 +1542,10 @@ Eleven of 42 triplets are Speculative (wolfram 2, carroll 1, rohr 2, wright 2, f
 - Levin's goals-as-set-points, tested by perturbation, plus his ageing-as-goal-completion claim, give final causation an operational form. Friston's prior preferences say much the same thing in a different vocabulary. Stump/Aquinas supply the classical frame.
 - The organoid case (a signal with no perception pathway) is a concrete test that separates emergentist, idealist and interface accounts. The network has wanted this kind of test.
 - **Not escalated:** the evidence is secondhand in places, and the claims are the authors' framing, not results tested against each other.
+
+## FINDING-124 - The Sunflower: a published many-tradition symposium on one case, usable as a C2A2 dialogue run
+**Signals:** CROSS-188 · **Sources:** stump PRS-53 (abstract-level); stump Q15 (held) · **Confidence:** MEDIUM (thesis verbatim from the abstract; the method reading is the proposer's) · **Recommended action:** read the full chapter; consider *The Sunflower* as the seed case for a first inter-tradition dialogue run (one narrative, every tradition agent responds, then compare where concept-separation resolves disagreement).
+
+- The structure (one case, many traditions, divergent intuitions, a mature member of one tradition adjudicating) matches what the accelerator is meant to produce and detect, and it already exists in print with real respondents.
+- Stump's distinction gives a concrete, checkable hypothesis: some cross-tradition disagreement is conceptual merging, and goes away when the concepts are separated; some is substantive and remains.
+- **Not escalated:** a single source, read at abstract level; no other tradition's response has been captured yet.

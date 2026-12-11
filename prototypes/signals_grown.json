@@ -31036,5 +31036,61 @@
   "card": "PROP-2026-12-09-001",
   "text": "McGilchrist :: The host's 24 Nov post announces a third McGilchrist\u2013Kastrup dialogue for **Sun 21 Mar 2027**, framed around their known disagreement: \"dashboard\" representation vs. immediate embeddedness in reality. It is not proposable yet (no content), but it is worth scheduling a watch.",
   "action": ""
+ },
+ {
+  "a": "Fredrickson",
+  "b": "Stump",
+  "date": "2026-12-10",
+  "source_date": "2021",
+  "strength": "Unlabeled",
+  "weight": 1.5,
+  "nature": "card resonance",
+  "source": "card",
+  "sid": "PROP-2026-12-10-001",
+  "card": "PROP-2026-12-10-001",
+  "text": "Fredrickson:: If reconciliation can be refused while forgiveness is still given, can positivity resonance happen without restored relationship? Or does Fredrickson's account of love as micro-moments assume a kind of union that Stump says can rightly be withheld?",
+  "action": ""
+ },
+ {
+  "a": "MacIntyre",
+  "b": "Stump",
+  "date": "2026-12-10",
+  "source_date": "2021",
+  "strength": "Unlabeled",
+  "weight": 1.5,
+  "nature": "card resonance",
+  "source": "card",
+  "sid": "PROP-2026-12-10-001",
+  "card": "PROP-2026-12-10-001",
+  "text": "MacIntyre:: Tradition-constituted rationality meets an evil that resists the resources of any single tradition. Relevant to Tom's ISMI argument about rival traditions in rational dialogue.",
+  "action": ""
+ },
+ {
+  "a": "Rohr",
+  "b": "Stump",
+  "date": "2026-12-10",
+  "source_date": "2021",
+  "strength": "Unlabeled",
+  "weight": 1.5,
+  "nature": "card resonance",
+  "source": "card",
+  "sid": "PROP-2026-12-10-001",
+  "card": "PROP-2026-12-10-001",
+  "text": "Rohr: Both have theologies of forgiveness and restoration. Stump's limit on reconciliation is a point of possible disagreement worth surfacing.",
+  "action": ""
+ },
+ {
+  "a": "Stump",
+  "b": "Wright",
+  "date": "2026-12-10",
+  "source_date": "2021",
+  "strength": "Unlabeled",
+  "weight": 1.5,
+  "nature": "card resonance",
+  "source": "card",
+  "sid": "PROP-2026-12-10-001",
+  "card": "PROP-2026-12-10-001",
+  "text": "Wright:: Both have theologies of forgiveness and restoration. Stump's limit on reconciliation is a point of possible disagreement worth surfacing.",
+  "action": ""
  }
 ]

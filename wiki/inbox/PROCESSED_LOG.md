@@ -2810,3 +2810,14 @@ Phase 2: Stump carded by specialist (PROP-2026-12-10-001); Fredrickson, Hawkins,
 
 ### 2026-12-10 second orchestrator firing (04:37 local, verification only)
 Fired ~2 min after the primary run began Phase 0 (decisions archive 04:35:46); waited for the primary to finish (PROCESSED_LOG 04:40:54) before writing anything. No pipeline writes by this firing: the one [C2A2-review-decision] email (thread 1a25c4c824f94aeb, 19 APPROVE) was already processed by the primary, so no Phase 0 moves; no ingest; no searches; no second review page, draft, 5.5 or 5.6 rebuild. Verified: pending = 1; review pages kept 12-07,12-08,12-10; review_log.html address-clean (0 matches); no .git lock present. Phase 6: no git. Same precedent as the 12-06..12-09 second firings.
+
+### 2026-12-11 orchestrator run (Friday)
+Decision email 1a2616cd6877b182 ([C2A2-review-decision] 2026-12-10, was UNREAD, now marked read) applied: 1 APPROVE. Card has no `prop_id:` line; located by the `proposal_id` fallback (single file). Moved to approved/, copied to inbox/; archive review/archive/2026-12-11_decisions.md; email stored in provenance/decision_emails.json (35 emails); review/2026-12-10_review.html retired to review/_trash.
+Ingested:
+- 2026-12-10_stump_sunflower-forgiveness-without-reconciliation.md / PROP-2026-12-10-001 -> stump PRS-53 (CANDIDATE-02, Speculative method reading, held as stump wiki Active Research Question 15)
+Total new triplets: 1 (2 candidates; 1 held). Abstract-level only; the card's recency note (2021 chapter) carried into the triplet source line.
+Cross/flags: CROSS-188; FINDING-124 (MEDIUM, not escalated). Legacy unlogged backlog left under standing deferral.
+Phase 2: Carroll carded by specialist (PROP-2026-12-11-001); Arkani-Hamed, Hawkins, Fredrickson searched, 0 orchestrator proposals. Pending: 1 -> review/2026-12-11_review.html (opened). Gmail draft r5018711098574308313. Retired 2026-12-07_review.html to review/_trash. 5.5 OK address-clean (cards 664, responses 35, 37 scrubbed, triplets 1304); 5.6 OK 2221 signals / 92 pairs / span to 2026-12-10, stale_days 1 (no WARN). Network 1304 PRS / 188 CROSS / 124 FINDING. Phase 6: no git.
+
+### 2026-12-11 second orchestrator firing (04:37 local, verification only)
+Fired ~2 min after the primary run (stamp 09:35:21Z, decisions archive 04:35:46); waited for the primary to finish (PROCESSED_LOG + master 04:37:46, quiet through 04:40:33) before writing anything. No pipeline writes by this firing: both [C2A2-review-decision] threads in range (1a25c4c824f94aeb, 1a2616cd6877b182) already processed, so no Phase 0 moves; no ingest; no searches; no second review page, draft, 5.5 or 5.6 rebuild. Verified: pending = 1 (carroll PROP-2026-12-11-001); review pages kept 12-08, 12-11; stump PRS-53 present; review_log.html address-clean (0 matches); no .git lock present. Phase 6: no git. Same precedent as the 12-06..12-10 second firings.

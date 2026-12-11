@@ -37,6 +37,8 @@ The questions her program is generating press on exactly these joints: can Thomi
 13. Is openness to direction from a source outside the agent's cognitive reach ever a virtue *simpliciter*, or only under a discrimination condition administered by the recipient? The mechanism is structurally identical for a good master and a manipulator; Aquinas's guards (gifts inseparable from charity, I-II q.68 a.5; *docilitas* as a part of prudence, II-II q.49 a.3; God moving the will as will, I-II q.10 a.4) are the resources, but the reflexive criterion is **retrospective** — available to one who already holds the right answer — so it does not by itself defeat the bootstrapping objection. *(added 2026-09-09; PRS-41; CROSS-131)*
 14. Does grace-as-participation (I-II q.110) survive being described as an instance of a **distributively held setpoint** — genuinely in the agent and genuinely not only in the agent, because the collective holding it includes her — or does that description quietly substitute a created collective for the uncreated source? This is the point at which CROSS-131 is most likely to break on the Thomistic side, and it should be pressed before the bridge is cited. *(added 2026-09-09; PRS-41; CROSS-131)*
 
+15. *(held from PROP-2026-12-10-001 CANDIDATE-02, Speculative — the proposer's reading of method, not Stump's claim)* Does most of the disagreement among *The Sunflower*'s respondents dissolve once forgiveness and reconciliation are separated, leaving only the narrower question of when guilt can be removed? Needs the full chapter. *(added 2026-12-11; PRS-53; CROSS-188)*
+
 ## Solved / Advanced Questions
 *(Track record)*
 
@@ -169,3 +171,6 @@ Open/solved question lists were NOT re-adjudicated in this run; see `inbox/PROCE
 
 ### Update 2026-11-20 — The evil that now dominates (short reflection by Eleonore Stump, reproduced by Aaron Belz) (PROP-2026-11-12-003)
 Ingested 1 triplet(s): PRS-52. See prs_triplets.md. Confidence labels preserved from the card; Speculative/locator items await primary-source verification per the card's Agentic Calls.
+
+### Update 2026-12-11 — The Sunflower (OUP 2021 chapter) (PROP-2026-12-10-001)
+Ingested 1 triplet: PRS-53 (forgiveness owed, reconciliation refusable). CANDIDATE-02 (Speculative, method reading) held as Active Research Question 15. Abstract-level only; the card's recency note applies (2021 work, captured under the "significant work not yet captured" clause). Pairs with the 2026 *Good of Forgiveness* chapter (PROP-2026-08-25-050).

@@ -1042,3 +1042,7 @@ Arkani-Hamed (amplituhedron, positive geometry): direct. Carroll: opposition on 
 ### 2026-12-10 — PROP-2026-12-07-001/-003 (levin) + PROP-2026-12-09-001 (kastrup) + PROP-2026-12-04-001 (carroll): teleology as a research program; organoid pain case
 [forwarded by orchestrator; bridge signal, ISME-relevant] [EVALUATED: 2026-12-10 -> FINDING-123]
 - **Levin x Friston x Stump x Kastrup** (CROSS-186); **Carroll x Levin x Kastrup x Hoffman** (CROSS-187).
+
+### 2026-12-11 — PROP-2026-12-10-001 (stump): The Sunflower as an inter-tradition test case
+[forwarded by orchestrator; C2A2-core bridge signal] [EVALUATED: 2026-12-11 -> FINDING-124]
+- **Stump x Fredrickson x MacIntyre x Rohr x Wright** (CROSS-188).

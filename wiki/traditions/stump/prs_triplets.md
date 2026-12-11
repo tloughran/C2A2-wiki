@@ -468,4 +468,13 @@ PRS-52:
   Confidence: Medium (short reflective text, not an argued paper)
   Evidence: The quoted lines above, from the full text as reproduced.
 
-*Total PRS triplets: 52*
+PRS-53:
+  Problem: When a wrongdoer guilty of horrendous evil repents and asks for forgiveness, must the victim (or a member of the victim community) forgive, and must they reconcile? Thoughtful respondents to Wiesenthal's *The Sunflower* disagree sharply.
+  Resource: Separating forgiveness from reconciliation; on Stump's wider account (love as desire for the good of the beloved and desire for union), the two can come apart.
+  Solution: Forgiveness should not be withheld from the dying soldier, but rejecting reconciliation can be right: in some cases of grave evil, repentance and amends do not suffice to remove guilt, and reconciliation may be morally impermissible.
+  Date Added: 2026-12-11
+  Source: "The Sunflower," in Forgiveness and Its Moral Dimensions (Warmke, Nelkin & McKenna, eds., OUP 2021), pp. 172-196; PROP-2026-12-10-001
+  Confidence: High for the thesis (stated in the abstract); Medium that the two-desires account of love does the work in this chapter (inferred from her other forgiveness writing; full chapter not read)
+  Evidence: Abstract: "those respondents who are convinced that forgiveness should be denied the dying German soldier are mistaken ... in some cases of grave evil, repentance and making amends are not sufficient for the removal of guilt, and that reconciliation may be morally impermissible."
+
+*Total PRS triplets: 53*
