@@ -3,9 +3,9 @@ day: 278
 title: Marriage (Contemporary)
 pairs_with: "[[Day-278 - Marriage]]"
 length_target_words: 2200
-length_actual_words: 1253
+length_actual_words: 1265
 length_tier: medium
-length_note: "Runs under tier target by design — written for substantive completeness over word count (per tiered+flexible length policy and concision preference); not padded. Not a silent breach. RECOUNTED 2026-09-21 BEFORE editing: 1197, exactly as stored. That run's ONLY surviving edit is the unbundling of the Kastrup PRS-02/PRS-25 badge, where one 'speculative' badge had covered a Confidence High and a Confidence Medium record (+56 words of citation apparatus). A criterion-(a) article-anchoring edit was also made and then REVERTED in the same run once the standing disposition was re-read — article attribution in the 241-307 tail is escalate-not-rewrite pending Tom's open ruling; see the QC log CORRECTION row of 2026-09-21. No argument altered. Boundary used: top frontmatter stripped, the Related-tradition-records auto-linker trailer excluded, bare horizontal-rule separator lines dropped, regex of ASCII letters plus apostrophe. New total 1253, ratio 0.570."
+length_note: "Runs under tier target by design — written for substantive completeness over word count (per tiered+flexible length policy and concision preference); not padded. Not a silent breach. RECOUNTED 2026-09-21 BEFORE editing: 1197, exactly as stored. That run's ONLY surviving edit is the unbundling of the Kastrup PRS-02/PRS-25 badge, where one 'speculative' badge had covered a Confidence High and a Confidence Medium record (+56 words of citation apparatus). A criterion-(a) article-anchoring edit was also made and then REVERTED in the same run once the standing disposition was re-read — article attribution in the 241-307 tail is escalate-not-rewrite pending Tom's open ruling; see the QC log CORRECTION row of 2026-09-21. No argument altered. Boundary used: top frontmatter stripped, the Related-tradition-records auto-linker trailer excluded, bare horizontal-rule separator lines dropped, regex of ASCII letters plus apostrophe. New total 1253, ratio 0.570. QC 2026-12-10 18:1x: length fields were stale after the 2026-12-02 citation-only badge edit (logged then as 'length fields not recomputed'); recount under the same boundary 1265 (was 1253), ratio 0.575. Text untouched."
 karpathy_wiki_sources:
   - "wiki/traditions/rohr/prs_triplets.md (PRS-7 is relationship ontologically prior?, PRS-04 embodied love as epistemology)"
   - "wiki/traditions/levin/prs_triplets.md (PRS-09 cognitive attribution across scales, PRS-32 goal-directed cognition scaling cell->organism, PRS-10 continuity of goal-directedness)"
@@ -13,11 +13,11 @@ karpathy_wiki_sources:
   - "wiki/traditions/wright/prs_triplets.md (PRS-8 one-new-humanity: unity-in-distinction as reconciliation-without-erasure; canonical: Paul and the Faithfulness of God on Eph 5)"
   - "wiki/traditions/kastrup/prs_triplets.md (PRS-02 individual identity within monism, PRS-25 dissociative constructs both real and not-ultimate)"
 evidence_strength_summary: "Levin multiscale-individuality empirical at biological scales, speculative for human dyads; Friston dyadic mutual modeling formal/speculative; Rohr/Wright theological-scriptural, firm within tradition."
-length_ratio_to_target: 0.570
+length_ratio_to_target: 0.575
 mind_first_reframe: "Marriage is the covenantal, sacramental case of a higher-order individual genuinely emerging from two; the bond Aquinas calls real is real in the way that an organism is more than its cells."
 central_theme_thread: "Two radically partial perspectives undertake to form a single life in which each sees through the other what neither sees alone — union without erasure, the project's eschatological picture rendered at the scale of two."
 tags: [synthesis, day/278, theme/one-flesh-as-higher-individual]
-last_qc_at: "2026-12-02T14:18:13"
+last_qc_at: "2026-12-10T18:17:14"
 last_qc_outcome: "rewrote"
 ---
 

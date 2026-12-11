@@ -3,9 +3,9 @@ day: 271
 title: Public Penance (Contemporary)
 pairs_with: "[[Day-271 - Public Penance]]"
 length_target_words: 1500
-length_actual_words: 1248
-length_ratio_to_target: 0.832
-length_note: "Short tier — Habash's treatment of indulgences' recipients and the solemn rite of public penance is brief; the contemporary engagement is fully developed without padding. QC 2026-09-16: recount 1185 exact pre-edit (boundary: all body words between the frontmatter block and end of file, headers included, regex letters and apostrophes); the body's firmness sentence had rested 'formally derived in active inference' on Friston PRS-06, which the register grades (Implicit)/Medium, so the grade is now stated in the body sentence, the Bridges bullet and evidence_strength_summary and the firm clause rests on the Levin High records and FINDING-007; Rohr PRS-07 unpadded to the register's PRS-7 in three places. Apparatus only, no argument added, removed or reweighted. Post-edit 1248, ratio 0.832."
+length_actual_words: 1306
+length_ratio_to_target: 0.871
+length_note: "Short tier — Habash's treatment of indulgences' recipients and the solemn rite of public penance is brief; the contemporary engagement is fully developed without padding. QC 2026-09-16: recount 1185 exact pre-edit (boundary: all body words between the frontmatter block and end of file, headers included, regex letters and apostrophes); the body's firmness sentence had rested 'formally derived in active inference' on Friston PRS-06, which the register grades (Implicit)/Medium, so the grade is now stated in the body sentence, the Bridges bullet and evidence_strength_summary and the firm clause rests on the Levin High records and FINDING-007; Rohr PRS-07 unpadded to the register's PRS-7 in three places. Apparatus only, no argument added, removed or reweighted. Post-edit 1248, ratio 0.832. REVIEWER 2026-12-10: recount under the same boundary gives 1306, not 1248; the 58-word gap matches the Frame's 'Two articles carry the weight' Q(a) anchoring sentence, which a later pass added without updating this field (siblings 266-270 log theirs). Fields corrected to 1306 / 0.871; text untouched."
 length_tier: short
 karpathy_wiki_sources:
   - "traditions/levin/prs_triplets.md (PRS-02 cancer-as-defection, PRS-11 cancer-as-dissociative-identity — sin as defection from the cooperative morphogenetic community; PRS-07 bioelectric reprogramming as therapeutic paradigm — restoration by updating the collective bioelectric field rather than editing the defector's genetic hardware)"
@@ -17,8 +17,8 @@ evidence_strength_summary: "Sin-as-defection and restoration-as-re-coherence are
 mind_first_reframe: "Public penance is the collective agent visibly re-admitting a member whose generative model had defected from the shared field — reincorporation modeled as bioelectric re-coherence (Levin) achieved through mutual remodeling (Friston PRS-06)."
 central_theme_thread: "The penitent's perspective had narrowed to the self; the solemn rite re-includes that perspective in the whole through the guidance of those who perceive more of it — the institutional shape of 'working out salvation in fear and trembling.'"
 tags: [synthesis, day/271, theme/defection-and-reincorporation]
-last_qc_at: "2026-12-02T10:19:58"
-last_qc_outcome: "pass"
+last_qc_at: "2026-12-10T10:18:15"
+last_qc_outcome: "rewrote"
 ---
 
 # Day 271 — Public Penance (Contemporary)

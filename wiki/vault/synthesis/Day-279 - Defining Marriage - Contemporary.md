@@ -3,20 +3,20 @@ day: 279
 title: Defining Marriage (Contemporary)
 pairs_with: "[[Day-279 - Defining Marriage]]"
 length_target_words: 1500
-length_actual_words: 861
+length_actual_words: 872
 length_tier: short
-length_note: "Runs under tier target by design — written for substantive completeness over word count (per tiered+flexible length policy and concision preference); not padded. Not a silent breach. RECOUNTED 2026-09-21 BEFORE editing: 818, exactly as stored. That run's ONLY surviving edit is the unbundling of the Kastrup PRS-02/PRS-25 badge, where one 'speculative' badge had covered a Confidence High and a Confidence Medium record (+43 words of citation apparatus). A criterion-(a) article-anchoring edit was also made and then REVERTED in the same run once the standing disposition was re-read — article attribution in the 241-307 tail is escalate-not-rewrite pending Tom's open ruling; see the QC log CORRECTION row of 2026-09-21. No argument altered. Boundary used: top frontmatter stripped, the Related-tradition-records auto-linker trailer excluded, bare horizontal-rule separator lines dropped, regex of ASCII letters plus apostrophe. New total 861, ratio 0.574."
+length_note: "Runs under tier target by design — written for substantive completeness over word count (per tiered+flexible length policy and concision preference); not padded. Not a silent breach. RECOUNTED 2026-09-21 BEFORE editing: 818, exactly as stored. That run's ONLY surviving edit is the unbundling of the Kastrup PRS-02/PRS-25 badge, where one 'speculative' badge had covered a Confidence High and a Confidence Medium record (+43 words of citation apparatus). A criterion-(a) article-anchoring edit was also made and then REVERTED in the same run once the standing disposition was re-read — article attribution in the 241-307 tail is escalate-not-rewrite pending Tom's open ruling; see the QC log CORRECTION row of 2026-09-21. No argument altered. Boundary used: top frontmatter stripped, the Related-tradition-records auto-linker trailer excluded, bare horizontal-rule separator lines dropped, regex of ASCII letters plus apostrophe. New total 861, ratio 0.574. QC 2026-12-10 18:1x: length fields were stale after the 2026-12-02 citation-only badge edit (logged then as 'length fields not recomputed'); recount under the same boundary 872 (was 861), ratio 0.581. Text untouched."
 karpathy_wiki_sources:
   - "wiki/traditions/friston/prs_triplets.md (PRS-06 multi-agent coherence via mutual modeling)"
   - "wiki/traditions/kastrup/prs_triplets.md (PRS-02 individual identity within monism, PRS-25 dissociative constructs both real and not-ultimate)"
   - "wiki/traditions/rohr/prs_triplets.md (PRS-7 relationship ontologically prior)"
   - "wiki/traditions/levin/prs_triplets.md (PRS-32 goal-directed cognition scaling cell->organism)"
 evidence_strength_summary: "Friston dyadic-coupling formal/speculative; Kastrup metaphysical (firm within idealism, not empirical); Levin empirical at biological scale; the consent-as-constitution claim is conceptual."
-length_ratio_to_target: 0.574
+length_ratio_to_target: 0.581
 mind_first_reframe: "The marriage bond is constituted by an act of mutual intentional adoption — two generative models electing to be one — which is why consent, not consummation, makes the marriage."
 central_theme_thread: "Marriage begins not with achieved union but with a vow to pursue it: two perspectives that cannot see the whole elect a shared whole and bind themselves to compute their lives from it together."
 tags: [synthesis, day/279, theme/consent-as-constitutive-act]
-last_qc_at: "2026-12-02T14:18:13"
+last_qc_at: "2026-12-10T18:17:15"
 last_qc_outcome: "rewrote"
 ---
 
