@@ -1549,3 +1549,10 @@ Eleven of 42 triplets are Speculative (wolfram 2, carroll 1, rohr 2, wright 2, f
 - The structure (one case, many traditions, divergent intuitions, a mature member of one tradition adjudicating) matches what the accelerator is meant to produce and detect, and it already exists in print with real respondents.
 - Stump's distinction gives a concrete, checkable hypothesis: some cross-tradition disagreement is conceptual merging, and goes away when the concepts are separated; some is substantive and remains.
 - **Not escalated:** a single source, read at abstract level; no other tradition's response has been captured yet.
+
+## FINDING-125 - A physicalist's two concessions: consciousness may be thermodynamic, and philosophy's texts cannot be compressed away
+**Signals:** CROSS-189, CROSS-190 · **Sources:** carroll PRS-123..126 (official transcript, timestamped) · **Confidence:** MEDIUM · **Recommended action:** (1) put CROSS-189 to the Friston and Levin agents as a direct question: does the free energy principle make metabolic entropy production necessary for consciousness, or only for life? (2) Cite Carroll's formalizability rule (PRS-125) in the ISME paper as an outside-the-tradition argument for MacIntyre's text-bearing view of traditions.
+
+- CROSS-189 is a movement within the most functionalist-leaning physicalist in the network, toward the Friston/Levin side, on record and timestamped. It is not a conversion: Carroll says plainly he holds no strong view.
+- CROSS-190 gives a checkable criterion (formalizability) for when a tradition can be absorbed by restatement and when it cannot. That bears on C2A2's claim that second-first-language competence requires immersion in a tradition's own texts, not a summary of them.
+- **Not escalated:** a single source; PRS-123 is explicitly tentative; no other tradition's response captured yet.

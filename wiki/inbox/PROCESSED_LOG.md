@@ -2821,3 +2821,11 @@ Phase 2: Carroll carded by specialist (PROP-2026-12-11-001); Arkani-Hamed, Hawki
 
 ### 2026-12-11 second orchestrator firing (04:37 local, verification only)
 Fired ~2 min after the primary run (stamp 09:35:21Z, decisions archive 04:35:46); waited for the primary to finish (PROCESSED_LOG + master 04:37:46, quiet through 04:40:33) before writing anything. No pipeline writes by this firing: both [C2A2-review-decision] threads in range (1a25c4c824f94aeb, 1a2616cd6877b182) already processed, so no Phase 0 moves; no ingest; no searches; no second review page, draft, 5.5 or 5.6 rebuild. Verified: pending = 1 (carroll PROP-2026-12-11-001); review pages kept 12-08, 12-11; stump PRS-53 present; review_log.html address-clean (0 matches); no .git lock present. Phase 6: no git. Same precedent as the 12-06..12-10 second firings.
+
+### 2026-12-12 orchestrator run (Saturday)
+Decision email 1a2665e77eccb10e ([C2A2-review-decision] 2026-12-11, was UNREAD, now marked read) applied: 1 APPROVE. Card has no `prop_id:` line; located by the filename-date fallback (single file). Moved to approved/, copied to inbox/; archive review/archive/2026-12-12_decisions.md; email stored in provenance/decision_emails.json (36 emails); review/2026-12-11_review.html retired to review/_trash.
+Ingested:
+- 2026-12-11_carroll_mindscape-ama-december-2026.md / PROP-2026-12-11-001 -> carroll PRS-123..126 (all 4 candidates minted; supporting note on "now" and emergent meaning recorded in the carroll wiki, no triplet)
+Total new triplets: 4.
+Cross/flags: CROSS-189, CROSS-190; FINDING-125 (MEDIUM, not escalated). Legacy unlogged backlog left under standing deferral.
+Phase 2: Wolfram carded by specialist (PROP-2026-12-12-001/-002); McGilchrist, Friston, Arkani-Hamed searched, 0 orchestrator proposals. Pending: 2 -> review/2026-12-12_review.html (opened). Gmail draft r5604840721563360212. Retired 2026-12-08_review.html to review/_trash. 5.5 OK address-clean (cards 666, responses 36, 38 scrubbed, triplets 1308); 5.6 OK 2231 signals / 93 pairs / span to 2026-12-11, stale_days 1 (no WARN). Network 1308 PRS / 190 CROSS / 125 FINDING. Phase 6: no git.

@@ -243,3 +243,18 @@ Open question (no triplet minted, card CANDIDATE-03): Carroll's Millian harm-pri
 **Solved / advanced (High-confidence triplets):**
 - [PRS-120] How much of the brain's circuit structure must be designed by the experimenter, and how much do the parts supply on their own?
 - [PRS-122] How should science govern experiments that might produce morally significant emergent properties (in vitro, or after transplant into animals)?
+
+
+## Ingestion — 2026-12-12 (approved via [C2A2-review-decision] 2026-12-11)
+
+- PROP-2026-12-11-001 (`2026-12-11_carroll_mindscape-ama-december-2026.md`) -> PRS-123..PRS-126
+
+**Solved / advanced (High-confidence triplets):**
+- [PRS-124] Correct-but-unreadable AI results: an oracle is not understanding; physics is less exposed than mathematics because theoretical physics cannot be formalized and laws must be compact.
+- [PRS-126] Tegmark's mathematical universe rejected: existing is not the same as being described.
+
+**Open (Medium):**
+- [PRS-123] Could metabolism and entropy production be part of what consciousness is, beyond input-output function? Carroll is explicitly undecided. A notable opening for a strict physicalist; see CROSS-189.
+- [PRS-125] Reliance on a field's original texts should track its formalizability ("the sentences matter" in philosophy). See CROSS-190.
+
+Supporting note (no triplet minted, per the card): at 0:15:47 a single "now" can hold conscious experience whether time is fundamental or emergent; at 0:20:33 meaning, like time, "can be emergent and nevertheless real."

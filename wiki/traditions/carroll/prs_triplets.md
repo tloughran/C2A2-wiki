@@ -1109,4 +1109,40 @@ PRS-122:
   Confidence: High (that these are Pasca's stated positions)
   Evidence: Transcript 1:08:00-1:11:54.
 
-*Total PRS triplets: 122*
+PRS-123:
+  Problem: Does a functional, input-output description of information processing settle whether an artificial system is conscious, or could the thermodynamic facts of a living system also be needed?
+  Resource: The Boltzmann-Schrodinger point that life exists only because entropy increases; Carroll's conversations with Ned Block and Anil Seth; the observation that brains and bodies do much more than map stimulus to response (metabolism, ATP production).
+  Solution: A conditional, openly unsettled position. Consciousness may depend on the system using up free energy and producing entropy, which purely computational accounts leave out. That does not require non-physicalism, and Carroll explicitly takes no strong view ("maybe it is, maybe it isn't"). If it holds, it would be a physical difference between biological and artificial systems that their functional profiles cannot capture.
+  Date Added: 2026-12-12
+  Source: Mindscape Ask Me Anything, Sean Carroll | December 2026 (podcast, 2026-12-07); PROP-2026-12-11-001
+  Confidence: Medium (Carroll's own words, framed as openness rather than a thesis)
+  Evidence: Transcript 0:26:52-0:30:00.
+
+PRS-124:
+  Problem: If AI produces correct but unreadable results (e.g. a Lean-verified machine proof of the Riemann hypothesis), does knowledge advance, and is physics exposed the same way mathematics is?
+  Resource: The oracle-versus-understanding distinction; Carroll's earlier black-box thought experiment (a box that correctly predicts every physics experiment); the claim that laws of physics are by nature compact compressions of what happens.
+  Solution: A correct oracle is not understanding, so compressing a huge machine proof into a short human explanation is still real work. Physics differs from mathematics: the physics "box" plays the experimentalist's role, not the theorist's, and theoretical physics is "absolutely not formalizable." AI will speed up calculation without replacing the search for theory; Carroll is "99.99% sure" any testable law an AI proposes will be humanly understandable, because laws have to be compact.
+  Date Added: 2026-12-12
+  Source: Mindscape Ask Me Anything, Sean Carroll | December 2026 (podcast, 2026-12-07); PROP-2026-12-11-001
+  Confidence: High (stated clearly and repeated; continuous with his earlier black-box writing)
+  Evidence: Transcript 0:35:17, 0:39:34, 0:42:31, 1:00:17.
+
+PRS-125:
+  Problem: How much weight should a field give to its original texts? Is close study of Plato, Hume or Kant a kind of "fetishization"?
+  Resource: A formalizability contrast: the content of Newton's Principia carries over without loss into modern notation, while in philosophy "the sentences matter."
+  Solution: Reliance on original texts should track how far a field's content can be formalized. Physics can set its founding texts aside; philosophy cannot. Historical texts also guard against rational reconstruction (retelling history as it "should have" gone). Carroll would give original texts in philosophy somewhat less emphasis, "but not a lot less."
+  Date Added: 2026-12-12
+  Source: Mindscape Ask Me Anything, Sean Carroll | December 2026 (podcast, 2026-12-07); PROP-2026-12-11-001
+  Confidence: Medium (a short answer, but a clear rule)
+  Evidence: Transcript 1:02:13-1:02:39.
+
+PRS-126:
+  Problem: Is the universe a mathematical structure (Tegmark), given that under Everett the unitary dynamics seem fully described by their mathematical content?
+  Resource: The difference between existing and being described (a point is how we model the Earth; the Earth is not a point).
+  Solution: Rejects mathematical Pythagoreanism: there is physical stuff and there are ways of describing it, and physics aims at the best description, not an identity between the two. Carroll concedes the dichotomy "might not even be well-posed."
+  Date Added: 2026-12-12
+  Source: Mindscape Ask Me Anything, Sean Carroll | December 2026 (podcast, 2026-12-07); PROP-2026-12-11-001
+  Confidence: High
+  Evidence: Transcript 1:05:15 onward.
+
+*Total PRS triplets: 126*

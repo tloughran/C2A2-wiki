@@ -1046,3 +1046,7 @@ Arkani-Hamed (amplituhedron, positive geometry): direct. Carroll: opposition on 
 ### 2026-12-11 — PROP-2026-12-10-001 (stump): The Sunflower as an inter-tradition test case
 [forwarded by orchestrator; C2A2-core bridge signal] [EVALUATED: 2026-12-11 -> FINDING-124]
 - **Stump x Fredrickson x MacIntyre x Rohr x Wright** (CROSS-188).
+
+### 2026-12-12 — PROP-2026-12-11-001 (carroll): thermodynamic consciousness; original texts and formalizability
+[forwarded by orchestrator; bridge signals, one C2A2-core/ISME] [EVALUATED: 2026-12-12 -> FINDING-125]
+- **Carroll x Friston x Levin x Hawkins** (CROSS-189); **Carroll x MacIntyre x Loughran** (CROSS-190, extends CROSS-182).
