@@ -15,7 +15,7 @@ fetched_at: 2026-05-05
 fetch_path: chrome-mcp via tactiq.io
 synthesis: "[[Day-009 - What is Truth - Contemporary]]"
 fidelity_checked: true
-last_qc_at: "2026-12-02T20:17:44"
+last_qc_at: "2026-12-11T00:17:27"
 last_qc_outcome: "pass"
 tags: [summa, day/009, pars/I]
 ---

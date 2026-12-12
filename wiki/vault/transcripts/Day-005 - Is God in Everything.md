@@ -15,7 +15,7 @@ fetched_at: 2026-05-01
 fetch_path: youtube-transcript-api (egress allowlist now permits youtube.com)
 synthesis: "[[Day-005 - Is God in Everything - Contemporary]]"
 fidelity_checked: true
-last_qc_at: "2026-12-02T20:17:43"
+last_qc_at: "2026-12-11T00:17:27"
 last_qc_outcome: "pass"
 tags: [summa, day/005, pars/I, q/7, q/8, theme/infinity, theme/divine-immanence, theme/divine-omnipresence]
 ---
