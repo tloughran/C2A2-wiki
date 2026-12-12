@@ -1,0 +1,202 @@
+{
+  "seed": false,
+  "generated": "2026-12-12",
+  "generated_at": "2026-12-12T03:48:50Z",
+  "window": "weekly",
+  "metrics": {
+    "sources_reached": 19,
+    "items_checked": 206,
+    "high_relevance": 3,
+    "primary_themes": "Capability Jump + Misuse Security"
+  },
+  "signals": [
+    {
+      "title": "BOING: Optimizing Bayesian Optimization with Information Geometry",
+      "source": "arXiv cs.LG",
+      "url": "https://arxiv.org/abs/2612.15950",
+      "relevance": 2,
+      "tags": [
+        "misuse_security",
+        "market_platform"
+      ],
+      "summary": "As the dimensionality of Bayesian Optimization (BO) increases, maximizing the Acquisition Function (AF) becomes the dominant computational bottleneck, even outweighing the cost of updating the model with new evidence. Previous methods rely on iterative numerical optimization, such as gradient-based ADAM, L-BFGS, or trust-region optimization.",
+      "implication": "Prioritize provenance checks and misinformation/abuse response protocols. Monitor adoption pressure and revise formation cadence for tool onboarding. High relevance to C2A2 operations; include in next leadership brief.",
+      "published_at": "Fri, 11 Dec 2026 00:00:00 -0500",
+      "first_seen_at": "2026-12-12T03:48:44.893485+00:00",
+      "long_summary": "Bayesian Optimization (BO) faces challenges as dimensionality rises, particularly in maximizing the Acquisition Function (AF), which can become the primary computational hurdle, surpassing the complexity of model updates. Traditional approaches have depended on iterative numerical optimization techniques like gradient-based ADAM, L-BFGS, or trust-region optimization to tackle this issue. Understanding these challenges and methodologies is crucial for those in the AI community, as it informs ongoing advancements in optimizing complex models within exploratory contexts.",
+      "summary_provenance": {
+        "model": "openai/gpt-4o-mini",
+        "generated": "2026-12-12",
+        "kind": "machine-generated"
+      }
+    },
+    {
+      "title": "Does Answer Correctness Mean Knowledge Mastery? LLMs-Assisted Code Annotation for Knowledge Diagnosis",
+      "source": "arXiv cs.AI",
+      "url": "https://arxiv.org/abs/2612.15956",
+      "relevance": 2,
+      "tags": [],
+      "summary": "Online judge systems (OJS) are efficient at verifying the functional correctness of student programs (i.e., whether they pass all test cases), but they often fall short in evaluating whether students have truly mastered the intended underlying knowledge. It is not uncommon for students to ``fool'' the system by using hard-coded answers or workaround strategies.",
+      "implication": "High relevance to C2A2 operations; include in next leadership brief.",
+      "published_at": "Fri, 11 Dec 2026 00:00:00 -0500",
+      "first_seen_at": "2026-12-12T03:48:43.525106+00:00",
+      "long_summary": "Online judge systems (OJS) are proficient at determining the functional correctness of student programs by checking if they pass all test cases. However, they are limited in assessing whether students have genuinely mastered the underlying knowledge associated with the tasks. Students can sometimes circumvent the intended learning objectives by employing hard-coded answers or workaround methods, thus raising questions about the effectiveness of OJS in diagnosing knowledge mastery. This distinction between functional correctness and true understanding highlights a gap in educational assessment tools. For a community engaged in AI education, recognizing these limitations is crucial as it informs discussions on improving the accuracy and effectiveness of assessment systems in fostering genuine learning.",
+      "summary_provenance": {
+        "model": "openai/gpt-4o-mini",
+        "generated": "2026-12-12",
+        "kind": "machine-generated"
+      }
+    },
+    {
+      "title": "AI Goes Mainstream: The Scaling Era and the Rise of Generative AI",
+      "source": "arXiv cs.AI",
+      "url": "https://arxiv.org/abs/2612.15820",
+      "relevance": 2,
+      "tags": [
+        "capability_jump",
+        "misuse_security",
+        "governance_policy"
+      ],
+      "summary": "In November 2026, the \"One Hundred Year Study on Artificial Intelligence\" project (AI100) issued the third report of its planned long-term periodic assessment of artificial intelligence (AI) and its impact on society. It was written by a multidisciplinary panel of 12 study authors, chaired by Michael Wooldridge of the University of Oxford.",
+      "implication": "Reassess role boundaries and human override for community deployments. Prioritize provenance checks and misinformation/abuse response protocols. Update constitutional clauses and compliance mappings for community operators. High relevance to C2A2 operations; include in next leadership brief.",
+      "published_at": "Fri, 11 Dec 2026 00:00:00 -0500",
+      "first_seen_at": "2026-12-12T03:48:43.494064+00:00",
+      "long_summary": "In November 2026, the \"One Hundred Year Study on Artificial Intelligence\" project, known as AI100, released its third report, which is part of an ongoing effort to assess artificial intelligence and its societal impacts over the long term. This report was produced by a multidisciplinary team of 12 authors, led by Michael Wooldridge from the University of Oxford. The continuous evaluation aims to provide insights into the evolving capabilities and implications of AI, particularly as it increasingly becomes integrated into everyday life. This matters for a community keeping up with AI because understanding such studies can help inform discussions about the governance and policy framework necessary for the safe and beneficial use of AI technologies.",
+      "summary_provenance": {
+        "model": "openai/gpt-4o-mini",
+        "generated": "2026-12-12",
+        "kind": "machine-generated"
+      }
+    },
+    {
+      "title": "Untitled",
+      "source": "Emily M. Bender (Bluesky)",
+      "url": "https://bsky.app/profile/emilymbender.bsky.social/post/3n4fmtyaf7s2b",
+      "relevance": 1,
+      "tags": [],
+      "summary": "Mystery AI Hype Theater 3000 ep 90: Alignment, Reverse Alignment and Other Evils https://www.buzzsprout.com/2126417/episodes/20251808-alignment-reverse-alignment-and-other-chaotic-evils-2026-11-30 in which @mjcrockett.bsky.social joins @alexhanna.bsky.social & me to dissect the latest evolution of “alignment” discourse, the claim that it’s society that must “align” to “AI”.",
+      "implication": "Track for context; no immediate governance action required.",
+      "published_at": "11 Dec 2026 14:42 +0000",
+      "first_seen_at": "2026-12-12T03:48:49.450039+00:00",
+      "long_summary": "The episode of \"Mystery AI Hype Theater 3000\" features a discussion with Emily M. Bender, Alex Hanna, and MJ Crockett about the changing narratives surrounding AI alignment. They explore the controversial notion that it is society that needs to adapt and align itself to the developments in AI, rather than the technology being aligned with human values. The conversation delves into the complexities and implications of this perspective, reflecting on the evolving discourse around AI alignment and its potential societal impacts. This discussion highlights critical considerations as the community navigates the intersection of AI technologies and societal norms, underscoring the importance of ongoing dialogue about how these developments influence our lives.",
+      "summary_provenance": {
+        "model": "openai/gpt-4o-mini",
+        "generated": "2026-12-12",
+        "kind": "machine-generated"
+      }
+    },
+    {
+      "title": "CoRefact: Compute-Efficient Claim Extraction from Prose, Tables, and Everything in Between",
+      "source": "arXiv cs.CL",
+      "url": "https://arxiv.org/abs/2612.15725",
+      "relevance": 1,
+      "tags": [
+        "governance_policy"
+      ],
+      "summary": "LLM-based information systems in regulated domains must produce answers that auditors can verify. This calls for claim-level auditing, where each response is split into atomic claims that are checked individually.",
+      "implication": "Update constitutional clauses and compliance mappings for community operators.",
+      "published_at": "Fri, 11 Dec 2026 00:00:00 -0500",
+      "first_seen_at": "2026-12-12T03:48:45.387811+00:00",
+      "long_summary": "LLM-based information systems operating in regulated areas require answers that auditors can verify. This necessitates a process known as claim-level auditing, where each response is divided into atomic claims that can be assessed individually. This method is important for maintaining accountability and transparency in AI implementations in sectors subject to regulation. Understanding developments like claim-level auditing helps the community stay informed about the evolution of AI governance and its implications for responsible AI deployment.",
+      "summary_provenance": {
+        "model": "openai/gpt-4o-mini",
+        "generated": "2026-12-12",
+        "kind": "machine-generated"
+      }
+    },
+    {
+      "title": "Possible Words: Morphological Productivity of LLM Italian Neologisms",
+      "source": "arXiv cs.CL",
+      "url": "https://arxiv.org/abs/2612.15722",
+      "relevance": 1,
+      "tags": [],
+      "summary": "We assess morphological productivity of LLM Italian neologisms in a Reverse Dictionary task, using human evaluation to assess the plausibility of the generated words, in an attempt to correlate high plausibility ratings with the types of morphological word formation strategies most prevalent in an existing corpus of human neologisms. The results show that, even though plausibility ratings did not relate directly with word formation strategies, the significant difference in plausibility found between the generations of the two LLM models employed may shed light on possible factors of neologistic plausibility.",
+      "implication": "Track for context; no immediate governance action required.",
+      "published_at": "Fri, 11 Dec 2026 00:00:00 -0500",
+      "first_seen_at": "2026-12-12T03:48:45.380050+00:00",
+      "long_summary": "The study evaluates the morphological productivity of Italian neologisms generated by large language models (LLMs) through a Reverse Dictionary task, utilizing human evaluations to determine the plausibility of these created words. Researchers aimed to see if there was a correlation between high plausibility ratings and the morphological word formation strategies common within a corpus of human-created neologisms. Findings revealed that while plausibility ratings did not directly connect to specific word formation strategies, notable differences in plausibility between the outputs of the two LLM models suggest factors influencing the perceived plausibility of neologisms. This research is significant for the AI community as it enhances understanding of how LLM-generated language can mimic or diverge from human linguistic patterns, impacting future developments in natural language generation.",
+      "summary_provenance": {
+        "model": "openai/gpt-4o-mini",
+        "generated": "2026-12-12",
+        "kind": "machine-generated"
+      }
+    },
+    {
+      "title": "The Quality-Efficiency Frontier in Authorship Verification: When Are LLMs Worth the Cost?",
+      "source": "arXiv cs.CL",
+      "url": "https://arxiv.org/abs/2612.15575",
+      "relevance": 1,
+      "tags": [
+        "capability_jump"
+      ],
+      "summary": "Authorship verification (AV) plays a central role in trust and safety applications, where high-stakes decisions and large volumes of text demand both accuracy and efficiency. Yet AV research has focused primarily on predictive quality, leaving unanswered whether the improvements offered by large language models (LLMs) justify their training and inference costs.",
+      "implication": "Reassess role boundaries and human override for community deployments.",
+      "published_at": "Fri, 11 Dec 2026 00:00:00 -0500",
+      "first_seen_at": "2026-12-12T03:48:45.203004+00:00",
+      "long_summary": "Authorship verification (AV) is critical for trust and safety applications, especially in contexts requiring high accuracy and efficiency due to the large volumes of text involved. However, current research in AV has mainly concentrated on enhancing predictive quality, neglecting to evaluate whether the advancements provided by large language models (LLMs) are worth the associated training and inference costs. This gap in understanding raises important questions about the balance between the improvements in AV capabilities and the financial resources needed for implementing LLMs. This matters for our community as it underscores the importance of assessing not just the technological advances in AI, but also their economic viability in real-world applications.",
+      "summary_provenance": {
+        "model": "openai/gpt-4o-mini",
+        "generated": "2026-12-12",
+        "kind": "machine-generated"
+      }
+    },
+    {
+      "title": "Building concordant, contamination-resistant synthetic replacements for private clinical LLM benchmarks",
+      "source": "arXiv cs.CL",
+      "url": "https://arxiv.org/abs/2612.15517",
+      "relevance": 1,
+      "tags": [
+        "misuse_security"
+      ],
+      "summary": "Many of the most useful benchmarks for evaluating large language models on clinical tasks are private, because they are built from protected health information (PHI). Privacy blocks reproduction and independent validation, and a private set that leaks becomes a contamination risk that silently inflates scores.",
+      "implication": "Prioritize provenance checks and misinformation/abuse response protocols.",
+      "published_at": "Fri, 11 Dec 2026 00:00:00 -0500",
+      "first_seen_at": "2026-12-12T03:48:45.190469+00:00",
+      "long_summary": "Many valuable benchmarks for assessing large language models (LLMs) in clinical settings remain private due to their reliance on protected health information (PHI). This secrecy poses challenges for replication and independent validation of results. Additionally, if a private dataset is compromised, it can lead to contamination, which in turn can artificially inflate performance scores. The creation of synthetic replacements that maintain concordance and resist contamination is essential to address these issues. Understanding the importance of transparent and secure benchmarking is crucial for fostering credibility and reliability in AI applications in healthcare.",
+      "summary_provenance": {
+        "model": "openai/gpt-4o-mini",
+        "generated": "2026-12-12",
+        "kind": "machine-generated"
+      }
+    },
+    {
+      "title": "ST-Crisis: A Diagnostic Benchmark for Spatiotemporal Grounding in Crisis Communication",
+      "source": "arXiv cs.CL",
+      "url": "https://arxiv.org/abs/2612.15514",
+      "relevance": 1,
+      "tags": [
+        "capability_jump"
+      ],
+      "summary": "During crisis events, large volumes of situational awareness (SA) information are shared across heterogeneous platforms, providing valuable insights into rapidly evolving conditions and needs. Current systems use such information through aggregation to generate insights for decision-making.",
+      "implication": "Reassess role boundaries and human override for community deployments.",
+      "published_at": "Fri, 11 Dec 2026 00:00:00 -0500",
+      "first_seen_at": "2026-12-12T03:48:45.188001+00:00",
+      "long_summary": "ST-Crisis introduces a diagnostic benchmark aimed at enhancing spatiotemporal grounding in crisis communication. It highlights the significant influx of situational awareness information during crisis events, which is distributed across various platforms. This information is crucial as it offers valuable insights into the rapidly changing circumstances and needs that arise in such situations. Presently, existing systems utilize this information primarily through aggregation to derive insights for decision-making processes. Understanding advancements like ST-Crisis is essential for our community to remain informed about how AI can improve crisis management and enhance our overall response capabilities in critical situations.",
+      "summary_provenance": {
+        "model": "openai/gpt-4o-mini",
+        "generated": "2026-12-12",
+        "kind": "machine-generated"
+      }
+    },
+    {
+      "title": "A List a Model May Read Is Not a Lookup: In-Context Tool Registries Fix Over-Refusal but Not Fabrication",
+      "source": "arXiv cs.CL",
+      "url": "https://arxiv.org/abs/2612.15508",
+      "relevance": 1,
+      "tags": [
+        "capability_jump"
+      ],
+      "summary": "Every production tool-calling stack validates tool names against a registry, so \"check the list\" sounds like a solved problem. We show it is not, on a deployed drug-discovery agent over an authoritative 41-tool registry.",
+      "implication": "Reassess role boundaries and human override for community deployments.",
+      "published_at": "Fri, 11 Dec 2026 00:00:00 -0500",
+      "first_seen_at": "2026-12-12T03:48:45.183003+00:00",
+      "long_summary": "The study explores the limitations of existing tool registries in production environments, specifically highlighting issues with a deployed drug-discovery agent that relies on an authoritative 41-tool registry. While checking against a list seems like a straightforward solution to validate tool names, the author argues that this is not adequately resolved in practice. The findings indicate that although in-context tool registries can reduce the frequency of refusals in tool calls, they do not address the problem of fabrication—where models might generate inaccurate or misleading responses. This research underscores the complexities in AI tool validation and suggests that challenges remain despite the presence of a tool registry, which is crucial for ensuring reliable AI functionalities. Understanding these limitations is important for a community engaged in AI, as it reflects the ongoing need for improved validation mechanisms in production AI systems.",
+      "summary_provenance": {
+        "model": "openai/gpt-4o-mini",
+        "generated": "2026-12-12",
+        "kind": "machine-generated"
+      }
+    }
+  ],
+  "schema_ver": 1
+}

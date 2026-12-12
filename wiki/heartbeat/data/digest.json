@@ -1,190 +1,199 @@
 {
   "seed": false,
-  "generated": "2026-12-11",
-  "generated_at": "2026-12-11T03:58:28Z",
+  "generated": "2026-12-12",
+  "generated_at": "2026-12-12T03:48:50Z",
   "window": "weekly",
   "metrics": {
     "sources_reached": 19,
-    "items_checked": 200,
-    "high_relevance": 2,
-    "primary_themes": "Capability Jump + Market Platform"
+    "items_checked": 206,
+    "high_relevance": 3,
+    "primary_themes": "Capability Jump + Misuse Security"
   },
   "signals": [
     {
-      "title": "CTC-Based Token-to-Frame Knowledge Distillation for End-to-End Speech Translation",
-      "source": "arXiv cs.CL",
-      "url": "https://arxiv.org/abs/2612.14442",
-      "relevance": 2,
-      "tags": [],
-      "summary": "End-to-End Speech Translation (ST) relies on speech encoders to capture semantic information for target-language generation. Although pre-trained speech encoders provide strong acoustic representations, they often contain less semantic knowledge than text encoders trained on large-scale text data.",
-      "implication": "High relevance to C2A2 operations; include in next leadership brief.",
-      "published_at": "Thu, 10 Dec 2026 00:00:00 -0500",
-      "first_seen_at": "2026-12-11T03:58:24.326990+00:00",
-      "long_summary": "End-to-End Speech Translation (ST) utilizes speech encoders for capturing semantic information necessary for generating target-language outputs. While pre-trained speech encoders are effective in providing robust acoustic representations, they may lack the semantic knowledge that text encoders possess, which are trained on extensive text datasets. This gap highlights the differences between the two types of encoders and emphasizes the potential for enhancing speech translation systems by bridging the knowledge disparity. Understanding these distinctions is crucial for a community committed to keeping up with strides in AI, as it informs approaches to improving machine understanding and translation capabilities.",
-      "summary_provenance": {
-        "model": "openai/gpt-4o-mini",
-        "generated": "2026-12-11",
-        "kind": "machine-generated"
-      }
-    },
-    {
-      "title": "SkewGuard: Lineage-Guided Localization of Silent Feature Inconsistencies in Forecasting Pipelines",
+      "title": "BOING: Optimizing Bayesian Optimization with Information Geometry",
       "source": "arXiv cs.LG",
-      "url": "https://arxiv.org/abs/2612.13786",
+      "url": "https://arxiv.org/abs/2612.15950",
       "relevance": 2,
-      "tags": [],
-      "summary": "An incorrect feature transformation can leave a forecasting service running while its error propagates through correct operators. SkewGuard ranks operators by the overlap between their declared dependencies and discrepant final feature columns.",
-      "implication": "High relevance to C2A2 operations; include in next leadership brief.",
-      "published_at": "Thu, 10 Dec 2026 00:00:00 -0500",
-      "first_seen_at": "2026-12-11T03:58:24.128189+00:00",
-      "long_summary": "SkewGuard addresses the issue of incorrect feature transformations in forecasting pipelines, which can lead to the propagation of errors through otherwise correct operators, potentially affecting the accuracy of forecasts. It works by ranking operators according to the extent of overlap between their declared dependencies and the final feature columns that show discrepancies. This methodology aims to identify silent inconsistencies that may otherwise go unnoticed and highlights the importance of effective monitoring in machine learning systems. Understanding such error localization methods can help the community better manage and improve the reliability of AI-driven forecasting systems.",
-      "summary_provenance": {
-        "model": "openai/gpt-4o-mini",
-        "generated": "2026-12-11",
-        "kind": "machine-generated"
-      }
-    },
-    {
-      "title": "Import AI 468: 23 RSI ideas; PostTrainBench+; and how trust and transparency interplay with AI racing",
-      "source": "Import AI (Jack Clark)",
-      "url": "https://importai.substack.com/p/import-ai-468-23-rsi-ideas-posttrainbench",
-      "relevance": 1,
-      "tags": [],
-      "summary": "Which galaxy will you choose?",
-      "implication": "Track for context; no immediate governance action required.",
-      "published_at": "Mon, 10 Aug 2026 12:32:20 GMT",
-      "first_seen_at": "2026-12-11T03:58:25.407813+00:00",
-      "long_summary": "The source text is very brief and presents a minimal prompt about choosing a galaxy. While lacking substantive details on AI developments, it suggests themes of decision-making and options, which may hint at broader discussions in AI contexts. Understanding choices in AI can illuminate the complexities of technology governance and the implications of trust and transparency in artificial intelligence systems. This matters for a community keeping up with AI as it highlights the importance of informed decision-making in a rapidly evolving landscape.",
-      "summary_provenance": {
-        "model": "openai/gpt-4o-mini",
-        "generated": "2026-12-11",
-        "kind": "machine-generated"
-      }
-    },
-    {
-      "title": "Import AI 478: Math for alignment; ProgramBench; and Mirendil shows what RSI means",
-      "source": "Import AI (Jack Clark)",
-      "url": "https://importai.substack.com/p/import-ai-478-math-for-alignment",
-      "relevance": 1,
-      "tags": [],
-      "summary": "What is “night” to a machine?",
-      "implication": "Track for context; no immediate governance action required.",
-      "published_at": "Mon, 26 Oct 2026 12:31:52 GMT",
-      "first_seen_at": "2026-12-11T03:58:25.398234+00:00",
-      "long_summary": "The brief source text poses a thought-provoking question about how a machine understands the concept of \"night.\" This inquiry invites deeper exploration into the nature of machine perception and comprehension, particularly in relation to abstract concepts that may differ significantly from human experience. Understanding how AI interprets such notions can shed light on the broader implications of machine learning and artificial intelligence in grasping human-like concepts. This matters for a community keeping up with AI as it highlights the ongoing challenges and considerations regarding AI's capacity to understand and relate to the human experience.",
-      "summary_provenance": {
-        "model": "openai/gpt-4o-mini",
-        "generated": "2026-12-11",
-        "kind": "machine-generated"
-      }
-    },
-    {
-      "title": "Emotion Activation Steering Across Languages: Shared Geometry, Coherence, Transfer and Side Effects",
-      "source": "arXiv cs.CL",
-      "url": "https://arxiv.org/abs/2612.14333",
-      "relevance": 1,
-      "tags": [],
-      "summary": "Large language models represent emotions as linear directions that identify emotions in text and steer generation. Steering activations along these directions controls the emotional tone of model responses, but has been tested mainly in English.",
-      "implication": "Track for context; no immediate governance action required.",
-      "published_at": "Thu, 10 Dec 2026 00:00:00 -0500",
-      "first_seen_at": "2026-12-11T03:58:24.321280+00:00",
-      "long_summary": "Large language models utilize linear directions to represent emotions, allowing the control of emotional tone in text generation. This steering mechanism has predominantly been examined within the English language. The research suggests that these models could apply across different languages, raising questions about the shared geometry of emotional representation, coherence in emotions, and potential transfer effects. Understanding how these emotional regulations function across various linguistic contexts is critical for advancing the effectiveness of emotional AI tools globally. This is particularly relevant for communities aiming to leverage AI technologies in diverse linguistic settings, ensuring emotional accuracy in communication.",
-      "summary_provenance": {
-        "model": "openai/gpt-4o-mini",
-        "generated": "2026-12-11",
-        "kind": "machine-generated"
-      }
-    },
-    {
-      "title": "Optimizing Tutor LLMs for Pedagogy While Maintaining Student Engagement",
-      "source": "arXiv cs.LG",
-      "url": "https://arxiv.org/abs/2612.14193",
-      "relevance": 1,
       "tags": [
-        "capability_jump",
+        "misuse_security",
         "market_platform"
       ],
-      "summary": "Large language models for education are optimized to follow effective pedagogy: they scaffold student learning and help students evaluate and self-correct their reasoning, without giving direct answers. These tutors are typically trained with supervised learning and reinforcement learning against a simulated student that is an assistant LLM.",
-      "implication": "Reassess role boundaries and human override for community deployments. Monitor adoption pressure and revise formation cadence for tool onboarding.",
-      "published_at": "Thu, 10 Dec 2026 00:00:00 -0500",
-      "first_seen_at": "2026-12-11T03:58:24.145785+00:00",
-      "long_summary": "Large language models designed for educational purposes prioritize effective pedagogical techniques by scaffolding student learning and aiding in self-evaluation and reasoning correction, rather than providing direct answers. These tutor models are usually developed through supervised learning and reinforcement learning methods, often utilizing a simulated student that acts as an assistant LLM. This focus on optimizing learning while maintaining student engagement is critical to enhancing educational outcomes and developing better instructional tools. Understanding how these models work is essential for a community that wants to stay informed about advancements in AI education technology.",
+      "summary": "As the dimensionality of Bayesian Optimization (BO) increases, maximizing the Acquisition Function (AF) becomes the dominant computational bottleneck, even outweighing the cost of updating the model with new evidence. Previous methods rely on iterative numerical optimization, such as gradient-based ADAM, L-BFGS, or trust-region optimization.",
+      "implication": "Prioritize provenance checks and misinformation/abuse response protocols. Monitor adoption pressure and revise formation cadence for tool onboarding. High relevance to C2A2 operations; include in next leadership brief.",
+      "published_at": "Fri, 11 Dec 2026 00:00:00 -0500",
+      "first_seen_at": "2026-12-12T03:48:44.893485+00:00",
+      "long_summary": "Bayesian Optimization (BO) faces challenges as dimensionality rises, particularly in maximizing the Acquisition Function (AF), which can become the primary computational hurdle, surpassing the complexity of model updates. Traditional approaches have depended on iterative numerical optimization techniques like gradient-based ADAM, L-BFGS, or trust-region optimization to tackle this issue. Understanding these challenges and methodologies is crucial for those in the AI community, as it informs ongoing advancements in optimizing complex models within exploratory contexts.",
       "summary_provenance": {
         "model": "openai/gpt-4o-mini",
-        "generated": "2026-12-11",
+        "generated": "2026-12-12",
         "kind": "machine-generated"
       }
     },
     {
-      "title": "NOVA: Neural Observation for Informative-Redundant View Auditing in Learning with Noisy Labels",
-      "source": "arXiv cs.LG",
-      "url": "https://arxiv.org/abs/2612.14176",
-      "relevance": 1,
+      "title": "Does Answer Correctness Mean Knowledge Mastery? LLMs-Assisted Code Annotation for Knowledge Diagnosis",
+      "source": "arXiv cs.AI",
+      "url": "https://arxiv.org/abs/2612.15956",
+      "relevance": 2,
+      "tags": [],
+      "summary": "Online judge systems (OJS) are efficient at verifying the functional correctness of student programs (i.e., whether they pass all test cases), but they often fall short in evaluating whether students have truly mastered the intended underlying knowledge. It is not uncommon for students to ``fool'' the system by using hard-coded answers or workaround strategies.",
+      "implication": "High relevance to C2A2 operations; include in next leadership brief.",
+      "published_at": "Fri, 11 Dec 2026 00:00:00 -0500",
+      "first_seen_at": "2026-12-12T03:48:43.525106+00:00",
+      "long_summary": "Online judge systems (OJS) are proficient at determining the functional correctness of student programs by checking if they pass all test cases. However, they are limited in assessing whether students have genuinely mastered the underlying knowledge associated with the tasks. Students can sometimes circumvent the intended learning objectives by employing hard-coded answers or workaround methods, thus raising questions about the effectiveness of OJS in diagnosing knowledge mastery. This distinction between functional correctness and true understanding highlights a gap in educational assessment tools. For a community engaged in AI education, recognizing these limitations is crucial as it informs discussions on improving the accuracy and effectiveness of assessment systems in fostering genuine learning.",
+      "summary_provenance": {
+        "model": "openai/gpt-4o-mini",
+        "generated": "2026-12-12",
+        "kind": "machine-generated"
+      }
+    },
+    {
+      "title": "AI Goes Mainstream: The Scaling Era and the Rise of Generative AI",
+      "source": "arXiv cs.AI",
+      "url": "https://arxiv.org/abs/2612.15820",
+      "relevance": 2,
       "tags": [
+        "capability_jump",
         "misuse_security",
         "governance_policy"
       ],
-      "summary": "Learning with noisy labels (LNL) aims to recover clean-label patterns from corrupted supervision, and it largely relies on the early-learning effect, where deep networks tend to fit clean and simple patterns before gradually memorizing noise. However, existing methods mainly exploit the early-learning effect at the classifier output (e.g., loss/confidence) or the feature representation layer, while overlooking the rest of the network's ability to distinguish clean data from noisy data.",
-      "implication": "Prioritize provenance checks and misinformation/abuse response protocols. Update constitutional clauses and compliance mappings for community operators.",
-      "published_at": "Thu, 10 Dec 2026 00:00:00 -0500",
-      "first_seen_at": "2026-12-11T03:58:24.142097+00:00",
-      "long_summary": "The paper discusses Learning with Noisy Labels (LNL), which seeks to extract clean-label patterns amid corrupted supervision. It highlights the importance of the early-learning effect, where deep networks initially grasp clean and simple patterns before they start memorizing noise. However, the authors argue that current methods primarily focus on the classifier output, such as loss or confidence, and the feature representation layer. They point out that these approaches neglect the broader capabilities of the entire network to differentiate between clean and noisy data. This insight is significant for understanding how AI models can be improved in their ability to learn accurately, which is crucial for the community as they seek to implement robust AI systems despite the challenges posed by noisy data.",
+      "summary": "In November 2026, the \"One Hundred Year Study on Artificial Intelligence\" project (AI100) issued the third report of its planned long-term periodic assessment of artificial intelligence (AI) and its impact on society. It was written by a multidisciplinary panel of 12 study authors, chaired by Michael Wooldridge of the University of Oxford.",
+      "implication": "Reassess role boundaries and human override for community deployments. Prioritize provenance checks and misinformation/abuse response protocols. Update constitutional clauses and compliance mappings for community operators. High relevance to C2A2 operations; include in next leadership brief.",
+      "published_at": "Fri, 11 Dec 2026 00:00:00 -0500",
+      "first_seen_at": "2026-12-12T03:48:43.494064+00:00",
+      "long_summary": "In November 2026, the \"One Hundred Year Study on Artificial Intelligence\" project, known as AI100, released its third report, which is part of an ongoing effort to assess artificial intelligence and its societal impacts over the long term. This report was produced by a multidisciplinary team of 12 authors, led by Michael Wooldridge from the University of Oxford. The continuous evaluation aims to provide insights into the evolving capabilities and implications of AI, particularly as it increasingly becomes integrated into everyday life. This matters for a community keeping up with AI because understanding such studies can help inform discussions about the governance and policy framework necessary for the safe and beneficial use of AI technologies.",
       "summary_provenance": {
         "model": "openai/gpt-4o-mini",
-        "generated": "2026-12-11",
+        "generated": "2026-12-12",
         "kind": "machine-generated"
       }
     },
     {
-      "title": "Separating Route Choice from Feasibility in Graph-Constrained Path Prediction",
-      "source": "arXiv cs.LG",
-      "url": "https://arxiv.org/abs/2612.14134",
+      "title": "Untitled",
+      "source": "Emily M. Bender (Bluesky)",
+      "url": "https://bsky.app/profile/emilymbender.bsky.social/post/3n4fmtyaf7s2b",
       "relevance": 1,
       "tags": [],
-      "summary": "Graph-constrained path predictors often mask infeasible next nodes during training and decoding. This guarantees feasible predictions, but removes excluded nodes from softmax normalization and therefore leaves their logits without direct task supervision.",
+      "summary": "Mystery AI Hype Theater 3000 ep 90: Alignment, Reverse Alignment and Other Evils https://www.buzzsprout.com/2126417/episodes/20251808-alignment-reverse-alignment-and-other-chaotic-evils-2026-11-30 in which @mjcrockett.bsky.social joins @alexhanna.bsky.social & me to dissect the latest evolution of “alignment” discourse, the claim that it’s society that must “align” to “AI”.",
       "implication": "Track for context; no immediate governance action required.",
-      "published_at": "Thu, 10 Dec 2026 00:00:00 -0500",
-      "first_seen_at": "2026-12-11T03:58:24.139902+00:00",
-      "long_summary": "Graph-constrained path predictors typically mask infeasible next nodes during both training and decoding stages to ensure that only feasible predictions are made. However, this approach leads to a situation where the excluded nodes are not included in softmax normalization, resulting in their logits being devoid of direct task supervision. This omission could impact the performance and reliability of predictions. The exploration of separating route choice from feasibility suggests a potential enhancement in how these models can be trained and evaluated, rather than simply filtering out impossible options. This matters for a community keeping up with AI as it highlights the ongoing challenges and innovations in improving predictive modeling techniques, which are crucial for various applications in AI.",
+      "published_at": "11 Dec 2026 14:42 +0000",
+      "first_seen_at": "2026-12-12T03:48:49.450039+00:00",
+      "long_summary": "The episode of \"Mystery AI Hype Theater 3000\" features a discussion with Emily M. Bender, Alex Hanna, and MJ Crockett about the changing narratives surrounding AI alignment. They explore the controversial notion that it is society that needs to adapt and align itself to the developments in AI, rather than the technology being aligned with human values. The conversation delves into the complexities and implications of this perspective, reflecting on the evolving discourse around AI alignment and its potential societal impacts. This discussion highlights critical considerations as the community navigates the intersection of AI technologies and societal norms, underscoring the importance of ongoing dialogue about how these developments influence our lives.",
       "summary_provenance": {
         "model": "openai/gpt-4o-mini",
-        "generated": "2026-12-11",
+        "generated": "2026-12-12",
         "kind": "machine-generated"
       }
     },
     {
-      "title": "CoINA: Bridging Privacy and Performance in Multi-Domain Service Function Chain Partitioning with Communication-Native Attention",
-      "source": "arXiv cs.LG",
-      "url": "https://arxiv.org/abs/2612.14070",
+      "title": "CoRefact: Compute-Efficient Claim Extraction from Prose, Tables, and Everything in Between",
+      "source": "arXiv cs.CL",
+      "url": "https://arxiv.org/abs/2612.15725",
+      "relevance": 1,
+      "tags": [
+        "governance_policy"
+      ],
+      "summary": "LLM-based information systems in regulated domains must produce answers that auditors can verify. This calls for claim-level auditing, where each response is split into atomic claims that are checked individually.",
+      "implication": "Update constitutional clauses and compliance mappings for community operators.",
+      "published_at": "Fri, 11 Dec 2026 00:00:00 -0500",
+      "first_seen_at": "2026-12-12T03:48:45.387811+00:00",
+      "long_summary": "LLM-based information systems operating in regulated areas require answers that auditors can verify. This necessitates a process known as claim-level auditing, where each response is divided into atomic claims that can be assessed individually. This method is important for maintaining accountability and transparency in AI implementations in sectors subject to regulation. Understanding developments like claim-level auditing helps the community stay informed about the evolution of AI governance and its implications for responsible AI deployment.",
+      "summary_provenance": {
+        "model": "openai/gpt-4o-mini",
+        "generated": "2026-12-12",
+        "kind": "machine-generated"
+      }
+    },
+    {
+      "title": "Possible Words: Morphological Productivity of LLM Italian Neologisms",
+      "source": "arXiv cs.CL",
+      "url": "https://arxiv.org/abs/2612.15722",
+      "relevance": 1,
+      "tags": [],
+      "summary": "We assess morphological productivity of LLM Italian neologisms in a Reverse Dictionary task, using human evaluation to assess the plausibility of the generated words, in an attempt to correlate high plausibility ratings with the types of morphological word formation strategies most prevalent in an existing corpus of human neologisms. The results show that, even though plausibility ratings did not relate directly with word formation strategies, the significant difference in plausibility found between the generations of the two LLM models employed may shed light on possible factors of neologistic plausibility.",
+      "implication": "Track for context; no immediate governance action required.",
+      "published_at": "Fri, 11 Dec 2026 00:00:00 -0500",
+      "first_seen_at": "2026-12-12T03:48:45.380050+00:00",
+      "long_summary": "The study evaluates the morphological productivity of Italian neologisms generated by large language models (LLMs) through a Reverse Dictionary task, utilizing human evaluations to determine the plausibility of these created words. Researchers aimed to see if there was a correlation between high plausibility ratings and the morphological word formation strategies common within a corpus of human-created neologisms. Findings revealed that while plausibility ratings did not directly connect to specific word formation strategies, notable differences in plausibility between the outputs of the two LLM models suggest factors influencing the perceived plausibility of neologisms. This research is significant for the AI community as it enhances understanding of how LLM-generated language can mimic or diverge from human linguistic patterns, impacting future developments in natural language generation.",
+      "summary_provenance": {
+        "model": "openai/gpt-4o-mini",
+        "generated": "2026-12-12",
+        "kind": "machine-generated"
+      }
+    },
+    {
+      "title": "The Quality-Efficiency Frontier in Authorship Verification: When Are LLMs Worth the Cost?",
+      "source": "arXiv cs.CL",
+      "url": "https://arxiv.org/abs/2612.15575",
       "relevance": 1,
       "tags": [
         "capability_jump"
       ],
-      "summary": "Service function chain partitioning (SFCP) is a fundamental orchestration problem in multi-domain 6G networks. High-quality deployment strategies are easiest to find with full visibility into each domain's detailed information, including real-time resource utilization, topology, and local policies.",
+      "summary": "Authorship verification (AV) plays a central role in trust and safety applications, where high-stakes decisions and large volumes of text demand both accuracy and efficiency. Yet AV research has focused primarily on predictive quality, leaving unanswered whether the improvements offered by large language models (LLMs) justify their training and inference costs.",
       "implication": "Reassess role boundaries and human override for community deployments.",
-      "published_at": "Thu, 10 Dec 2026 00:00:00 -0500",
-      "first_seen_at": "2026-12-11T03:58:24.138900+00:00",
-      "long_summary": "Service function chain partitioning (SFCP) is identified as a key orchestration challenge in multi-domain 6G networks, where the best deployment strategies typically arise from comprehensive visibility into each domain's specifics. This includes critical data such as real-time resource usage, network topology, and local policy frameworks. Understanding and effectively managing these components is essential for improving the efficiency and performance of 6G networks. This topic matters for a community keeping up with AI as it highlights the importance of integrating advanced algorithms and visibility strategies in the orchestration of next-generation networks.",
+      "published_at": "Fri, 11 Dec 2026 00:00:00 -0500",
+      "first_seen_at": "2026-12-12T03:48:45.203004+00:00",
+      "long_summary": "Authorship verification (AV) is critical for trust and safety applications, especially in contexts requiring high accuracy and efficiency due to the large volumes of text involved. However, current research in AV has mainly concentrated on enhancing predictive quality, neglecting to evaluate whether the advancements provided by large language models (LLMs) are worth the associated training and inference costs. This gap in understanding raises important questions about the balance between the improvements in AV capabilities and the financial resources needed for implementing LLMs. This matters for our community as it underscores the importance of assessing not just the technological advances in AI, but also their economic viability in real-world applications.",
       "summary_provenance": {
         "model": "openai/gpt-4o-mini",
-        "generated": "2026-12-11",
+        "generated": "2026-12-12",
         "kind": "machine-generated"
       }
     },
     {
-      "title": "The Factorization Was the Circuit: Chinese Remainder Theorem in Transformers",
-      "source": "arXiv cs.LG",
-      "url": "https://arxiv.org/abs/2612.14046",
+      "title": "Building concordant, contamination-resistant synthetic replacements for private clinical LLM benchmarks",
+      "source": "arXiv cs.CL",
+      "url": "https://arxiv.org/abs/2612.15517",
       "relevance": 1,
-      "tags": [],
-      "summary": "Emergent algorithms can arise in neural networks trained on simple tasks. Twenty-five small transformers (1-layer, no LayerNorm) trained to solve $a^{b} \\bmod p$ over a range of primes $p$ exhibit perfect generalization after grokking.",
-      "implication": "Track for context; no immediate governance action required.",
-      "published_at": "Thu, 10 Dec 2026 00:00:00 -0500",
-      "first_seen_at": "2026-12-11T03:58:24.136713+00:00",
-      "long_summary": "Researchers have observed that small transformers, specifically 1-layer models without LayerNorm, can develop emergent algorithms when trained on the task of computing \\( a^{b} \\bmod p \\) across various prime numbers. In a study involving twenty-five such models, they demonstrated perfect generalization following a phase referred to as grokking, where the models significantly improve their performance on unseen instances of the task. This phenomenon highlights the potential for neural networks to create sophisticated problem-solving strategies from relatively simple training scenarios. Understanding these dynamics is important for the community as it showcases the capabilities of smaller architectures in AI development and their potential for complex algorithmic learning.",
+      "tags": [
+        "misuse_security"
+      ],
+      "summary": "Many of the most useful benchmarks for evaluating large language models on clinical tasks are private, because they are built from protected health information (PHI). Privacy blocks reproduction and independent validation, and a private set that leaks becomes a contamination risk that silently inflates scores.",
+      "implication": "Prioritize provenance checks and misinformation/abuse response protocols.",
+      "published_at": "Fri, 11 Dec 2026 00:00:00 -0500",
+      "first_seen_at": "2026-12-12T03:48:45.190469+00:00",
+      "long_summary": "Many valuable benchmarks for assessing large language models (LLMs) in clinical settings remain private due to their reliance on protected health information (PHI). This secrecy poses challenges for replication and independent validation of results. Additionally, if a private dataset is compromised, it can lead to contamination, which in turn can artificially inflate performance scores. The creation of synthetic replacements that maintain concordance and resist contamination is essential to address these issues. Understanding the importance of transparent and secure benchmarking is crucial for fostering credibility and reliability in AI applications in healthcare.",
       "summary_provenance": {
         "model": "openai/gpt-4o-mini",
-        "generated": "2026-12-11",
+        "generated": "2026-12-12",
+        "kind": "machine-generated"
+      }
+    },
+    {
+      "title": "ST-Crisis: A Diagnostic Benchmark for Spatiotemporal Grounding in Crisis Communication",
+      "source": "arXiv cs.CL",
+      "url": "https://arxiv.org/abs/2612.15514",
+      "relevance": 1,
+      "tags": [
+        "capability_jump"
+      ],
+      "summary": "During crisis events, large volumes of situational awareness (SA) information are shared across heterogeneous platforms, providing valuable insights into rapidly evolving conditions and needs. Current systems use such information through aggregation to generate insights for decision-making.",
+      "implication": "Reassess role boundaries and human override for community deployments.",
+      "published_at": "Fri, 11 Dec 2026 00:00:00 -0500",
+      "first_seen_at": "2026-12-12T03:48:45.188001+00:00",
+      "long_summary": "ST-Crisis introduces a diagnostic benchmark aimed at enhancing spatiotemporal grounding in crisis communication. It highlights the significant influx of situational awareness information during crisis events, which is distributed across various platforms. This information is crucial as it offers valuable insights into the rapidly changing circumstances and needs that arise in such situations. Presently, existing systems utilize this information primarily through aggregation to derive insights for decision-making processes. Understanding advancements like ST-Crisis is essential for our community to remain informed about how AI can improve crisis management and enhance our overall response capabilities in critical situations.",
+      "summary_provenance": {
+        "model": "openai/gpt-4o-mini",
+        "generated": "2026-12-12",
+        "kind": "machine-generated"
+      }
+    },
+    {
+      "title": "A List a Model May Read Is Not a Lookup: In-Context Tool Registries Fix Over-Refusal but Not Fabrication",
+      "source": "arXiv cs.CL",
+      "url": "https://arxiv.org/abs/2612.15508",
+      "relevance": 1,
+      "tags": [
+        "capability_jump"
+      ],
+      "summary": "Every production tool-calling stack validates tool names against a registry, so \"check the list\" sounds like a solved problem. We show it is not, on a deployed drug-discovery agent over an authoritative 41-tool registry.",
+      "implication": "Reassess role boundaries and human override for community deployments.",
+      "published_at": "Fri, 11 Dec 2026 00:00:00 -0500",
+      "first_seen_at": "2026-12-12T03:48:45.183003+00:00",
+      "long_summary": "The study explores the limitations of existing tool registries in production environments, specifically highlighting issues with a deployed drug-discovery agent that relies on an authoritative 41-tool registry. While checking against a list seems like a straightforward solution to validate tool names, the author argues that this is not adequately resolved in practice. The findings indicate that although in-context tool registries can reduce the frequency of refusals in tool calls, they do not address the problem of fabrication—where models might generate inaccurate or misleading responses. This research underscores the complexities in AI tool validation and suggests that challenges remain despite the presence of a tool registry, which is crucial for ensuring reliable AI functionalities. Understanding these limitations is important for a community engaged in AI, as it reflects the ongoing need for improved validation mechanisms in production AI systems.",
+      "summary_provenance": {
+        "model": "openai/gpt-4o-mini",
+        "generated": "2026-12-12",
         "kind": "machine-generated"
       }
     }
