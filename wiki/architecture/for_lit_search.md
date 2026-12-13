@@ -30442,3 +30442,19 @@ Weekly: no new re-trigger filed. Every MONITOR item due on or before 2026-12-06 
 *2026-12-11 (cloud-lit-2026-12-11): null run, queue empty for new intake. No 14a/14b registration since 2026-12-01T04:45Z (assumptions.md/presumptions.md unchanged; for_lit_search.md last modified by the 12-10 note). queue_scan.py output identical to 12-06..12-10: 163 bare literature-lane items (2026-07: 120, 2026-08: 6, 2026-10: 11, 2026-11: 26), all backlog or 15d cohorts, untouched per standing scope. ASSUMPTION-2109 searched-not-dispositioned is the known parser artifact (dispositioned 11-14, DISPOSITION-1141). Lock not taken; no searches, no result files, no 15c dispositions, no backup. Prompt WIKI path ".../Wiki" resolved to mounted ".../wiki". The local Cowork copy of this task is still skipping daily (review/2026-12-10_lit-pipeline_skipped-lock-unavailable.md).*
 
 *2026-12-12 (cloud-lit-2026-12-12): null run, queue empty for new intake. No 14a/14b registration since 2026-12-01T04:45Z (assumptions.md/presumptions.md unchanged; max ASSUMPTION-2169, PRESUMPTION-1267). queue_scan.py output identical to 12-06..12-11: 163 bare literature-lane items (2026-07: 120, 2026-08: 6, 2026-10: 11, 2026-11: 26), all backlog or 15d cohorts, untouched per standing scope. ASSUMPTION-2109 searched-not-dispositioned is the known parser artifact (dispositioned 11-14, DISPOSITION-1141). Lock not taken; no searches, no result files, no 15c dispositions, no backup. Prompt WIKI path ".../Wiki" resolved to mounted ".../wiki". The local Cowork copy of this task is still skipping daily (review/2026-12-11_lit-pipeline_skipped-lock-not-acquired.md).*
+
+*2026-12-13 (cloud-lit-2026-12-13): null run, queue empty for new intake. No 14a/14b registration since 2026-12-01T04:45Z (assumptions.md/presumptions.md unchanged; max ASSUMPTION-2169, PRESUMPTION-1267). queue_scan.py output identical to 12-06..12-12: 163 bare literature-lane items (2026-07: 120, 2026-08: 6, 2026-10: 11, 2026-11: 26), all backlog or 15d cohorts, untouched per standing scope. ASSUMPTION-2109 searched-not-dispositioned is the known parser artifact (dispositioned 11-14, DISPOSITION-1141). Lock not taken; no searches, no result files, no 15c dispositions, no backup. Prompt WIKI path ".../Wiki" resolved to mounted ".../wiki".*
+
+
+## 2026-12-13 — 15d Periodic Monitor: weekly re-triggers (weekly cycle only; day 13, monthly not due)
+
+*15d re-trigger only; no evidence evaluated. Lane = 15d's reading (EMPIRICAL where the only route named is an in-house count/log, per the 11-29 precedent).*
+
+[PRESUMPTION] PRESUMPTION-1264: (see MONITOR-730 in monitor_queue.md)
+  Status: [QUEUED-EMPIRICAL] [RE-TRIGGER by 15d: 2026-12-13, cycle 1]
+  Provenance: Chain=[14b->15a,15b->15c->15d]; Priority: Medium; DISPOSITION-1158
+  Cycle: 0 -> 1; Last checked: 2026-12-13; Next 15d check: 2026-12-20
+  Owed (15c): in-house only (pairs with ASSUMPTION-2167): log which bundle files Codex cites, what it asks that the bundle lacked, how many of its premises Tom corrects. Few corrections -> INCORPORATE (narrowed); several wrong/missing-context premises, or no questions plus misreading -> REVISE.
+  Evidence trajectory: Baseline (first 15d cycle); no search or in-house log since 15c disposition 12-01. Due since 2026-12-08.
+
+Weekly: 1 new re-trigger (MONITOR-730). Every other MONITOR item due on or before 2026-12-13 already has an unconsumed 15d block (cohorts 10-11..11-29); not duplicated, cycles held. Monthly cycle not due (next 2027-01-03); PREMISE-051 (Quarterly, due 2026-12-13) waits for it. See monitor_queue.md run log.

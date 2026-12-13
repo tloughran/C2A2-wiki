@@ -48,3 +48,19 @@ The Trace Institute lists an unpublished 2025 single-author Hoffman essay, "Cons
 **Synthesis claim.** Lead with the disanalogy, because the disanalogy is the finding. Hoffman's interface simplifies by *hiding*: the compression discards structure, and the fitness payoff comes precisely from not representing the truth. Here the correlator's simplicity makes the underlying combinatorics *more* accessible, not less — it is a window, not a mask. So the two cases share a shape (simple front, complicated back) and differ on the thing that matters: whether simplification is a loss of access or a gain in it. That distinction is a usable criterion for the wiki generally — 'compressed for fitness' and 'closer to the true combinatorics' are both simplifications and they are not the same phenomenon, and conflating them would let interface theory claim support from any result where an observable is tractable.
 
 **Open question the wiki cannot yet answer.** Is there a case where the two are hard to tell apart from the inside? An observer with a compressed interface has no direct way to know whether the compression discards structure or reveals it. If no internal test distinguishes them, Hoffman's thesis is unfalsifiable from the observer's position — which he may accept, and which the correlator result does nothing to relieve.
+
+
+---
+
+## Deriving spacetime: Hoffman's theorems and positive geometry
+*Sewing Agent, 2026-12-13*
+
+**Orphaned page at the intersection:** `inbox/2026-12-08_hoffman_nautilus-qa-psychedelic-math-problem.md` (0 backlinks).
+
+**Why it sits here:** Hoffman makes eight or nine unpublished theorems about recovering curved spacetime and QFT the falsification condition of conscious realism. Arkani-Hamed's positive geometries already recover amplitudes without spacetime.
+
+**Synthesis claim.** Both programs need a structure beneath spacetime that reproduces known physics. A Hoffman theorem would have to match what positive geometry already reproduces before it counts as a derivation.
+
+**Open question the wiki cannot yet answer:** Do Hoffman's conscious-agent Markov chains map onto any positive geometry, such as the decorated permutations he has cited? If they do not, which observable would show the difference?
+
+**Wikilinks (sewing, 2026-12-13):** [[2026-12-08_hoffman_nautilus-qa-psychedelic-math-problem]]

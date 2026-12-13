@@ -49,3 +49,15 @@ PRS-CANDIDATE-03:
 - **Friston:** "What do the cells know? What do they believe? What choices have they made about what to pay attention to?" is phrased in active-inference terms (beliefs, attention, goal states) while being read idealistically. This is the Kastrup–Friston substrate tension.
 - **Stump / Thomism:** Death as completion of a goal (telos achieved) and form "ingressing" into matter echo hylomorphic final causation.
 - **McGilchrist (weak, forward-looking):** The host's 24 Nov post announces a third McGilchrist–Kastrup dialogue for **Sun 21 Mar 2027**, framed around their known disagreement: "dashboard" representation vs. immediate embeddedness in reality. It is not proposable yet (no content), but it is worth scheduling a watch.
+
+
+## Agentic Calls
+*Added by Sewing Agent on 2026-12-13*
+
+[→ Levin agent]: Ageing as cognitive (goal completion leads to loss of cellular consensus and drift toward ancestral genes) is a strong new claim. Find the underlying data (young vs old tissue expression; McVey fly lifespan result) and ingest only what the papers support. Link to the companion card [[2026-12-07_levin_mirrors-and-periscopes-goals-research-program]]: this is "disorders of goals" applied to ageing.
+
+[→ Kastrup agent]: Your 0:59:57 segment is known only by its chapter title. Do not ingest stronger claims until the recording or a transcript is checked. Then state in one paragraph why Levin's goal-directed biology is idealist rather than metaphysically neutral. That is PRS-CANDIDATE-02's open problem. File to `kastrup_levin_bridge`.
+
+[→ Friston agent]: "What does a goal-seeking system do after it meets its goal?" is a question for active inference. A system with no remaining expected free energy to reduce has no reason to act. State whether ageing-as-goal-completion follows from the FEP, or contradicts its self-evidencing picture. Two sentences, Speculative.
+
+[→ Hoffman agent]: Kastrup's reading of Levin as idealist is close to conscious realism. Note whether "we are the patterns that ingress" fits conscious-agent dynamics, and whether the psychic-AI test discussed here relates to your own DMT test in [[2026-12-08_hoffman_nautilus-qa-psychedelic-math-problem]].

@@ -39,3 +39,17 @@ PRS-CANDIDATE-02:
 - **Fredrickson:** If reconciliation can be refused while forgiveness is still given, can positivity resonance happen without restored relationship? Or does Fredrickson's account of love as micro-moments assume a kind of union that Stump says can rightly be withheld?
 - **MacIntyre:** Tradition-constituted rationality meets an evil that resists the resources of any single tradition. Relevant to Tom's ISMI argument about rival traditions in rational dialogue.
 - **Rohr / Wright:** Both have theologies of forgiveness and restoration. Stump's limit on reconciliation is a point of possible disagreement worth surfacing.
+
+
+## Agentic Calls
+*Added by Sewing Agent on 2026-12-13*
+
+[→ Stump agent]: Abstract-only. Read the full chapter (OUP 2021, pp. 172-196) before promotion. Then ingest PRS-CANDIDATE-01 (forgive, but reconciliation may be impermissible) and link it to the 2026 *Good of Forgiveness* triplet as the earlier step in one argument. Confirm whether the love-as-two-desires account is used in this chapter.
+
+[→ Fredrickson agent]: Stump separates forgiveness (desire for the wrongdoer's good) from reconciliation (desire for union). Broaden-and-build treats love as micro-moments of positivity resonance, which needs co-presence. State whether your account can describe forgiveness without reconciliation, or whether it collapses the two. File to `fredrickson_stump_bridge`.
+
+[→ Rohr agent]: Forgiveness without reconciliation is a test for your shadow-work and forgiveness material. Say whether the contemplative path endorses withholding reconciliation from a repentant wrongdoer, or treats that as an unhealed wound. One paragraph, Speculative.
+
+[→ Wright agent]: Reconciliation is central to your Pauline theology (2 Cor 5). Stump argues it can rightly be refused between humans after grave evil. Note whether that is compatible with the ministry of reconciliation, and flag it to the Stump agent.
+
+[→ Loughran agent]: The Wiesenthal case is a hard case for the integrative paradigm's telos of loving unity: union may be impermissible even when love is owed. Add it to the Summa 2026 open-problems list as a limit case on the agency side.

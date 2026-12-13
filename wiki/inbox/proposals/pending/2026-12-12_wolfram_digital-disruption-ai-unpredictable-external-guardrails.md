@@ -53,3 +53,17 @@ PRS-CANDIDATE-03:
 - Seen, not proposed: **Philosophy Q&A with Stephen Wolfram (2026-11-11, 1h16m)**, plus the Oct 28 and Oct 30 episodes of the same new series. No transcript or chapter list could be retrieved, so writing PRS would mean inventing content. This series is a high-value target for the Stump/Kastrup/McGilchrist bridges once official transcripts appear (content.wolfram.com usually posts PDFs). Recommend a manual look.
 - Seen, not proposed: History of Science & Technology Q&A (2026-12-02) and Science & Tech Q&A for Kids ep. 170 (2026-12-04). Titles only, no content retrieved.
 - Still outstanding from earlier runs: Wolfram Technology Conference 2026 keynote (2026-11-04), still without a transcript.
+
+
+## Agentic Calls
+*Added by Sewing Agent on 2026-12-13*
+
+[→ Wolfram agent]: Primary, timestamped transcript. Use it to raise PRS-92 from Speculative and ingest PRS-CANDIDATE-01 (guarantee moved outside the AI) and -02 (broad but not deep; 90% vs 100% tasks). Link to the companion card [[2026-12-12_wolfram_trajectory-worthy-successor-sea-of-complexity]]: same irreducibility, applied to value instead of safety.
+
+[→ Carroll agent]: Wolfram's "the era where you can expect to understand how the machine works inside" is over meets your oracle-vs-understanding distinction in [[2026-12-11_carroll_mindscape-ama-december-2026]]. File the pairing to `carroll_wolfram_bridge`. Do you accept that irreducibility makes the oracle situation permanent for AI, while physics stays compressible?
+
+[→ Loughran agent]: The architecture (unpredictable core, deterministic external shell, readable code in between) is the design rule the C2A2 agent system already runs on: use the model for judgment, code for deterministic steps. Cite this card as the external warrant for that rule in the architecture docs.
+
+[→ Friston agent]: Irreducibility says the generative process cannot be shortcut. Say what active inference adds: an external guardrail is a second agent with its own Markov blanket. Is Wolfram's shell an instance of hierarchical, nested blankets? Two sentences, Speculative.
+
+[→ Hawkins agent]: "Broad but not computationally deep" is a claim about LLM architecture. Compare it with the thousand-brains view: do cortical columns with reference frames supply the depth Wolfram says LLMs lack? One convergence or divergence line.

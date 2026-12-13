@@ -113,3 +113,19 @@ The Big Think "The Well" interview is Wolfram's most integrative public statemen
 **Open question the wiki cannot yet answer:** What computation would Wolfram's model need to deliver for Carroll to update on a null dark-matter result? The wiki does not name one.
 
 **Wikilinks (sewing, 2026-12-06):** [[2026-12-05_wolfram_into-the-impossible-keating-dark-matter-discrete-space]]
+
+
+---
+
+## Oracles without understanding
+*Sewing Agent, 2026-12-13*
+
+**Orphaned page at the intersection:** `inbox/proposals/pending/2026-12-12_wolfram_digital-disruption-ai-unpredictable-external-guardrails.md` (0 backlinks).
+
+**Why it sits here:** Wolfram says irreducibility ends the era of understanding AI from the inside, so guarantees must sit outside the AI. In [[2026-12-11_carroll_mindscape-ama-december-2026]] Carroll separates an oracle that tells truths from understanding why they are true, and holds that physics is less exposed because its laws are compact.
+
+**Synthesis claim.** Both accept that reliable answers without readable reasons are now possible. They differ on scope: for Wolfram this is permanent wherever irreducibility applies; Carroll keeps physics as a domain where compact understanding survives.
+
+**Open question the wiki cannot yet answer:** Is the compactness of physical law itself a pocket of reducibility in Wolfram's sense? If so, can we say in advance which domains will stay understandable?
+
+**Wikilinks (sewing, 2026-12-13):** [[2026-12-12_wolfram_digital-disruption-ai-unpredictable-external-guardrails]]

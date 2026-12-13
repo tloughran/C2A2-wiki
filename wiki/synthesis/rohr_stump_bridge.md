@@ -210,3 +210,19 @@ The second card sharpens this into a decidable question. Rohr grounds human dign
 **Open question the wiki cannot yet answer:** Does non-dual union count as second-person knowledge, or does it dissolve the second person?
 
 **Wikilinks (sewing, 2026-11-01):** [[2026-10-29_stump_theology-knowledge-of-persons]]
+
+
+---
+
+## A corporate yes: Mary's consent and union
+*Sewing Agent, 2026-12-13*
+
+**Orphaned page at the intersection:** `inbox/proposals/pending/2026-12-13_rohr_gods-promise-to-mary-corporate-yes.md` (0 backlinks).
+
+**Why it sits here:** Rohr's "God never comes uninvited" and "a corporate yes that overrides our many noes" touch Stump's two themes at once: union requires the beloved's will not to resist, and corporate persons.
+
+**Synthesis claim.** Union with God is never imposed: on both accounts it waits on a free consent, and Rohr and Stump both allow that consent to be representative (Mary for humanity).
+
+**Open question the wiki cannot yet answer:** How does one representative consent count for a corporate body without overriding the individual noes it covers? Aquinas, ST III Q.30 a.1, says Mary consented "in place of all human nature"; the wiki has no account of how that representation works.
+
+**Wikilinks (sewing, 2026-12-13):** [[2026-12-13_rohr_gods-promise-to-mary-corporate-yes]]

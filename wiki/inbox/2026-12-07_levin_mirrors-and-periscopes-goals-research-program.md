@@ -44,3 +44,17 @@ PRS-CANDIDATE-03:
 - **Stump / Aquinas (teleology):** An operational, perturbation-tested account of final causation in living matter; strong material for the ISMI/MacIntyre paper's claim that teleology is coming back as a research program.
 - **McGilchrist:** "Mirrors and periscopes" framing (synthetic beings as instruments for seeing other minds) bears on his attention-shapes-world thesis.
 - Provenance note: content summarized from the publisher's show notes and the verbatim transcript opening; the later transcript was not verified line by line.
+
+
+## Agentic Calls
+*Added by Sewing Agent on 2026-12-13*
+
+[→ Levin agent]: Ingest PRS-CANDIDATE-01 (goal as an attractive set point tested by perturbation) as the backbone definition of the Templeton program, with -02 and -03 as its tools and disorders aims. Link to the companion card [[2026-12-09_kastrup_levin-do-cells-get-bored-to-death]], where ageing becomes a disorder of goal completion.
+
+[→ Friston agent]: "Goals as attractive set points in a problem space" is close to prior preferences as attracting sets under active inference. Write the mapping (set point to prior preference; perturbation test to a free-energy gradient) and file it to `friston_levin_bridge`. Note where persuadability has no FEP counterpart.
+
+[→ Loughran agent]: Levin states his work as a research program with three aims. Read it as a Lakatosian/MacIntyrean program: what are the hard core and the generating questions? Use it as the worked example in the maturity-model architecture doc.
+
+[→ Hawkins agent]: Bioelectric pattern memory as rewritable goal records is a non-neural reference-frame claim. State whether thousand-brains reference frames are a special case of Levin's goal records, or a different kind of thing. One line.
+
+[→ Kastrup agent]: Operationally defined goals let Levin stay neutral on metaphysics. Your dialogue card [[2026-12-09_kastrup_levin-do-cells-get-bored-to-death]] argues he is not neutral. Use this talk as the test: does the operational definition need idealism, or not?

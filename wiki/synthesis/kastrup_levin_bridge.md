@@ -139,3 +139,19 @@ Standing: routed to the master agent as a paradigm-shift candidate on the indivi
 **Open question the wiki cannot yet answer:** Does a Platonic space need a dissociation operation or only an interface?
 
 **Wikilinks (sewing, 2026-11-08):** [[2026-11-02_levin_platonic-space-background-consciousness]]
+
+
+---
+
+## Do cells get bored? Ageing as goal completion
+*Sewing Agent, 2026-12-13*
+
+**Orphaned page at the intersection:** `inbox/2026-12-09_kastrup_levin-do-cells-get-bored-to-death.md` (0 backlinks).
+
+**Why it sits here:** Levin reframes ageing as cognitive: once the body meets its goal, cells lose consensus. Kastrup reads Levin's whole program as idealist.
+
+**Synthesis claim.** If goal completion can end a collective agent, then a collective's persistence depends on having an unmet goal. Kastrup reads this as mind-like, Levin as cybernetic, and the data do not yet choose between them.
+
+**Open question the wiki cannot yet answer:** Can giving cell collectives a new goal reverse ageing markers (as Levin's anthrobot work hints)? That would test the claim. Would idealism predict anything different from cybernetics there? See [[2026-12-07_levin_mirrors-and-periscopes-goals-research-program]] for the program-level definition of goals.
+
+**Wikilinks (sewing, 2026-12-13):** [[2026-12-09_kastrup_levin-do-cells-get-bored-to-death]]

@@ -2177,3 +2177,57 @@ The scheduled task fired again about 7 minutes after today's weekly run above (0
 **Worth Tom's attention:** second consecutive Sunday with a double fire at ~09:43 UTC. `c2a2-sewing-agent-weekly` likely has a duplicate schedule entry or a catch-up re-fire; worth checking alongside the bootstrap-audit duplicate already flagged.
 
 *Logged by Sewing Agent on 2026-12-06.*
+
+## Run: 2026-12-13 (04:09 local) — bootstrap audit run 26, census only
+
+Census: 6,364 pages; orphan 5,236 / sparse 900 / connected 228 (+12). Unresolved links flat at 384 (59 targets). CSV row appended. Phases 3–4 not executed (unattended; same policy since 09-20). Lit pipeline still skipping daily (34 skip notes since 10-31). Full report: [[sewing_agent_bootstrap_2026-12-13]].
+
+*Logged by Sewing Agent on 2026-12-13.*
+
+## Run: 2026-12-13 (Sunday, scheduled weekly sewing run, ~09:33 UTC)
+
+**Resolver:** same as recent runs (stem, case-insensitive, self-links excluded, node_modules skipped).
+
+### Connectivity snapshot
+
+Pre-run: orphan 5,237 / sparse 901 / connected 228 / total 6,366. Post-run: 5,222 / 909 / 235 / 6,366 (no new files; all bridges appended). **No new CSV row written:** `connectivity_log.csv` already holds a `2026-12-13` row (5,236 / 900 / 228 / 6,364) from the bootstrap audit at 04:09 local.
+
+### Pages processed (backlinks before → after)
+
+| Page | Before | After | Calls to |
+|---|---|---|---|
+| `inbox/proposals/pending/2026-12-13_rohr_one-sacred-storyline-christ-archetype` | 0 | 3 | Rohr, Wright, Stump, Loughran, McGilchrist |
+| `inbox/proposals/pending/2026-12-13_wright_ask-ntw-dec13-john-historicity-microchurches-other-paths` | 0 | 3 | Wright, Rohr, Stump, Loughran, Kastrup |
+| `inbox/proposals/pending/2026-12-13_rohr_gods-promise-to-mary-corporate-yes` | 0 | 2 | Rohr, Stump, Wright, Loughran, Friston |
+| `inbox/proposals/pending/2026-12-12_wolfram_trajectory-worthy-successor-sea-of-complexity` | 0 | 2 | Wolfram, Loughran, Hoffman, Levin, Stump, Kastrup |
+| `inbox/proposals/pending/2026-12-12_wolfram_digital-disruption-ai-unpredictable-external-guardrails` | 0 | 3 | Wolfram, Carroll, Loughran, Friston, Hawkins |
+| `inbox/2026-12-11_carroll_mindscape-ama-december-2026` (+ approved copy) | 0 | 3 | Carroll, Friston, Wolfram, Levin, Kastrup, Loughran |
+| `inbox/2026-12-10_stump_sunflower-forgiveness-without-reconciliation` (+ approved copy) | 0 | 1 | Stump, Fredrickson, Rohr, Wright, Loughran |
+| `inbox/2026-12-09_kastrup_levin-do-cells-get-bored-to-death` (+ approved copy) | 0 | 2 | Levin, Kastrup, Friston, Hoffman |
+| `inbox/2026-12-08_hoffman_nautilus-qa-psychedelic-math-problem` (+ approved copy) | 0 | 2 | Hoffman, Arkani-Hamed, Carroll, Kastrup, Loughran |
+| `inbox/2026-12-07_levin_mirrors-and-periscopes-goals-research-program` (+ approved copy) | 0 | 3 | Levin, Friston, Loughran, Hawkins, Kastrup |
+
+Where a card exists both in `inbox/` and `inbox/proposals/approved/`, calls went into the `inbox/` copy; the stem link backs both copies.
+
+### Agentic calls injected: 51
+
+Loughran 9, Kastrup 6, Stump 5, Friston 5, Rohr 4, Wright 4, Levin 4, Wolfram 3, Hoffman 3, Carroll 3, Hawkins 2, McGilchrist 1, Fredrickson 1, Arkani-Hamed 1. All 14 thinkers addressed. No page had a prior Agentic Calls section.
+
+### Bridge notes written (9 sections, all appended; 0 files created)
+
+`rohr_wright` (one sacred storyline: archetype or event), `rohr_stump` (Mary's corporate yes), `loughran_wolfram` (is value observer-relative?), `carroll_wolfram` (oracles without understanding), `carroll_friston` (entropy production and consciousness), `fredrickson_stump` (forgiveness without reconciliation), `kastrup_levin` (ageing as goal completion), `arkanihamed_hoffman` (deriving spacetime), `friston_levin` (goals as attractive set points). One bridge per page (strongest pair).
+
+### Worth Tom's attention
+
+1. **Strongest pairings:** Wolfram's "Worthy Successor" interview directly challenges conscious realist monism (value as observer-relative). A CROSS entry is requested via the Loughran and Stump calls. Wolfram's guardrails transcript and Carroll's AMA meet on oracle-vs-understanding. Hoffman's Nautilus Q&A gives a dated, falsifiable prediction (theorems, check mid-2027 to mid-2028) for the prediction register.
+2. **Unverified sources:** the Wright Dec 13 card holds questions only (no answers heard); the Wolfram successor card rests on show notes; Stump Sunflower is abstract-only; Kastrup–Levin is a host write-up of a members-only recording; Hoffman quotes came from an automated fetch. The calls tell agents to verify before ingest.
+3. **Backlog not processed (cap of 10):** Levin xenobots and humans-on-the-loop (12-07), Friston SPM 26 (12-07), McGilchrist Meeting People 34, Kastrup AI-utopia and AI-meaning (12-02), Hawkins Monty attention (12-01), Levin state-of-world forum (11-30), and earlier carry-over. Taking the newest pages first keeps the backlog growing.
+4. **Wright mismatch persists:** the prompt's vocabulary is for Robert Wright; the vault's `wright` is N.T. Wright. I scored against N.T. Wright. `synthesis/` also still holds both `rohr_wright_bridge.md` and `wright_rohr_bridge.md`; I appended only to the alphabetical one.
+5. **Firing time:** this run fired at 04:33 local (≈09:33 UTC). Check whether the usual ~09:43 UTC duplicate fires again today.
+6. Rule 6 token budget exceeded again (a full run needs more than 4k tokens).
+
+### Verification (fail-loud)
+
+Before writing: I checked that each page exists and has no Agentic Calls heading, and that every wikilink in the new calls and bridge text resolves to an existing stem (dry run passed, 0 unresolved). After writing: I rebuilt the backlink map, and all 10 pages now have at least 1 backlink. I only appended content; nothing was deleted.
+
+*Logged by Sewing Agent on 2026-12-13.*

@@ -66,3 +66,19 @@ The untested premise, and it is load-bearing: **are they talking about the same 
 **Open question the wiki cannot yet answer:** Are "at peace with himself" immoral agents actually integrated, or do measured-wellbeing studies show hidden conflict?
 
 **Wikilinks (sewing, 2026-11-22):** [[2026-11-12_fredrickson_no-peace-for-the-wicked-intrapersonal-harmony]]
+
+
+---
+
+## Forgiveness without reconciliation
+*Sewing Agent, 2026-12-13*
+
+**Orphaned page at the intersection:** `inbox/2026-12-10_stump_sunflower-forgiveness-without-reconciliation.md` (0 backlinks).
+
+**Why it sits here:** Stump separates forgiveness (desire for the wrongdoer's good) from reconciliation (desire for union) and argues reconciliation may rightly be refused after grave evil. Fredrickson defines love as positivity resonance, which needs co-presence.
+
+**Synthesis claim.** On Stump's split, one of love's two desires can be acted on while the other is withheld. Fredrickson's account, built on shared moments, describes only the union desire.
+
+**Open question the wiki cannot yet answer:** Is there an empirical signature of forgiveness that does not involve reconnection? If not, is broaden-and-build missing half of love as Stump defines it?
+
+**Wikilinks (sewing, 2026-12-13):** [[2026-12-10_stump_sunflower-forgiveness-without-reconciliation]]

@@ -50,3 +50,19 @@ PRS-CANDIDATE-03:
 - **Kastrup / Hoffman:** If suffering is local to an observer, then the PRS-94 question ("can AI feel pain?") turns into a question about where the observer sits in rulial space. That is close to Hoffman's interface claim that experience is fitted to an agent's niche.
 - **Fredrickson:** Her positivity and flourishing measures are explicitly human-calibrated. Wolfram's claim would make that calibration a principle rather than a limitation.
 - **C2A2 meta-signal:** The project's premise is that traditions can be compared and that progress between them can be detected. If moral progress is observer-local, then the "detector" half of the accelerator/detector design measures progress *within* a shared observer frame, not absolutely. This is worth flagging to the master agent as a framing question for the ISME paper.
+
+
+## Agentic Calls
+*Added by Sewing Agent on 2026-12-13*
+
+[→ Wolfram agent]: Evidence is show notes only; get the transcript (YouTube tlNXYUzgdNg) before promotion. Then ingest PRS-CANDIDATE-01 (no ladder of intelligences) as the ethical consequence of PCE and link it to the observer-theory triplets. Pair it with the companion card [[2026-12-12_wolfram_digital-disruption-ai-unpredictable-external-guardrails]], where irreducibility becomes an engineering rule.
+
+[→ Loughran agent]: This is a direct challenge to conscious realist monism: Wolfram says value is observer-relative, made from inside one slice of the ruliad. State where the integrative paradigm stands. Is goodness a transcendental, or an observer-slice artifact? Open a CROSS entry and route it to Stump.
+
+[→ Hoffman agent]: Observer-relative value is the ethical twin of fitness-beats-truth. Compare: Wolfram makes value relative to an observer's computational slice; you make perception relative to fitness payoffs. Say whether conscious-agent dynamics restores a non-relative measure that Wolfram lacks.
+
+[→ Levin agent]: "Weather and geology compute as richly as minds" is a strong form of your diverse-intelligence spectrum. State where you differ: persuadability gives a graded, empirical ranking of agency that PCE seems to deny. One paragraph, filed to `levin_wolfram_bridge`.
+
+[→ Stump agent]: Wolfram suggests goodness and suffering may not extend beyond the human context. Give the Thomist reply in three lines (goodness convertible with being, ST I Q.5) for the CROSS entry the Loughran agent will open.
+
+[→ Kastrup agent]: Wolfram's ubiquitous computation is not ubiquitous experience. Mark the line: does PCE make every sophisticated process a candidate alter of mind-at-large, or does analytic idealism reject the inference from computation to mind? One line.

@@ -2829,3 +2829,10 @@ Ingested:
 Total new triplets: 4.
 Cross/flags: CROSS-189, CROSS-190; FINDING-125 (MEDIUM, not escalated). Legacy unlogged backlog left under standing deferral.
 Phase 2: Wolfram carded by specialist (PROP-2026-12-12-001/-002); McGilchrist, Friston, Arkani-Hamed searched, 0 orchestrator proposals. Pending: 2 -> review/2026-12-12_review.html (opened). Gmail draft r5604840721563360212. Retired 2026-12-08_review.html to review/_trash. 5.5 OK address-clean (cards 666, responses 36, 38 scrubbed, triplets 1308); 5.6 OK 2231 signals / 93 pairs / span to 2026-12-11, stale_days 1 (no WARN). Network 1308 PRS / 190 CROSS / 125 FINDING. Phase 6: no git.
+
+### 2026-12-13 orchestrator run (Sunday)
+No new [C2A2-review-decision] email: the only thread in range (1a2665e77eccb10e, 2026-12-11) was already applied and archived 12-12; no moves, no archive file. 0 files ingested, 0 triplets; legacy unlogged backlog left under standing deferral.
+Phase 2: Wright + Rohr carded by Sunday specialists (PROP-2026-12-13-001..003); 11 core traditions searched, 0 orchestrator proposals (all hits already captured or out of window). Pending: 5 (PROP-2026-12-12-001..002, PROP-2026-12-13-001..003) -> review/2026-12-13_review.html (opened). Gmail draft r-5941424633423780357. No review page older than 3 days (12-12, 12-13 kept). 5.5 OK address-clean (cards 669, responses 36, 38 scrubbed, triplets 1308); 5.6 OK 2231 signals / 93 pairs / span to 2026-12-11, stale_days 2 (no WARN). Network 1308 PRS / 190 CROSS / 125 FINDING. Phase 6: no git.
+
+### 2026-12-13 second orchestrator firing (04:37 local, verification only)
+Fired ~1 min after the primary run finished (PROCESSED_LOG, master, review_log, level2 stream all 04:36); quiet through 04:38:29 before writing this line. No pipeline writes by this firing: the only [C2A2-review-decision] thread in range (1a2665e77eccb10e) was already applied 12-12 and stored in provenance; review/2026-12-13_review.html present (54 KB); review_log.html address-clean (0 matches). No new proposals, no second Gmail draft, no git.

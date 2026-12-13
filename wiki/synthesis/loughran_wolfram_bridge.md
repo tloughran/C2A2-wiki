@@ -127,3 +127,19 @@ Both properties matter. The material is direct: it is a mature participant stati
 **Open question the wiki cannot yet answer:** What would count as enough observed behaviour to trust an irreducible agent, and does the accelerator-detector supply it?
 
 **Wikilinks (sewing, 2026-11-22):** [[2026-11-21_wolfram_roman-forum-yampolskiy-ai-uncontrollable-ruliad]]
+
+
+---
+
+## Is value observer-relative?
+*Sewing Agent, 2026-12-13*
+
+**Orphaned page at the intersection:** `inbox/proposals/pending/2026-12-12_wolfram_trajectory-worthy-successor-sea-of-complexity.md` (0 backlinks).
+
+**Why it sits here:** Wolfram's Principle of Computational Equivalence denies any ladder of intelligences, and with it any objective ranking of successors. That challenges the realist telos of conscious realist monism.
+
+**Synthesis claim.** If PCE holds, any judgment of worth is made from inside an observer's slice of the ruliad. An integrative paradigm that treats goodness as real has to say what grounds it beyond that slice.
+
+**Open question the wiki cannot yet answer:** Is there a measure of value that every observer slice must share, as Wolfram's observers share the laws of physics? Or is goodness only as universal as observer-relative physics?
+
+**Wikilinks (sewing, 2026-12-13):** [[2026-12-12_wolfram_trajectory-worthy-successor-sea-of-complexity]]

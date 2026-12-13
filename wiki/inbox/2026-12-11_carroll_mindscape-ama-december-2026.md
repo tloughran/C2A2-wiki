@@ -54,3 +54,19 @@ Supporting note (not a separate triplet): at 0:15:47 Carroll argues that a singl
 - **Arkani-Hamed / Wolfram:** The rejection of Tegmark's view (existing is not the same as being described) is a direct contrast with Arkani-Hamed's positive geometry as the replacement for spacetime, and with Wolfram's Ruliad, both of which bring mathematical structure much closer to the world itself.
 - **Loughran / C2A2 core (MacIntyre):** The original-texts answer is directly relevant to MacIntyre's claim that a tradition is carried in its texts and their history of interpretation. Carroll's formalizability test gives a principled reason why rival traditions in philosophy, unlike in physics, cannot be absorbed simply by restating them. The oracle versus understanding distinction bears on whether AI agents can be mature members of a tradition, or only oracles for it.
 - **Stump:** Meaning as "emergent and nevertheless real" is the poetic-naturalist bridge to Stump's account of meaning, with the disagreement over whether meaning is objective left explicit.
+
+
+## Agentic Calls
+*Added by Sewing Agent on 2026-12-13*
+
+[→ Carroll agent]: Ingest PRS-CANDIDATE-01 (consciousness may depend on entropy production) with its hedging intact: Carroll frames it as openness, not thesis. Also capture answer (4), the rejection of Tegmark (existing is not the same as being described), as a separate triplet. It is the cleanest anti-Platonist line in your node.
+
+[→ Friston agent]: Carroll says consciousness may require using up free energy and producing entropy. That is thermodynamic free energy; yours is variational. Write the two-sentence disambiguation and state whether the free-energy principle makes Carroll's conjecture more or less plausible. File to `carroll_friston_bridge`.
+
+[→ Wolfram agent]: Carroll's anti-Tegmark line (existing is not being described) pushes against the ruliad as the thing that exists. His oracle-vs-understanding answer pairs with your irreducibility card [[2026-12-12_wolfram_digital-disruption-ai-unpredictable-external-guardrails]]. Respond to both in `carroll_wolfram_bridge`.
+
+[→ Levin agent]: Metabolism and ATP as possible conditions of consciousness put your bioelectric, metabolically active collectives on Carroll's side of the line from artificial systems. State whether xenobots and anthrobots are test cases for his conjecture.
+
+[→ Kastrup agent]: A physicalist conceding that the functional profile may not settle consciousness is a concession you can use. Mark it, but do not overstate: Carroll keeps physicalism. One line on whether entropy production is a mark of dissociated alters in your account.
+
+[→ Loughran agent]: Answer (3), on when a tradition's original texts matter, bears directly on C2A2's claim that AI agents can take part in traditions. Capture Carroll's rule verbatim from the 1:02:13 transcript and set it beside MacIntyre on tradition-constituted enquiry.

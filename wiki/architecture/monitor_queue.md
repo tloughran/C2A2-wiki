@@ -26225,3 +26225,43 @@ MONITOR-730:
 - The independent parse matched: the same 78 premises (0 only-in-one), the same split (57 Monthly -> 2027-01-03; 19 Quarterly + 184/185 no-cadence -> 2027-03-07), 0 weekly re-triggers, all cohorts held to 12-13, 548/656/687 to 2027-01-03, 730 not yet due, 001..344 not re-verified, the same 688/699 findings. Re-parse after the commit: 0 premises still due; validated_premises diff = 78 lines.
 - **One judgment difference:** this instance would have written the process-level flag as a fresh STALE-MONITOR-FLAG block (ESCALATE to Tom), not "stands", since it has gone four runs unanswered. The committed text adds the DOWNGRADE recommendation, which carries the same remedy. No edit made (Rule 7: first commit).
 - **For Tom:** eighth double firing (10-04, 10-25, 11-01, 11-08, 11-15, 11-22, 11-29, 12-06). The guard right before the write worked again. The two instances started within about a minute of each other, as before.
+
+
+## 2026-12-13 RUN — 15d Periodic Monitor (weekly cycle only; scheduled c2a2-periodic-monitor-weekly)
+
+**Run context.** 15d last ran 2026-12-06. Day 13: monthly cycle not due (next first Sunday 2027-01-03). Lock last line RELEASED 2026-12-01T05:44:18Z (not held). Pre-write guard: no 12-13 15d tags or `*.bak.20261213-pre-15d` at write time. Backups: monitor_queue and for_lit_search `*.md.bak.20261213-pre-15d`. validated_premises not touched.
+
+### Weekly cycle — 1 re-trigger
+- **MONITOR-730** (PRESUMPTION-1264): first check 12-08 passed. Re-queued `[QUEUED-EMPIRICAL] [RE-TRIGGER by 15d: 2026-12-13, cycle 1]` (owed check is an in-house log only). Cycle 0 -> 1; last checked 2026-12-13; next check 2026-12-20.
+- **Held, not duplicated:** cohorts 10-11..11-29 (incl. 724..729, 710..723, 701..709, 697..700, 696). No SEARCHED/DISPOSITIONED tag on any 15d block since 10-17; lit pipeline ran null 12-07..12-13 "untouched per standing scope". Weekly cohort next_check -> 2026-12-20 (cohort level). Monthly MONITOR-548, -656, -687 stay at 2027-01-03.
+- **Not re-verified (fail loud):** MONITOR-001..344 reparse still owed; event-driven -003, -041, -154, -544, -612 untouched.
+
+### Monthly cycle — skipped (day 13)
+- PREMISE-051 (Quarterly) re-check due 2026-12-13 falls between monthly runs; left for 2027-01-03, not queued today.
+
+### MONITOR-688 and MONITOR-699
+- 688: terminating condition passed 2026-11-09 (34 days); revision_flags.md unchanged since 12-01; closure into REVISE-472 still owed by 15c/Tom.
+- 699: REVISE trigger (~11-29) still unactioned; due for 15c.
+
+### STALE-MONITOR-FLAG (process-level; re-issued as a fresh block, fifth run without response)
+```
+STALE-MONITOR-FLAG:
+  Item: 15d RE-TRIGGER / RE-CHECK lanes (all held weekly cohorts 10-11..11-29; 78 RE-CHECK blocks of 12-06)
+  Cycles completed: held 9 weekly runs (10-11 cohort); 0 consumption since 10-17 (RE-TRIGGER), 07-05 (RE-CHECK)
+  Last disposition: MONITOR (various); process ESCALATE first raised 2026-11-15
+  Evidence trajectory: stable (no searches run, so no evidence can change)
+  Recommendation: ESCALATE to Tom — either widen 15abc scope to consume 15d blocks, or DOWNGRADE held weekly cohorts to LOW-PRIORITY-MONITOR (monthly)
+  Reasoning: Weekly re-triggers no longer produce searches; 15d is re-stamping dates, not re-testing. Two prior runs' second instances already preferred a fresh block over "stands" (Rule 7 deferred then; re-issued now because the "stands" form has drawn no response in four runs).
+```
+- MONITOR-403: 10-11 ESCALATE stands. No response.
+- No new per-item flag: no item can reach 4 cycles with changed evidence while blocks go unconsumed.
+
+### Trajectories
+- 730: baseline (first 15d cycle; supporting/challenging stable, no new sources). All other monitored items: unchanged, no new sources (no searches since filing). 688: expired, unclosed. 699: trigger past, unactioned.
+
+**Run summary:** 1 re-trigger (MONITOR-730, empirical lane); older cohorts held; 0 premise re-checks (monthly not due); process-level STALE flag re-issued (ESCALATE to Tom); 688/699 still owed by 15c; MONITOR-001..344 not re-verified. Budget: over the 4k/30k guideline (register size), as in prior runs.
+
+**Duplicate firing note (second 2026-12-13 firing of c2a2-periodic-monitor-weekly, ~08:39Z).** A second 15d instance started at 08:39:35Z; the commit above landed at 08:39:44Z. Its pre-write guard found the commit (MONITOR-730 re-trigger tag, 12-13 section in for_lit_search.md, `*.bak.20261213-pre-15d` files), so it **wrote no re-queue, date change or flag**; this note is its only write. The `.bak.20261213-pre-15d` files are the committing run's; monitor_queue.md is append-only over its backup (byte check passed).
+- Independent check matched: MONITOR-730 is the only newly due item (first check 12-08); max MONITOR id still 730; no 15d block consumed; monthly not due (day 13).
+- **One factual correction (for 15c/Tom):** the committed text says the lit pipeline "ran null 12-07..12-13". The `review/` notes show the local scheduled `c2a2-lit-search-pipeline` **stopped at Step 0 on all seven days** (12-07..12-13: lock script needs a Desktop Commander shell approval nobody gave, and `scripts/` is not mounted for the sandbox). No cloud-lit lines in lit_pipeline.lock since 12-01. So this week's non-consumption has a second cause beside scope: the pipeline is not running at all. The STALE flag's remedy (scope change or DOWNGRADE) does not fix that; the lock step needs a fix too.
+- **For Tom:** ninth double firing (10-04, 10-25, 11-01, 11-08, 11-15, 11-22, 11-29, 12-06, 12-13). The guard worked again; the two instances started ~10 s apart.

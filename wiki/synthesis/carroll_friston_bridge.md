@@ -99,3 +99,19 @@ So the honest version of the bridge is uncomfortable for the Friston side: Carro
 **Open question the wiki cannot yet answer:** Is the statistical-thermodynamic identity in the FEP a derivation, a modelling choice, or a stipulation?
 
 **Wikilinks (sewing, 2026-11-22):** [[2026-11-20_carroll_four-faces-of-information-natrevphys]]
+
+
+---
+
+## Entropy production and consciousness
+*Sewing Agent, 2026-12-13*
+
+**Orphaned page at the intersection:** `inbox/2026-12-11_carroll_mindscape-ama-december-2026.md` (0 backlinks).
+
+**Why it sits here:** Carroll is open to consciousness depending on metabolism and entropy production, not only on input-output processing. Friston's free-energy principle is about variational free energy, and only maps onto the thermodynamic kind under conditions.
+
+**Synthesis claim.** If consciousness tracks a living system's thermodynamic work, then the FEP's formal link between variational and thermodynamic free energy is what would make the difference between biological and artificial minds measurable.
+
+**Open question the wiki cannot yet answer:** Does an artificial system that minimizes variational free energy without matching thermodynamic cost meet Carroll's condition or fail it? The wiki has no worked case.
+
+**Wikilinks (sewing, 2026-12-13):** [[2026-12-11_carroll_mindscape-ama-december-2026]]
