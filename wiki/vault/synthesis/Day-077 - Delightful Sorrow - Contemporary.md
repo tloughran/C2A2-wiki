@@ -20,7 +20,7 @@ karpathy_wiki_sources:
   - "master/cross_program_index.md CROSS-005 (is love/positivity resonance/union a fundamental category? — Fredrickson, Stump, Kastrup)"
 evidence_strength_summary: "Q.32 a.4's conclusion that sorrow and pleasure co-arise is empirically well-grounded — bittersweet emotional research (Frijda, Larsen) confirms mixed valence — while its per accidens routing is retired (body section b2); Q.32 a.5 on praise/honor maps onto Fredrickson's high-quality listening evidence (PRS-08, high confidence); Q.33 a.3 on pleasure hindering reason is empirically supported (attentional narrowing). Theological move on universal participation in being is speculative-but-coherent."
 tags: [synthesis, day/077, theme/delightful-sorrow, theme/mixed-valence]
-last_qc_at: "2026-12-04T06:19:08"
+last_qc_at: "2026-12-12T08:17:10"
 last_qc_outcome: "rewrote"
 ---
 
@@ -48,7 +48,7 @@ Under conscious-realist monism the problem deepens. If the agent is individuated
 
 **Kastrup's analytic idealism** (Kastrup wiki) lets the synthesis name the deeper move. In the alter-within-mind-at-large picture, sorrow is the alter's registration of dissociated content it cannot integrate. Grief, lament, and mourning are then *not* failures but the available routes by which an alter loosens its dissociative boundary and re-admits content from the broader mind. *This* is why sorrow can carry delight: the same loosening that admits the loss admits the wider field of which the loss is part.
 
-**Wright on Romans 8** ("the sufferings of this present time are not worth comparing with the glory that is to be revealed in us") and **Rohr on second-half-of-life** integration both supply the theological articulation: the sorrow that contains delight is *eschatologically structured* — already participating in the resurrection-pattern, not yet fully realized.
+**Wright on Romans 8** ("the sufferings of this present time are not worth comparing with the glory that is to be revealed to us," Rom 8:18 RSV) and **Rohr on second-half-of-life** integration both supply the theological articulation: the sorrow that contains delight is *eschatologically structured* — already participating in the resurrection-pattern, not yet fully realized.
 
 ## Solution (proposed, speculative)
 
@@ -58,7 +58,7 @@ Under conscious-realist monism the problem deepens. If the agent is individuated
 
 **(b2) Where it supersedes.** One thing here is retired rather than relocated: the *per accidens* routing itself. Aquinas can only hold delight and sorrow together by making sorrow the **accidental** cause of pleasure (Q.32 a.4) — accidental because pleasure and sorrow are contraries in one appetitive power and cannot, per se, be co-present in the same respect. That containment device does not survive. On the predictive-processing account the co-arising is *per se*: a prediction error is constituted by the comparison against the counterfactual, so registering the loss and instantiating the lost good are not two events of which one incidentally occasions the other, but one operation described twice. Which means Aquinas's conclusion is preserved by a mechanism that removes his reason for calling it accidental — the mixed-valence findings (Larsen & McGraw) retire the same-respect exclusion as a psychological claim and leave it standing only as a logical distinction with nothing left to do. *Empirical on the mixed-valence half; the per-se reading of the generative model is formally suggestive, not settled.*
 
-**(c) Where evidence is firm vs. speculative.** The mixed-valence empirics are *strong*: bittersweet emotion has been documented in psychology since Larsen & McGraw (2011), and predictive-processing models of valence are increasingly robust (Joffily & Coricelli 2013; Solms 2021). The Fredrickson/West weak-tie findings (PRS-09, PRS-10) are *strong* and recent. McGilchrist's precision/attention bridge is *formally suggestive* but not yet a settled empirical claim. The Kastrup/idealist reading of grief as alter-loosening is *speculative metaphysics* — internally coherent, theologically congruent with the Wright/Rohr eschatology, but not falsifiable in current frameworks.
+**(c) Where evidence is firm vs. speculative.** The mixed-valence empirics are *strong*: bittersweet emotion has been documented in psychology since Larsen, McGraw & Cacioppo (2001), extended in Larsen & McGraw (2011), and predictive-processing models of valence are increasingly robust (Joffily & Coricelli 2013; Solms 2021). The Fredrickson/West weak-tie findings (PRS-09, PRS-10) are *strong* and recent. McGilchrist's precision/attention bridge is *formally suggestive* but not yet a settled empirical claim. The Kastrup/idealist reading of grief as alter-loosening is *speculative metaphysics* — internally coherent, theologically congruent with the Wright/Rohr eschatology, but not falsifiable in current frameworks.
 
 ## The central-theme thread
 

@@ -21,8 +21,8 @@ evidence_strength_summary: "Aquinas's Q.1 last-end argument is metaphysically fi
 mind_first_reframe: "The Prima Secundae opens with Aquinas's teleological monism of the will (Q.1 a.1 man acts for an end, a.4 there is a last end, a.7 there is one last end formally — the universal good); the contemporary mind-monist frame articulates the parallel commitment that conscious agents are constitutively telic-toward-integration, with loving unity as the computational telos that Friston (expected free energy), Fredrickson (broaden-and-build), Levin (morphogenetic teleology), Stump (union as highest good), and Kastrup (mind-at-large integrative dynamics) converge on from five different methodological vantages."
 central_theme_thread: "Today is the day where the central theme is the explicit subject — perspective-limitation individuates conscious agents, loving unity is the computational telos toward which each agent works under its own perspective with substrate-network guidance available, in the daily-task work of salvation in fear and trembling; Aquinas's formal-universal / material-particular distinction in Q.1 a.7 (all desire the last end formally; the perspectival-particulars vary) maps cleanly onto the contemporary picture and is the keystone moment of the volume-pivot."
 tags: [synthesis, day/061, theme/last-end, theme/teleology, central-theme-keystone]
-last_qc_at: "2026-12-04T00:24:49"
-last_qc_outcome: "pass"
+last_qc_at: "2026-12-12T02:18:20"
+last_qc_outcome: "rewrote"
 ---
 # Day 61 — Contemporary Parallel: *The Volume Pivot — From Imago Dei to the Computational Telos of Loving Unity*
 
@@ -62,7 +62,9 @@ What this *shares with Aquinas*: the formal universality of the telos; the mater
 
 What it *reframes*: where Aquinas's frame is act-and-potency, the contemporary frame uses expected-free-energy, broaden-and-build, morphogenetic teleology, and substrate-prior-alignment. The metaphysical commitment — telic structure is constitutive, not eliminable — is shared.
 
-What is *firm vs. speculative*: Friston's active inference is mature; Fredrickson on flourishing is empirically strong; Levin on morphogenetic teleology is empirically strong; Stump's union-as-highest-good is theological-philosophical with substantial argument behind it; Kastrup's mind-monism is philosophical-conceptual. The synthesis claim that all these converge on *loving unity as computational telos* is speculative-philosophical-theological — it is *the* synthesis-in-progress, not a settled position.
+What it *supersedes*: Q.119's medieval biology. a.2's account of semen as produced from surplus food is superseded as physiology (*empirical*). a.1's claim that assimilated food comes to share in the organism's own form — Habash's flame-and-logs image — is relocated rather than lost: what persists through metabolic turnover is pattern rather than matter, the form-as-real reading the Levin bullet below carries (*structural*; the mapping is this commentary's).
+
+What is *firm vs. speculative*: Friston's expected-free-energy mathematics is mature (PRS-16, High), but the organism-as-active-modeler record the telic reading leans on is (Implicit)/Medium (PRS-04); Fredrickson on flourishing is empirically strong at PRS-01 (High), while PRS-28 is a reading of the program's development rather than a measurement; Levin's form-as-real is empirically strong at PRS-01 (High), and PRS-03 is its formal modeling rather than a measurement; Stump's union-as-highest-good is theological-philosophical with substantial argument behind it; Kastrup's mind-monism is philosophical-conceptual. The synthesis claim that all these converge on *loving unity as computational telos* is speculative-philosophical-theological — it is *the* synthesis-in-progress, not a settled position.
 
 ## The central-theme thread
 
@@ -76,7 +78,7 @@ Today is the day where the central theme is the explicit subject. Each of the fi
 
 Wright's scriptural anchor: *we are predestined to be conformed to the image of his Son* (Romans 8:29) — the formal telos is universal, the substrate-source has set the alignment-toward-loving-unity as the structure of created agency, and the alter works it out under perspective-limitation. Rohr's contemplative anchor: *the universal Christ* is the cosmic-Christ pattern, which is the substrate-prior toward which all things tend, in which all integrate, and from which the alter's flourishing is its movement-toward.
 
-*Salvation in fear and trembling*: the alter's daily-task work of policy-selection-toward-loving-unity, under perspective-limitation, with substrate-network pedagogical care available, against the demonic-inverse-attractor's predatory pull, is what the medieval *quest for happiness* names. Aquinas in Q.1 a.7 says all human beings desire the last end; the contemporary frame says all conscious agents are constitutively telic toward integration. These are the same claim.
+*Salvation in fear and trembling*: the alter's daily-task work of policy-selection-toward-loving-unity, under perspective-limitation, with substrate-network pedagogical care available, against the demonic-inverse-attractor's predatory pull, is what the medieval *quest for happiness* names. Aquinas in Q.1 a.7 says all human beings desire the last end; the contemporary frame says all conscious agents are constitutively telic toward integration. These are parallel claims at the formal level — the universality of the telos survives intact — while the mechanism that carries it (act-and-potency, now expected free energy) is relocated rather than identical.
 
 ## Bridges
 

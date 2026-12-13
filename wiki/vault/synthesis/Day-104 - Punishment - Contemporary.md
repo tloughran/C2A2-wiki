@@ -18,8 +18,8 @@ karpathy_wiki_sources:
   - "wiki/master/cross_program_index.md (CROSS-005 is love/positivity resonance/union a fundamental category, Fredrickson × Stump × Kastrup; CROSS-068 Stump × Levin × C2A2-core, collective-substance hylomorphism with mirror-neuron coupling where Levin's bioelectric coupling sits)"
 evidence_strength_summary: "Empirical: persistence of predictive-model bias after the precipitating event (well-supported in clinical work on trauma and habit); vagal-tone recovery through positivity-resonance practices (Fredrickson, high). Formal: Stump's collective-substance hylomorphism (mid evidence). Speculative: the analog of indulgence-economy in the network's framework -- 'merit transferability' as broaden-and-build amplification within a real corporate substance. Theological: Wright on the Pauline 'in Christ' as the locus of corporate restoration (high); Rohr PRS-02 on order-disorder-reorder (register High; its application here mid). Register grades split 2026-09-07: Stump PRS-14 High / PRS-15 Medium / PRS-16 Speculative."
 tags: [synthesis, day/104, theme/persistence-of-disorder, theme/restoration]
-last_qc_at: "2026-12-04T18:18:50"
-last_qc_outcome: "pass"
+last_qc_at: "2026-12-12T18:19:00"
+last_qc_outcome: "rewrote"
 ---
 
 # Day 104 — Punishment (Contemporary)
@@ -58,7 +58,7 @@ To these the network adds **Wright** on the Pauline "in Christ" — corporate-re
 
 The contemporary-parallel response:
 
-1. *(Empirical, well-supported)* The stain (Q.86) is the persistent residual bias in the agent's generative model that remains after the precipitating act ends — measurable as shifted precision-weighting, altered vagal-tone baseline, narrower default attentional scope, and habituated affective-regulation patterns. The bias is real, relational (it shapes the agent's engagement with its environment, not the agent considered alone), and persistent until sustained re-training restores the model's flexibility.
+1. *(Empirical, well-supported on the persistence of model-bias; reading that persistence as Aquinas's stain is the commentary's interpretive read-across from PRS-13's trauma case, speculative — see Bridges)* The stain (Q.86) is the persistent residual bias in the agent's generative model that remains after the precipitating act ends — measurable as shifted precision-weighting, altered vagal-tone baseline, narrower default attentional scope, and habituated affective-regulation patterns. The bias is real, relational (it shapes the agent's engagement with its environment, not the agent considered alone), and persistent until sustained re-training restores the model's flexibility.
 
 2. *(Formal, mid-evidence)* The debt of punishment (Q.87) is, in its first two senses (medicinal and retributive), the empirical work required to re-order the agent's predictive model — a real cost paid in attentional resources, affective regulation, and reconfigured priors. This is not metaphorical: model re-training under active inference is energetically and computationally costly, and recovery from chronic precision-mis-weighting requires sustained input.
 

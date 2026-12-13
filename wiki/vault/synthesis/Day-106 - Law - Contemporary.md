@@ -22,8 +22,8 @@ length_ratio_to_target: 1.427
 mind_first_reframe: "Aquinas's five-fold map of law (eternal, natural, human, divine, fomes) is preserved as a typology of how a single pattern is accessed, but the eternal pattern is reframed as internal to mind-at-large rather than transcendent — eternal law as the deep computational structure of mind-stuff, natural law as the species-specific interface, fomes as miscalibrated generative-model priors."
 central_theme_thread: "Natural law is the limited-perspective access to the eternal pattern; perspective-limitations are not bugs but the condition of agent individuation, and the fomes names the empirical fact that bringing limited perspectives into closer alignment with the deeper pattern is irreducibly developmental work — 'salvation worked out in fear and trembling.'"
 tags: [synthesis, day/106, theme/law-as-pattern, theme/perspective-limitation]
-last_qc_at: "2026-12-04T18:18:51"
-last_qc_outcome: "pass"
+last_qc_at: "2026-12-12T20:17:27"
+last_qc_outcome: "rewrote"
 ---
 
 # Day 106 — Law (Contemporary)
@@ -44,13 +44,13 @@ The problem can be stated more sharply: what is the relation between (a) a real 
 
 The most important contemporary move available to this question is the recovery of *form* as ontologically real and causally active — not a folk-psychological projection onto value-neutral matter.
 
-**Levin's morphogenetic work** (see traditions/levin/wiki.md) is the empirical case in point. Bioelectric fields encode anatomical *targets* (eyespots, limbs, organ topology) that are causally responsible for the development that achieves them. The frog-tadpole regenerates its eye in a non-canonical location and the field directs cells to rebuild the correct functional structure. The "target morphology" is not a metaphor — it is an attractor in a real state-space, and the developmental dynamics relax toward it. This is precisely Aquinas's Q.93 a.1 "type/exemplar/model" cashed out scientifically: a real pattern, prior to and shaping the becoming of the thing.
+**Levin's morphogenetic work** (see traditions/levin/wiki.md) is the empirical case in point. Bioelectric fields encode anatomical *targets* (eyespots, limbs, organ topology) that are causally responsible for the development that achieves them. The frog-tadpole regenerates its eye in a non-canonical location and the field directs cells to rebuild the correct functional structure. The "target morphology" is not a metaphor — it is an attractor in a real state-space, and the developmental dynamics relax toward it. On this commentary's reading it is a close analogue of Aquinas's Q.93 a.1 "type/exemplar/model" (the bioelectric result is empirical; the exemplar mapping is speculative, per the Stump PRS-04 grade below): a real pattern, prior to and shaping the becoming of the thing.
 
-**Hoffman's interface theory** (traditions/hoffman/wiki.md) cashes out the perspective-side: agents do not perceive the deeper reality directly; they perceive a species-specific *interface* — fitness-relevant signals organized in a format the agent can navigate. The natural law in Aquinas's account is *exactly* this: not the eternal pattern as such, but the eternal pattern *as accessible to rational creatures by their natural light*. Different agents see different interfaces; the pattern itself is invariant.
+**Hoffman's interface theory** (traditions/hoffman/wiki.md) cashes out the perspective-side: agents do not perceive the deeper reality directly; they perceive a species-specific *interface* — fitness-relevant signals organized in a format the agent can navigate. This entry proposes (its own move, not Hoffman's) that the natural law in Aquinas's account is the moral analogue of this: not the eternal pattern as such, but the eternal pattern *as accessible to rational creatures by their natural light*. Different agents see different interfaces; the pattern itself is invariant.
 
 **Kastrup's analytic idealism** (`wiki/traditions/kastrup/prs_triplets.md`, PRS-01 — the hard problem answered by an inverted ontology in which consciousness is primary and matter its expression; recorded Explicit, Confidence High) supplies the metaphysical reframe Aquinas needs: the eternal law is *in the divine mind* not because mind is a privileged container but because mind is what reality fundamentally is. The pattern is mind-shaped because patterns *just are* mind-shaped. This dissolves the Cartesian worry about how a normative pattern could be real in a value-neutral universe.
 
-**Friston's active inference** (traditions/friston/wiki.md) supplies the agent-side dynamics. Each agent operates with a generative model of its world; behavior is the minimization of long-term prediction error against priors. The *fomes* is exactly what active inference predicts when an agent's priors are locally adapted to a corrupt training distribution: the agent will reliably pursue what locally minimizes prediction-error even when the locally-adapted priors are systematically miscalibrated relative to the deeper truth. Aquinas's "wounded nature" is a generative model whose priors have drifted from the true target distribution.
+**Friston's active inference** (traditions/friston/wiki.md) supplies the agent-side dynamics. Each agent operates with a generative model of its world; behavior is the minimization of long-term prediction error against priors. On this commentary's extension (speculative; Friston PRS-04 is Medium and carries no miscalibration claim), the *fomes* resembles what active inference would lead one to expect when an agent's priors are locally adapted to a corrupt training distribution: the agent will reliably pursue what locally minimizes prediction-error even when the locally-adapted priors are systematically miscalibrated relative to the deeper truth. Aquinas's "wounded nature" is a generative model whose priors have drifted from the true target distribution.
 
 ## Solution (proposed, speculative)
 
@@ -64,11 +64,11 @@ Under mind / conscious-realist monism, Aquinas's five-fold map can be re-describ
 
 **Divine law** = revelation as additional information from outside the species-specific interface — Wright's Pauline reading: covenant communication that supplements what natural law could not access on its own.
 
-***Fomes*** = the agent's generative-model miscalibration — the locally-adapted priors that systematically pursue what reason recognizes as not-the-good. Friston names this precisely; Aquinas saw it in Romans 7.
+***Fomes*** = the agent's generative-model miscalibration — the locally-adapted priors that systematically pursue what reason recognizes as not-the-good. Friston's framework gives it a candidate formal shape (the mapping is this entry's); Aquinas saw it in Romans 7.
 
 ### What this shares with Aquinas
 
-The five-fold structure, taken seriously as a typology of *how a pattern is accessed*, survives translation. Aquinas's claim that there is a real eternal pattern, that natural reason gives partial access to it, that local communities make law from that partial access, that revelation extends access, and that agents systematically fall short — every one of these claims has independent contemporary support in the convergent paradigm.
+The five-fold structure, taken seriously as a typology of *how a pattern is accessed*, survives translation. Aquinas's claim that there is a real eternal pattern, that natural reason gives partial access to it, that local communities make law from that partial access, that revelation extends access, and that agents systematically fall short — every one of these claims has a contemporary analogue in the convergent paradigm, at the uneven strengths graded below (the real eternal pattern is the speculative one).
 
 ### Where it reframes
 
@@ -90,11 +90,11 @@ Two key reframings:
 
 This is where the central theme of the project surfaces: *conscious agents are individuated by the limitations of their perspective; when all limitations are removed, the simple whole is seen, and every limited perspective is contained in it. But learning to obtain the goal of loving unity from each perspective is a computational task, limited by the resources we perceive.*
 
-Q.91's natural law is precisely the *limited-perspective* access to the eternal pattern. We "participate" in the eternal law to the degree our perspective allows — and our limitations are not bugs but the very condition of our individuation. The work of law and the work of grace (anticipated in Q.91 a.5 with the contrast of the Old and New Laws) is to bring increasingly limited perspectives into alignment with the deeper pattern, under the constraint of finite resources.
+On this commentary's reading (speculative), Q.91's natural law is the *limited-perspective* access to the eternal pattern. We "participate" in the eternal law to the degree our perspective allows — and our limitations are not bugs but the very condition of our individuation. The work of law and the work of grace (anticipated in Q.91 a.5 with the contrast of the Old and New Laws) is to bring increasingly limited perspectives into alignment with the deeper pattern, under the constraint of finite resources.
 
 We "work out our salvation in fear and trembling" (Phil 2:12) — the project's animating verse — because we *cannot directly see* the eternal pattern. We have natural-law access (limited but real), tradition-mediated guidance (the human law of communities), revelation (divine law for the relevant communities), and the practical-rational task of bringing our behavior into closer correspondence with the pattern in the resources we have.
 
-The *fomes* (Q.91 a.6) is the empirical fact that this is hard. The Levin/Friston bridge gives this its computational form: priors miscalibrated by inherited cultural and evolutionary history yield reliable but locally-distorted behavior; the work of correction is irreducibly developmental.
+The *fomes* (Q.91 a.6) is the empirical fact that this is hard. The Levin/Friston bridge offers a proposed computational form for this: priors miscalibrated by inherited cultural and evolutionary history yield reliable but locally-distorted behavior; the work of correction is irreducibly developmental.
 
 ## Bridges
 

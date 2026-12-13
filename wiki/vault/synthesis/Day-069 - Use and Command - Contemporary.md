@@ -20,7 +20,7 @@ length_note: "Q.16 (use, 4 articles) + Q.17 (acts commanded by the will, 9 artic
 mind_first_reframe: "Aquinas's Q.16-17 substrate-of-command map preserves with remarkable structural fidelity under hierarchical active inference (Friston) + multi-scale agency (Levin) + cognitive-appraisal of emotion (Fredrickson): each layer's controllability is exactly what its constitutive autonomy permits, and the medieval 'one human act' integrating command-and-commanded is the integrated multi-layer policy-selection that *is* the alter's action."
 central_theme_thread: "The alter's salvation in fear and trembling operates through a layered-control architecture in which deliberate command reaches some layers directly (motor) and others only via the management of attention and apprehension; the daily-task structure of spiritual practices is the leverage of attention-management on the lower layers (Wright on renewing-the-mind, Rohr on contemplative cultivation, Fredrickson on positive-affect-induction), with second-personal care (Stump) surfacing the diagnostic the alter cannot surface from inside."
 tags: [synthesis, day/069, theme/execution, theme/layered-control, theme/command]
-last_qc_at: "2026-12-04T02:17:48"
+last_qc_at: "2026-12-12T04:17:02"
 last_qc_outcome: "rewrote"
 ---
 # Day 69 — Contemporary Parallel: *The Layered Control Architecture of Execution*
@@ -69,7 +69,7 @@ What it *reframes*: where Aquinas's frame is faculty-psychological-and-Aristotel
 
 What is *superseded*: Q.17 a.9, and specifically the Augustinian observation Aquinas builds it on — that the hand obeys so readily *that scarcely can one discern obedience from command*. Read as phenomenology it stands; read as an account of the mechanism it is retired. Motor execution is not unmediated obedience but a predictive loop with real latency, efference copy and sensory reafference, and the seamlessness Augustine reports is the *product* of that loop rather than evidence that nothing intervenes. PRS-06 in the Hawkins-tradition wiki is what forces the point: a heterarchy with long-range lateral coupling has no layer that simply receives and enacts. The structural claim Aquinas needs — that the external members are the layer *most* directly answerable to command — survives intact and is what Q.17 a.5–a.9 is really ranking. What does not survive is the inference from felt immediacy to actual immediacy, which is the same inference the interface frame declines everywhere else in this vault. *Empirical, and a clean retirement: the mediation is measured, not argued.*
 
-What is *firm vs. speculative*: Friston, Levin, Hawkins all empirically grounded; Fredrickson's cognitive-appraisal of emotion is empirically robust; the substrate-of-command map preserves with remarkable structural fidelity — a structural-isomorphism claim made by this commentary, not an empirical finding of any cited record.
+What is *firm vs. speculative*: Friston's hierarchical active inference is a mature formal frame (PRS-10 High; PRS-04 Implicit/Medium), not an empirical finding about command; Levin (PRS-09) and Hawkins (PRS-06) are empirically grounded; Fredrickson's cognitive-appraisal of emotion is empirically robust; the substrate-of-command map preserves with remarkable structural fidelity — a structural-isomorphism claim made by this commentary, not an empirical finding of any cited record.
 
 ## The central-theme thread
 

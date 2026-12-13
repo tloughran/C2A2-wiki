@@ -20,7 +20,7 @@ evidence_strength_summary: "Synthesis written from Summa I-II Q.20-21 text + C2A
 mind_first_reframe: "Q.20's interior-act/exterior-act unity preserves under active inference: the generative model and its extension into action-on-the-world are not two separate moral bearers but one act under two registers — formal alignment + material instantiation. Q.21's consequences register the alter's contribution to the substrate-network's integrative dynamics, with merit/demerit as the substrate-source's evaluative signal of contribution-to-loving-unity vs. contribution-to-disintegration."
 central_theme_thread: "Each alter's external act extends its formal alignment + material judgment outward into the substrate-network where it becomes data-input for other alters' generative models; consequences are how the alter participates in shaping the substrate's integrative dynamics for other alters; salvation in fear and trembling now extends to the alter's responsibility for the perspective-limited downstream effects of its acts on alters whose perspective the acting alter cannot fully see."
 tags: [synthesis, day/071, theme/external-act, theme/consequences, theme/substrate-network-extension]
-last_qc_at: "2026-12-04T04:17:34"
+last_qc_at: "2026-12-12T06:18:12"
 last_qc_outcome: "rewrote"
 ---
 # Day 71 — Contemporary Parallel: *External Acts, Consequences, and the Substrate-Network Extension of Moral Form*
@@ -61,7 +61,9 @@ What this *shares with Aquinas*: the unity-under-two-registers of interior/exter
 
 What it *reframes*: where Aquinas's frame is hylomorphic-Aristotelian-providential, the contemporary frame uses active-inference, morphogenetic-form-extension, hemispheric integration, second-personal-knowing, and positivity-resonance contagion.
 
-What is *firm vs. speculative*: the active-inference mathematics is mature (PRS-16), but the organism-as-modeler reading the interior/exterior unity rests on (PRS-04) is Medium and `(Implicit)`, and the claim that Q.20 a.2 is "structurally identical" to policy selection is this commentary's mapping, not a published result (see Bridges); Levin's form-extension is empirically grounded; Fredrickson's contagion is empirical; the synthesis-claim that consequences-as-substrate-network-propagation is the contemporary register of merit/demerit-before-God is speculative-philosophical-theological.
+What is *superseded*: no conclusion of Q.20-21 is superseded here. Q.21 a.3's merit-before-God is relocated, not retired: reading it as an evaluative signal of contribution to loving unity is this commentary's speculative step, and the Wright register has no merit record to license it (see Bridges).
+
+What is *firm vs. speculative*: the active-inference mathematics is mature (PRS-16), but the organism-as-modeler reading the interior/exterior unity rests on (PRS-04) is Medium and `(Implicit)`, and the claim that Q.20 a.2 is "structurally identical" to policy selection is this commentary's mapping, not a published result (see Bridges); Levin's form-extension is empirically grounded; Fredrickson's contagion is empirical; the Resource section's claim that disordered moral judgment correlates with closure of right-hemispheric reception is not stated in McGilchrist PRS-07 (phenomenological/philosophical) and is this commentary's extension, speculative; the synthesis-claim that consequences-as-substrate-network-propagation is the contemporary register of merit/demerit-before-God is speculative-philosophical-theological.
 
 ## The central-theme thread
 

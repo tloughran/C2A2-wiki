@@ -17,8 +17,8 @@ karpathy_wiki_sources:
 mind_first_reframe: "Under mind/conscious-realist monism virtue is a stable computational invariant in a perspective-limited agent's generative model — a recurring pattern by which limited consciousness organizes its inference and action; Aquinas's formal-object individuation (Q.60 a.1, a.3) survives intact, the substantialist ontology of qualities-of-the-soul is reframed as scale-of-coupling within the agent's own optimization loop, and the power-axis individuation of Q.60 a.4 — temperance and fortitude as perfecting two really distinct appetitive faculties — is superseded by a single regulatory system differentiated by valence direction, with magnanimity and meekness absorbed as a marked remainder."
 central_theme_thread: "The cardinal virtues are exactly the minimum stable dispositions a perspective-limited agent needs so its computations toward loving unity remain coherent under finite affective and cognitive resources — cut any one and the others degrade (Gregory the Great's chiasmus reread as an active-inference network prediction)."
 evidence_strength_summary: "Theological claims at full traditional strength; psychological mechanism claims (Fredrickson broaden-and-build, McGilchrist hemispheric character) hold mixed empirical support — replicated for broaden-and-build, contested for some McGilchrist generalizations. Network-of-virtues claim formally analogous to coupled-trait psychometric models with moderate support. PRS/Synergistic-Coil framing is Tom Loughran's, not derived from the traditions."
-last_qc_at: "2026-12-04T12:17:31"
-last_qc_outcome: "pass"
+last_qc_at: "2026-12-12T14:17:40"
+last_qc_outcome: "rewrote"
 tags: [synthesis, day/091, theme/virtue-as-network, theme/cardinal-virtues]
 ---
 
@@ -44,11 +44,11 @@ PRS-02 and PRS-06 in the Fredrickson-tradition `prs_triplets.md` (positivity res
 
 PRS-01 in the McGilchrist-tradition wiki (*hemispheric asymmetry*, from *The Master and His Emissary*): hemispheric balance as the substrate of attentional character. McGilchrist's claim that the two attentional modes (left-hemisphere narrow/manipulative, right-hemisphere broad/integrative) generate complementary cognitive styles bridges Aquinas's faculties-of-the-soul carving to a neuroscientifically grounded one. McGilchrist is contested in detail but his core attentional-asymmetry claim is well-supported.
 
-CROSS-007 in `master/cross_program_index.md` (*is basal cognition, in Levin's sense, a concrete instantiation of active inference in Friston's?* — logged there as an explanatory bridge, Friston supplying the mechanism Levin leaves open) is the cross-program entry this day leans on: Friston's hierarchical active inference predicts that high-level traits emerge from coupling across lower-level generative models; Levin on biological agency emphasizes that competence at one scale presupposes competence at adjacent scales. Extending that bridge from cells to *dispositions* is this commentary's own move, not something the index records. So read the **virtue-as-coupled-network** claim as a proposed extension of CROSS-007 rather than a finding it already contains. Both traditions yield a formal prediction that *single-virtue exemplars* should be rare; *coupled-virtue networks* should be the modal pattern. This is the contemporary formalization of Gregory the Great's chiasmus.
+CROSS-007 in `master/cross_program_index.md` (*is basal cognition, in Levin's sense, a concrete instantiation of active inference in Friston's?* — logged there as an explanatory bridge, Friston supplying the mechanism Levin leaves open) is the cross-program entry this day leans on: Friston's hierarchical active inference predicts that high-level traits emerge from coupling across lower-level generative models; Levin on biological agency emphasizes that competence at one scale presupposes competence at adjacent scales. Extending that bridge from cells to *dispositions* is this commentary's own move, not something the index records. So read the **virtue-as-coupled-network** claim as a proposed extension of CROSS-007 rather than a finding it already contains. On that extension, the expectation is that *single-virtue exemplars* should be rare and *coupled-virtue networks* the modal pattern — an expectation this commentary draws, not one either tradition states. Read so, it is a proposed contemporary formalization of Gregory the Great's chiasmus (speculative).
 
 ## Solution (proposed, speculative)
 
-Aquinas's four cardinal virtues map cleanly onto four functional capacities a perspective-limited agent needs to compute coherently toward loving unity:
+Aquinas's four cardinal virtues map — with the power-axis supersession marked below — onto four functional capacities a perspective-limited agent needs to compute coherently toward loving unity:
 
 - **Prudence** = the agent's capacity for accurate generative-model maintenance and policy selection under uncertainty. Friston's framework gives this a *formal* shape rather than empirical teeth: PRS-04 in the Friston-tradition wiki is an **(Implicit) / Medium-confidence** record — predictive coding and the Bayesian brain as a reconceptualization of the organism, not a measurement — so prudence-as-good-active-inference is a modelling claim awaiting empirical discrimination, not an established finding.
 - **Justice** = the agent's stable disposition to render correctly to other agents in the network. Stump's second-personal reframe and the broaden-and-build mechanism converge on this: justice is what makes relationship-graphs computationally sustainable.
@@ -66,13 +66,13 @@ Two consequences the commentary should own rather than pass over. First, Aquinas
 
 ## The central-theme thread
 
-Perspective-limitation individuates agents: each of us computes from incomplete information, with finite affective and cognitive resources, toward loving unity. The cardinal virtues are exactly the *minimum stable dispositions* a perspective-limited agent needs so its computations don't collapse:
+Perspective-limitation individuates agents: each of us computes from incomplete information, with finite affective and cognitive resources, toward loving unity. On this commentary's reading, the cardinal virtues are the *minimum stable dispositions* a perspective-limited agent needs so its computations don't collapse:
 
 - Prudence keeps the agent's generative model accurate under limited evidence.
 - Justice keeps the agent's relational graph stable.
 - Temperance and fortitude keep the agent's affective regulation tractable.
 
-Cut any one and the others degrade. This is Gregory the Great's chiasmus, and it is also a structural prediction from active-inference networks: hubs that are too sparsely connected lose their coherence-providing function. *We compute our salvation in fear and trembling* — the cardinal virtues are the workable scaffolding for that computation.
+Cut any one and the others degrade. This is Gregory the Great's chiasmus, and it is also a structural expectation this commentary draws from active-inference networks (speculative): hubs that are too sparsely connected lose their coherence-providing function. *We compute our salvation in fear and trembling* — the cardinal virtues are the workable scaffolding for that computation.
 
 ## Bridges
 

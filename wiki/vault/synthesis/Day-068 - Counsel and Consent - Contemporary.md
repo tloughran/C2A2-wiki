@@ -19,8 +19,8 @@ length_note: "Q.14 (counsel, 6 articles) and Q.15 (consent, 4 articles) treated 
 mind_first_reframe: "Counsel is the alter's analytic-backward-inference under expected-free-energy minimization (Friston, Q.14 a.5); consent is HTM-style multi-policy parallel approval before commitment (Hawkins, Q.15 a.1-3); both are bounded by perspective-limited resources (Levin, Q.14 a.6) and structurally extended through friend-and-instrument second-personal-knowing (Stump, Q.14 a.3)."
 central_theme_thread: "Salvation in fear and trembling under perspective-limitation includes the daily-task work of deliberating well under bounded resources; Q.14 a.3's friend-and-instrument extension functions as extended-cognition that lets the alter's deliberation reach further than its own bounded resources alone permit, and Q.15's consent-then-choice structure is the perspective-limited alter approving multiple viable mean-policies before commitment, never reducing options to one until the further volitional act."
 tags: [synthesis, day/068, theme/deliberation, theme/bounded-rationality, theme/extended-cognition]
-last_qc_at: "2026-12-04T02:17:48"
-last_qc_outcome: "pass"
+last_qc_at: "2026-12-12T04:17:02"
+last_qc_outcome: "rewrote"
 ---
 # Day 68 — Contemporary Parallel: *Counsel as Analytic Backward-Inference and Consent as Multi-Policy Approval*
 
@@ -52,9 +52,9 @@ The problem (P): how does the alter, under perspective-limitation, deliberate we
 
 The contemporary mind-monist read of Q.14: counsel is the alter's analytic-backward-inference under expected-free-energy minimization, with priors set by the intended-end and contingencies modeled in the alter's generative model. Bi-hemispheric coordination integrates right-end-gestalt with left-means-analysis. The bounded character — definite end, definite reasoner — is the bounded-rationality structure of the alter's actual computation under perspective-limitation.
 
-The contemporary mind-monist read of Q.15: consent is the alter's *parallel approval* of multiple viable policies that survive counsel; choice is the *commitment* to one. The medieval distinction is structurally identical to the multi-arm-bandit decision structure: feasibility-approval precedes preference-selection.
+The contemporary mind-monist read of Q.15: consent is the alter's *parallel approval* of multiple viable policies that survive counsel; choice is the *commitment* to one. The medieval distinction has a close structural analogue in multi-policy decision structures, where feasibility-approval precedes preference-selection; *the mapping is this commentary's, structural rather than an empirical finding of any cited record.*
 
-What this *shares with Aquinas*: the analytic-backward-inference structure of counsel; the bounded character; the extension to friend-and-instrument; the parallel-approval distinction between consent and choice; the rational-rooting of moral culpability.
+What this *shares with Aquinas*: the analytic-backward-inference structure of counsel; the bounded character; the extension to friend-and-instrument; the parallel-approval distinction between consent and choice; the answerability of approval (kept, but re-grounded below rather than rooted in a higher faculty).
 
 What it *reframes*: Aquinas's frame is faculty-psychological and Aristotelian; the contemporary frame uses active inference, hemispheric coordination, HTM, and bounded-rationality.
 

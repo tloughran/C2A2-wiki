@@ -16,7 +16,7 @@ fetch_path: youtube-transcript-api (sandbox)
 synthesis: "[[Day-087 - Diminishing Habits - Contemporary]]"
 fidelity_checked: true
 tags: [summa, day/087, pars/I-II, q/52_53]
-last_qc_at: "2026-12-04T10:18:22"
+last_qc_at: "2026-12-12T12:17:03"
 last_qc_outcome: "pass"
 ---
 
