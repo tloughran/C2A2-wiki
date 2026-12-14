@@ -663,6 +663,14 @@ const AGENTS = [
     narration:'Wright and Rohr close the thinker rotation on Sunday at 3:04 AM, completing the thirteen-thinker network. N.T. Wright brings New Testament scholarship and Christian realism; Richard Rohr brings contemplative theology and the perennial tradition. They ground the epistemic network in spiritual and historical depth, bridging to the orchestrator that follows.'
   },
   {
+    taskId:'c2a2-agent-fields',
+    description:'C2A2 Fields agent: a light daily watch for new Chris Fields papers and talks; writes proposals to pending/ only when something new appears.',
+    schedule:'Daily at 1:45 AM',
+    category:'c2a2-thinker', days:[0,1,2,3,4,5,6], hour:1, minute:45,
+    thinkers:['Fields'],
+    narration:'At 1:45 AM the Fields agent takes a quick look for new work by Chris Fields. Unlike the weekly pairs, he runs on what he publishes, not on a weekday slot: most nights there is nothing new and the agent leaves without a word. When a paper or talk appears, it brings the physics of observers and the free energy principle into the network, with signals to Levin, Friston, Hoffman and Wolfram.'
+  },
+  {
     taskId:'c2a2-self-awareness-daily',
     description:'C2A2 self-awareness pipeline — end-of-day run: Agent 14a extracts assumptions, Agent 14b detects presumptions, seeds lit search queue for 15a/15b',
     schedule:'Daily at 11:30 PM',
@@ -781,6 +789,7 @@ const FRIENDLY_NAMES = {
   'c2a2-agent-carroll-arkanihamed':'Carroll + Arkani-Hamed',
   'c2a2-agent-wolfram':            'Wolfram',
   'c2a2-agent-wright-rohr':        'Wright + Rohr',
+  'c2a2-agent-fields':             'Fields',
   'c2a2-self-awareness-daily':     'C2A2 Self-Awareness',
   'c2a2-lit-search-pipeline':      'C2A2 Lit Search',
   'c2a2-deferred-action-monitor':  'C2A2 Deferred Actions',
