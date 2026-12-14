@@ -1,32 +1,15 @@
 {
   "seed": false,
-  "generated": "2026-12-13",
-  "generated_at": "2026-12-13T02:27:13Z",
+  "generated": "2026-12-14",
+  "generated_at": "2026-12-14T02:14:18Z",
   "window": "weekly",
   "metrics": {
     "sources_reached": 19,
     "items_checked": 151,
     "high_relevance": 0,
-    "primary_themes": "Governance Policy + Capability Jump"
+    "primary_themes": "Governance Policy"
   },
   "signals": [
-    {
-      "title": "Untitled",
-      "source": "Emily M. Bender (Bluesky)",
-      "url": "https://bsky.app/profile/emilymbender.bsky.social/post/3n4fmtyaf7s2b",
-      "relevance": 1,
-      "tags": [],
-      "summary": "Mystery AI Hype Theater 3000 ep 90: Alignment, Reverse Alignment and Other Evils https://www.buzzsprout.com/2126417/episodes/20251808-alignment-reverse-alignment-and-other-chaotic-evils-2026-11-30 in which @mjcrockett.bsky.social joins @alexhanna.bsky.social & me to dissect the latest evolution of “alignment” discourse, the claim that it’s society that must “align” to “AI”.",
-      "implication": "Track for context; no immediate governance action required.",
-      "published_at": "11 Dec 2026 14:42 +0000",
-      "first_seen_at": "2026-12-13T02:27:12.246358+00:00",
-      "long_summary": "The episode 90 of \"Mystery AI Hype Theater 3000,\" featuring discussions led by Emily M. Bender and joined by MJ Crockett and Alex Hanna, focuses on the ongoing conversation around the concept of \"alignment\" in artificial intelligence. The discourse explores the evolving idea that rather than AI aligning to societal values, it is society that should adapt to AI. This shift in perspective raises significant questions about the ethical and practical implications of AI's integration into daily life. The episode invites listeners to critically analyze the framing of alignment in AI development and its potential effects on society. Understanding this discussion is crucial for a community engaged in AI, as it highlights the importance of ethical considerations and the need for critical examination of how AI technologies influence social structures and norms.",
-      "summary_provenance": {
-        "model": "openai/gpt-4o-mini",
-        "generated": "2026-12-13",
-        "kind": "machine-generated"
-      }
-    },
     {
       "title": "How we measure alignment",
       "source": "OpenAI Blog",
@@ -38,11 +21,28 @@
       "summary": "We measure alignment through static evals, monitoring during training and deployment, and adversarial auditing. We explain what each approach can reveal and where it falls short.",
       "implication": "Update constitutional clauses and compliance mappings for community operators.",
       "published_at": "Thu, 03 Dec 2026 12:00:00 GMT",
-      "first_seen_at": "2026-12-13T02:26:59.012600+00:00",
-      "long_summary": "Alignment is measured through various methods including static evaluations, which assess AI performance in predetermined conditions, monitoring throughout training and deployment to observe behavior in dynamic environments, and adversarial auditing that tests the system's robustness against challenges. Each approach provides insights into the alignment of AI systems but also has limitations that must be considered. Understanding these measurement techniques is essential for ensuring that AI behaves in accordance with human values and safety guidelines. This matters for a community keeping up with AI as it highlights the importance of comprehensive evaluation methods in developing accountable and responsible AI technologies.",
+      "first_seen_at": "2026-12-14T02:13:58.132318+00:00",
+      "long_summary": "Alignment is measured using three primary methods: static evaluations, monitoring during both training and deployment phases, and adversarial auditing. Each approach has its strengths in revealing different aspects of alignment, but they also come with limitations. Understanding these methods is important for ensuring that AI systems behave in accordance with human values and intentions. This matters for a community keeping up with AI as it emphasizes the ongoing need to critically assess how AI aligns with our goals and standards.",
       "summary_provenance": {
         "model": "openai/gpt-4o-mini",
-        "generated": "2026-12-13",
+        "generated": "2026-12-14",
+        "kind": "machine-generated"
+      }
+    },
+    {
+      "title": "Untitled",
+      "source": "Emily M. Bender (Bluesky)",
+      "url": "https://bsky.app/profile/emilymbender.bsky.social/post/3n4fmtyaf7s2b",
+      "relevance": 1,
+      "tags": [],
+      "summary": "Mystery AI Hype Theater 3000 ep 90: Alignment, Reverse Alignment and Other Evils https://www.buzzsprout.com/2126417/episodes/20251808-alignment-reverse-alignment-and-other-chaotic-evils-2026-11-30 in which @mjcrockett.bsky.social joins @alexhanna.bsky.social & me to dissect the latest evolution of “alignment” discourse, the claim that it’s society that must “align” to “AI”.",
+      "implication": "Track for context; no immediate governance action required.",
+      "published_at": "11 Dec 2026 14:42 +0000",
+      "first_seen_at": "2026-12-14T02:14:18.093072+00:00",
+      "long_summary": "The latest episode of \"Mystery AI Hype Theater 3000\" features a discussion on the evolving discourse around \"alignment\" in AI. Participants Emily M. Bender, Alex Hanna, and MJ Crockett explore the emerging idea that society should adapt to align with AI systems, rather than the reverse. This shift poses significant implications for how communities interact with and regulate AI technology. Understanding this realignment of expectations is crucial for those engaged in artificial intelligence discussions, as it shapes the framework through which AI impacts social structures and responsibilities. Staying informed on these evolving themes is essential for anyone in the community aiming to adapt and respond to the complexities of AI development.",
+      "summary_provenance": {
+        "model": "openai/gpt-4o-mini",
+        "generated": "2026-12-14",
         "kind": "machine-generated"
       }
     },
@@ -55,30 +55,11 @@
       "summary": "Learn what personal information OpenAI’s computer programs may use to manage accounts and personalise services for Australian users.",
       "implication": "Track for context; no immediate governance action required.",
       "published_at": "Thu, 10 Dec 2026 12:00:00 GMT",
-      "first_seen_at": "2026-12-13T02:26:58.981372+00:00",
-      "long_summary": "OpenAI has provided additional privacy information specifically for Australian users regarding the personal information utilized by its computer programs. This information pertains to how accounts are managed and services are personalized for those users. Understanding these practices is crucial for Australian users to ensure they are aware of how their personal data is handled by OpenAI. This matters for a community keeping up with AI, as awareness of privacy policies is essential for making informed decisions about the use of AI tools.",
+      "first_seen_at": "2026-12-14T02:13:58.099362+00:00",
+      "long_summary": "OpenAI’s blog post addresses the use of personal information by its computer programs for managing accounts and personalizing services specifically for Australian users. It details the types of data collected and how it may be utilized. This is relevant for a community keeping up with AI as understanding the implications of data usage is crucial for informed engagement with AI technologies.",
       "summary_provenance": {
         "model": "openai/gpt-4o-mini",
-        "generated": "2026-12-13",
-        "kind": "machine-generated"
-      }
-    },
-    {
-      "title": "Untitled",
-      "source": "Emily M. Bender (Bluesky)",
-      "url": "https://bsky.app/profile/emilymbender.bsky.social/post/3n3vjc6kyqs25",
-      "relevance": 0,
-      "tags": [
-        "capability_jump"
-      ],
-      "summary": "Just saw someone over on LinkedIn gloating about software allegedly autonomously doing math and am I struck by what a bleak, colorless world the botlickers live in. >>",
-      "implication": "Reassess role boundaries and human override for community deployments.",
-      "published_at": "05 Dec 2026 04:56 +0000",
-      "first_seen_at": "2026-12-13T02:27:12.272456+00:00",
-      "long_summary": "A comment on LinkedIn highlighted someone celebrating software that reportedly autonomously performs math. This reaction suggests a concerning perspective regarding the implications of AI advancements, as the commenter expresses disappointment over the enthusiasm for automation, alluding to a lack of depth in appreciation for the broader context of such developments. This matter is relevant for a community engaged with AI, as it reflects ongoing debates about the ethical and societal impacts of AI achievements and the necessity of critical discourse in understanding technological progress.",
-      "summary_provenance": {
-        "model": "openai/gpt-4o-mini",
-        "generated": "2026-12-13",
+        "generated": "2026-12-14",
         "kind": "machine-generated"
       }
     },
@@ -91,11 +72,11 @@
       "summary": "This morning's celebration was lovely. It's been such a privilege to be affiliated with DAIR.",
       "implication": "Track for context; no immediate governance action required.",
       "published_at": "04 Dec 2026 21:55 +0000",
-      "first_seen_at": "2026-12-13T02:27:12.269617+00:00",
-      "long_summary": "The morning's celebration was enjoyable, highlighting the privilege of being associated with DAIR. This sentiment reflects the positive community and collaborative spirit present in the AI field, showcasing the importance of relationships and celebrations in fostering connections. Such events contribute to a sense of belonging and shared mission, which is vital for anyone looking to engage with AI developments.",
+      "first_seen_at": "2026-12-14T02:14:18.119006+00:00",
+      "long_summary": "The celebration this morning was enjoyable, reflecting on the privilege of being involved with DAIR. This sentiment highlights the importance of community and collaboration in advancing AI knowledge and development. Understanding these social dynamics can strengthen collective efforts within our own community to stay informed about AI advancements.",
       "summary_provenance": {
         "model": "openai/gpt-4o-mini",
-        "generated": "2026-12-13",
+        "generated": "2026-12-14",
         "kind": "machine-generated"
       }
     },
@@ -108,11 +89,11 @@
       "summary": "Okay, question here. When \"holidays\" is used in the plural like this this time of year, what are the holidays being referred to?",
       "implication": "Track for context; no immediate governance action required.",
       "published_at": "05 Dec 2026 14:56 +0000",
-      "first_seen_at": "2026-12-13T02:27:12.266745+00:00",
-      "long_summary": "The source text raises a question about the term \"holidays\" in the plural form, specifically during a certain time of year, asking what holidays are being referred to. This brief inquiry highlights the common usage and understandings of the term in the context of seasonal celebrations. It underscores the significance of context in language, especially during culturally rich times of the year, where various holidays may hold different meanings for different communities. This relevance matters for a community keeping up with AI, as understanding nuance in language can enhance interactions with AI systems that analyze or generate text contextually.",
+      "first_seen_at": "2026-12-14T02:14:18.116040+00:00",
+      "long_summary": "The inquiry poses a question about the term \"holidays\" used in the plural form during a particular season, seeking clarification on which holidays are being referenced. This reflects a need for understanding cultural and seasonal terminology, as the context can vary based on location and cultural significance. This matters for a community keeping up with AI, as recognizing diverse perspectives enhances the development of AI systems that are culturally aware and relevant.",
       "summary_provenance": {
         "model": "openai/gpt-4o-mini",
-        "generated": "2026-12-13",
+        "generated": "2026-12-14",
         "kind": "machine-generated"
       }
     },
@@ -125,11 +106,11 @@
       "summary": "Question for #nlproc bsky: Has anyone traced the origin of the term \"hallucination\" in the context of NLG systems? (I feel like someone was looking into this a few months ago...) I remember it from the late 90s/early 2000s in the context of statistical MT systems.",
       "implication": "Track for context; no immediate governance action required.",
       "published_at": "07 Dec 2026 00:36 +0000",
-      "first_seen_at": "2026-12-13T02:27:12.264066+00:00",
-      "long_summary": "A question has been raised regarding the term \"hallucination\" as it relates to natural language processing (NLP) and natural language generation (NLG) systems. The inquiry seeks to identify the origins of this term, suggesting that there may have been research on this topic several months ago. The individual recalling the term mentions its presence in discussions about statistical machine translation (MT) systems from the late 1990s or early 2000s. Understanding the historical context of terminology like \"hallucination\" is important as it shapes current perceptions and discussions in AI, particularly in evaluating the capabilities and limitations of language models. This relevance underscores the importance of grounding contemporary AI conversations in their historical foundations for a more informed community.",
+      "first_seen_at": "2026-12-14T02:14:18.113023+00:00",
+      "long_summary": "A question was posed regarding the origin of the term \"hallucination\" as it relates to natural language generation (NLG) systems. The individual inquired if anyone had researched this term's origins, mentioning that it has been present in discussions since the late 1990s and early 2000s, particularly in relation to statistical machine translation (MT) systems. This highlights an ongoing interest in the terminology used within the field of natural language processing and its historical context. Understanding the evolution of such terms is important for the community as it helps clarify concepts and trends in AI language technologies.",
       "summary_provenance": {
         "model": "openai/gpt-4o-mini",
-        "generated": "2026-12-13",
+        "generated": "2026-12-14",
         "kind": "machine-generated"
       }
     },
@@ -142,11 +123,11 @@
       "summary": "Calling all members of NAACL -- don't forget to vote (deadline: 12/12) I have to say, I am *extremely* impressed with the slate of candidates. Thank you all for running!",
       "implication": "Track for context; no immediate governance action required.",
       "published_at": "08 Dec 2026 00:35 +0000",
-      "first_seen_at": "2026-12-13T02:27:12.261063+00:00",
-      "long_summary": "NAACL members are reminded to cast their votes by the deadline of December 12. The author expresses strong admiration for the candidates running in the election, highlighting the quality of the slate. This emphasizes the importance of community engagement and participation in shaping leadership decisions, which is essential for those interested in staying informed about the dynamic field of AI.",
+      "first_seen_at": "2026-12-14T02:14:18.110163+00:00",
+      "long_summary": "Members of NAACL are reminded to vote before the deadline of December 12. Emily M. Bender expresses her strong appreciation for the slate of candidates, indicating a high level of confidence in those running for election. This message underscores the importance of participation in the voting process within the community. Staying engaged in such decisions is crucial for individuals interested in the evolving landscape of AI and its associated fields.",
       "summary_provenance": {
         "model": "openai/gpt-4o-mini",
-        "generated": "2026-12-13",
+        "generated": "2026-12-14",
         "kind": "machine-generated"
       }
     },
@@ -159,11 +140,11 @@
       "summary": "Gah, a new vector for spam. My dude, if you spent 2 seconds searching, you'd see that I already have a Fedi account, which I use, and to which I do not crosspost TYVM.",
       "implication": "Track for context; no immediate governance action required.",
       "published_at": "08 Dec 2026 20:54 +0000",
-      "first_seen_at": "2026-12-13T02:27:12.258437+00:00",
-      "long_summary": "A comment highlights concerns about spam in online platforms, mentioning that the individual already has a Fedi account, which they actively use without crossposting to other platforms. This brief exchange indicates frustration over the lack of research before reaching out, suggesting that a simple search could have avoided unnecessary communication. This matters for a community keeping up with AI as it illustrates the growing complexity of digital interactions and the importance of verifying information before engaging, especially in the context of AI-driven communication platforms.",
+      "first_seen_at": "2026-12-14T02:14:18.106571+00:00",
+      "long_summary": "The source conveys frustration over a new method for spam that has emerged. The author notes that a quick search would reveal their existing Fedi account, which they actively use without crossposting. This situation highlights concerns about spam in online communications and the importance of verifying information before reaching out. Understanding these dynamics is crucial for the community as it navigates the evolving landscape of AI and digital interactions.",
       "summary_provenance": {
         "model": "openai/gpt-4o-mini",
-        "generated": "2026-12-13",
+        "generated": "2026-12-14",
         "kind": "machine-generated"
       }
     },
@@ -176,11 +157,28 @@
       "summary": "Just listened to a ep of a podcast I like with a guest I don't really appreciate, and am struck by how much you can learn by attending to who a person is referring to when they say \"we\" in contexts that make it sound like they think they're referring to everyone in the world/everyone that matters.",
       "implication": "Track for context; no immediate governance action required.",
       "published_at": "01 Dec 2026 15:27 +0000",
-      "first_seen_at": "2026-12-13T02:27:12.255509+00:00",
-      "long_summary": "The author reflects on a podcast episode featuring a guest they do not fully appreciate, noting the importance of examining who is included when the guest uses the term \"we.\" This observation highlights how certain pronouns can create an impression of inclusivity while, in reality, they may reflect the speaker's limited perspective. The author emphasizes that paying attention to these dynamics can reveal underlying assumptions and biases in discussions that are presented as universally applicable. Understanding such language nuances is crucial for recognizing whose voices may dominate the conversation and whose perspectives are overlooked. This matters for a community keeping up with AI because it prompts critical thinking about representation and inclusivity in AI discussions and developments.",
+      "first_seen_at": "2026-12-14T02:14:18.103454+00:00",
+      "long_summary": "The podcast episode features a guest who raises awareness about the implications of using collective language, particularly the term \"we.\" It highlights the importance of considering who is included in such references, especially when the speaker assumes their perspective is universally applicable to everyone. This reflection suggests that understanding the speaker's viewpoint and the individuals they consider significant can provide deeper insights into societal dynamics and the framing of issues. Recognizing who is left out when \"we\" is used can lead to a more critical evaluation of conversations within the community. This matters for those keeping pace with AI developments, as it underscores the necessity of inclusivity and awareness in discussions surrounding technology and its societal impact.",
       "summary_provenance": {
         "model": "openai/gpt-4o-mini",
-        "generated": "2026-12-13",
+        "generated": "2026-12-14",
+        "kind": "machine-generated"
+      }
+    },
+    {
+      "title": "Untitled",
+      "source": "Emily M. Bender (Bluesky)",
+      "url": "https://bsky.app/profile/emilymbender.bsky.social/post/3n47d5vc3rc2k",
+      "relevance": 0,
+      "tags": [],
+      "summary": "Proud to have Mystery AI Hype Theater 3000 featured alongside other University of Washington College of Arts & Sciences podcasts: https://artsci.washington.edu/news/2026-11/arts-sciences-podcasts-current-moment w/ @alexhanna.bsky.social",
+      "implication": "Track for context; no immediate governance action required.",
+      "published_at": "09 Dec 2026 02:33 +0000",
+      "first_seen_at": "2026-12-14T02:14:18.100010+00:00",
+      "long_summary": "Mystery AI Hype Theater 3000 has been featured alongside other podcasts from the University of Washington College of Arts & Sciences, highlighting its presence in ongoing discussions about AI. This recognition indicates a growing interest in the intersection of arts and technology, showcasing how various forms of media are exploring AI's implications. For a community tracking AI developments, this signifies the importance of integrating diverse perspectives and voices into the conversation.",
+      "summary_provenance": {
+        "model": "openai/gpt-4o-mini",
+        "generated": "2026-12-14",
         "kind": "machine-generated"
       }
     }
