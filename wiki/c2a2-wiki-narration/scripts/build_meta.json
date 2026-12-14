@@ -1,19 +1,19 @@
 {
   "agent_actor_nodes": 28,
   "agent_data": true,
-  "bytes": 80455743,
+  "bytes": 81491052,
   "flow": 56,
-  "links": 225238,
-  "nodes": 6371,
+  "links": 230065,
+  "nodes": 6406,
   "nodes_by_group": {
     "agent-activity": 28,
     "agents": 33,
-    "architecture": 4083,
+    "architecture": 4100,
     "deferred": 3,
     "flags": 7,
-    "inbox": 1296,
+    "inbox": 1308,
     "master": 5,
-    "review": 105,
+    "review": 111,
     "root": 89,
     "sessions": 1,
     "summa": 619,
@@ -36,7 +36,7 @@
     "traditions/wright": 2
   },
   "projected": 309,
-  "substrate_kept": 6880,
+  "substrate_kept": 6916,
   "substrate_skipped": 6,
   "summa_nodes": 619
 }
