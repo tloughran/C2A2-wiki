@@ -2836,3 +2836,10 @@ Phase 2: Wright + Rohr carded by Sunday specialists (PROP-2026-12-13-001..003); 
 
 ### 2026-12-13 second orchestrator firing (04:37 local, verification only)
 Fired ~1 min after the primary run finished (PROCESSED_LOG, master, review_log, level2 stream all 04:36); quiet through 04:38:29 before writing this line. No pipeline writes by this firing: the only [C2A2-review-decision] thread in range (1a2665e77eccb10e) was already applied 12-12 and stored in provenance; review/2026-12-13_review.html present (54 KB); review_log.html address-clean (0 matches). No new proposals, no second Gmail draft, no git.
+
+### 2026-12-14 orchestrator run (Monday)
+No [C2A2-review-decision] email found (search: unread or newer_than:2d returned none); no moves, no archive file. 0 files ingested, 0 triplets; legacy unlogged backlog left under standing deferral.
+Phase 2: Levin + Friston carded by Monday specialists (PROP-2026-12-14-001..004); Hoffman, Kastrup, Stump searched, 0 orchestrator proposals. Pending: 9 (PROP-2026-12-12-001..002, PROP-2026-12-13-001..003, PROP-2026-12-14-001..004) -> review/2026-12-14_review.html (opened). Gmail draft r-8556683210935246969. No review page older than 3 days. 5.5 OK address-clean (cards 673, responses 36, 38 scrubbed, triplets 1308); 5.6 OK 2231 signals / 93 pairs / span to 2026-12-11, stale_days 3 (no WARN). Network 1308 PRS / 190 CROSS / 125 FINDING. Phase 6: no git.
+
+### 2026-12-14 second orchestrator firing (04:37 local, verification only)
+Fired ~1 min after the primary run finished (PROCESSED_LOG 04:36:25, master 04:36:05, review_log 04:35:53, level2 stream 04:35:54, review page 04:35:45); quiet through 04:38:15 before writing this line. No pipeline writes by this firing: Gmail search for [C2A2-review-decision] newer_than:2d returned none; pending still 9, all already on review/2026-12-14_review.html; no Phase 2 re-search (primary covered Levin/Friston via specialists plus Hoffman/Kastrup/Stump); no second Gmail draft, no review page reopen, no 5.5/5.6 rerun. Phase 6: no git.
