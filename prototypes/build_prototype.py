@@ -11,12 +11,25 @@ src = sys.argv[1] if len(sys.argv) > 1 else os.path.join(HERE, "signals_grown.js
 sig = json.load(open(src))
 out = sys.argv[2] if len(sys.argv) > 2 else os.path.join(HERE, "level2_signal_stream.html")
 
+# participants:begin signal-palette (generated from wiki/participants.json by scripts/sync_participants.py; do not hand-edit)
 PALETTE = {
- "Levin":"#C45B5B","Friston":"#5A8EAF","Hoffman":"#C08B3E","Kastrup":"#8B5DAB",
- "McGilchrist":"#3D9E89","Hawkins":"#B87D3E","Wolfram":"#4A5E6D","Carroll":"#4E8A5E",
- "Arkani-Hamed":"#A85D3A","Fredrickson":"#C47A9A","Stump":"#A8923A","Rohr":"#9A7A5A",
- "Wright":"#5A72A8","Loughran":"#4A8A7A",
+ "Levin":"#C45B5B",
+ "Friston":"#5A8EAF",
+ "Hoffman":"#C08B3E",
+ "Kastrup":"#8B5DAB",
+ "McGilchrist":"#3D9E89",
+ "Hawkins":"#B87D3E",
+ "Wolfram":"#4A5E6D",
+ "Carroll":"#4E8A5E",
+ "Arkani-Hamed":"#A85D3A",
+ "Fredrickson":"#C47A9A",
+ "Stump":"#A8923A",
+ "Rohr":"#9A7A5A",
+ "Wright":"#5A72A8",
+ "Loughran":"#4A8A7A",
+ "MacIntyre":"#7A6B8A",
 }
+# participants:end signal-palette
 
 data_json = json.dumps(sig, separators=(",",":"))
 palette_json = json.dumps(PALETTE)

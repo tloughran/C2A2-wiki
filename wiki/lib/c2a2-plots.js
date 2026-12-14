@@ -29,9 +29,12 @@
   var SN = SRC.nodes, SL = SRC.links;
   function act(){ return SRC.active ? SRC.active() : null; }
   function sinceOf(){ return SRC.since ? (SRC.since() || '') : ''; }
+  // participants:begin plots-roster (generated from wiki/participants.json by scripts/sync_participants.py; do not hand-edit)
   var O=["levin","friston","hoffman","kastrup","mcgilchrist","hawkins","wolfram","carroll","arkanihamed","fredrickson","stump","rohr","wright","loughran","macintyre"];
   var TN=["Levin","Friston","Hoffman","Kastrup","McGilchrist","Hawkins","Wolfram","Carroll","Arkani-Hamed","Fredrickson","Stump","Rohr","Wright","Loughran","MacIntyre"];
-  var P=O.map(function(t){return new RegExp('(?<![a-z])('+(t==='arkanihamed'?'arkanihamed|arkani-hamed|arkani_hamed':t)+')(?![a-z])');});
+  var PAT=["levin","friston","hoffman","kastrup","mcgilchrist","hawkins","wolfram","carroll","arkanihamed|arkani-hamed|arkani_hamed","fredrickson","stump","rohr","wright","loughran","macintyre"];
+  // participants:end plots-roster
+  var P=PAT.map(function(t){return new RegExp('(?<![a-z])('+t+')(?![a-z])');});
   function thOf(str){ var k=[]; str=(str||'').toLowerCase(); P.forEach(function(p,i){ if(p.test(str)) k.push(i); }); return k; }
   function thN(n){ if(n._th) return n._th; var k=thOf(n.id); var g=n.group||''; O.forEach(function(t,i){ if(g==='traditions/'+t && k.indexOf(i)<0) k.push(i); }); n._th=k; return k; }
   function ekind(e){ return e.layer ? ('layer:'+e.layer) : (e.type||'reference'); }

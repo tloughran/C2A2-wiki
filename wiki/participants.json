@@ -1,0 +1,35 @@
+{
+  "_meta": {
+    "purpose": "Single source of truth for the C2A2 thinker roster (Pathway 28, Single-Source Participant Registration). Every roster block marked 'participants:begin' / 'participants:end' in the repo is generated from this file by scripts/sync_participants.py. Edit here, run the sync, never hand-edit a marked block.",
+    "fields": {
+      "key": "folder name under wiki/traditions/ and the id every surface uses",
+      "name": "short display name (surname)",
+      "full_names": "full-name spellings, first one canonical",
+      "aliases": "extra spellings of the key that text matchers should accept",
+      "color": "muted palette color (CLAUDE.md)",
+      "color_on_dark": "optional lighter variant used on dark-background pages",
+      "discipline": "primary discipline (PRS 3D and Sociogram discipline axis)",
+      "surname_is_common_word": "true when the surname is an ordinary English word, so matchers must use full names, never the bare surname",
+      "active": "false = registered in advance but not yet shown anywhere; flip to true when traditions/<key>/ exists"
+    },
+    "updated": "2026-12-14"
+  },
+  "participants": [
+    {"key": "levin",       "name": "Levin",        "full_names": ["Michael Levin"],                       "color": "#C45B5B", "discipline": "Developmental Biology",      "active": true},
+    {"key": "friston",     "name": "Friston",      "full_names": ["Karl Friston"],                        "color": "#5A8EAF", "discipline": "Computational Neuroscience", "active": true},
+    {"key": "hoffman",     "name": "Hoffman",      "full_names": ["Donald Hoffman"],                      "color": "#C08B3E", "discipline": "Cognitive Science",          "active": true},
+    {"key": "kastrup",     "name": "Kastrup",      "full_names": ["Bernardo Kastrup"],                    "color": "#8B5DAB", "discipline": "Philosophy of Mind",         "active": true},
+    {"key": "mcgilchrist", "name": "McGilchrist",  "full_names": ["Iain McGilchrist"],                    "color": "#3D9E89", "discipline": "Neuropsychiatry",            "active": true},
+    {"key": "hawkins",     "name": "Hawkins",      "full_names": ["Jeff Hawkins"],                        "color": "#B87D3E", "discipline": "Computational Neuroscience", "active": true},
+    {"key": "wolfram",     "name": "Wolfram",      "full_names": ["Stephen Wolfram", "Steven Wolfram"],   "color": "#4A5E6D", "color_on_dark": "#8aa0b0", "discipline": "Mathematical Physics", "active": true},
+    {"key": "carroll",     "name": "Carroll",      "full_names": ["Sean Carroll"],                        "color": "#4E8A5E", "discipline": "Theoretical Physics",        "active": true},
+    {"key": "arkanihamed", "name": "Arkani-Hamed", "full_names": ["Nima Arkani-Hamed"], "aliases": ["arkani-hamed", "arkani_hamed"], "color": "#A85D3A", "discipline": "Theoretical Physics", "active": true},
+    {"key": "fredrickson", "name": "Fredrickson",  "full_names": ["Barbara Fredrickson"],                 "color": "#C47A9A", "discipline": "Positive Psychology",        "active": true},
+    {"key": "stump",       "name": "Stump",        "full_names": ["Eleonore Stump"],                      "color": "#A8923A", "discipline": "Analytic Theology",          "active": true},
+    {"key": "macintyre",   "name": "MacIntyre",    "full_names": ["Alasdair MacIntyre"],                  "color": "#7A6B8A", "color_on_dark": "#b0a0c0", "discipline": "Moral Philosophy", "active": true},
+    {"key": "rohr",        "name": "Rohr",         "full_names": ["Richard Rohr"],                        "color": "#9A7A5A", "discipline": "Contemplative Theology",     "active": true},
+    {"key": "wright",      "name": "Wright",       "full_names": ["N.T. Wright", "NT Wright", "N. T. Wright"], "color": "#5A72A8", "color_on_dark": "#7e8fc0", "discipline": "Historical Theology", "active": true},
+    {"key": "loughran",    "name": "Loughran",     "full_names": ["Tom Loughran", "Thomas Loughran"],     "color": "#4A8A7A", "discipline": "Systems Integration",        "active": true},
+    {"key": "fields",      "name": "Fields",       "full_names": ["Chris Fields", "Christopher Fields"],  "color": "#7C8F3E", "discipline": "Information Physics", "surname_is_common_word": true, "active": false}
+  ]
+}

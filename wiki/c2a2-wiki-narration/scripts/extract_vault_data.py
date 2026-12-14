@@ -102,6 +102,7 @@ def extract_references(content):
 # Lastname → tradition wiki path. The bridge between architectural prose mentions
 # and the canonical thinker page. Update this table when a new tradition is added.
 THINKER_PATHS = {
+    # participants:begin vault-paths (generated from wiki/participants.json by scripts/sync_participants.py; do not hand-edit)
     "Levin":         "traditions/levin/wiki.md",
     "Friston":       "traditions/friston/wiki.md",
     "Hoffman":       "traditions/hoffman/wiki.md",
@@ -117,8 +118,18 @@ THINKER_PATHS = {
     "Rohr":          "traditions/rohr/wiki.md",
     "Wright":        "traditions/wright/wiki.md",
     "Loughran":      "traditions/loughran/wiki.md",
+    # participants:end vault-paths
 }
 
+
+# Surnames that are also ordinary words (e.g. "Fields") would match all over
+# the vault under whole-word surname matching; these thinkers match by the
+# pattern given here instead.
+THINKER_MENTION_PATTERNS = {
+    # participants:begin vault-mention-patterns (generated from wiki/participants.json by scripts/sync_participants.py; do not hand-edit)
+
+    # participants:end vault-mention-patterns
+}
 
 def truncate_at_boundary(text, max_chars):
     """Sentence-aware (then word-aware) truncation. Mirrors the JS helper used
@@ -188,7 +199,8 @@ def extract_thinker_mentions(content):
     architecture files use ASSUMPTION/PRESUMPTION/DECISION/etc."""
     mentioned = []
     for surname, path in THINKER_PATHS.items():
-        if re.search(r'\b' + re.escape(surname) + r'\b', content):
+        pattern = THINKER_MENTION_PATTERNS.get(surname, r'\b' + re.escape(surname) + r'\b')
+        if re.search(pattern, content):
             mentioned.append(path)
     return sorted(set(mentioned))
 
@@ -598,8 +610,9 @@ def _bridge_class(source_fp, target_fp):
 # Alternate spellings a human might bracket. Keys resolve through THINKER_PATHS,
 # so this table only has to carry forms that are NOT the bare surname.
 THINKER_ALIASES = {
-    "Karl Friston": "Friston",
+    # participants:begin vault-aliases (generated from wiki/participants.json by scripts/sync_participants.py; do not hand-edit)
     "Michael Levin": "Levin",
+    "Karl Friston": "Friston",
     "Donald Hoffman": "Hoffman",
     "Bernardo Kastrup": "Kastrup",
     "Iain McGilchrist": "McGilchrist",
@@ -610,12 +623,14 @@ THINKER_ALIASES = {
     "Nima Arkani-Hamed": "Arkani-Hamed",
     "Barbara Fredrickson": "Fredrickson",
     "Eleonore Stump": "Stump",
+    "Alasdair MacIntyre": "MacIntyre",
     "Richard Rohr": "Rohr",
     "N.T. Wright": "Wright",
     "NT Wright": "Wright",
-    "Alasdair MacIntyre": "MacIntyre",
+    "N. T. Wright": "Wright",
     "Tom Loughran": "Loughran",
     "Thomas Loughran": "Loughran",
+    # participants:end vault-aliases
 }
 
 

@@ -60,21 +60,23 @@ COLORS = {
     # checkbox and a bright, hub-sized node instead of a grey dot lost in 'root'.
     # No vault directory maps here via get_group; it's assigned in the node loop.
     'tradition-index': '#F2D43F',
-    'traditions/levin':       '#C45B5B',
-    'traditions/friston':     '#5A8EAF',
-    'traditions/hoffman':     '#C08B3E',
-    'traditions/kastrup':     '#8B5DAB',
-    'traditions/mcgilchrist': '#3D9E89',
-    'traditions/hawkins':     '#B87D3E',
-    'traditions/wolfram':     '#4A5E6D',
-    'traditions/carroll':     '#4E8A5E',
-    'traditions/arkanihamed': '#A85D3A',
-    'traditions/fredrickson': '#C47A9A',
-    'traditions/stump':       '#A8923A',
-    'traditions/macintyre':   '#7A6B8A',
-    'traditions/rohr':        '#9A7A5A',
-    'traditions/wright':      '#5A72A8',
-    'traditions/loughran':    '#4A8A7A',
+    # participants:begin sociogram-colors (generated from wiki/participants.json by scripts/sync_participants.py; do not hand-edit)
+    'traditions/levin':        '#C45B5B',
+    'traditions/friston':      '#5A8EAF',
+    'traditions/hoffman':      '#C08B3E',
+    'traditions/kastrup':      '#8B5DAB',
+    'traditions/mcgilchrist':  '#3D9E89',
+    'traditions/hawkins':      '#B87D3E',
+    'traditions/wolfram':      '#4A5E6D',
+    'traditions/carroll':      '#4E8A5E',
+    'traditions/arkanihamed':  '#A85D3A',
+    'traditions/fredrickson':  '#C47A9A',
+    'traditions/stump':        '#A8923A',
+    'traditions/macintyre':    '#7A6B8A',
+    'traditions/rohr':         '#9A7A5A',
+    'traditions/wright':       '#5A72A8',
+    'traditions/loughran':     '#4A8A7A',
+    # participants:end sociogram-colors
 }
 
 # Canonical labels for filter rows. Falls back to title-casing the path tail
@@ -91,9 +93,11 @@ LABEL_OVERRIDES = {
     # read as "Agent identity"; the runtime actors live in "Agent activity".
     'agents':                 'Agent identity',
     'agent-activity':         'Agent activity',
-    'traditions/mcgilchrist': 'McGilchrist',
-    'traditions/macintyre':   'MacIntyre',
-    'traditions/arkanihamed': 'Arkani-Hamed',
+    # participants:begin sociogram-labels (generated from wiki/participants.json by scripts/sync_participants.py; do not hand-edit)
+    'traditions/mcgilchrist':  'McGilchrist',
+    'traditions/arkanihamed':  'Arkani-Hamed',
+    'traditions/macintyre':    'MacIntyre',
+    # participants:end sociogram-labels
 }
 
 
@@ -1223,6 +1227,7 @@ var layoutMode = 'discipline-year';
 
 // Mirror the THINKER_DISC table from prs_3d.html so the Sociogram can compute
 // X-targets for tradition files. Update both tables together when adding a tradition.
+// participants:begin sociogram-disc (generated from wiki/participants.json by scripts/sync_participants.py; do not hand-edit)
 var THINKER_DISC = {
   levin:        'Developmental Biology',
   friston:      'Computational Neuroscience',
@@ -1247,6 +1252,7 @@ var DISCIPLINES = [
   'Philosophy of Mind', 'Positive Psychology', 'Systems Integration',
   'Theoretical Physics',
 ];
+// participants:end sociogram-disc
 
 // ── MARKDOWN RENDERER ──
 function renderMarkdown(md) {

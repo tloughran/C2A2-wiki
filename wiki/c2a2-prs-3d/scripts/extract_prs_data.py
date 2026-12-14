@@ -30,31 +30,65 @@ import unicodedata
 # NOTE: these three maps are preserved verbatim from the prior prs_3d.html so the
 # discipline-wedge layout and colors stay identical across regenerations.
 THINKER_COLORS = {
-    "levin": "#C45B5B", "friston": "#5A8EAF", "hoffman": "#C08B3E",
-    "kastrup": "#8B5DAB", "mcgilchrist": "#3D9E89", "hawkins": "#B87D3E",
-    "wolfram": "#4A5E6D", "carroll": "#4E8A5E", "arkanihamed": "#A85D3A",
-    "fredrickson": "#C47A9A", "stump": "#A8923A", "rohr": "#9A7A5A",
-    "wright": "#5A72A8", "macintyre": "#7A6B8A", "loughran": "#4A8A7A",
+    # participants:begin prs3d-colors (generated from wiki/participants.json by scripts/sync_participants.py; do not hand-edit)
+    "levin": "#C45B5B",
+    "friston": "#5A8EAF",
+    "hoffman": "#C08B3E",
+    "kastrup": "#8B5DAB",
+    "mcgilchrist": "#3D9E89",
+    "hawkins": "#B87D3E",
+    "wolfram": "#4A5E6D",
+    "carroll": "#4E8A5E",
+    "arkanihamed": "#A85D3A",
+    "fredrickson": "#C47A9A",
+    "stump": "#A8923A",
+    "rohr": "#9A7A5A",
+    "wright": "#5A72A8",
+    "macintyre": "#7A6B8A",
+    "loughran": "#4A8A7A",
+    # participants:end prs3d-colors
     "master": "#C9A84C",
 }
 THINKER_DISPLAY = {
-    "levin": "Levin", "friston": "Friston", "hoffman": "Hoffman",
-    "kastrup": "Kastrup", "mcgilchrist": "McGilchrist", "hawkins": "Hawkins",
-    "wolfram": "Wolfram", "carroll": "Carroll", "arkanihamed": "Arkani-Hamed",
-    "fredrickson": "Fredrickson", "stump": "Stump", "rohr": "Rohr",
-    "wright": "Wright", "macintyre": "MacIntyre", "loughran": "Loughran",
+    # participants:begin prs3d-display (generated from wiki/participants.json by scripts/sync_participants.py; do not hand-edit)
+    "levin": "Levin",
+    "friston": "Friston",
+    "hoffman": "Hoffman",
+    "kastrup": "Kastrup",
+    "mcgilchrist": "McGilchrist",
+    "hawkins": "Hawkins",
+    "wolfram": "Wolfram",
+    "carroll": "Carroll",
+    "arkanihamed": "Arkani-Hamed",
+    "fredrickson": "Fredrickson",
+    "stump": "Stump",
+    "rohr": "Rohr",
+    "wright": "Wright",
+    "macintyre": "MacIntyre",
+    "loughran": "Loughran",
+    # participants:end prs3d-display
     "master": "C2A2 Master",
 }
 # Primary discipline per tradition (drives the Disciplines cut-axis).
 THINKER_DISC = {
-    "levin": "Developmental Biology", "friston": "Computational Neuroscience",
-    "hoffman": "Cognitive Science", "kastrup": "Philosophy of Mind",
-    "mcgilchrist": "Neuropsychiatry", "hawkins": "Computational Neuroscience",
-    "wolfram": "Mathematical Physics", "carroll": "Theoretical Physics",
-    "arkanihamed": "Theoretical Physics", "fredrickson": "Positive Psychology",
-    "stump": "Analytic Theology", "rohr": "Contemplative Theology",
-    "wright": "Historical Theology", "macintyre": "Moral Philosophy",
-    "loughran": "Systems Integration", "master": "Systems Integration",
+    # participants:begin prs3d-disc (generated from wiki/participants.json by scripts/sync_participants.py; do not hand-edit)
+    "levin": "Developmental Biology",
+    "friston": "Computational Neuroscience",
+    "hoffman": "Cognitive Science",
+    "kastrup": "Philosophy of Mind",
+    "mcgilchrist": "Neuropsychiatry",
+    "hawkins": "Computational Neuroscience",
+    "wolfram": "Mathematical Physics",
+    "carroll": "Theoretical Physics",
+    "arkanihamed": "Theoretical Physics",
+    "fredrickson": "Positive Psychology",
+    "stump": "Analytic Theology",
+    "rohr": "Contemplative Theology",
+    "wright": "Historical Theology",
+    "macintyre": "Moral Philosophy",
+    "loughran": "Systems Integration",
+    # participants:end prs3d-disc
+    "master": "Systems Integration",
 }
 
 # Substrings that mark a cross-connection as a synergistic coil (a shared

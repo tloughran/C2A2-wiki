@@ -17,12 +17,27 @@ import json, re, sys, itertools, os
 VAULT = sys.argv[1] if len(sys.argv) > 1 else "."
 OUTDIR = sys.argv[2] if len(sys.argv) > 2 else os.path.dirname(os.path.abspath(__file__))
 
+# participants:begin signal-canon (generated from wiki/participants.json by scripts/sync_participants.py; do not hand-edit)
 CANON = {
-    "levin":"Levin","friston":"Friston","hoffman":"Hoffman","hawkins":"Hawkins",
-    "mcgilchrist":"McGilchrist","fredrickson":"Fredrickson","stump":"Stump",
-    "carroll":"Carroll","arkanihamed":"Arkani-Hamed","arkani-hamed":"Arkani-Hamed",
-    "wolfram":"Wolfram","kastrup":"Kastrup","rohr":"Rohr","wright":"Wright","loughran":"Loughran",
+    "levin":"Levin",
+    "friston":"Friston",
+    "hoffman":"Hoffman",
+    "kastrup":"Kastrup",
+    "mcgilchrist":"McGilchrist",
+    "hawkins":"Hawkins",
+    "wolfram":"Wolfram",
+    "carroll":"Carroll",
+    "arkanihamed":"Arkani-Hamed",
+    "arkani-hamed":"Arkani-Hamed",
+    "arkani_hamed":"Arkani-Hamed",
+    "fredrickson":"Fredrickson",
+    "stump":"Stump",
+    "rohr":"Rohr",
+    "wright":"Wright",
+    "macintyre":"MacIntyre",
+    "loughran":"Loughran",
 }
+# participants:end signal-canon
 DROP = {"c2a2","master","karpathy","c282"}  # not tradition nodes
 
 def canon(name):

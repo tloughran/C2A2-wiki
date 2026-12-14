@@ -431,10 +431,23 @@ main{padding:6px 26px 60px}
 .narr{margin:0 14px 12px} .narr>summary{cursor:pointer;color:var(--mut);font-size:12px}
 .resends{margin:14px 0;padding:12px 16px;background:var(--panel);border:1px solid var(--line);border-radius:8px;font-size:12px;color:var(--mut)}
 .resends code,.meta code{background:#0d0d14;padding:1px 5px;border-radius:4px;font-size:11px}
-.t-levin{color:#C45B5B}.t-friston{color:#5A8EAF}.t-hoffman{color:#C08B3E}.t-kastrup{color:#8B5DAB}
-.t-mcgilchrist{color:#3D9E89}.t-hawkins{color:#B87D3E}.t-wolfram{color:#8aa0b0}.t-carroll{color:#4E8A5E}
-.t-arkanihamed{color:#A85D3A}.t-fredrickson{color:#C47A9A}.t-stump{color:#A8923A}.t-rohr{color:#9A7A5A}
-.t-wright{color:#7e8fc0}.t-loughran{color:#4A8A7A}.t-macintyre{color:#b0a0c0}
+/* participants:begin review-css (generated from wiki/participants.json by scripts/sync_participants.py; do not hand-edit) */
+.t-levin{color:#C45B5B}
+.t-friston{color:#5A8EAF}
+.t-hoffman{color:#C08B3E}
+.t-kastrup{color:#8B5DAB}
+.t-mcgilchrist{color:#3D9E89}
+.t-hawkins{color:#B87D3E}
+.t-wolfram{color:#8aa0b0}
+.t-carroll{color:#4E8A5E}
+.t-arkanihamed{color:#A85D3A}
+.t-fredrickson{color:#C47A9A}
+.t-stump{color:#A8923A}
+.t-rohr{color:#9A7A5A}
+.t-wright{color:#7e8fc0}
+.t-loughran{color:#4A8A7A}
+.t-macintyre{color:#b0a0c0}
+/* participants:end review-css */
 .ptot{padding:10px 4px;color:var(--mut);font-size:13px}
 .phint{color:var(--mut);opacity:.8}
 .card>summary .x{color:var(--mut)}
