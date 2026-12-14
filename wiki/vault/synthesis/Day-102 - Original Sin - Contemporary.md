@@ -19,7 +19,7 @@ karpathy_wiki_sources:
   - "wiki/master/cross_program_index.md (CROSS-005 love as fundamental category, Fredrickson × Stump × Kastrup; CROSS-068 Stump × Levin × C2A2-core, hylomorphic united-something-or-other ↔ Levin collective intelligence ↔ MacIntyrean tradition-as-entity)"
 evidence_strength_summary: "Empirical: epigenetic and developmental inheritance of stress-response and attachment priors (broadly supported, mechanism mid-strength). Formal: collective-substance hylomorphism (Stump 2025 Maritain lecture, mid evidence). Theological: Wright on Romans 5 Adam-typology (high). Speculative: original sin as a tilt in mind-at-large's developmental defaults rather than a juridical inheritance."
 tags: [synthesis, day/102, theme/inheritance, theme/corporate-substance]
-last_qc_at: "2026-12-05T00:16:56"
+last_qc_at: "2026-12-13T02:18:50"
 last_qc_outcome: "rewrote"
 ---
 
@@ -70,7 +70,7 @@ The Q.82–83 locus is where the project's central claim about *individuation-by
 ## Bridges
 
 - *Stump PRS-14/15/16 — collective-substance hylomorphism* — the metaphysical anchor for humanity as a real composite through which inheritance can occur; non-metaphorical body-of-Christ reading; tradition-as-hylomorphic-entity. *(Formal; the 2025 Maritain lecture is the primary source. The register grades the three separately — PRS-14 High, PRS-15 Medium, PRS-16 Speculative — and the inheritance argument runs on PRS-14; PRS-15/16 are the extensions, not the load-bearing record.)*
-- *Levin morphogenetic teleology + Friston active inference + Fredrickson broaden-and-build* — the four empirical channels (genetic, epigenetic, bioelectric, affective-relational) by which the pre-volitional tilt is realized. *(Empirical, well-supported in their separate domains; their joint contribution is the testable claim.)*
+- *Levin PRS-01 + Fredrickson PRS-01, with Friston active inference* — the four empirical channels (genetic, epigenetic, bioelectric, affective-relational) by which the pre-volitional tilt is realized. *(Empirical, well-supported in their separate domains; their joint contribution is the testable claim.)*
 - *Kastrup PRS-02 — one undivided consciousness with multiple dissociated points of view* (`wiki/traditions/kastrup/prs_triplets.md`) — the mind-monist mechanism by which inherited perspective-limitation is transmitted *within* a single substrate rather than between separate substances; individuation just is dissociation. *(Metaphysical. The record itself is text-sourced and graded High; what is speculative is this day's application of it to intergenerational transmission, which the record does not address.)*
 - *Wright PRS-19 + PRS-20 on Adam* (`wiki/traditions/wright/prs_triplets.md`) — preserves universality without juridical-inheritance fiction: Genesis read as layered ancient narrative making a theological claim (PRS-19), Adam and Eve as a called pair on the Abraham/Sarah model (PRS-20). PRS-05 (salvation as incorporation into the people among whom God comes home) is what makes the response corporate rather than solitary. *(Scriptural-theological; PRS-19 and PRS-05 High, PRS-20 Medium-High.)*
 - *Rohr PRS-37 + PRS-02* (`wiki/traditions/rohr/prs_triplets.md`) — the two-halves-of-life frame with descent as its transition mechanism, on the order–disorder–reorder shape; reframes original sin as the structural starting condition of any perspective-limited agent rather than a juridical stain. *(Theological / spiritual; PRS-02 High, PRS-37 Medium — the transition-mechanism claim is the weaker of the two.)*

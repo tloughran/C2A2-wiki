@@ -16,7 +16,7 @@ fetch_path: youtube-transcript-api via bash sandbox
 synthesis: "[[Day-132 - Joy and Peace - Contemporary]]"
 fidelity_checked: true
 tags: [summa, day/132, pars/2, q/28-29]
-last_qc_at: "2026-11-27T08:19:02"
+last_qc_at: "2026-12-13T12:18:13"
 last_qc_outcome: "pass"
 ---
 

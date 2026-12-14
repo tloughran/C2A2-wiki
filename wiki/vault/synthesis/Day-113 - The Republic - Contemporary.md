@@ -18,7 +18,7 @@ karpathy_wiki_sources:
 mind_first_reframe: "Institutional design under perspective-limitation: distributed structures that integrate many limited perspectives lower variance and approximate the common good better than concentrated power, which presupposes a perspective-rich ruler who is empirically rare."
 central_theme_thread: "No single perspective can see the common good fully, so the loving-unity telos is approached in the social-institutional space by mixed structures that allow many limited perspectives to inform one another — the Trinitarian relational archetype, instantiated politically."
 evidence_strength_summary: "Empirical: institutional-design work in political science and public choice on diffused power; psychology on cognitive limits of single rulers. Formal: mechanism-design and multi-agent inference. Theological: covenant-political theology. Hard: herem texts deserve theological work beyond what the host's harmonization supplies."
-last_qc_at: "2026-12-04T22:18:07"
+last_qc_at: "2026-12-12T22:18:57"
 last_qc_outcome: "rewrote"
 tags: [synthesis, day/113, theme/mixed-form, theme/institutional-design]
 ---
@@ -41,7 +41,7 @@ The shared problem: how to organize *coercive* authority within a community such
 
 ## Resource: distributed inference, hemispheric integration, computational irreducibility, mechanism-design under bounded rationality
 
-**Friston's active inference at the multi-agent level** (PRS-56 in the Friston-tradition wiki, collective intelligence derived from belief sharing, Confidence High; PRS-22, the group-level Markov blanket, High): when many agents are doing inference about a shared world, *combining their inferences* — under appropriate weighting — produces a better estimate than any single agent's inference. This is the mathematical foundation of the wisdom-of-crowds insight that Aquinas's mixed-form argument independently arrives at. Distributed inference is *not* mere democracy; it requires structured aggregation (an *aristocracy of virtue* in Aquinas's frame) plus broad participation (the *democratic* element) plus executive coherence (the *kingdom* element).
+**Friston's active inference at the multi-agent level** (PRS-56 in the Friston-tradition wiki, collective intelligence derived from belief sharing, Confidence High; PRS-22, the group-level Markov blanket, High): when many agents are doing inference about a shared world, *combining their inferences* — under appropriate weighting — produces a better estimate than any single agent's inference. This is the formal basis of the wisdom-of-crowds insight, which Aquinas's mixed-form argument anticipates by a different route (the political read-across is the commentary's). Distributed inference is *not* mere democracy; it requires structured aggregation (an *aristocracy of virtue* in Aquinas's frame) plus broad participation (the *democratic* element) plus executive coherence (the *kingdom* element).
 
 **McGilchrist's hemispheric asymmetry** (PRS-01 in the McGilchrist-tradition wiki, hemispheric asymmetry and cultural impoverishment, High; PRS-07, division restored to its subordination under integration, High): McGilchrist's work suggests cultures dominated by left-hemispheric cognition produce centralized, decontextualized, abstraction-loving institutional forms; cultures with healthier right-hemispheric integration produce more relational, embedded, distributed forms. Q.105 a.1's mixed form is the institutional analog of McGilchrist's "balanced asymmetry" — the right hemisphere as master (the integrating, relational orientation toward the common good) using the left hemisphere as servant (the rule-following, executive, propositional structure that makes the integration actionable).
 
@@ -53,7 +53,7 @@ The shared problem: how to organize *coercive* authority within a community such
 
 ## Solution (proposed, speculative)
 
-The mixed-form-best argument is a theorem about *institutional design under perspective-limitation*. Concentrated power presupposes a perspective-rich ruler; perspective-richness is rare; therefore distributed structures that integrate multiple limited perspectives produce more reliable common-good outcomes.
+The mixed-form-best argument reads, on this proposal, as a claim about *institutional design under perspective-limitation*. Concentrated power presupposes a perspective-rich ruler; perspective-richness is rare; therefore distributed structures that integrate multiple limited perspectives produce more reliable common-good outcomes.
 
 The judicial precepts of the Old Law were a *specific* such design — the design appropriate to Israel as a covenanted theocracy under direct revelation. With the covenant transition, the *specific* design ceased; the *structural insight* (perspective-distribution under coordination) continued and continues.
 
@@ -84,7 +84,7 @@ The judicial precepts of the Old Law were a *specific* such design — the desig
 
 The central theme attaches sharply here. *Perspective-limitation* is the empirical reality that institutional design must accommodate. No single ruler has the perspective to see the common good fully; concentrated power on a single perspective is therefore high-variance; distributed structures that integrate many limited perspectives reduce variance and increase mean alignment with the common good.
 
-This is the central-theme claim in its political-theological form: *the loving-unity telos is approached, in the social-institutional space, by structures that allow many limited perspectives to inform one another*. The covenanted community Wright describes is precisely this structure at the theological level: many tribes, many gifts, many specific vocations, integrated under the one Lord. The Trinitarian formal structure (one God in three persons related by love) is the metaphysical archetype the mixed-form approximates institutionally.
+This is the central-theme claim in its political-theological form: *the loving-unity telos is approached, in the social-institutional space, by structures that allow many limited perspectives to inform one another*. The covenanted community Wright describes can be read as this structure at the theological level (the commentary's reading): many tribes, many gifts, many specific vocations, integrated under the one Lord. The Trinitarian formal structure (one God in three persons related by love) is the metaphysical archetype the mixed-form approximates institutionally.
 
 "We work out our salvation in fear and trembling" attaches here to the recognition that *our institutional designs are themselves perspective-limited*. The community designing its mixed-form is doing so under the same conditions that make the mixed-form necessary. The work is iterative, error-prone, requires humility, and requires the import of perspective-broadening signals (revelation, mentors, diversity of voices) that the community cannot generate from within.
 
@@ -100,7 +100,7 @@ This is the central-theme claim in its political-theological form: *the loving-u
 
 ## Where this leaves us
 
-Tomorrow (Day 114, Q.106-107) makes the central pivot of the entire treatise: from law-as-text to law-as-Spirit. The contemporary reading must hold the metaphysical claim that the *new law is principally not text but person* — the indwelling Spirit as the principle of fulfillment-in-charity. This is precisely the threshold the central-theme reading has been pointing toward: the import of perspective-broadening priors that the agent cannot generate from within. Open thread: how does the synthesis hold the radical interiority claim of Q.106 a.1 (new law as inscribed-on-heart by the Spirit) alongside the recognition that the New Law also has external/written/communal-practice dimensions (sacraments, scripture, ecclesial life)? The integrated reading is that the *interior* operation requires the *exterior* practices as its training ground.
+Tomorrow (Day 114, Q.106-107) makes the central pivot of the entire treatise: from law-as-text to law-as-Spirit. The contemporary reading must hold the metaphysical claim that the *new law is principally not text but person* — the indwelling Spirit as the principle of fulfillment-in-charity. This is the threshold the central-theme reading has been pointing toward: the import of perspective-broadening priors that the agent cannot generate from within. Open thread: how does the synthesis hold the radical interiority claim of Q.106 a.1 (new law as inscribed-on-heart by the Spirit) alongside the recognition that the New Law also has external/written/communal-practice dimensions (sacraments, scripture, ecclesial life)? The integrated reading is that the *interior* operation requires the *exterior* practices as its training ground.
 
 ---
 **Related tradition records** (auto-linked 2026-06-11): [[traditions/wolfram/prs_triplets|Wolfram PRS]]

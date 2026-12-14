@@ -16,7 +16,7 @@ fetch_path: youtube-transcript-api via bash sandbox
 synthesis: "[[Day-117 - Justification - Contemporary]]"
 fidelity_checked: true
 tags: [summa, day/117, pars/I-II, q/112-113]
-last_qc_at: "2026-11-27T00:17:23"
+last_qc_at: "2026-12-13T04:17:09"
 last_qc_outcome: "pass"
 ---
 
