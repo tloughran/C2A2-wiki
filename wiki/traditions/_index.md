@@ -1,6 +1,6 @@
 # Tradition Index
 
-Entry point to all 15 thinker-tradition wikis in the C2A2 program. Each links to
+Entry point to all the thinker-tradition wikis in the C2A2 program. Each links to
 that tradition's maintained hub page (`wiki.md`). Created 2026-06-23 to reconnect
 the tradition hubs into the wikilink graph.
 
@@ -8,6 +8,7 @@ the tradition hubs into the wikilink graph.
 
 - [[traditions/arkanihamed/wiki|Nima Arkani-Hamed]]
 - [[traditions/carroll/wiki|Sean Carroll]]
+- [[traditions/fields/wiki|Chris Fields]]
 - [[traditions/fredrickson/wiki|Barbara Fredrickson]]
 - [[traditions/friston/wiki|Karl Friston]]
 - [[traditions/hawkins/wiki|Jeff Hawkins]]

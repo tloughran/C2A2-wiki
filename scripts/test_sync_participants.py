@@ -30,13 +30,13 @@ def check(cond, msg):
         FAILS.append(msg)
 
 
-def scratch_repo():
+def scratch_repo(parts):
     d = tempfile.mkdtemp(prefix="sync_participants_test_")
     for rel in {c[0] for c in sp.CONSUMERS}:
         os.makedirs(os.path.join(d, os.path.dirname(rel)), exist_ok=True)
         shutil.copy(os.path.join(ROOT, rel), os.path.join(d, rel))
     trad = os.path.join(d, "wiki", "traditions")
-    for p in sp.load_manifest():
+    for p in parts:
         if p.get("active"):
             os.makedirs(os.path.join(trad, p["key"]))
             open(os.path.join(trad, p["key"], "wiki.md"), "w").close()
@@ -55,17 +55,22 @@ def main():
     check(sp.sync(parts, check=True) == [], "no stale blocks in the real repo")
     check(sp.roster_problems(parts) == [], "real traditions/ folders match the manifest")
 
+    # Baseline for the scratch tests: the manifest with Fields switched off,
+    # so his activation can be exercised whether or not he is live today.
+    base = copy.deepcopy(parts)
+    next(p for p in base if p["key"] == "fields")["active"] = False
+
     print("a staged (inactive) participant appears on no surface")
-    d, trad = scratch_repo()
-    staged = [p for p in parts if not p.get("active")]
+    d, trad = scratch_repo(base)
+    staged = [p for p in base if not p.get("active")]
     check(len(staged) >= 1, "manifest has at least one staged entry (Fields)")
-    sp.sync(parts, root=d)
+    sp.sync(base, root=d)
     for p in staged:
         for rel in {c[0] for c in sp.CONSUMERS}:
             check(p["color"] not in read(d, rel), "%s color absent from %s" % (p["key"], rel))
 
     print("activating a participant is one flag, and every surface follows")
-    on = copy.deepcopy(parts)
+    on = copy.deepcopy(base)
     fields = next(p for p in on if p["key"] == "fields")
     fields["active"] = True
     os.makedirs(os.path.join(trad, "fields"))
@@ -85,7 +90,7 @@ def main():
     for name in ("sociogram", "prs3d", "plots", "vault_life"):
         keys = [p["key"] for p in sp.ordered(on, name)]
         check(keys[-1] == "fields", "%s order: Fields appended last, others unmoved" % name)
-        check(keys[:-1] == [p["key"] for p in sp.ordered(parts, name)], "%s order unchanged for existing 15" % name)
+        check(keys[:-1] == [p["key"] for p in sp.ordered(base, name)], "%s order unchanged for existing 15" % name)
 
     print("a common-word surname is matched by full name, not bare word")
     pats = {p["key"]: sp.match_pattern(p) for p in on}
@@ -100,15 +105,15 @@ def main():
 
     print("the check fails loud")
     open(os.path.join(d, "prototypes", "build_prototype.py"), "a").close()
-    check(sp.sync(parts, root=d, check=True) != [], "stale blocks reported after the manifest changes")
+    check(sp.sync(base, root=d, check=True) != [], "stale blocks reported after the manifest changes")
     os.makedirs(os.path.join(trad, "newthinker"))
-    probs = sp.roster_problems(parts, traditions=trad)
+    probs = sp.roster_problems(base, traditions=trad)
     check(any("newthinker" in p for p in probs), "a folder with no manifest entry is reported")
     gone = copy.deepcopy(on)
     gone.append(dict(fields, key="ghost", color="#000001"))
     probs = sp.roster_problems(gone, traditions=trad)
     check(any("ghost" in p and "wiki.md" in p for p in probs), "an active entry with no folder is reported")
-    dup = copy.deepcopy(parts)
+    dup = copy.deepcopy(base)
     dup[1]["color"] = dup[0]["color"]
     check(any("share color" in p for p in sp.roster_problems(dup, traditions=trad)), "two thinkers sharing a color is reported")
 

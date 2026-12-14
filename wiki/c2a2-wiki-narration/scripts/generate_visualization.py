@@ -76,6 +76,7 @@ COLORS = {
     'traditions/rohr':         '#9A7A5A',
     'traditions/wright':       '#5A72A8',
     'traditions/loughran':     '#4A8A7A',
+    'traditions/fields':       '#7C8F3E',
     # participants:end sociogram-colors
 }
 
@@ -1244,13 +1245,14 @@ var THINKER_DISC = {
   wright:       'Historical Theology',
   macintyre:    'Moral Philosophy',
   loughran:     'Systems Integration',
+  fields:       'Information Physics',
 };
 var DISCIPLINES = [
   'Analytic Theology', 'Cognitive Science', 'Computational Neuroscience',
   'Contemplative Theology', 'Developmental Biology', 'Historical Theology',
-  'Mathematical Physics', 'Moral Philosophy', 'Neuropsychiatry',
-  'Philosophy of Mind', 'Positive Psychology', 'Systems Integration',
-  'Theoretical Physics',
+  'Information Physics', 'Mathematical Physics', 'Moral Philosophy',
+  'Neuropsychiatry', 'Philosophy of Mind', 'Positive Psychology',
+  'Systems Integration', 'Theoretical Physics',
 ];
 // participants:end sociogram-disc
 

@@ -447,6 +447,7 @@ main{padding:6px 26px 60px}
 .t-wright{color:#7e8fc0}
 .t-loughran{color:#4A8A7A}
 .t-macintyre{color:#b0a0c0}
+.t-fields{color:#7C8F3E}
 /* participants:end review-css */
 .ptot{padding:10px 4px;color:var(--mut);font-size:13px}
 .phint{color:var(--mut);opacity:.8}

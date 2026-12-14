@@ -1,7 +1,7 @@
 {
   "_comment": "Single source of truth for the Who's Who page (whos_who.html renders this at load). To grow the list, add an entry here — no HTML edit needed. 'section' groups the entry; 'order' sorts within a section. Descriptions are drawn from the tradition wikis (traditions/<key>/wiki.md Summary + Core claim) to avoid drift.",
   "sections": [
-    { "key": "traditions", "title": "The fifteen thinker-traditions", "note": "These are the figures you can filter by in the Sociogram's checkbox cuts. Everything deeper refers to them by last name." },
+    { "key": "traditions", "title": "The thinker-traditions", "note": "These are the figures you can filter by in the Sociogram's checkbox cuts. Everything deeper refers to them by last name." },
     { "key": "companions", "title": "Companion traditions & namesakes", "note": "Not checkbox traditions, but the figures the system is read against and built around." }
   ],
   "people": [
@@ -50,6 +50,9 @@
     { "name": "Loughran", "full": "Tom Loughran", "section": "traditions", "order": 15,
       "blurb": "Philosopher and physics educator at the University of Notre Dame, Tom built this C2A2 Wiki and Explorer on the model of accelerator/detector systems for high energy particle interactions.",
       "link": "https://linkedin.com/in/tloughran", "linkLabel": "linkedin.com/in/tloughran" },
+    { "name": "Fields", "full": "Chris Fields", "section": "traditions", "order": 16,
+      "blurb": "Biophysicist who treats the free-energy principle as an anthropic principle of physics: stable interaction with an environment, plus symmetry and least action, constrains biological form so tightly that evolution is left doing local search.",
+      "link": "https://chrisfieldsresearch.com/", "linkLabel": "chrisfieldsresearch.com" },
     { "name": "Aquinas", "full": "Thomas Aquinas", "section": "companions", "order": 1,
       "blurb": "The 13th-century theologian whose Summa Theologiae — its question-objection-respondeo engine for staging rival views — is the spine several programs are read against.",
       "link": "https://plato.stanford.edu/entries/aquinas/", "linkLabel": "Aquinas (Stanford Encyclopedia)" },

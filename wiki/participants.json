@@ -30,6 +30,6 @@
     {"key": "rohr",        "name": "Rohr",         "full_names": ["Richard Rohr"],                        "color": "#9A7A5A", "discipline": "Contemplative Theology",     "active": true},
     {"key": "wright",      "name": "Wright",       "full_names": ["N.T. Wright", "NT Wright", "N. T. Wright"], "color": "#5A72A8", "color_on_dark": "#7e8fc0", "discipline": "Historical Theology", "active": true},
     {"key": "loughran",    "name": "Loughran",     "full_names": ["Tom Loughran", "Thomas Loughran"],     "color": "#4A8A7A", "discipline": "Systems Integration",        "active": true},
-    {"key": "fields",      "name": "Fields",       "full_names": ["Chris Fields", "Christopher Fields"],  "color": "#7C8F3E", "discipline": "Information Physics", "surname_is_common_word": true, "active": false}
+    {"key": "fields",      "name": "Fields",       "full_names": ["Chris Fields", "Christopher Fields"],  "color": "#7C8F3E", "discipline": "Information Physics", "surname_is_common_word": true, "active": true}
   ]
 }

@@ -46,6 +46,7 @@ THINKER_COLORS = {
     "wright": "#5A72A8",
     "macintyre": "#7A6B8A",
     "loughran": "#4A8A7A",
+    "fields": "#7C8F3E",
     # participants:end prs3d-colors
     "master": "#C9A84C",
 }
@@ -66,6 +67,7 @@ THINKER_DISPLAY = {
     "wright": "Wright",
     "macintyre": "MacIntyre",
     "loughran": "Loughran",
+    "fields": "Fields",
     # participants:end prs3d-display
     "master": "C2A2 Master",
 }
@@ -87,6 +89,7 @@ THINKER_DISC = {
     "wright": "Historical Theology",
     "macintyre": "Moral Philosophy",
     "loughran": "Systems Integration",
+    "fields": "Information Physics",
     # participants:end prs3d-disc
     "master": "Systems Integration",
 }

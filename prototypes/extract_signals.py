@@ -36,6 +36,7 @@ CANON = {
     "wright":"Wright",
     "macintyre":"MacIntyre",
     "loughran":"Loughran",
+    "fields":"Fields",
 }
 # participants:end signal-canon
 DROP = {"c2a2","master","karpathy","c282"}  # not tradition nodes

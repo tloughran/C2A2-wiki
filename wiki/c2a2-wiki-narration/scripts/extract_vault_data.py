@@ -118,6 +118,7 @@ THINKER_PATHS = {
     "Rohr":          "traditions/rohr/wiki.md",
     "Wright":        "traditions/wright/wiki.md",
     "Loughran":      "traditions/loughran/wiki.md",
+    "Fields":        "traditions/fields/wiki.md",
     # participants:end vault-paths
 }
 
@@ -127,7 +128,7 @@ THINKER_PATHS = {
 # pattern given here instead.
 THINKER_MENTION_PATTERNS = {
     # participants:begin vault-mention-patterns (generated from wiki/participants.json by scripts/sync_participants.py; do not hand-edit)
-
+    "Fields": r"\b(?:Chris Fields|Christopher Fields)\b",
     # participants:end vault-mention-patterns
 }
 
@@ -630,6 +631,8 @@ THINKER_ALIASES = {
     "N. T. Wright": "Wright",
     "Tom Loughran": "Loughran",
     "Thomas Loughran": "Loughran",
+    "Chris Fields": "Fields",
+    "Christopher Fields": "Fields",
     # participants:end vault-aliases
 }
 

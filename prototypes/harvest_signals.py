@@ -19,7 +19,7 @@ manifest = json.load(open(manifest_p))
 existing = json.load(open(existing_p)) if os.path.exists(existing_p) else []
 
 # participants:begin signal-roster (generated from wiki/participants.json by scripts/sync_participants.py; do not hand-edit)
-ROSTER = {"arkanihamed":"Arkani-Hamed","carroll":"Carroll","fredrickson":"Fredrickson","friston":"Friston","hawkins":"Hawkins","hoffman":"Hoffman","kastrup":"Kastrup","levin":"Levin","loughran":"Loughran","macintyre":"MacIntyre","mcgilchrist":"McGilchrist","rohr":"Rohr","stump":"Stump","wolfram":"Wolfram","wright":"Wright"}
+ROSTER = {"arkanihamed":"Arkani-Hamed","carroll":"Carroll","fields":"Fields","fredrickson":"Fredrickson","friston":"Friston","hawkins":"Hawkins","hoffman":"Hoffman","kastrup":"Kastrup","levin":"Levin","loughran":"Loughran","macintyre":"MacIntyre","mcgilchrist":"McGilchrist","rohr":"Rohr","stump":"Stump","wolfram":"Wolfram","wright":"Wright"}
 # participants:end signal-roster
 # non-thinker targets that legitimately appear; recorded as flags, not pairs
 NONTRAD = {"c2a2","master","summa","paradigm","paradigmflags","c282","karpathy","aquinas","habash"}

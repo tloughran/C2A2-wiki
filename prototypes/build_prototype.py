@@ -28,6 +28,7 @@ PALETTE = {
  "Wright":"#5A72A8",
  "Loughran":"#4A8A7A",
  "MacIntyre":"#7A6B8A",
+ "Fields":"#7C8F3E",
 }
 # participants:end signal-palette
 
