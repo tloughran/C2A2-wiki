@@ -17,8 +17,8 @@ evidence_strength_summary: "The blanket formalism is formal, and the two records
 mind_first_reframe: "The general judgment is read as the limit case of mutual legibility — every Markov/trace blanket made transparent at once, so each agent's individuating interior becomes contained in and visible to every other perspective."
 central_theme_thread: "Bandwidth tracks union: the agent nearest the simple whole sees all limited perspectives at once because it sees them in the whole, while the agent still bound to its limitation reads them only serially on borrowed power — judgment is where perspective-containment becomes manifest."
 tags: [synthesis, day/301, theme/legibility-of-perspective]
-last_qc_at: "2026-12-06T08:18:48"
-last_qc_outcome: "pass"
+last_qc_at: "2026-12-14T10:17:05"
+last_qc_outcome: "rewrote"
 ---
 
 # Day 301 — General Judgement (Contemporary Parallel)
@@ -43,13 +43,13 @@ So *individuation-by-perspective-limitation* has, in this paradigm, a mechanism.
 
 The contemporary parallel reads the general judgment as the **limit case of mutual legibility**: every blanket made transparent at once, every perspective contained in and visible to every other. With Aquinas, it keeps the claim that this disclosure is *for the manifestation of a whole* — the public vindication that makes each sentence intelligibly just, and so redounds to the glory of the whole rather than to anyone's shaming. Where it reframes: instead of a forensic courtroom, the parallel sees the asymptote of exactly the thing this project is built to study — what happens when agents become *richly informed about one another's perspectives*. Judgment, on this reading, is total mutual information.
 
-Honesty about evidence: the blanket formalism is genuinely well-developed (formal, and empirically anchored in Friston's neuroscience). That it could scale to *complete* transparency among all agents is not something the formalism delivers — that is a theological and frankly speculative extrapolation, and should be marked as such.
+Honesty about evidence: the blanket formalism is genuinely well-developed as a formalism (Friston PRS-07, Confidence High); its empirical anchoring is a separate question this commentary does not settle. That it could scale to *complete* transparency among all agents is not something the formalism delivers — that is a theological and frankly speculative extrapolation, and should be marked as such.
 
 ## The central-theme thread
 
 The most suggestive detail is Aquinas's asymmetry. The blessed (Q.87 a.3) see all merits and demerits "at the same time in an instant... in the Word"; the damned grasp them only successively, "in a very short time, the divine power coming to their aid" — but *from the outside*, not from any intrinsic gift. Bandwidth tracks union. The agent nearest to the simple whole sees all the limited perspectives at once because it sees them *in* the whole; the agent still bound to its own limitation must grind through them serially, on borrowed power.
 
-That is precisely the project's central claim. Conscious agents are individuated by the limitations of their perspective; when the limitations are removed the simple whole is seen, and every limited perspective is contained in it. Judgment is where that containment becomes manifest. And the reason the synthesis can still speak of "fear and trembling" (Phil 2:12) is Q.88 a.3's insistence that the hour is unknown: the computation toward loving unity runs under genuine resource-scarcity and genuine vigilance, "as a thief in the night."
+On this reading, that is the project's central claim. Conscious agents are individuated by the limitations of their perspective; when the limitations are removed the simple whole is seen, and every limited perspective is contained in it. Judgment is where that containment becomes manifest. And the reason the synthesis can still speak of "fear and trembling" (Phil 2:12) is Q.88 a.3's insistence that the hour is unknown: the computation toward loving unity runs under genuine resource-scarcity and genuine vigilance, "as a thief in the night."
 
 ## Bridges
 

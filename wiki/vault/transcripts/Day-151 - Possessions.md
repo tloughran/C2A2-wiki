@@ -16,7 +16,7 @@ length_tier: medium
 fidelity_checked: true
 synthesis: "[[Day-151 - Possessions - Contemporary]]"
 tags: [summa, day/151, pars/2, q/66]
-last_qc_at: "2026-11-27T20:16:44"
+last_qc_at: "2026-12-14T00:17:40"
 last_qc_outcome: "pass"
 ---
 

@@ -16,7 +16,7 @@ length_tier: short
 fidelity_checked: true
 synthesis: "[[Day-153 - Defending the Guilty - Contemporary]]"
 tags: [summa, day/153, pars/2, q/70]
-last_qc_at: "2026-11-27T20:16:44"
+last_qc_at: "2026-12-14T00:17:41"
 last_qc_outcome: "pass"
 ---
 

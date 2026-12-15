@@ -18,8 +18,8 @@ evidence_strength_summary: "Degrees-of-beatitude-by-charity read as differentiat
 mind_first_reframe: "Degrees of glory are read as the persistence of individuation into the end-state — each perspective fulfilled as itself by the precise charity that formed it — while the saints' relation to the damned is the seam where the synthesis diverges from Aquinas toward inclusion, since the loss of any perspective diminishes the whole rather than sweetening it."
 central_theme_thread: "Q.93 vindicates the theme — individuation is the very texture of beatitude, not its enemy; Q.94 is its hardest test, and because loving unity is the telos that contains every limited perspective, the synthesis parts company with Aquinas's rejoicing-in-punishment, holding the inclusive wager in fear and trembling."
 tags: [synthesis, day/304, theme/individuation-persists-in-glory]
-last_qc_at: "2026-12-06T10:17:20"
-last_qc_outcome: "pass"
+last_qc_at: "2026-12-14T12:16:58"
+last_qc_outcome: "rewrote"
 ---
 
 # Day 304 — Vision of the Damned (Contemporary Parallel)
@@ -36,7 +36,7 @@ The shared inquiry-problem is **whether differentiation survives perfection** �
 
 ## Resource
 
-On the first problem the resource is the network's convergent treatment of individuation. Tom's PRS-form record of Kastrup's work (PRS-02 in the Kastrup-tradition wiki) makes individuation real even within a single underlying mind; the open question of continuity (PRS-26) presses on whether a perspective's distinctness endures. Read with Aquinas's "mansions," this says: the formed character of a perspective — what it has loved, the charity that shaped it — is not erased at the end but *constitutes* the standpoint from which the whole is enjoyed. Differentiation by formed love is exactly the project's individuation-by-perspective. Fredrickson's program (PRS-01 isolation/disconnection; PRS-14 the conditions for positivity resonance) supplies the affective register: connection is graded, built, and real, never generic.
+On the first problem the resource is the network's convergent treatment of individuation. Tom's PRS-form record of Kastrup's work (PRS-02 in the Kastrup-tradition wiki) makes individuation real even within a single underlying mind; the open question of continuity (PRS-26) presses on whether a perspective's distinctness endures. Read with Aquinas's "mansions," this says: the formed character of a perspective — what it has loved, the charity that shaped it — is not erased at the end but *constitutes* the standpoint from which the whole is enjoyed. Differentiation by formed love is, on this commentary's reading, the project's individuation-by-perspective. Fredrickson's program (PRS-01 isolation/disconnection; PRS-14 the conditions for positivity resonance) supplies the affective register: connection is graded, built, and real, never generic.
 
 On the second problem the leading resource is contemplative-theological. Tom's PRS-form record of Rohr's work (PRS-7 in the Rohr-tradition wiki) makes relation ontologically basal — "salvation is conversion into the relational pattern, not an individual escape; *how do I get to heaven* is a question of the ego, not of the Trinity." And PRS-05 reframes limitation itself: the wound becomes the gift; the order is disorder-reorder, not disorder-discard. Wright's salvation-as-incorporation (PRS-05) and inaugurated eschatology (PRS-03) pull in the same direction: the end is a people coming home, a new creation, not a stadium where the saved watch the lost.
 

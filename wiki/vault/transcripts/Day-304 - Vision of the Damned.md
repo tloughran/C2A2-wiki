@@ -15,7 +15,7 @@ fetched_at: 2026-06-25
 fetch_path: youtube-transcript-api (bash sandbox)
 synthesis: "[[Day-304 - Vision of the Damned - Contemporary]]"
 fidelity_checked: true
-last_qc_at: "2026-11-28T08:17:19"
+last_qc_at: "2026-12-14T12:16:58"
 last_qc_outcome: "pass"
 tags: [summa, day/304, pars/supplement, q/93]
 ---
