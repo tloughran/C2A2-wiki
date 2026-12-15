@@ -1246,6 +1246,20 @@
   "source_date": "2026-04-08"
  },
  {
+  "a": "MacIntyre",
+  "b": "McGilchrist",
+  "date": "2026-04-08",
+  "strength": "Moderate",
+  "weight": 2.0,
+  "nature": "card resonance",
+  "source": "card",
+  "sid": "PROP-2026-04-08-006",
+  "card": "PROP-2026-04-08-006",
+  "text": "Tradition as form of life \u2014 The McIntyre connection (tradition as form of life, rationality as tradition-embedded) is direct and should be flagged to the master agent as high-value C2A2 integration point. [PROP-2026-04-08-006]",
+  "action": "",
+  "source_date": "2026-04-08"
+ },
+ {
   "a": "Friston",
   "b": "Hawkins",
   "date": "2026-04-09",
@@ -1704,6 +1718,20 @@
   "sid": "PROP-2026-04-13-009",
   "card": "PROP-2026-04-13-009",
   "text": "Suffering and social narrowing \u2014 Stump's account of suffering as a condition that can either isolate or drive toward deeper union finds an empirical analog here. Inflammation (a form of bodily suffering/stress) appears to narrow the circle of connection \u2014 but Stump would argue that this narrowing can be transcended through grace/virtue. [PROP-2026-04-13-009]",
+  "action": "",
+  "source_date": "2026-04-13"
+ },
+ {
+  "a": "Fredrickson",
+  "b": "MacIntyre",
+  "date": "2026-04-13",
+  "strength": "High",
+  "weight": 3.0,
+  "nature": "card resonance",
+  "source": "card",
+  "sid": "PROP-2026-04-13-008",
+  "card": "PROP-2026-04-13-008",
+  "text": "Tradition integrity and trust infrastructure \u2014 MacIntyre argues that traditions require shared practices that generate trust and mutual intelligibility. Fredrickson's finding that community trust is the mechanism for stranger-connection quality provides the empirical substrate for MacIntyre's philosophical claim \u2014 traditions that erode their trust infrastructure (through internal inequality, for e",
   "action": "",
   "source_date": "2026-04-13"
  },
@@ -2936,6 +2964,20 @@
   "sid": "",
   "card": "",
   "text": "Is Stump's narrative epistemology (second-personal knowing) structurally identical to McGilchrist's right-hemisphere knowing?",
+  "action": "Active",
+  "source_date": "2026-04-16"
+ },
+ {
+  "a": "MacIntyre",
+  "b": "Stump",
+  "date": "2026-04-16",
+  "strength": "Moderate",
+  "weight": 2.0,
+  "nature": "direct implementation \u2014 previous impossible now possible",
+  "source": "index",
+  "sid": "",
+  "card": "",
+  "text": "Is Stump's edited volume on biblical narratives (multi-tradition collaborative inquiry) a concrete implementation model for C2A2 methodology?",
   "action": "Active",
   "source_date": "2026-04-16"
  },

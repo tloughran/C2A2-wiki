@@ -1,21 +1,21 @@
 {
   "_meta": {
-    "generated": "2026-12-13T06:03:52.134940-05:00",
+    "generated": "2026-12-14T06:03:53.910305-05:00",
     "source": "openstory-db",
     "db_path": "/Users/tomloughran/Documents/Non-Claude Projects/OpenStory/data/open-story.db",
-    "db_mtime": "2026-12-13T05:10:51.206537",
+    "db_mtime": "2026-12-14T05:08:00.905076",
     "lanes": 33,
-    "total_runs": 5300,
+    "total_runs": 5317,
     "t_min": "2026-03-30T19:09:19.612Z",
-    "t_max": "2026-12-13T09:37:03.439Z",
-    "t_max_event": "2026-12-13T09:38:41.928Z",
+    "t_max": "2026-12-14T09:37:06.396Z",
+    "t_max_event": "2026-12-14T09:38:29.247Z",
     "note": "Prototype. Token data summed from event payloads in open-story.db (both pre/post 2026-04-07 token_usage paths). Thinking: the PRIMARY metric is 'thinking steps (count)' = number of message.assistant.thinking blocks, captured CONTINUOUSLY (every lane from its first run). Two other thinking figures appear in the tooltip but are NOT good headline metrics: 'chars retained' = plaintext length, which is STRIPPED (signature-only, empty) for the majority of agent runs, so it measures text-retention not reasoning; 'audit-tok' = system.thinking_tokens estimated_tokens_delta, audit-emitted and present only on a few June days. All bucketed by session start like every other metric. Yield = wikilinks/files added per day PLUS PRS-triplet yield (first-seen and articulated series) from wiki/ git history and the WS2 metric CSV (DECISION-058); PRS yield is LIVE, not 'still to come'. Cross-tradition signals/day (yield_signals) are counted from the dated Interactions Level-2 signal stream.",
     "signal_source": {
       "status": "ok",
       "records": 2231,
       "dated": 2231,
       "latest": "2026-12-11",
-      "stale_days": 2
+      "stale_days": 3
     }
   },
   "lanes": [
@@ -25,10 +25,10 @@
       "category": "interactive",
       "thinkers": [],
       "schedule": null,
-      "runs": 1118,
-      "out_total": 50270674,
-      "all_total": 9661164251,
-      "median_gap_h": 0.1,
+      "runs": 1122,
+      "out_total": 50834322,
+      "all_total": 9761867924,
+      "median_gap_h": 0.2,
       "rows": [
         {
           "sid": "f1179474-9910-4d0f-b71a-2089898e15fc",
@@ -12564,7 +12564,7 @@
           "sid": "97e09d55-22cd-45be-9e36-d1059ffa1149",
           "t": "2026-09-04T15:30:16.635Z",
           "dur_min": 139597.1,
-          "events": 308228,
+          "events": 311028,
           "in": 86,
           "out": 19783,
           "cache_read": 16195777,
@@ -15672,7 +15672,7 @@
           "sid": "02cc07fb-ef57-4923-8cf7-d43982f60485",
           "t": "2026-12-10T14:07:18.966Z",
           "dur_min": 1.2,
-          "events": 86,
+          "events": 91,
           "in": 30,
           "out": 8735,
           "cache_read": 1191328,
@@ -15681,6 +15681,62 @@
           "thinking_tokens": 0,
           "thinking_chars": 0,
           "thinking_blocks": 6
+        },
+        {
+          "sid": "faa43f01-fbbf-4eb6-bbf5-c404651b03ef",
+          "t": "2026-12-14T01:29:09.731Z",
+          "dur_min": 19.1,
+          "events": 100,
+          "in": 114,
+          "out": 64328,
+          "cache_read": 10749601,
+          "cache_creation": 441923,
+          "total": 11255966,
+          "thinking_tokens": 0,
+          "thinking_chars": 14920,
+          "thinking_blocks": 22
+        },
+        {
+          "sid": "5a2a884f-b952-4da3-90d1-16d2bd4c84f6",
+          "t": "2026-12-14T02:02:43.598Z",
+          "dur_min": 44.4,
+          "events": 274,
+          "in": 302,
+          "out": 211304,
+          "cache_read": 32714281,
+          "cache_creation": 587199,
+          "total": 33513086,
+          "thinking_tokens": 0,
+          "thinking_chars": 40728,
+          "thinking_blocks": 63
+        },
+        {
+          "sid": "1a4cca88-579f-479e-9569-b5ba9f900f08",
+          "t": "2026-12-14T04:49:26.975Z",
+          "dur_min": 54.7,
+          "events": 303,
+          "in": 378,
+          "out": 213520,
+          "cache_read": 44621653,
+          "cache_creation": 945834,
+          "total": 45781385,
+          "thinking_tokens": 0,
+          "thinking_chars": 36666,
+          "thinking_blocks": 65
+        },
+        {
+          "sid": "b3063858-b5ab-4f48-83a2-3551e00b2c73",
+          "t": "2026-12-14T05:45:29.921Z",
+          "dur_min": 13.7,
+          "events": 100,
+          "in": 110,
+          "out": 74496,
+          "cache_read": 9663423,
+          "cache_creation": 415207,
+          "total": 10153236,
+          "thinking_tokens": 0,
+          "thinking_chars": 11311,
+          "thinking_blocks": 18
         }
       ]
     },
@@ -35414,9 +35470,9 @@
       "category": "c2a2-pipeline",
       "thinkers": [],
       "schedule": "daily 23:30",
-      "runs": 191,
-      "out_total": 13762210,
-      "all_total": 1115910205,
+      "runs": 192,
+      "out_total": 13771877,
+      "all_total": 1118925547,
       "median_gap_h": 24.0,
       "rows": [
         {
@@ -38055,7 +38111,7 @@
           "sid": "2a206e2f-36c8-48a8-a5cc-55978ac1a079",
           "t": "2026-12-11T04:43:22.567Z",
           "dur_min": 1.0,
-          "events": 85,
+          "events": 103,
           "in": 38,
           "out": 9858,
           "cache_read": 2165199,
@@ -38069,7 +38125,7 @@
           "sid": "6e686048-4774-4614-b582-d421c0249d42",
           "t": "2026-12-12T04:43:25.878Z",
           "dur_min": 0.5,
-          "events": 54,
+          "events": 78,
           "in": 26,
           "out": 8567,
           "cache_read": 1276628,
@@ -38083,7 +38139,7 @@
           "sid": "62bfc5e5-06e3-4422-af25-625637ef3132",
           "t": "2026-12-13T04:43:30.743Z",
           "dur_min": 0.7,
-          "events": 30,
+          "events": 56,
           "in": 28,
           "out": 6977,
           "cache_read": 1449726,
@@ -38092,6 +38148,20 @@
           "thinking_tokens": 0,
           "thinking_chars": 0,
           "thinking_blocks": 4
+        },
+        {
+          "sid": "cd3b2dda-99c3-4746-a551-b9c9036b2b68",
+          "t": "2026-12-14T04:43:30.525Z",
+          "dur_min": 0.8,
+          "events": 38,
+          "in": 38,
+          "out": 9667,
+          "cache_read": 2676872,
+          "cache_creation": 328765,
+          "total": 3015342,
+          "thinking_tokens": 0,
+          "thinking_chars": 0,
+          "thinking_blocks": 7
         }
       ]
     },
@@ -38101,9 +38171,9 @@
       "category": "c2a2-pipeline",
       "thinkers": [],
       "schedule": "daily 00:30",
-      "runs": 188,
-      "out_total": 12237587,
-      "all_total": 1096156407,
+      "runs": 189,
+      "out_total": 12239073,
+      "all_total": 1097235023,
       "median_gap_h": 24.0,
       "rows": [
         {
@@ -40700,7 +40770,7 @@
           "sid": "e346c41b-eeb8-479e-940b-0ec3658bf4af",
           "t": "2026-12-11T05:33:51.537Z",
           "dur_min": 120.7,
-          "events": 66,
+          "events": 86,
           "in": 12,
           "out": 3096,
           "cache_read": 324149,
@@ -40714,7 +40784,7 @@
           "sid": "d8f0c6e1-6c1f-46dd-8c28-5a2c29d11666",
           "t": "2026-12-12T05:33:54.644Z",
           "dur_min": 120.7,
-          "events": 48,
+          "events": 72,
           "in": 20,
           "out": 4785,
           "cache_read": 746615,
@@ -40728,7 +40798,7 @@
           "sid": "65e1f7c1-3060-454d-815f-e20bc22f6f0d",
           "t": "2026-12-13T05:33:58.644Z",
           "dur_min": 120.7,
-          "events": 19,
+          "events": 43,
           "in": 14,
           "out": 3198,
           "cache_read": 455817,
@@ -40737,6 +40807,20 @@
           "thinking_tokens": 0,
           "thinking_chars": 0,
           "thinking_blocks": 3
+        },
+        {
+          "sid": "87452f98-f36b-4dca-93e3-589e9fffe334",
+          "t": "2026-12-14T05:34:29.816Z",
+          "dur_min": 121.2,
+          "events": 26,
+          "in": 14,
+          "out": 1486,
+          "cache_read": 856760,
+          "cache_creation": 220356,
+          "total": 1078616,
+          "thinking_tokens": 0,
+          "thinking_chars": 0,
+          "thinking_blocks": 2
         }
       ]
     },
@@ -40746,9 +40830,9 @@
       "category": "project",
       "thinkers": [],
       "schedule": "daily 23:00",
-      "runs": 181,
-      "out_total": 8741202,
-      "all_total": 760718636,
+      "runs": 182,
+      "out_total": 8748728,
+      "all_total": 764093756,
       "median_gap_h": 24.0,
       "rows": [
         {
@@ -43247,7 +43331,7 @@
           "sid": "b003be5a-5fff-461b-a623-80f7b5282904",
           "t": "2026-12-11T04:04:20.790Z",
           "dur_min": 1.0,
-          "events": 79,
+          "events": 95,
           "in": 24,
           "out": 8786,
           "cache_read": 1563810,
@@ -43261,7 +43345,7 @@
           "sid": "afe82905-c5a2-4f16-bb38-14ecbfc1bd50",
           "t": "2026-12-12T04:04:24.322Z",
           "dur_min": 0.6,
-          "events": 53,
+          "events": 77,
           "in": 22,
           "out": 6776,
           "cache_read": 1402626,
@@ -43275,7 +43359,7 @@
           "sid": "0848d71f-d136-4488-8256-552dec2cc0a0",
           "t": "2026-12-13T04:04:27.827Z",
           "dur_min": 0.8,
-          "events": 32,
+          "events": 56,
           "in": 26,
           "out": 6476,
           "cache_read": 1728378,
@@ -43284,6 +43368,20 @@
           "thinking_tokens": 0,
           "thinking_chars": 0,
           "thinking_blocks": 4
+        },
+        {
+          "sid": "3f0cde3c-510a-4851-b22f-8b9d80ec05cc",
+          "t": "2026-12-14T04:04:31.938Z",
+          "dur_min": 0.9,
+          "events": 36,
+          "in": 36,
+          "out": 7526,
+          "cache_read": 2981189,
+          "cache_creation": 386369,
+          "total": 3375120,
+          "thinking_tokens": 0,
+          "thinking_chars": 0,
+          "thinking_blocks": 5
         }
       ]
     },
@@ -43293,9 +43391,9 @@
       "category": "project",
       "thinkers": [],
       "schedule": "daily 05:00",
-      "runs": 175,
-      "out_total": 7659450,
-      "all_total": 401447850,
+      "runs": 176,
+      "out_total": 7660924,
+      "all_total": 402229061,
       "median_gap_h": 24.0,
       "rows": [
         {
@@ -45724,7 +45822,7 @@
           "sid": "69e709b0-270f-4395-a848-90713c70163c",
           "t": "2026-12-11T10:06:39.538Z",
           "dur_min": 0.3,
-          "events": 53,
+          "events": 79,
           "in": 8,
           "out": 1179,
           "cache_read": 393151,
@@ -45738,7 +45836,7 @@
           "sid": "b4d1c48b-51ff-43d4-9257-1f0a12ad743a",
           "t": "2026-12-12T10:06:44.336Z",
           "dur_min": 0.2,
-          "events": 30,
+          "events": 56,
           "in": 10,
           "out": 1549,
           "cache_read": 550316,
@@ -45747,6 +45845,20 @@
           "thinking_tokens": 0,
           "thinking_chars": 0,
           "thinking_blocks": 1
+        },
+        {
+          "sid": "7269c6cb-3084-4c99-95df-a6d0566a70b6",
+          "t": "2026-12-13T10:06:54.939Z",
+          "dur_min": 0.3,
+          "events": 32,
+          "in": 10,
+          "out": 1474,
+          "cache_read": 554400,
+          "cache_creation": 225327,
+          "total": 781211,
+          "thinking_tokens": 0,
+          "thinking_chars": 0,
+          "thinking_blocks": 2
         }
       ]
     },
@@ -45756,9 +45868,9 @@
       "category": "c2a2-pipeline",
       "thinkers": [],
       "schedule": "daily 04:30",
-      "runs": 183,
-      "out_total": 6189909,
-      "all_total": 1140775942,
+      "runs": 184,
+      "out_total": 6194633,
+      "all_total": 1143900983,
       "median_gap_h": 24.0,
       "rows": [
         {
@@ -48285,7 +48397,7 @@
           "sid": "f562ddb1-f15c-4cd9-8699-38502763cce8",
           "t": "2026-12-11T09:36:56.029Z",
           "dur_min": 4.0,
-          "events": 88,
+          "events": 108,
           "in": 48,
           "out": 11659,
           "cache_read": 4182153,
@@ -48299,7 +48411,7 @@
           "sid": "c1e2dd79-0491-4dc4-842a-02fad0232998",
           "t": "2026-12-12T09:37:01.461Z",
           "dur_min": 1.3,
-          "events": 53,
+          "events": 77,
           "in": 32,
           "out": 6925,
           "cache_read": 2481871,
@@ -48313,7 +48425,7 @@
           "sid": "a89f1406-cb85-4c2d-bc35-16c610f4288b",
           "t": "2026-12-13T09:37:03.439Z",
           "dur_min": 1.6,
-          "events": 32,
+          "events": 58,
           "in": 40,
           "out": 7146,
           "cache_read": 3305053,
@@ -48322,6 +48434,20 @@
           "thinking_tokens": 0,
           "thinking_chars": 0,
           "thinking_blocks": 8
+        },
+        {
+          "sid": "edea4599-a540-42a7-ab75-569f2ed8e2d8",
+          "t": "2026-12-14T09:37:06.396Z",
+          "dur_min": 1.4,
+          "events": 28,
+          "in": 34,
+          "out": 4724,
+          "cache_read": 2685237,
+          "cache_creation": 435046,
+          "total": 3125041,
+          "thinking_tokens": 0,
+          "thinking_chars": 0,
+          "thinking_blocks": 6
         }
       ]
     },
@@ -48331,9 +48457,9 @@
       "category": "bridge",
       "thinkers": [],
       "schedule": "daily 18:30",
-      "runs": 179,
-      "out_total": 4039892,
-      "all_total": 529519094,
+      "runs": 180,
+      "out_total": 4045009,
+      "all_total": 531573793,
       "median_gap_h": 24.0,
       "rows": [
         {
@@ -50804,7 +50930,7 @@
           "sid": "80197172-3f51-4343-b987-aeef2ba63012",
           "t": "2026-12-10T23:40:50.424Z",
           "dur_min": 0.7,
-          "events": 85,
+          "events": 89,
           "in": 26,
           "out": 5601,
           "cache_read": 1457147,
@@ -50818,7 +50944,7 @@
           "sid": "0a96c724-f03b-4d84-bad2-7b1b35f07e74",
           "t": "2026-12-11T23:40:42.616Z",
           "dur_min": 0.5,
-          "events": 61,
+          "events": 87,
           "in": 28,
           "out": 6314,
           "cache_read": 1588234,
@@ -50832,7 +50958,7 @@
           "sid": "2d33ddae-0365-43a4-887b-53e9e7af76e9",
           "t": "2026-12-12T23:40:47.834Z",
           "dur_min": 0.9,
-          "events": 45,
+          "events": 71,
           "in": 38,
           "out": 8115,
           "cache_read": 2389507,
@@ -50841,6 +50967,20 @@
           "thinking_tokens": 0,
           "thinking_chars": 0,
           "thinking_blocks": 7
+        },
+        {
+          "sid": "1fbaafac-9076-458f-bb18-17a499934b27",
+          "t": "2026-12-13T23:40:50.370Z",
+          "dur_min": 0.6,
+          "events": 41,
+          "in": 26,
+          "out": 5117,
+          "cache_read": 1562084,
+          "cache_creation": 487472,
+          "total": 2054699,
+          "thinking_tokens": 0,
+          "thinking_chars": 0,
+          "thinking_blocks": 5
         }
       ]
     },
@@ -50850,9 +50990,9 @@
       "category": "c2a2-pipeline",
       "thinkers": [],
       "schedule": "daily 02:30",
-      "runs": 185,
-      "out_total": 2559452,
-      "all_total": 399196282,
+      "runs": 186,
+      "out_total": 2564993,
+      "all_total": 401798965,
       "median_gap_h": 24.0,
       "rows": [
         {
@@ -53407,7 +53547,7 @@
           "sid": "0a352155-ae79-45b9-b166-ec817d856323",
           "t": "2026-12-11T07:37:16.716Z",
           "dur_min": 1.5,
-          "events": 97,
+          "events": 117,
           "in": 58,
           "out": 12200,
           "cache_read": 3433205,
@@ -53421,7 +53561,7 @@
           "sid": "9ea1f54d-449e-41c5-83e0-35bad6891a14",
           "t": "2026-12-12T07:37:21.446Z",
           "dur_min": 0.4,
-          "events": 51,
+          "events": 77,
           "in": 30,
           "out": 5621,
           "cache_read": 1747905,
@@ -53435,7 +53575,7 @@
           "sid": "207ca16d-856d-4c73-981e-294d4e1056ac",
           "t": "2026-12-13T07:37:26.221Z",
           "dur_min": 0.6,
-          "events": 29,
+          "events": 55,
           "in": 30,
           "out": 5552,
           "cache_read": 1738820,
@@ -53444,6 +53584,20 @@
           "thinking_tokens": 0,
           "thinking_chars": 0,
           "thinking_blocks": 6
+        },
+        {
+          "sid": "4e8ccd6d-329c-4d04-8861-fb983e1650d4",
+          "t": "2026-12-14T07:37:28.070Z",
+          "dur_min": 0.5,
+          "events": 27,
+          "in": 30,
+          "out": 5541,
+          "cache_read": 2298363,
+          "cache_creation": 298749,
+          "total": 2602683,
+          "thinking_tokens": 0,
+          "thinking_chars": 0,
+          "thinking_blocks": 5
         }
       ]
     },
@@ -55394,7 +55548,7 @@
           "sid": "85d630fd-1c47-401d-b46c-70d546b6b6c5",
           "t": "2026-12-10T14:10:53.339Z",
           "dur_min": 1.1,
-          "events": 92,
+          "events": 96,
           "in": 32,
           "out": 13873,
           "cache_read": 1958350,
@@ -55408,7 +55562,7 @@
           "sid": "161fc818-187f-4f3d-85c0-35cf40399ad9",
           "t": "2026-12-11T14:10:36.261Z",
           "dur_min": 1.2,
-          "events": 69,
+          "events": 95,
           "in": 36,
           "out": 14377,
           "cache_read": 2098232,
@@ -55843,7 +55997,7 @@
           "sid": "f0963ceb-3162-46c9-963d-b9fc9c93fb11",
           "t": "2026-12-12T08:04:03.180Z",
           "dur_min": 2.3,
-          "events": 96,
+          "events": 122,
           "in": 90,
           "out": 18564,
           "cache_read": 7615730,
@@ -56276,7 +56430,7 @@
           "sid": "10f3bc90-1cef-41fc-a2fe-284e4dd77d33",
           "t": "2026-12-13T08:39:30.321Z",
           "dur_min": 1.0,
-          "events": 34,
+          "events": 58,
           "in": 38,
           "out": 9196,
           "cache_read": 2576121,
@@ -56671,9 +56825,9 @@
       "category": "bridge",
       "thinkers": [],
       "schedule": "daily 08:45",
-      "runs": 186,
-      "out_total": 1087056,
-      "all_total": 328097837,
+      "runs": 187,
+      "out_total": 1098748,
+      "all_total": 334258942,
       "median_gap_h": 24.0,
       "rows": [
         {
@@ -59242,7 +59396,7 @@
           "sid": "4e583fd1-6441-4820-8231-50067d7b1e43",
           "t": "2026-12-10T13:56:45.047Z",
           "dur_min": 1.6,
-          "events": 130,
+          "events": 136,
           "in": 77,
           "out": 18550,
           "cache_read": 4992564,
@@ -59256,7 +59410,7 @@
           "sid": "57ec5ac2-9629-470e-a483-a5fd2908d7a4",
           "t": "2026-12-11T13:56:26.267Z",
           "dur_min": 0.7,
-          "events": 68,
+          "events": 94,
           "in": 30,
           "out": 3659,
           "cache_read": 1523096,
@@ -59270,7 +59424,7 @@
           "sid": "d1114982-7a1f-44b6-8d5d-68b0142323f1",
           "t": "2026-12-12T13:56:30.999Z",
           "dur_min": 2.4,
-          "events": 91,
+          "events": 117,
           "in": 90,
           "out": 15604,
           "cache_read": 5953943,
@@ -59279,6 +59433,20 @@
           "thinking_tokens": 0,
           "thinking_chars": 0,
           "thinking_blocks": 16
+        },
+        {
+          "sid": "b16852d8-4142-4acc-ba87-c5c6039442b2",
+          "t": "2026-12-13T13:56:32.442Z",
+          "dur_min": 1.3,
+          "events": 92,
+          "in": 92,
+          "out": 11692,
+          "cache_read": 5709521,
+          "cache_creation": 439800,
+          "total": 6161105,
+          "thinking_tokens": 0,
+          "thinking_chars": 0,
+          "thinking_blocks": 13
         }
       ]
     },
@@ -59291,9 +59459,9 @@
         "Friston"
       ],
       "schedule": "Mon 03:00",
-      "runs": 29,
-      "out_total": 935800,
-      "all_total": 220378702,
+      "runs": 30,
+      "out_total": 944353,
+      "all_total": 225032515,
       "median_gap_h": 168.0,
       "rows": [
         {
@@ -59701,6 +59869,20 @@
           "thinking_tokens": 0,
           "thinking_chars": 0,
           "thinking_blocks": 4
+        },
+        {
+          "sid": "a826573c-1b2b-4331-b198-9f8d0bb74a33",
+          "t": "2026-12-14T08:14:33.860Z",
+          "dur_min": 1.0,
+          "events": 43,
+          "in": 52,
+          "out": 8553,
+          "cache_read": 4244806,
+          "cache_creation": 400402,
+          "total": 4653813,
+          "thinking_tokens": 0,
+          "thinking_chars": 0,
+          "thinking_blocks": 9
         }
       ]
     },
@@ -65250,7 +65432,7 @@
           "sid": "98be85b4-3765-4cfe-b6f9-8e2ee7fc7d2e",
           "t": "2026-12-10T12:05:56.046Z",
           "dur_min": 120.9,
-          "events": 89,
+          "events": 93,
           "in": 34,
           "out": 7246,
           "cache_read": 1522437,
@@ -65714,7 +65896,7 @@
           "sid": "31d90fc8-cfd3-48f2-b971-3c3cc15fcac0",
           "t": "2026-12-11T08:03:43.893Z",
           "dur_min": 2.0,
-          "events": 103,
+          "events": 125,
           "in": 70,
           "out": 15534,
           "cache_read": 5490856,
@@ -68697,7 +68879,7 @@
           "sid": "448b3771-efe9-4390-a9bb-a60a0e3e4aa2",
           "t": "2026-12-10T13:09:48.023Z",
           "dur_min": 0.3,
-          "events": 72,
+          "events": 78,
           "in": 12,
           "out": 1974,
           "cache_read": 373690,
@@ -69105,7 +69287,7 @@
           "sid": "23997137-d94e-4dc8-897d-02ea1464a740",
           "t": "2026-12-13T08:15:22.916Z",
           "dur_min": 1.0,
-          "events": 28,
+          "events": 52,
           "in": 34,
           "out": 9009,
           "cache_read": 2102494,
@@ -69950,9 +70132,9 @@
       "category": "infrastructure",
       "thinkers": [],
       "schedule": "Sun 06:15",
-      "runs": 26,
-      "out_total": 504758,
-      "all_total": 48312058,
+      "runs": 27,
+      "out_total": 505949,
+      "all_total": 49486774,
       "median_gap_h": 168.0,
       "rows": [
         {
@@ -70318,6 +70500,20 @@
           "thinking_tokens": 0,
           "thinking_chars": 0,
           "thinking_blocks": 3
+        },
+        {
+          "sid": "2f4a7ed5-0ba6-4eaa-8594-f33737ffcb2a",
+          "t": "2026-12-13T11:29:31.378Z",
+          "dur_min": 121.3,
+          "events": 47,
+          "in": 16,
+          "out": 1191,
+          "cache_read": 906746,
+          "cache_creation": 266763,
+          "total": 1174716,
+          "thinking_tokens": 0,
+          "thinking_chars": 0,
+          "thinking_blocks": 2
         }
       ]
     },
@@ -71179,9 +71375,9 @@
       "category": "c2a2-pipeline",
       "thinkers": [],
       "schedule": "Sun 05:45",
-      "runs": 24,
-      "out_total": 111348,
-      "all_total": 28286520,
+      "runs": 25,
+      "out_total": 115848,
+      "all_total": 29594661,
       "median_gap_h": 168.0,
       "rows": [
         {
@@ -71519,6 +71715,20 @@
           "thinking_tokens": 0,
           "thinking_chars": 0,
           "thinking_blocks": 4
+        },
+        {
+          "sid": "e2590892-4e88-443e-aec1-a276cbab6b1f",
+          "t": "2026-12-13T10:49:32.334Z",
+          "dur_min": 0.5,
+          "events": 36,
+          "in": 16,
+          "out": 4500,
+          "cache_read": 1054632,
+          "cache_creation": 248993,
+          "total": 1308141,
+          "thinking_tokens": 0,
+          "thinking_chars": 0,
+          "thinking_blocks": 3
         }
       ]
     },
@@ -71528,9 +71738,9 @@
       "category": "infrastructure",
       "thinkers": [],
       "schedule": "Sun 23:00",
-      "runs": 26,
-      "out_total": 108114,
-      "all_total": 26708777,
+      "runs": 27,
+      "out_total": 108500,
+      "all_total": 27147543,
       "median_gap_h": 168.0,
       "rows": [
         {
@@ -71896,6 +72106,20 @@
           "thinking_tokens": 0,
           "thinking_chars": 0,
           "thinking_blocks": 0
+        },
+        {
+          "sid": "b11271ae-0374-48e8-91a5-2019b48f664d",
+          "t": "2026-12-14T04:04:02.203Z",
+          "dur_min": 120.5,
+          "events": 16,
+          "in": 6,
+          "out": 386,
+          "cache_read": 144075,
+          "cache_creation": 294299,
+          "total": 438766,
+          "thinking_tokens": 0,
+          "thinking_chars": 0,
+          "thinking_blocks": 1
         }
       ]
     },
@@ -71905,9 +72129,9 @@
       "category": "infrastructure",
       "thinkers": [],
       "schedule": "daily 06:30",
-      "runs": 173,
-      "out_total": 79875,
-      "all_total": 76085750,
+      "runs": 174,
+      "out_total": 80423,
+      "all_total": 76891228,
       "median_gap_h": 24.0,
       "rows": [
         {
@@ -74294,7 +74518,7 @@
           "sid": "64ebacf4-9be4-46b2-bb80-675d4f508309",
           "t": "2026-12-10T11:37:41.500Z",
           "dur_min": 0.2,
-          "events": 73,
+          "events": 75,
           "in": 8,
           "out": 647,
           "cache_read": 472645,
@@ -74308,7 +74532,7 @@
           "sid": "8aee221a-5903-4c7a-b913-fe2ffb3ba470",
           "t": "2026-12-11T11:37:21.246Z",
           "dur_min": 0.2,
-          "events": 57,
+          "events": 81,
           "in": 10,
           "out": 580,
           "cache_read": 636051,
@@ -74322,12 +74546,26 @@
           "sid": "e70b94c9-7929-4347-bfea-a24c24105ddf",
           "t": "2026-12-12T11:37:26.597Z",
           "dur_min": 0.1,
-          "events": 33,
+          "events": 57,
           "in": 10,
           "out": 549,
           "cache_read": 637762,
           "cache_creation": 165812,
           "total": 804133,
+          "thinking_tokens": 0,
+          "thinking_chars": 0,
+          "thinking_blocks": 1
+        },
+        {
+          "sid": "e24cd8d6-3534-46e1-a7d1-5520f073917c",
+          "t": "2026-12-13T11:37:26.614Z",
+          "dur_min": 0.2,
+          "events": 33,
+          "in": 10,
+          "out": 548,
+          "cache_read": 685097,
+          "cache_creation": 119823,
+          "total": 805478,
           "thinking_tokens": 0,
           "thinking_chars": 0,
           "thinking_blocks": 1
@@ -77891,12 +78129,24 @@
       "links_added": 26,
       "links_removed": 0,
       "files_added": 10,
-      "commits": 3,
+      "commits": 5,
       "prs_added": 0,
       "prs_articulated": 0,
       "signals": 0,
       "synthesis_essays": 0,
       "synthesis_words": 1167
+    },
+    {
+      "date": "2026-12-14",
+      "links_added": 8,
+      "links_removed": 0,
+      "files_added": 9,
+      "commits": 4,
+      "prs_added": 0,
+      "prs_articulated": 0,
+      "signals": 0,
+      "synthesis_essays": 0,
+      "synthesis_words": 0
     }
   ]
 }
