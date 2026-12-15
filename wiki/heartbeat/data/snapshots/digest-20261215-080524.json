@@ -1,0 +1,181 @@
+{
+  "seed": false,
+  "generated": "2026-12-15",
+  "generated_at": "2026-12-15T08:05:24Z",
+  "window": "weekly",
+  "metrics": {
+    "sources_reached": 19,
+    "items_checked": 152,
+    "high_relevance": 0,
+    "primary_themes": "Governance Policy"
+  },
+  "signals": [
+    {
+      "title": "Import AI 468: 23 RSI ideas; PostTrainBench+; and how trust and transparency interplay with AI racing",
+      "source": "Import AI (Jack Clark)",
+      "url": "https://importai.substack.com/p/import-ai-468-23-rsi-ideas-posttrainbench",
+      "relevance": 1,
+      "tags": [],
+      "summary": "Which galaxy will you choose?",
+      "implication": "Track for context; no immediate governance action required.",
+      "published_at": "Mon, 10 Aug 2026 12:32:20 GMT",
+      "first_seen_at": "2026-12-15T08:05:20.802809+00:00",
+      "long_summary": "The source text does not provide enough content to form a summary, as it consists solely of the phrase \"Which galaxy will you choose?\" A brief source like this may indicate a choice or decision related to galaxies, possibly in a game or fictional context. Understanding such phrases is crucial for a community keeping up with AI, as they can hint at broader discussions or themes in technology and entertainment.",
+      "summary_provenance": {
+        "model": "openai/gpt-4o-mini",
+        "generated": "2026-12-15",
+        "kind": "machine-generated"
+      }
+    },
+    {
+      "title": "Untitled",
+      "source": "Emily M. Bender (Bluesky)",
+      "url": "https://bsky.app/profile/emilymbender.bsky.social/post/3n4fmtyaf7s2b",
+      "relevance": 1,
+      "tags": [],
+      "summary": "Mystery AI Hype Theater 3000 ep 90: Alignment, Reverse Alignment and Other Evils https://www.buzzsprout.com/2126417/episodes/20251808-alignment-reverse-alignment-and-other-chaotic-evils-2026-11-30 in which @mjcrockett.bsky.social joins @alexhanna.bsky.social & me to dissect the latest evolution of “alignment” discourse, the claim that it’s society that must “align” to “AI”.",
+      "implication": "Track for context; no immediate governance action required.",
+      "published_at": "11 Dec 2026 14:42 +0000",
+      "first_seen_at": "2026-12-15T08:05:23.435733+00:00",
+      "long_summary": "The episode titled \"Mystery AI Hype Theater 3000 ep 90\" features a discussion among Emily M. Bender, Alex Hanna, and MJ Crockett about the evolving discourse surrounding AI alignment. They focus on the controversial notion that society itself must align to artificial intelligence rather than the other way around. This conversation addresses emerging topics in AI ethics and societal impact, particularly the ramifications of shifting responsibility onto society. The exploration of these themes highlights critical debates around the relationship between AI development and societal norms, raising questions about the future of technology integration in daily life. This matters for a community keeping up with AI because understanding such discourse helps navigate the complex ethical landscape as artificial intelligence continues to evolve.",
+      "summary_provenance": {
+        "model": "openai/gpt-4o-mini",
+        "generated": "2026-12-15",
+        "kind": "machine-generated"
+      }
+    },
+    {
+      "title": "Import AI 478: Math for alignment; ProgramBench; and Mirendil shows what RSI means",
+      "source": "Import AI (Jack Clark)",
+      "url": "https://importai.substack.com/p/import-ai-478-math-for-alignment",
+      "relevance": 1,
+      "tags": [],
+      "summary": "What is “night” to a machine?",
+      "implication": "Track for context; no immediate governance action required.",
+      "published_at": "Mon, 26 Oct 2026 12:31:52 GMT",
+      "first_seen_at": "2026-12-15T08:05:20.793628+00:00",
+      "long_summary": "The source text poses a thought-provoking question about the concept of \"night\" from a machine's perspective. It invites exploration into how artificial intelligence perceives and interprets time-based phenomena, contrasting human understanding with machine cognition. This inquiry highlights the complexities of aligning AI's perception with human concepts, particularly in understanding environmental cues and their implications for AI behavior. Such discussions are crucial as they touch on the broader challenges of AI alignment and its interaction with our world. For a community interested in AI education, grappling with these fundamental questions is essential for fostering a deeper understanding of machine reasoning and its impact on society.",
+      "summary_provenance": {
+        "model": "openai/gpt-4o-mini",
+        "generated": "2026-12-15",
+        "kind": "machine-generated"
+      }
+    },
+    {
+      "title": "How we measure alignment",
+      "source": "OpenAI Blog",
+      "url": "https://openai.com/index/how-we-measure-alignment",
+      "relevance": 1,
+      "tags": [
+        "governance_policy"
+      ],
+      "summary": "We measure alignment through static evals, monitoring during training and deployment, and adversarial auditing. We explain what each approach can reveal and where it falls short.",
+      "implication": "Update constitutional clauses and compliance mappings for community operators.",
+      "published_at": "Thu, 03 Dec 2026 12:00:00 GMT",
+      "first_seen_at": "2026-12-15T08:04:48.769806+00:00"
+    },
+    {
+      "title": "Additional privacy information for Australian users",
+      "source": "OpenAI Blog",
+      "url": "https://openai.com/policies/au-privacy-information",
+      "relevance": 1,
+      "tags": [],
+      "summary": "Learn what personal information OpenAI’s computer programs may use to manage accounts and personalise services for Australian users.",
+      "implication": "Track for context; no immediate governance action required.",
+      "published_at": "Thu, 10 Dec 2026 12:00:00 GMT",
+      "first_seen_at": "2026-12-15T08:04:48.758460+00:00",
+      "long_summary": "OpenAI’s recent blog post provides insights into the personal information that its computer programs may utilize to manage accounts and personalize services specifically for Australian users. This information is crucial for users to understand how their data is handled and how it affects their interaction with OpenAI’s services. By being aware of these privacy practices, Australian users can better navigate their digital experiences and make informed decisions regarding their personal information. This awareness is significant for our community as it highlights the importance of privacy in the rapidly evolving AI landscape.",
+      "summary_provenance": {
+        "model": "openai/gpt-4o-mini",
+        "generated": "2026-12-15",
+        "kind": "machine-generated"
+      }
+    },
+    {
+      "title": "Untitled",
+      "source": "Emily M. Bender (Bluesky)",
+      "url": "https://bsky.app/profile/emilymbender.bsky.social/post/3n46q7s4z6s2a",
+      "relevance": 0,
+      "tags": [],
+      "summary": "Gah, a new vector for spam. My dude, if you spent 2 seconds searching, you'd see that I already have a Fedi account, which I use, and to which I do not crosspost TYVM.",
+      "implication": "Track for context; no immediate governance action required.",
+      "published_at": "08 Dec 2026 20:54 +0000",
+      "first_seen_at": "2026-12-15T08:05:23.439875+00:00",
+      "long_summary": "The brief source expresses frustration over spam, referencing the existence of a Fediverse (Fedi) account that is being targeted without crossposting. The author indicates that a simple online search would have revealed this information, suggesting that the spam could have been avoided. This highlights the challenges in managing online interactions and the potential for miscommunication in digital spaces. Understanding how spam and digital etiquette affect online communities is important for anyone engaged in AI-related discussions, as it underscores the necessity of thoughtful, informed communication in modern digital interactions.",
+      "summary_provenance": {
+        "model": "openai/gpt-4o-mini",
+        "generated": "2026-12-15",
+        "kind": "machine-generated"
+      }
+    },
+    {
+      "title": "Untitled",
+      "source": "Emily M. Bender (Bluesky)",
+      "url": "https://bsky.app/profile/emilymbender.bsky.social/post/3n3mkotq4zc22",
+      "relevance": 0,
+      "tags": [],
+      "summary": "Just listened to a ep of a podcast I like with a guest I don't really appreciate, and am struck by how much you can learn by attending to who a person is referring to when they say \"we\" in contexts that make it sound like they think they're referring to everyone in the world/everyone that matters.",
+      "implication": "Track for context; no immediate governance action required.",
+      "published_at": "01 Dec 2026 15:27 +0000",
+      "first_seen_at": "2026-12-15T08:05:23.438984+00:00",
+      "long_summary": "Listening to a recent podcast, the author reflects on the significance of understanding who is included in the use of \"we\" by speakers, especially when it seems they are generalizing to encompass everyone. This consideration reveals how assumptions about inclusivity are made, potentially sidelining diverse perspectives. Analyzing language in this manner encourages deeper critical thinking about representation and the implications of collective statements. Recognizing who is represented by \"we\" is essential for fostering a more inclusive dialogue in AI discussions and beyond, underscoring the importance of awareness in communication for those engaged in community education on AI.",
+      "summary_provenance": {
+        "model": "openai/gpt-4o-mini",
+        "generated": "2026-12-15",
+        "kind": "machine-generated"
+      }
+    },
+    {
+      "title": "Untitled",
+      "source": "Emily M. Bender (Bluesky)",
+      "url": "https://bsky.app/profile/emilymbender.bsky.social/post/3n47d5vc3rc2k",
+      "relevance": 0,
+      "tags": [],
+      "summary": "Proud to have Mystery AI Hype Theater 3000 featured alongside other University of Washington College of Arts & Sciences podcasts: https://artsci.washington.edu/news/2026-11/arts-sciences-podcasts-current-moment w/ @alexhanna.bsky.social",
+      "implication": "Track for context; no immediate governance action required.",
+      "published_at": "09 Dec 2026 02:33 +0000",
+      "first_seen_at": "2026-12-15T08:05:23.437881+00:00",
+      "long_summary": "Mystery AI Hype Theater 3000 is highlighted alongside other podcasts from the University of Washington College of Arts & Sciences, as mentioned in a recent article. The promotion aims to showcase the diverse range of content produced within the college. This inclusion emphasizes the growing importance of discussions around artificial intelligence and its societal impact, as more educational institutions promote such dialogues through various media formats. Keeping up with these developments is crucial for community members as it fosters understanding and engagement with the evolving landscape of AI.",
+      "summary_provenance": {
+        "model": "openai/gpt-4o-mini",
+        "generated": "2026-12-15",
+        "kind": "machine-generated"
+      }
+    },
+    {
+      "title": "Untitled",
+      "source": "Emily M. Bender (Bluesky)",
+      "url": "https://bsky.app/profile/emilymbender.bsky.social/post/3n4b2752wvk2m",
+      "relevance": 0,
+      "tags": [],
+      "summary": "From my University's \"UW Insider\" newsletter just now. Given the illustration with the sparkle emoji, I sincerely doubt this is about centering anything other than the tech.",
+      "implication": "Track for context; no immediate governance action required.",
+      "published_at": "09 Dec 2026 18:58 +0000",
+      "first_seen_at": "2026-12-15T08:05:23.436812+00:00",
+      "long_summary": "The source highlights a skepticism towards a message from the \"UW Insider\" newsletter, suggesting that its intent may be more focused on technological promotion than on genuine engagement or community-centered issues. The author critiques the use of a sparkle emoji in the illustration, interpreting it as indicative of a superficial approach. This perspective raises concerns about the authenticity of communications surrounding technology, particularly in academic environments. Understanding this skepticism is important for our community as it encourages critical thinking about the motivations behind representations of AI and technology in educational contexts.",
+      "summary_provenance": {
+        "model": "openai/gpt-4o-mini",
+        "generated": "2026-12-15",
+        "kind": "machine-generated"
+      }
+    },
+    {
+      "title": "Untitled",
+      "source": "Emily M. Bender (Bluesky)",
+      "url": "https://bsky.app/profile/emilymbender.bsky.social/post/3n4j2tzagxk2o",
+      "relevance": 0,
+      "tags": [],
+      "summary": "Ready for some more Mystery AI Hype Theater 3000? On the next livestream, Dr.",
+      "implication": "Track for context; no immediate governance action required.",
+      "published_at": "12 Dec 2026 23:31 +0000",
+      "first_seen_at": "2026-12-15T08:05:23.434810+00:00",
+      "long_summary": "A future livestream featuring Dr. will explore elements of what is described as \"Mystery AI Hype Theater 3000.\" While specific details are scarce, the title suggests an engagement with animated or humorous narratives surrounding artificial intelligence. This teaser invites curiosity about how AI themes may be presented in an entertaining format that questions current perceptions and critiques the prevailing narratives surrounding AI technology. For a community focused on AI, this matters as it highlights the importance of not only understanding the technology but also the cultural discourse that shapes its reception and impact.",
+      "summary_provenance": {
+        "model": "openai/gpt-4o-mini",
+        "generated": "2026-12-15",
+        "kind": "machine-generated"
+      }
+    }
+  ],
+  "schema_ver": 1
+}
