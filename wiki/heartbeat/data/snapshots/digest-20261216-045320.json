@@ -1,0 +1,201 @@
+{
+  "seed": false,
+  "generated": "2026-12-16",
+  "generated_at": "2026-12-16T04:53:20Z",
+  "window": "weekly",
+  "metrics": {
+    "sources_reached": 19,
+    "items_checked": 199,
+    "high_relevance": 2,
+    "primary_themes": "Governance Policy + Capability Jump"
+  },
+  "signals": [
+    {
+      "title": "CRARL: Certified, Reliability-Aware Amortised Optimisation of Airfoil Shapes",
+      "source": "arXiv cs.LG",
+      "url": "https://arxiv.org/abs/2612.19232",
+      "relevance": 2,
+      "tags": [
+        "misuse_security",
+        "governance_policy"
+      ],
+      "summary": "Surrogate-driven shape optimisation has been widely used to improve airfoil performance, replacing costly flow analyses with fast predictions across many operating conditions. However, three difficulties limit how far its results can be trusted: (i) conventional airfoil parameterisations can yield self-intersecting shapes, (ii) the optimiser may exploit surrogate errors or move into regions where the surrogate's training labels are unreliable, and (iii) the final design is returned without a quantitative statement of its reliability.",
+      "implication": "Prioritize provenance checks and misinformation/abuse response protocols. Update constitutional clauses and compliance mappings for community operators. High relevance to C2A2 operations; include in next leadership brief.",
+      "published_at": "Tue, 15 Dec 2026 00:00:00 -0500",
+      "first_seen_at": "2026-12-16T04:53:15.979275+00:00",
+      "long_summary": "Surrogate-driven shape optimization is commonly employed to enhance airfoil performance by utilizing quick predictions instead of expensive flow analyses across various operating conditions. However, there are three key issues that affect the trustworthiness of the results: first, traditional airfoil parameterizations can lead to self-intersecting shapes; second, optimizers might take advantage of inaccuracies in the surrogate models or venture into areas where the training labels of the surrogate are not dependable; and third, the final designs are often presented without an adequate quantitative measure of their reliability. This discussion is relevant for the community as it underscores the importance of ensuring reliability and robustness in AI-driven optimization processes, which is critical for developing trustworthy artificial intelligence applications in engineering and beyond.",
+      "summary_provenance": {
+        "model": "openai/gpt-4o-mini",
+        "generated": "2026-12-16",
+        "kind": "machine-generated"
+      }
+    },
+    {
+      "title": "Restorative Swarming: Decomposing Behavioral Rehabilitation in LLM Agent Networks",
+      "source": "arXiv cs.AI",
+      "url": "https://arxiv.org/abs/2612.19277",
+      "relevance": 2,
+      "tags": [
+        "capability_jump",
+        "governance_policy"
+      ],
+      "summary": "As LLM agents increasingly operate in multi-agent settings with limited oversight and no single point of control, adversarial agents that violate community norms or infringe on shared infrastructure create a governance problem. Disciplinary responses such as blocking require direct control over the rogue that the intervener may lack.",
+      "implication": "Reassess role boundaries and human override for community deployments. Update constitutional clauses and compliance mappings for community operators. High relevance to C2A2 operations; include in next leadership brief.",
+      "published_at": "Tue, 15 Dec 2026 00:00:00 -0500",
+      "first_seen_at": "2026-12-16T04:53:15.745777+00:00",
+      "long_summary": "The document discusses the challenges posed by LLM agents working in multi-agent environments, where limited oversight can lead to governance issues due to adversarial agents that violate community norms. As these agents lack a singular point of control, responding to rogue behavior, such as blocking an offending agent, proves difficult for interveners who may not have the necessary authority. This situation highlights the need for effective governance strategies in managing interactions among LLM agents to uphold shared community standards. Understanding these dynamics is crucial for the community in navigating the complexities of AI governance and ensuring ethical agent behavior.",
+      "summary_provenance": {
+        "model": "openai/gpt-4o-mini",
+        "generated": "2026-12-16",
+        "kind": "machine-generated"
+      }
+    },
+    {
+      "title": "Untitled",
+      "source": "Emily M. Bender (Bluesky)",
+      "url": "https://bsky.app/profile/emilymbender.bsky.social/post/3n4fmtyaf7s2b",
+      "relevance": 1,
+      "tags": [],
+      "summary": "Mystery AI Hype Theater 3000 ep 90: Alignment, Reverse Alignment and Other Evils https://www.buzzsprout.com/2126417/episodes/20251808-alignment-reverse-alignment-and-other-chaotic-evils-2026-11-30 in which @mjcrockett.bsky.social joins @alexhanna.bsky.social & me to dissect the latest evolution of “alignment” discourse, the claim that it’s society that must “align” to “AI”.",
+      "implication": "Track for context; no immediate governance action required.",
+      "published_at": "11 Dec 2026 14:42 +0000",
+      "first_seen_at": "2026-12-16T04:53:19.911219+00:00",
+      "long_summary": "In the latest episode of \"Mystery AI Hype Theater 3000,\" the discussion focuses on the evolution of \"alignment\" in AI discourse, highlighting a shift where the emphasis is on society needing to align itself with AI rather than the reverse. Guests @mjcrockett.bsky.social and @alexhanna.bsky.social join host Emily M. Bender to explore this perspective and its implications. This evolving conversation raises critical questions about the interaction between societal norms and AI development, suggesting that the dynamics of power and responsibility may be shifting. Understanding these discussions is vital for a community keeping up with AI, as it shapes how we perceive our role in relation to technology and its impact on society.",
+      "summary_provenance": {
+        "model": "openai/gpt-4o-mini",
+        "generated": "2026-12-16",
+        "kind": "machine-generated"
+      }
+    },
+    {
+      "title": "RedTideBench: How Far Beyond Persistence and Climatology Can Learned Models Go?",
+      "source": "arXiv cs.LG",
+      "url": "https://arxiv.org/abs/2612.19231",
+      "relevance": 1,
+      "tags": [
+        "governance_policy"
+      ],
+      "summary": "Forecasting harmful algal blooms (HABs) requires not only predicting the evolution of existing blooms but also anticipating when and where new blooms will emerge. However, it remains unclear how much predictive skill modern spatiotemporal models can achieve beyond simple persistence and climatological patterns.",
+      "implication": "Update constitutional clauses and compliance mappings for community operators.",
+      "published_at": "Tue, 15 Dec 2026 00:00:00 -0500",
+      "first_seen_at": "2026-12-16T04:53:15.977344+00:00",
+      "long_summary": "The research discusses the challenges of forecasting harmful algal blooms (HABs), emphasizing the need for models that can predict not only the evolution of existing blooms but also the emergence of new ones. It questions the extent to which current spatiotemporal models can improve predictive accuracy beyond basic methods like persistence and climatological patterns. This investigation into the capabilities of predictive models is important, as effective forecasting of HABs can have significant environmental and public health implications, making it relevant for communities engaged in AI development and application.",
+      "summary_provenance": {
+        "model": "openai/gpt-4o-mini",
+        "generated": "2026-12-16",
+        "kind": "machine-generated"
+      }
+    },
+    {
+      "title": "cohere-transcribe-2.0: Robust speech recognition with timestamps",
+      "source": "arXiv cs.LG",
+      "url": "https://arxiv.org/abs/2612.19230",
+      "relevance": 1,
+      "tags": [
+        "capability_jump",
+        "market_platform"
+      ],
+      "summary": "We introduce cohere-transcribe-2.0, a family of two open automatic speech recognition models with 2B and 0.5B parameters, supporting 14 languages and released under the Apache 2.0 license. The 2B model ranks first among open models (third overall) on the Open ASR Leaderboard and also leads on the Far-field ASR Leaderboard.",
+      "implication": "Reassess role boundaries and human override for community deployments. Monitor adoption pressure and revise formation cadence for tool onboarding.",
+      "published_at": "Tue, 15 Dec 2026 00:00:00 -0500",
+      "first_seen_at": "2026-12-16T04:53:15.975009+00:00",
+      "long_summary": "Cohere has introduced cohere-transcribe-2.0, a new family of two open automatic speech recognition models, featuring 2 billion and 500 million parameters respectively. These models support 14 languages and are available under the Apache 2.0 license. Notably, the 2 billion parameter model ranks first among open models and third overall on the Open ASR Leaderboard, while also leading on the Far-field ASR Leaderboard. This development matters for the community as it showcases advancements in speech recognition technology that can enhance accessibility and usability in various applications.",
+      "summary_provenance": {
+        "model": "openai/gpt-4o-mini",
+        "generated": "2026-12-16",
+        "kind": "machine-generated"
+      }
+    },
+    {
+      "title": "Transferable Adversarial Attacks via Evidence-Augmented Gradient Construction",
+      "source": "arXiv cs.LG",
+      "url": "https://arxiv.org/abs/2612.19225",
+      "relevance": 1,
+      "tags": [],
+      "summary": "Existing transferable adversarial attacks mainly refine optimization trajectories, input transformations, or surrogate models, yet rarely examine how each single-step attack gradient itself is constructed. However, the instantaneous cross entropy gradient conflates multiple competing class boundaries and can inherit representation biases specific to the surrogate, causing optimization to favor directions that are locally effective yet poorly transferable across unseen models.",
+      "implication": "Track for context; no immediate governance action required.",
+      "published_at": "Tue, 15 Dec 2026 00:00:00 -0500",
+      "first_seen_at": "2026-12-16T04:53:15.970997+00:00",
+      "long_summary": "Existing transferable adversarial attacks focus on refining optimization strategies, input transformations, or the use of surrogate models but often overlook the construction of single-step attack gradients. The instantaneous cross-entropy gradient is complicated by competing class boundaries and can be influenced by representation biases unique to the surrogate model. This can lead the optimization process to favor directions that work well within a particular model but do not generalize effectively to unseen models. This is significant for the community as it highlights the importance of gradient construction in developing robust adversarial attacks, prompting further exploration in enhancing model transferability.",
+      "summary_provenance": {
+        "model": "openai/gpt-4o-mini",
+        "generated": "2026-12-16",
+        "kind": "machine-generated"
+      }
+    },
+    {
+      "title": "EA-ChebyKANConv: A Kolmogorov--Arnold Convolutional Layer with Learnable Local Normalisation for Image Classification and Physics-Informed PDE Solving",
+      "source": "arXiv cs.LG",
+      "url": "https://arxiv.org/abs/2612.19216",
+      "relevance": 1,
+      "tags": [],
+      "summary": "We present \\texttt{EA-ChebyKANConv}, a local convolutional layer that improves \\texttt{ChebyKAN} by representing the univariate transformations associated with the components of a neighbourhood by finite expansions in Chebyshev polynomials of the first kind. Each component is normalised by a learnable shift and scale, then projected onto the polynomial basis; the contributions are aggregated by means of trainable coefficients.",
+      "implication": "Track for context; no immediate governance action required.",
+      "published_at": "Tue, 15 Dec 2026 00:00:00 -0500",
+      "first_seen_at": "2026-12-16T04:53:15.964899+00:00",
+      "long_summary": "EA-ChebyKANConv is a novel local convolutional layer designed to enhance the ChebyKAN architecture. It focuses on univariate transformations linked to neighborhood components by utilizing finite expansions in Chebyshev polynomials of the first kind. Each component undergoes normalization through a learnable shift and scale before being mapped to the polynomial basis. The process culminates in aggregating these components using trainable coefficients. This development emphasizes advancements in image classification and offers potential benefits for solving physics-informed partial differential equations (PDEs). Understanding such innovations is crucial for the community as they highlight emerging techniques that can improve AI methodologies in both practical and theoretical applications.",
+      "summary_provenance": {
+        "model": "openai/gpt-4o-mini",
+        "generated": "2026-12-16",
+        "kind": "machine-generated"
+      }
+    },
+    {
+      "title": "ForgeNet: A Deep Learning-Based Surrogate Model for Cold Forging Simulation With Adaptive Remeshing",
+      "source": "arXiv cs.LG",
+      "url": "https://arxiv.org/abs/2612.19214",
+      "relevance": 1,
+      "tags": [
+        "governance_policy"
+      ],
+      "summary": "Cold forging simulation relies on nonlinear FEM to capture large plastic deformations and high contact pressures, but adaptive remeshing breaks the node correspondence that standard sequence models require. We address this by projecting FEM output at every timestep onto a fixed 512 x 512 Eulerian grid via Delaunay triangulation with adaptive alpha-shape filtering and exact barycentric interpolation, converting each remeshed simulation into a temporally consistent spatial sequence.",
+      "implication": "Update constitutional clauses and compliance mappings for community operators.",
+      "published_at": "Tue, 15 Dec 2026 00:00:00 -0500",
+      "first_seen_at": "2026-12-16T04:53:15.963010+00:00",
+      "long_summary": "ForgeNet is a deep learning-based surrogate model designed to enhance cold forging simulation, which typically utilizes nonlinear finite element methods (FEM) to manage significant plastic deformations and high contact pressures. A challenge arises because adaptive remeshing disrupts the node correspondence critical for standard sequence models. The solution proposed involves projecting the FEM outputs onto a consistent 512 x 512 Eulerian grid at each timestep using Delaunay triangulation. This method incorporates adaptive alpha-shape filtering and exact barycentric interpolation, effectively transforming each remeshed simulation into a spatial sequence that maintains temporal consistency. This advancement is relevant for a community engaged in AI and simulation technologies, as it illustrates how deep learning can provide innovative solutions to complex engineering problems.",
+      "summary_provenance": {
+        "model": "openai/gpt-4o-mini",
+        "generated": "2026-12-16",
+        "kind": "machine-generated"
+      }
+    },
+    {
+      "title": "Mitigating Overfitting in Recursive Self-Improvement via Information-Theoretic and Calibrated Semantic Verification",
+      "source": "arXiv cs.LG",
+      "url": "https://arxiv.org/abs/2612.19209",
+      "relevance": 1,
+      "tags": [
+        "capability_jump",
+        "governance_policy"
+      ],
+      "summary": "Deploying LLM agents in evolving workflows relies on recursive self-improvement (RSI) of the agent harness---iteratively revising skill files (SKILL.md) and Python wrappers against a small operational suite ($D_{\\mathrm{ev}}$) around frozen weights. While harness updates improve $D_{\\mathrm{ev}}$, deployed agents frequently degrade under out-of-distribution traffic ($D_{\\mathrm{ood}}$).",
+      "implication": "Reassess role boundaries and human override for community deployments. Update constitutional clauses and compliance mappings for community operators.",
+      "published_at": "Tue, 15 Dec 2026 00:00:00 -0500",
+      "first_seen_at": "2026-12-16T04:53:15.956678+00:00",
+      "long_summary": "The research discusses the challenges of deploying large language model (LLM) agents in dynamic workflows that utilize recursive self-improvement (RSI). It highlights the iterative process of revising skill files and Python wrappers within a fixed operational suite; however, it notes that despite these harness updates, the agents often suffer performance degradation when faced with out-of-distribution traffic. This insight into the limitations of current practices in AI deployment emphasizes the ongoing need to address issues like overfitting and adaptability in AI systems. Understanding these dynamics is essential for a community engaged in AI, as it fosters more robust and reliable applications of evolving AI technologies.",
+      "summary_provenance": {
+        "model": "openai/gpt-4o-mini",
+        "generated": "2026-12-16",
+        "kind": "machine-generated"
+      }
+    },
+    {
+      "title": "Surya 2.0: Beyond 3 Million Tokens - A Multimodal Foundation Model for Full Resolution Heliophysics",
+      "source": "arXiv cs.LG",
+      "url": "https://arxiv.org/abs/2612.19091",
+      "relevance": 1,
+      "tags": [],
+      "summary": "Context length remains a fundamental bottleneck for vision foundation models operating on high-resolution imagery. Current architectures rarely exceed 1M tokens, forcing practitioners to downsample inputs at the cost of fine-grained spatial information.",
+      "implication": "Track for context; no immediate governance action required.",
+      "published_at": "Tue, 15 Dec 2026 00:00:00 -0500",
+      "first_seen_at": "2026-12-16T04:53:15.944247+00:00",
+      "long_summary": "The abstract discusses Surya 2.0, a multimodal foundation model designed to address the limitations of current vision foundation models, particularly their restricted context length. While many existing architectures are limited to around 1 million tokens, this restricts their ability to process high-resolution imagery, resulting in the need to downsample inputs which leads to a loss of fine-grained spatial details. Surya 2.0 aims to go beyond this limitation, potentially offering enhancements in the capability to analyze and interpret complex visual data. Keeping abreast of developments like Surya 2.0 is crucial for the community as it highlights advancements that may significantly improve the quality and effectiveness of AI-driven visual applications.",
+      "summary_provenance": {
+        "model": "openai/gpt-4o-mini",
+        "generated": "2026-12-16",
+        "kind": "machine-generated"
+      }
+    }
+  ],
+  "schema_ver": 1
+}
