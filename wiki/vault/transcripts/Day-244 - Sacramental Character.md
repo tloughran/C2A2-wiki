@@ -16,7 +16,7 @@ fetch_path: youtube-transcript-api (bash sandbox)
 synthesis: "[[Day-244 - Sacramental Character - Contemporary]]"
 fidelity_checked: true
 tags: [summa, day/244, pars/3, q/63]
-last_qc_at: "2026-11-29T00:16:30"
+last_qc_at: "2026-12-15T00:17:46"
 last_qc_outcome: "pass"
 ---
 

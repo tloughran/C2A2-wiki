@@ -18,8 +18,8 @@ karpathy_wiki_sources:
   - "Wright canonical: the fear of the Lord as accurate orientation to the One who holds life and death (Surprised by Hope). NOTE: declination re-tested 2026-09-02 against traditions/wright/prs_triplets.md at 59 entries (was 41) — no triplet treats the fear of the Lord, awe, or reverence. Cited canonically and the gap stated."
 evidence_strength_summary: "Precision-weighting of threat and the approach/avoidance balance are formal/empirical (Friston, Fredrickson, affective neuroscience); the claim that one *ought* to fear God and the loss of higher goods rests on a theological premise (Wright, Rohr) the formalism cannot supply."
 tags: [synthesis, day/181, theme/threat-calibration, theme/fearlessness, q/126, q/127]
-last_qc_at: "2026-12-07T10:18:31"
-last_qc_outcome: "pass"
+last_qc_at: "2026-12-15T12:17:21"
+last_qc_outcome: "rewrote"
 ---
 
 # Day 181 — Fearlessness (Contemporary)
@@ -36,7 +36,7 @@ The threat-tracking that protects an agent can fail in three directions, not one
 
 ## Resource
 
-**Friston** gives the formal anatomy. In Tom's PRS-form record of his work, emotions are precision-weightings on prediction errors, and action follows from minimizing expected free energy across candidate policies. Fear is high precision on a threat prediction; fortitude is that precision set *accurately*, so the threat informs the policy without capturing it. On this account fearlessness is a determinate error — the threat precision clamped below the level the modeled danger warrants — so the agent's policy fails to register real costs. Foolhardiness is the complementary error on the approach side: the expected-value term of a forward policy over-weighted relative to its risk term, so the agent selects the advance before the danger has been adequately inferred. Crucially, the formalism makes Aquinas's judgment exact: calibrated fear is *not* a defect to be eliminated but information to be weighted rightly, and "no fear" is a mis-estimate, not a maximum.
+**Friston** gives the formal anatomy. In Tom's PRS-form record of his work, emotions are precision-weightings on prediction errors, and action follows from minimizing expected free energy across candidate policies. Fear is high precision on a threat prediction; fortitude is that precision set *accurately*, so the threat informs the policy without capturing it. On this account fearlessness is a determinate error — the threat precision clamped below the level the modeled danger warrants — so the agent's policy fails to register real costs. Foolhardiness is the complementary error on the approach side: the expected-value term of a forward policy over-weighted relative to its risk term, so the agent selects the advance before the danger has been adequately inferred. Crucially, on this reading the formalism gives Aquinas's judgment a precise form: calibrated fear is *not* a defect to be eliminated but information to be weighted rightly, and "no fear" is a mis-estimate, not a maximum.
 
 **Fredrickson** supplies the systems-level picture. In Tom's PRS-form record of her work, the broaden-and-build dynamic widens an agent's action-repertoire under positive affect; the threat response narrows it for protection. Real resilience, on her data, is not the absence of the threat response but the capacity to recover breadth *after* an accurate appraisal — breadth held alongside, not instead of, a working alarm. The fearless agent that never narrows has not achieved resilience; it has disabled the appraisal that resilience presupposes. Foolhardiness is the approach/positivity system running without its calibrating brake.
 

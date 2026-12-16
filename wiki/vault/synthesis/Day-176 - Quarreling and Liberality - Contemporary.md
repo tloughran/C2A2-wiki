@@ -19,8 +19,8 @@ karpathy_wiki_sources:
   - "Wright canonical: koinonia / the grace of giving (2 Cor 8-9) — no numbered Wright triplet covers this; anchor declined on a tested radius, see Bridges"
 evidence_strength_summary: "Self-boundary scaling and bond-building are empirical/formal (Levin, Fredrickson); generosity-as-real-pattern is formal (Carroll); giving-as-grace is theological (Wright, Rohr)."
 tags: [synthesis, day/176, theme/self-boundary, theme/generosity, q/116, q/117]
-last_qc_at: "2026-12-07T10:18:29"
-last_qc_outcome: "pass"
+last_qc_at: "2026-12-15T12:17:20"
+last_qc_outcome: "rewrote"
 ---
 
 # Day 176 — Quarreling and Liberality (Contemporary)
@@ -69,7 +69,7 @@ Loving unity is the goal toward which each limited agent computes — and libera
 
 ## Where this leaves us
 
-Tomorrow's Q.118–119 turns the screw: covetousness and prodigality, the two ways the affection toward goods goes wrong by excess and defect. If liberality is the rightly-sized self, covetousness is its pathological contraction — and there the bridge to Levin's account of defection from the cooperative whole (PRS-02) becomes sharpest. The open thread this day raised — whether "self-boundary scale" can do real work as a *measure* of a virtue rather than remaining an illuminating metaphor — has a candidate answer in PRS-40, which offers exactly a measurable structural criterion: *do the agents' cognitive light cones overlap on the relevant homeostatic variables?* Tomorrow's pair must carry that criterion forward and test it on the contraction case, where the overlap is being actively withdrawn.
+Tomorrow's Q.118–119 turns the screw: covetousness and prodigality, the two ways the affection toward goods goes wrong by excess and defect. If liberality is the rightly-sized self, covetousness is its pathological contraction — and there the bridge to Levin's account of defection from the cooperative whole (PRS-02) becomes sharpest. The open thread this day raised — whether "self-boundary scale" can do real work as a *measure* of a virtue rather than remaining an illuminating metaphor — has a candidate answer in PRS-40, which offers, on this reading, a measurable structural criterion: *do the agents' cognitive light cones overlap on the relevant homeostatic variables?* Tomorrow's pair must carry that criterion forward and test it on the contraction case, where the overlap is being actively withdrawn.
 
 ---
 **Related tradition records** (auto-linked 2026-06-11): [[traditions/levin/prs_triplets|Levin PRS]] · [[traditions/carroll/prs_triplets|Carroll PRS]]

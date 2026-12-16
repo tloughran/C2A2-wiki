@@ -20,8 +20,8 @@ karpathy_wiki_sources:
   - "master/cross_program_index.md CROSS-018 on positivity resonance as measurement of union"
 evidence_strength_summary: "The gift-economy / market-economy distinction is well-documented in economic anthropology (Mauss, Graeber, Polanyi — empirical). The neurobiology of kin-attachment and positivity resonance is empirical (Fredrickson lab). Cancer as morphogenetic defection is empirical (Levin lab). The reading of simony as category-error between economies is interpretive; the further reading of piety as the original positive-pattern of relational-debt recognition is philosophical."
 tags: [synthesis, day/168, theme/gift-economy, theme/relational-debt, q/100, q/101]
-last_qc_at: "2026-12-06T22:18:39"
-last_qc_outcome: "pass"
+last_qc_at: "2026-12-15T00:17:46"
+last_qc_outcome: "rewrote"
 ---
 
 # Day 168 — Simony and Piety (Contemporary)
@@ -48,7 +48,7 @@ The resources for the contemporary reading converge from several traditions.
 
 **Levin on cancer as defection** (Levin PRS-02 in the Levin-tradition wiki) gives the cellular analog. A healthy cell receives its identity, position, and behavioral repertoire from the morphogenetic field — these are constitutive gifts. When a cell privatizes those gifts (treating proliferation capacity as alienable from collective coordination), it becomes cancer. Simony is the ecclesiastical-tissue analog of cancer: the privatization of a constitutive gift for individual proliferation at the cost of collective coherence.
 
-**Fredrickson's positivity resonance** (see Fredrickson-tradition wiki, with CROSS-018 in master/cross_program_index.md) gives the biological measurement of what piety honors at the family-and-community scale. The biophysiological coupling of caregiver and child, of long-bonded partners, of community-in-shared-practice is empirically measurable (vagal tone synchrony, behavioral coupling) — and it is exactly the kind of substrate from which constitutive gifts flow. Piety in Aquinas's sense is the virtue of remembering and honoring that one's capacities for resonance themselves came as gifts from such couplings.
+**Fredrickson's positivity resonance** (see Fredrickson-tradition wiki, with CROSS-018 in master/cross_program_index.md) gives the biological measurement of what piety honors at the family-and-community scale. The biophysiological coupling of caregiver and child, of long-bonded partners, of community-in-shared-practice is empirically measurable (vagal tone synchrony, behavioral coupling) — and, on this commentary's speculative reading, it is the kind of substrate from which constitutive gifts flow. Piety in Aquinas's sense is the virtue of remembering and honoring that one's capacities for resonance themselves came as gifts from such couplings.
 
 **Kastrup on individuation within monism** (Kastrup PRS-02 in the Kastrup-tradition wiki) gives the metaphysical layer. If individual agents are dissociated alters within a unitary consciousness, then no agent is self-originating; each is patterned-by-the-whole. The very stuff of which the agent is made is given. Simony names the corrupting attempt to treat what one has received as if it had been self-acquired; piety names the corresponding virtue of recognizing the giving.
 
