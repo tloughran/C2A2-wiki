@@ -1,29 +1,26 @@
 {
   "seed": false,
   "generated": "2026-12-16",
-  "generated_at": "2026-12-16T04:53:20Z",
+  "generated_at": "2026-12-16T20:05:34Z",
   "window": "weekly",
   "metrics": {
     "sources_reached": 19,
     "items_checked": 199,
-    "high_relevance": 2,
+    "high_relevance": 3,
     "primary_themes": "Governance Policy + Capability Jump"
   },
   "signals": [
     {
-      "title": "CRARL: Certified, Reliability-Aware Amortised Optimisation of Airfoil Shapes",
+      "title": "Global Geometry Hides Local Conflict: Coordinate-Level Control of Preference Drift Under Continual Learning",
       "source": "arXiv cs.LG",
-      "url": "https://arxiv.org/abs/2612.19232",
+      "url": "https://arxiv.org/abs/2612.23314",
       "relevance": 2,
-      "tags": [
-        "misuse_security",
-        "governance_policy"
-      ],
-      "summary": "Surrogate-driven shape optimisation has been widely used to improve airfoil performance, replacing costly flow analyses with fast predictions across many operating conditions. However, three difficulties limit how far its results can be trusted: (i) conventional airfoil parameterisations can yield self-intersecting shapes, (ii) the optimiser may exploit surrogate errors or move into regions where the surrogate's training labels are unreliable, and (iii) the final design is returned without a quantitative statement of its reliability.",
-      "implication": "Prioritize provenance checks and misinformation/abuse response protocols. Update constitutional clauses and compliance mappings for community operators. High relevance to C2A2 operations; include in next leadership brief.",
-      "published_at": "Tue, 15 Dec 2026 00:00:00 -0500",
-      "first_seen_at": "2026-12-16T04:53:15.979275+00:00",
-      "long_summary": "Surrogate-driven shape optimization is commonly employed to enhance airfoil performance by utilizing quick predictions instead of expensive flow analyses across various operating conditions. However, there are three key issues that affect the trustworthiness of the results: first, traditional airfoil parameterizations can lead to self-intersecting shapes; second, optimizers might take advantage of inaccuracies in the surrogate models or venture into areas where the training labels of the surrogate are not dependable; and third, the final designs are often presented without an adequate quantitative measure of their reliability. This discussion is relevant for the community as it underscores the importance of ensuring reliability and robustness in AI-driven optimization processes, which is critical for developing trustworthy artificial intelligence applications in engineering and beyond.",
+      "tags": [],
+      "summary": "Later post-training can change a language model's learned preferences, but geometric controls typically summarize interference through a global norm or inner product. We test whether aggregation hides preference-conflicting structure in realized updates.",
+      "implication": "High relevance to C2A2 operations; include in next leadership brief.",
+      "published_at": "Wed, 16 Dec 2026 00:00:00 -0500",
+      "first_seen_at": "2026-12-16T20:05:08.718977+00:00",
+      "long_summary": "Later post-training in language models can alter their learned preferences, yet traditional geometric controls often assess interference by examining a global norm or inner product. This study investigates whether the process of aggregation conceals conflicting preferences within the updates that occur. Understanding this relationship helps clarify how language models can be guided more effectively during continual learning. This is important for the community, as it highlights potential strategies to manage preference drift in AI, ensuring models remain aligned with desired outcomes.",
       "summary_provenance": {
         "model": "openai/gpt-4o-mini",
         "generated": "2026-12-16",
@@ -31,19 +28,33 @@
       }
     },
     {
-      "title": "Restorative Swarming: Decomposing Behavioral Rehabilitation in LLM Agent Networks",
-      "source": "arXiv cs.AI",
-      "url": "https://arxiv.org/abs/2612.19277",
+      "title": "SCoRe: Defending LLM Pre-Training Against Data Poisoning With Source-Conditioned Recovery",
+      "source": "arXiv cs.LG",
+      "url": "https://arxiv.org/abs/2612.23293",
       "relevance": 2,
-      "tags": [
-        "capability_jump",
-        "governance_policy"
-      ],
-      "summary": "As LLM agents increasingly operate in multi-agent settings with limited oversight and no single point of control, adversarial agents that violate community norms or infringe on shared infrastructure create a governance problem. Disciplinary responses such as blocking require direct control over the rogue that the intervener may lack.",
-      "implication": "Reassess role boundaries and human override for community deployments. Update constitutional clauses and compliance mappings for community operators. High relevance to C2A2 operations; include in next leadership brief.",
-      "published_at": "Tue, 15 Dec 2026 00:00:00 -0500",
-      "first_seen_at": "2026-12-16T04:53:15.745777+00:00",
-      "long_summary": "The document discusses the challenges posed by LLM agents working in multi-agent environments, where limited oversight can lead to governance issues due to adversarial agents that violate community norms. As these agents lack a singular point of control, responding to rogue behavior, such as blocking an offending agent, proves difficult for interveners who may not have the necessary authority. This situation highlights the need for effective governance strategies in managing interactions among LLM agents to uphold shared community standards. Understanding these dynamics is crucial for the community in navigating the complexities of AI governance and ensuring ethical agent behavior.",
+      "tags": [],
+      "summary": "LLMs are pre-trained on third-party data collected from sources that are difficult and costly to filter. This creates opportunities for malicious actors to influence model behavior.",
+      "implication": "High relevance to C2A2 operations; include in next leadership brief.",
+      "published_at": "Wed, 16 Dec 2026 00:00:00 -0500",
+      "first_seen_at": "2026-12-16T20:05:08.715296+00:00",
+      "long_summary": "LLMs are pre-trained using third-party data, which is challenging and expensive to filter, leaving them vulnerable to potential manipulation by malicious actors. This makes it possible for such actors to influence how the model behaves, raising concerns about the integrity and reliability of the output from these models. \n\nUnderstanding this vulnerability is crucial for the community as it highlights the importance of developing robust methods, like SCoRe, to protect against data poisoning and ensure the trustworthiness of AI models.",
+      "summary_provenance": {
+        "model": "openai/gpt-4o-mini",
+        "generated": "2026-12-16",
+        "kind": "machine-generated"
+      }
+    },
+    {
+      "title": "From expert elicitation to computable scientific context for connected laboratories",
+      "source": "arXiv cs.AI",
+      "url": "https://arxiv.org/abs/2612.23398",
+      "relevance": 2,
+      "tags": [],
+      "summary": "Elicitation captures how experts work, why methods are chosen, and what can go wrong. Yet conversations are temporary, and documents often preserve only part of that context.",
+      "implication": "High relevance to C2A2 operations; include in next leadership brief.",
+      "published_at": "Wed, 16 Dec 2026 00:00:00 -0500",
+      "first_seen_at": "2026-12-16T20:05:08.552640+00:00",
+      "long_summary": "Elicitation involves understanding the processes and decisions made by experts, as well as the potential pitfalls of those methods. However, conversations about complex topics are temporary, and written documents frequently fail to capture the complete context behind the experts' insights and decisions. This limitation highlights the challenges in translating expert knowledge into a reliable, computable form that can be utilized in connected laboratory settings. Understanding these dynamics is crucial for the development of AI applications that require accurate representations of expert knowledge. This matters for a community keeping up with AI as it underscores the importance of improving methods for capturing and sharing expert insights in a way that enhances reproducibility and collaboration in research.",
       "summary_provenance": {
         "model": "openai/gpt-4o-mini",
         "generated": "2026-12-16",
@@ -59,8 +70,8 @@
       "summary": "Mystery AI Hype Theater 3000 ep 90: Alignment, Reverse Alignment and Other Evils https://www.buzzsprout.com/2126417/episodes/20251808-alignment-reverse-alignment-and-other-chaotic-evils-2026-11-30 in which @mjcrockett.bsky.social joins @alexhanna.bsky.social & me to dissect the latest evolution of “alignment” discourse, the claim that it’s society that must “align” to “AI”.",
       "implication": "Track for context; no immediate governance action required.",
       "published_at": "11 Dec 2026 14:42 +0000",
-      "first_seen_at": "2026-12-16T04:53:19.911219+00:00",
-      "long_summary": "In the latest episode of \"Mystery AI Hype Theater 3000,\" the discussion focuses on the evolution of \"alignment\" in AI discourse, highlighting a shift where the emphasis is on society needing to align itself with AI rather than the reverse. Guests @mjcrockett.bsky.social and @alexhanna.bsky.social join host Emily M. Bender to explore this perspective and its implications. This evolving conversation raises critical questions about the interaction between societal norms and AI development, suggesting that the dynamics of power and responsibility may be shifting. Understanding these discussions is vital for a community keeping up with AI, as it shapes how we perceive our role in relation to technology and its impact on society.",
+      "first_seen_at": "2026-12-16T20:05:32.912903+00:00",
+      "long_summary": "In a recent episode of the podcast \"Mystery AI Hype Theater 3000,\" hosts Emily M. Bender, Alex Hanna, and guest M.J. Crockett discussed the evolving discourse around AI \"alignment.\" The conversation focuses on a provocative notion that proposes society should align itself to AI systems, rather than the traditional idea of aligning AI to human values and ethics. This perspective raises questions about the implications of AI's growing influence on societal norms and structures. The dialogue tackles the complexities and potential dangers of this shift in alignment thinking, suggesting that it could lead to chaotic outcomes if not critically examined. Understanding these shifting narratives is crucial for discerning how emerging AI technologies might reshape societal values and governance, emphasizing the importance of inclusive discussions in the AI community.",
       "summary_provenance": {
         "model": "openai/gpt-4o-mini",
         "generated": "2026-12-16",
@@ -68,18 +79,18 @@
       }
     },
     {
-      "title": "RedTideBench: How Far Beyond Persistence and Climatology Can Learned Models Go?",
-      "source": "arXiv cs.LG",
-      "url": "https://arxiv.org/abs/2612.19231",
+      "title": "OpenAI warns AI could erode human agency and calls for slower progress to preserve understanding",
+      "source": "The Decoder",
+      "url": "https://the-decoder.com/openai-warns-ai-could-erode-human-agency-and-calls-for-slower-progress-to-preserve-understanding/",
       "relevance": 1,
       "tags": [
         "governance_policy"
       ],
-      "summary": "Forecasting harmful algal blooms (HABs) requires not only predicting the evolution of existing blooms but also anticipating when and where new blooms will emerge. However, it remains unclear how much predictive skill modern spatiotemporal models can achieve beyond simple persistence and climatological patterns.",
+      "summary": "OpenAI warns in a policy paper that people could gradually lose the ability to think and act for themselves as they rely on AI. The company says developers should slow down if necessary to preserve human understanding.",
       "implication": "Update constitutional clauses and compliance mappings for community operators.",
-      "published_at": "Tue, 15 Dec 2026 00:00:00 -0500",
-      "first_seen_at": "2026-12-16T04:53:15.977344+00:00",
-      "long_summary": "The research discusses the challenges of forecasting harmful algal blooms (HABs), emphasizing the need for models that can predict not only the evolution of existing blooms but also the emergence of new ones. It questions the extent to which current spatiotemporal models can improve predictive accuracy beyond basic methods like persistence and climatological patterns. This investigation into the capabilities of predictive models is important, as effective forecasting of HABs can have significant environmental and public health implications, making it relevant for communities engaged in AI development and application.",
+      "published_at": "Wed, 16 Dec 2026 16:19:42 +0000",
+      "first_seen_at": "2026-12-16T20:05:10.617157+00:00",
+      "long_summary": "OpenAI has issued a warning in a policy paper that increasing reliance on AI could lead to a gradual erosion of human agency, suggesting that individuals may lose their ability to think and act independently. To counter this potential issue, OpenAI advocates for developers to consider slowing down their progress to ensure that human understanding is preserved. This perspective highlights the importance of maintaining a balance between technological advancement and the necessity for individuals to retain critical thinking skills. This matters for a community keeping up with AI as it emphasizes the need for conscious development practices that safeguard human cognitive autonomy amid rapid AI integration.",
       "summary_provenance": {
         "model": "openai/gpt-4o-mini",
         "generated": "2026-12-16",
@@ -87,36 +98,16 @@
       }
     },
     {
-      "title": "cohere-transcribe-2.0: Robust speech recognition with timestamps",
+      "title": "Fewer Flags, More Silent Failures: Verifier-Guided Repair Shifts Risk onto the Human Reviewer of SLM-Written Clinical Workflows",
       "source": "arXiv cs.LG",
-      "url": "https://arxiv.org/abs/2612.19230",
-      "relevance": 1,
-      "tags": [
-        "capability_jump",
-        "market_platform"
-      ],
-      "summary": "We introduce cohere-transcribe-2.0, a family of two open automatic speech recognition models with 2B and 0.5B parameters, supporting 14 languages and released under the Apache 2.0 license. The 2B model ranks first among open models (third overall) on the Open ASR Leaderboard and also leads on the Far-field ASR Leaderboard.",
-      "implication": "Reassess role boundaries and human override for community deployments. Monitor adoption pressure and revise formation cadence for tool onboarding.",
-      "published_at": "Tue, 15 Dec 2026 00:00:00 -0500",
-      "first_seen_at": "2026-12-16T04:53:15.975009+00:00",
-      "long_summary": "Cohere has introduced cohere-transcribe-2.0, a new family of two open automatic speech recognition models, featuring 2 billion and 500 million parameters respectively. These models support 14 languages and are available under the Apache 2.0 license. Notably, the 2 billion parameter model ranks first among open models and third overall on the Open ASR Leaderboard, while also leading on the Far-field ASR Leaderboard. This development matters for the community as it showcases advancements in speech recognition technology that can enhance accessibility and usability in various applications.",
-      "summary_provenance": {
-        "model": "openai/gpt-4o-mini",
-        "generated": "2026-12-16",
-        "kind": "machine-generated"
-      }
-    },
-    {
-      "title": "Transferable Adversarial Attacks via Evidence-Augmented Gradient Construction",
-      "source": "arXiv cs.LG",
-      "url": "https://arxiv.org/abs/2612.19225",
+      "url": "https://arxiv.org/abs/2612.23323",
       "relevance": 1,
       "tags": [],
-      "summary": "Existing transferable adversarial attacks mainly refine optimization trajectories, input transformations, or surrogate models, yet rarely examine how each single-step attack gradient itself is constructed. However, the instantaneous cross entropy gradient conflates multiple competing class boundaries and can inherit representation biases specific to the surrogate, causing optimization to favor directions that are locally effective yet poorly transferable across unseen models.",
+      "summary": "Hospitals that cannot send data to cloud models can instead use small language models (SLMs) that run on premises to draft analysis workflows from a clinician's plain-language request. Such a system is safe only as a human-machine team: an automatic verifier accepts some drafts and routes the rest to an engineer.",
       "implication": "Track for context; no immediate governance action required.",
-      "published_at": "Tue, 15 Dec 2026 00:00:00 -0500",
-      "first_seen_at": "2026-12-16T04:53:15.970997+00:00",
-      "long_summary": "Existing transferable adversarial attacks focus on refining optimization strategies, input transformations, or the use of surrogate models but often overlook the construction of single-step attack gradients. The instantaneous cross-entropy gradient is complicated by competing class boundaries and can be influenced by representation biases unique to the surrogate model. This can lead the optimization process to favor directions that work well within a particular model but do not generalize effectively to unseen models. This is significant for the community as it highlights the importance of gradient construction in developing robust adversarial attacks, prompting further exploration in enhancing model transferability.",
+      "published_at": "Wed, 16 Dec 2026 00:00:00 -0500",
+      "first_seen_at": "2026-12-16T20:05:08.720601+00:00",
+      "long_summary": "Hospitals unable to transmit data to cloud models may utilize small language models (SLMs) that operate on-site to create analysis workflows based on clinicians' plain-language requests. This approach emphasizes the importance of collaboration between humans and machines, as the safety of such a system relies on a human-machine team. An automatic verifier evaluates the drafts generated by the SLMs, approving some while directing others to an engineer for further review. This model illustrates a shift towards relying on human reviewers, which raises concerns about the potential for silent errors in the workflow process. Understanding these dynamics is crucial for communities staying updated on AI, as it highlights the need for vigilance and oversight when integrating AI technologies into healthcare settings.",
       "summary_provenance": {
         "model": "openai/gpt-4o-mini",
         "generated": "2026-12-16",
@@ -124,16 +115,16 @@
       }
     },
     {
-      "title": "EA-ChebyKANConv: A Kolmogorov--Arnold Convolutional Layer with Learnable Local Normalisation for Image Classification and Physics-Informed PDE Solving",
+      "title": "AnaMorph: Efficient Analog-Initialized Latent Transport for Probabilistic Downscaling across Regional Domains",
       "source": "arXiv cs.LG",
-      "url": "https://arxiv.org/abs/2612.19216",
+      "url": "https://arxiv.org/abs/2612.23252",
       "relevance": 1,
       "tags": [],
-      "summary": "We present \\texttt{EA-ChebyKANConv}, a local convolutional layer that improves \\texttt{ChebyKAN} by representing the univariate transformations associated with the components of a neighbourhood by finite expansions in Chebyshev polynomials of the first kind. Each component is normalised by a learnable shift and scale, then projected onto the polynomial basis; the contributions are aggregated by means of trainable coefficients.",
+      "summary": "Operational global forecasts preserve synoptic evolution but do not resolve kilometer- scale regional structure. We introduce AnaMorph, an analog-initialized transport model that retrieves complete historical regional residuals from similar global states and adapts them to the current conditions.",
       "implication": "Track for context; no immediate governance action required.",
-      "published_at": "Tue, 15 Dec 2026 00:00:00 -0500",
-      "first_seen_at": "2026-12-16T04:53:15.964899+00:00",
-      "long_summary": "EA-ChebyKANConv is a novel local convolutional layer designed to enhance the ChebyKAN architecture. It focuses on univariate transformations linked to neighborhood components by utilizing finite expansions in Chebyshev polynomials of the first kind. Each component undergoes normalization through a learnable shift and scale before being mapped to the polynomial basis. The process culminates in aggregating these components using trainable coefficients. This development emphasizes advancements in image classification and offers potential benefits for solving physics-informed partial differential equations (PDEs). Understanding such innovations is crucial for the community as they highlight emerging techniques that can improve AI methodologies in both practical and theoretical applications.",
+      "published_at": "Wed, 16 Dec 2026 00:00:00 -0500",
+      "first_seen_at": "2026-12-16T20:05:08.707749+00:00",
+      "long_summary": "AnaMorph is a new analog-initialized transport model designed to improve probabilistic downscaling across regional domains in operational global forecasts. While global forecasts can maintain synoptic evolution, they often fail to capture detailed kilometer-scale regional structures. AnaMorph addresses this gap by retrieving complete historical regional residuals from similar global states and applying them to current conditions. This approach allows for a more accurate representation of regional dynamics. Understanding tools like AnaMorph is important for communities engaged in AI, as it highlights advancements in integrating machine learning techniques with real-world data to enhance predictive modeling.",
       "summary_provenance": {
         "model": "openai/gpt-4o-mini",
         "generated": "2026-12-16",
@@ -141,38 +132,19 @@
       }
     },
     {
-      "title": "ForgeNet: A Deep Learning-Based Surrogate Model for Cold Forging Simulation With Adaptive Remeshing",
+      "title": "CoCo-Alpha: Continual Co-Evolving Long-Horizon Agentic On-Policy Self-Distillation for Alpha Mining",
       "source": "arXiv cs.LG",
-      "url": "https://arxiv.org/abs/2612.19214",
-      "relevance": 1,
-      "tags": [
-        "governance_policy"
-      ],
-      "summary": "Cold forging simulation relies on nonlinear FEM to capture large plastic deformations and high contact pressures, but adaptive remeshing breaks the node correspondence that standard sequence models require. We address this by projecting FEM output at every timestep onto a fixed 512 x 512 Eulerian grid via Delaunay triangulation with adaptive alpha-shape filtering and exact barycentric interpolation, converting each remeshed simulation into a temporally consistent spatial sequence.",
-      "implication": "Update constitutional clauses and compliance mappings for community operators.",
-      "published_at": "Tue, 15 Dec 2026 00:00:00 -0500",
-      "first_seen_at": "2026-12-16T04:53:15.963010+00:00",
-      "long_summary": "ForgeNet is a deep learning-based surrogate model designed to enhance cold forging simulation, which typically utilizes nonlinear finite element methods (FEM) to manage significant plastic deformations and high contact pressures. A challenge arises because adaptive remeshing disrupts the node correspondence critical for standard sequence models. The solution proposed involves projecting the FEM outputs onto a consistent 512 x 512 Eulerian grid at each timestep using Delaunay triangulation. This method incorporates adaptive alpha-shape filtering and exact barycentric interpolation, effectively transforming each remeshed simulation into a spatial sequence that maintains temporal consistency. This advancement is relevant for a community engaged in AI and simulation technologies, as it illustrates how deep learning can provide innovative solutions to complex engineering problems.",
-      "summary_provenance": {
-        "model": "openai/gpt-4o-mini",
-        "generated": "2026-12-16",
-        "kind": "machine-generated"
-      }
-    },
-    {
-      "title": "Mitigating Overfitting in Recursive Self-Improvement via Information-Theoretic and Calibrated Semantic Verification",
-      "source": "arXiv cs.LG",
-      "url": "https://arxiv.org/abs/2612.19209",
+      "url": "https://arxiv.org/abs/2612.23219",
       "relevance": 1,
       "tags": [
         "capability_jump",
         "governance_policy"
       ],
-      "summary": "Deploying LLM agents in evolving workflows relies on recursive self-improvement (RSI) of the agent harness---iteratively revising skill files (SKILL.md) and Python wrappers against a small operational suite ($D_{\\mathrm{ev}}$) around frozen weights. While harness updates improve $D_{\\mathrm{ev}}$, deployed agents frequently degrade under out-of-distribution traffic ($D_{\\mathrm{ood}}$).",
+      "summary": "Alpha mining aims to discover valuable predictive signals from financial markets, yet the high dimensionality, time-varying volatility, heavy-tailed, and low signal-to-noise ratio of markets make it challenging to find profitable alphas that remain effective beyond the period in which they are discovered. Existing LLM-based methods either orchestrate frozen, typically proprietary LLMs in multi-agent frameworks, accumulating experience in external memory rather than in model weights, or train a single agent with reinforcement learning driven solely by sparse trajectory-level rewards, which provide only coarse credit assignment over long-horizon",
       "implication": "Reassess role boundaries and human override for community deployments. Update constitutional clauses and compliance mappings for community operators.",
-      "published_at": "Tue, 15 Dec 2026 00:00:00 -0500",
-      "first_seen_at": "2026-12-16T04:53:15.956678+00:00",
-      "long_summary": "The research discusses the challenges of deploying large language model (LLM) agents in dynamic workflows that utilize recursive self-improvement (RSI). It highlights the iterative process of revising skill files and Python wrappers within a fixed operational suite; however, it notes that despite these harness updates, the agents often suffer performance degradation when faced with out-of-distribution traffic. This insight into the limitations of current practices in AI deployment emphasizes the ongoing need to address issues like overfitting and adaptability in AI systems. Understanding these dynamics is essential for a community engaged in AI, as it fosters more robust and reliable applications of evolving AI technologies.",
+      "published_at": "Wed, 16 Dec 2026 00:00:00 -0500",
+      "first_seen_at": "2026-12-16T20:05:08.704084+00:00",
+      "long_summary": "CoCo-Alpha is a new approach to alpha mining, which aims to identify valuable predictive signals in financial markets. This task is complicated by the markets' high dimensional nature, volatility, and low signal-to-noise ratio, making it difficult to find reliable alphas that maintain their effectiveness over time. The paper critiques existing methods that either rely on static, proprietary large language models in multi-agent setups—accumulating experience in external memory—or utilize a single agent trained through reinforcement learning with sparse trajectory-level rewards that offer limited feedback for long-term performance. This development highlights ongoing efforts to improve financial prediction methods through advanced AI techniques, underscoring the importance of adaptive learning strategies in a rapidly evolving market landscape. Keeping up with such innovations is vital for the community to understand effective tools and methodologies in AI-based financial analytics.",
       "summary_provenance": {
         "model": "openai/gpt-4o-mini",
         "generated": "2026-12-16",
@@ -180,16 +152,35 @@
       }
     },
     {
-      "title": "Surya 2.0: Beyond 3 Million Tokens - A Multimodal Foundation Model for Full Resolution Heliophysics",
+      "title": "Subliminal Learning Leaves Traceable Representations in MNIST Autoencoders",
       "source": "arXiv cs.LG",
-      "url": "https://arxiv.org/abs/2612.19091",
+      "url": "https://arxiv.org/abs/2612.23168",
       "relevance": 1,
       "tags": [],
-      "summary": "Context length remains a fundamental bottleneck for vision foundation models operating on high-resolution imagery. Current architectures rarely exceed 1M tokens, forcing practitioners to downsample inputs at the cost of fine-grained spatial information.",
+      "summary": "Knowledge distillation is a widely adopted technique that allows us to efficiently produce cheaper but capable student models from expensive-to-deploy teacher models. However, this can induce a side effect where the student inherits traits from the teacher that were not the intended objective of the distillation, through a phenomenon called subliminal learning.",
       "implication": "Track for context; no immediate governance action required.",
-      "published_at": "Tue, 15 Dec 2026 00:00:00 -0500",
-      "first_seen_at": "2026-12-16T04:53:15.944247+00:00",
-      "long_summary": "The abstract discusses Surya 2.0, a multimodal foundation model designed to address the limitations of current vision foundation models, particularly their restricted context length. While many existing architectures are limited to around 1 million tokens, this restricts their ability to process high-resolution imagery, resulting in the need to downsample inputs which leads to a loss of fine-grained spatial details. Surya 2.0 aims to go beyond this limitation, potentially offering enhancements in the capability to analyze and interpret complex visual data. Keeping abreast of developments like Surya 2.0 is crucial for the community as it highlights advancements that may significantly improve the quality and effectiveness of AI-driven visual applications.",
+      "published_at": "Wed, 16 Dec 2026 00:00:00 -0500",
+      "first_seen_at": "2026-12-16T20:05:08.696987+00:00",
+      "long_summary": "Knowledge distillation is a technique used to create efficient student models from more complex and costly teacher models. However, it can lead to unintended consequences, specifically through a phenomenon known as subliminal learning, where the student may acquire traits from the teacher that were not meant to be transferred. This process can produce model representations that are traceable and potentially affect the performance and characteristics of the student. Understanding these effects is crucial for improving model design and deployment strategies. This matters for a community keeping up with AI as it highlights the importance of awareness regarding model training dynamics and potential pitfalls in deploying AI systems.",
+      "summary_provenance": {
+        "model": "openai/gpt-4o-mini",
+        "generated": "2026-12-16",
+        "kind": "machine-generated"
+      }
+    },
+    {
+      "title": "Asymmetric 2D Transform-Coding Autoencoders for Low-Compute LLM Weight Compression",
+      "source": "arXiv cs.LG",
+      "url": "https://arxiv.org/abs/2612.23087",
+      "relevance": 1,
+      "tags": [
+        "governance_policy"
+      ],
+      "summary": "Compressing the weights of Large Language Models (LLMs) with learned autoencoders promises a single tiny shared codec instead of per-layer codebooks or heavy matrix factorizations. However, we identify two barriers that limit naive weight autoencoders: (1) continuous dimensionality-reducing bottlenecks (2x latent reduction in FP16) hit an information-theoretic approx 3.01 dB Signal-to-Noise Ratio (SNR) ceiling because trained LLM weight tiles are locally near-white rather than low-pass like natural images; and (2) standard Conv2d/ConvTranspose2d codecs require hundreds of multiply-accumulate operations (MACs) per reconstructed weight, making de",
+      "implication": "Update constitutional clauses and compliance mappings for community operators.",
+      "published_at": "Wed, 16 Dec 2026 00:00:00 -0500",
+      "first_seen_at": "2026-12-16T20:05:08.693304+00:00",
+      "long_summary": "Compressing the weights of Large Language Models (LLMs) using learned autoencoders presents advantages by creating a single tiny shared codec instead of relying on separate codebooks for each layer or heavy matrix factorizations. However, there are two significant barriers to effective weight compression with simple weight autoencoders. First, the continuous dimensionality-reducing bottlenecks lead to an information-theoretic ceiling of approximately 3.01 dB Signal-to-Noise Ratio (SNR) due to the nature of trained LLM weight tiles, which are locally near-white rather than low-pass like natural images. Second, using standard Conv2d/ConvTranspose2d codecs necessitates hundreds of multiply-accumulate operations (MACs) for each reconstructed weight, resulting in high computational demands. Understanding these challenges informs the ongoing evolution of weight compression methods, which is crucial for developing more efficient AI systems within the community.",
       "summary_provenance": {
         "model": "openai/gpt-4o-mini",
         "generated": "2026-12-16",
