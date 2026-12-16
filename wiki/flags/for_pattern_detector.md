@@ -1050,3 +1050,19 @@ Arkani-Hamed (amplituhedron, positive geometry): direct. Carroll: opposition on 
 ### 2026-12-12 — PROP-2026-12-11-001 (carroll): thermodynamic consciousness; original texts and formalizability
 [forwarded by orchestrator; bridge signals, one C2A2-core/ISME] [EVALUATED: 2026-12-12 -> FINDING-125]
 - **Carroll x Friston x Levin x Hawkins** (CROSS-189); **Carroll x MacIntyre x Loughran** (CROSS-190, extends CROSS-182).
+### 2026-12-16 — PROP-2026-12-12-001/-002 (wolfram): external guardrails; observer-relative value
+[forwarded by orchestrator; C2A2-core bridge + tension] [EVALUATED: 2026-12-16 -> FINDING-126]
+- **Wolfram x Friston x Loughran x Hawkins** (CROSS-191); **Wolfram x Stump x Friston x Levin** (CROSS-192).
+
+### 2026-12-16 — PROP-2026-12-13-001..003 (rohr, wright): consent to union; history as pattern vs event
+[forwarded by orchestrator; Summa 2026 bridge + tension] [EVALUATED: 2026-12-16 -> FINDING-127]
+- **Rohr x Stump x Wright x Friston** (CROSS-193); **Rohr x Wright x McGilchrist x MacIntyre** (CROSS-194).
+
+### 2026-12-16 — PROP-2026-12-14-003/-004 (friston): looping effects and epistemic injustice
+[forwarded by orchestrator; C2A2-core bridge] [EVALUATED: 2026-12-16 -> FINDING-128]
+- **Friston x MacIntyre x Loughran** (CROSS-195).
+
+### 2026-12-16 — PROP-2026-12-14-001/-002 (levin) + PROP-2026-12-15-001/-002 (hawkins, hoffman): defection as competence; Hoffman-Levin dialogue
+[forwarded by orchestrator; bridge signal + watch items] [EVALUATED: 2026-12-16 -> FINDING-129]
+- **Levin x Hoffman x Friston x Wolfram** (CROSS-196); WATCH: Hoffman-Levin dialogue, frame transform (Hawkins x Friston).
+

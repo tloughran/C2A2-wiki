@@ -943,7 +943,34 @@ PRS-103:
   Confidence: High
   Evidence: arXiv abstract.
 
-*Total PRS triplets: 103*
+PRS-104:
+  Problem: How do repeated interpretive exchanges between two agents with unequal credibility produce misalignment and epistemic injustice rather than convergence?
+  Resource: An active-inference model of reciprocal symptom interpretation, causal attribution and diagnostic categorization ("looping microdynamics").
+  Solution: Simulation: the clinician's prior about patient self-interpretation governs whether credibility gaps widen or close; offering an alternative explanation, rather than rejecting the patient's interpretation, lowers injustice risk.
+  Date Added: 2026-12-16
+  Source: Constant, Gauld, Gomez-Carrillo, Kirmayer & Friston, 'Looping effects and the cognitive source of epistemic injustices: A simulation study' (PsyArXiv v2, 2026-11-10); PROP-2026-12-14-003
+  Confidence: Medium (abstract-level)
+  Evidence: Abstract (v2) reports the simulation and the communication recommendation.
+
+PRS-105:
+  Problem: How do two parties reach a shared description of one condition when they start from different generative models?
+  Resource: Shared generative models / shared narratives, applied at the dyadic microdynamic scale.
+  Solution: Alignment as joint belief updating, in which the form of a disagreement move (reframe vs reject) controls whether the dyad converges.
+  Date Added: 2026-12-16
+  Source: Constant, Gauld, Gomez-Carrillo, Kirmayer & Friston, 'Looping effects and the cognitive source of epistemic injustices: A simulation study' (PsyArXiv v2, 2026-11-10); PROP-2026-12-14-003
+  Confidence: Speculative
+  Evidence: The paper's framing of reaching a shared ascription as an inferential process prone to looping effects.
+
+PRS-106:
+  Problem: Why does worry persist when it no longer helps with problem-solving?
+  Resource: A sampling ("re-looking") task externalizing worry, with a computational model of when to stop searching.
+  Solution: Worry is persistent search of uninformative avenues: a failure to stop gathering evidence once epistemic value is gone, pointing to precision or stopping-rule targets for therapy.
+  Date Added: 2026-12-16
+  Source: Low, Friston & Moutoussis, 'Worry is underpinned by persistence in searching uninformative avenues' (PsyArXiv v3, 2026-11-16); PROP-2026-12-14-004
+  Confidence: Medium (card caveat carried: details from the associated UCL thesis, not yet verified against the v3 preprint)
+  Evidence: Sampling predicted by both state (within-subject) and trait (between-subject) worry, per the thesis.
+
+*Total PRS triplets: 106*
 ## Agentic Calls
 *Added by Sewing Agent on 2026-06-07*
 

@@ -848,6 +848,14 @@
   "processed": false
  },
  {
+  "card": "PROP-2026-12-12-002",
+  "tradition": "wolfram",
+  "source_date": "2026-02-13",
+  "title": "Stephen Wolfram - In a Sea of Complexity, Does a \\",
+  "file": "inbox/proposals/approved/2026-12-12_wolfram_trajectory-worthy-successor-sea-of-complexity.md",
+  "processed": false
+ },
+ {
   "card": "PROP-2026-11-25-005",
   "tradition": "mcgilchrist",
   "source_date": "2026-02-17",
@@ -4080,6 +4088,14 @@
   "processed": false
  },
  {
+  "card": "PROP-2026-12-14-002",
+  "tradition": "levin",
+  "source_date": "2026-10-24",
+  "title": "Limb-localized induction of regeneration reshapes brain and amputation-site transcriptiona",
+  "file": "inbox/proposals/approved/2026-12-14_levin_limb-regeneration-reshapes-brain-transcription.md",
+  "processed": false
+ },
+ {
   "card": "PROP-2026-11-01-002",
   "tradition": "wright",
   "source_date": "2026-10-25",
@@ -4133,6 +4149,14 @@
   "source_date": "2026-10-28",
   "title": "The Russell Moore Show: N.T. Wright on How an Ancient Prophet Explains Our Crazy World",
   "file": "inbox/proposals/approved/2026-11-01_wright_russell-moore-isaiah-idols-ai.md",
+  "processed": false
+ },
+ {
+  "card": "PROP-2026-12-14-001",
+  "tradition": "levin",
+  "source_date": "2026-10-29",
+  "title": "Oncomorphic computing: a bioinspired paradigm for decentralized adaptation across software",
+  "file": "inbox/proposals/approved/2026-12-14_levin_oncomorphic-computing.md",
   "processed": false
  },
  {
@@ -4197,6 +4221,14 @@
   "source_date": "2026-11-02",
   "title": "373 | Colin Camerer on the Neuroscience of Economic Thinking",
   "file": "inbox/proposals/approved/2026-11-06_carroll_mindscape-373-camerer-neuroeconomics.md",
+  "processed": false
+ },
+ {
+  "card": "PROP-2026-12-12-001",
+  "tradition": "wolfram",
+  "source_date": "2026-11-02",
+  "title": "AI's Biggest Problem May Be Mathematically Impossible to Solve | Stephen Wolfram",
+  "file": "inbox/proposals/approved/2026-12-12_wolfram_digital-disruption-ai-unpredictable-external-guardrails.md",
   "processed": false
  },
  {
@@ -4328,6 +4360,14 @@
   "processed": false
  },
  {
+  "card": "PROP-2026-12-14-003",
+  "tradition": "friston",
+  "source_date": "2026-11-10",
+  "title": "Looping effects and the cognitive source of epistemic injustices: A simulation study",
+  "file": "inbox/proposals/approved/2026-12-14_friston_looping-effects-epistemic-injustice.md",
+  "processed": false
+ },
+ {
   "card": "PROP-2026-11-30-002",
   "tradition": "levin",
   "source_date": "2026-11-12",
@@ -4405,6 +4445,14 @@
   "source_date": "2026-11-16",
   "title": "Mindscape 374 | Lindsey Fitzharris on Forensic Pathology, Reconstructive Surgery, and Sher",
   "file": "inbox/proposals/approved/2026-11-20_carroll_mindscape-374-fitzharris-sleuth-hound.md",
+  "processed": false
+ },
+ {
+  "card": "PROP-2026-12-14-004",
+  "tradition": "friston",
+  "source_date": "2026-11-16",
+  "title": "Worry is underpinned by persistence in searching uninformative avenues",
+  "file": "inbox/proposals/approved/2026-12-14_friston_worry-persistent-uninformative-search.md",
   "processed": false
  },
  {
@@ -4648,11 +4696,51 @@
   "processed": false
  },
  {
+  "card": "PROP-2026-12-13-002",
+  "tradition": "rohr",
+  "source_date": "2026-12-06",
+  "title": "God's Promise to Mary",
+  "file": "inbox/proposals/approved/2026-12-13_rohr_gods-promise-to-mary-corporate-yes.md",
+  "processed": false
+ },
+ {
   "card": "PROP-2026-12-11-001",
   "tradition": "carroll",
   "source_date": "2026-12-07",
   "title": "AMA | December 2026",
   "file": "inbox/proposals/approved/2026-12-11_carroll_mindscape-ama-december-2026.md",
+  "processed": false
+ },
+ {
+  "card": "PROP-2026-12-15-002",
+  "tradition": "hoffman",
+  "source_date": "2026-12-08",
+  "title": "Minds Beyond Spacetime: Where Donald Hoffman's Maths Meets Michael Levin's Biology (The Tr",
+  "file": "inbox/proposals/approved/2026-12-15_hoffman_trace-podcast-ep4-levin-minds-beyond-spacetime.md",
+  "processed": false
+ },
+ {
+  "card": "PROP-2026-12-15-001",
+  "tradition": "hawkins",
+  "source_date": "2026-12-09",
+  "title": "2026/10 - COCO Part Two",
+  "file": "inbox/proposals/approved/2026-12-15_hawkins_coco-part-two-tangent-to-world-frame.md",
+  "processed": false
+ },
+ {
+  "card": "PROP-2026-12-13-001",
+  "tradition": "wright",
+  "source_date": "2026-12-13",
+  "title": "Is John's Gospel historical? Microchurches and other paths to God | N. T. Wright",
+  "file": "inbox/proposals/approved/2026-12-13_wright_ask-ntw-dec13-john-historicity-microchurches-other-paths.md",
+  "processed": false
+ },
+ {
+  "card": "PROP-2026-12-13-003",
+  "tradition": "rohr",
+  "source_date": "2026-12-13",
+  "title": "One Sacred Storyline",
+  "file": "inbox/proposals/approved/2026-12-13_rohr_one-sacred-storyline-christ-archetype.md",
   "processed": false
  }
 ]

@@ -1556,3 +1556,29 @@ Eleven of 42 triplets are Speculative (wolfram 2, carroll 1, rohr 2, wright 2, f
 - CROSS-189 is a movement within the most functionalist-leaning physicalist in the network, toward the Friston/Levin side, on record and timestamped. It is not a conversion: Carroll says plainly he holds no strong view.
 - CROSS-190 gives a checkable criterion (formalizability) for when a tradition can be absorbed by restatement and when it cannot. That bears on C2A2's claim that second-first-language competence requires immersion in a tradition's own texts, not a summary of them.
 - **Not escalated:** a single source; PRS-123 is explicitly tentative; no other tradition's response captured yet.
+
+## FINDING-126 - Wolfram supplies a design rationale for C2A2 and a framing question against it
+**Signals:** CROSS-191, CROSS-192 · **Sources:** wolfram PRS-105..107 (primary transcript); PRS-108..110 (show notes only) · **Confidence:** MEDIUM (PRS-105 High; the value claims rest on publisher paraphrase) · **Recommended action:** (1) cite PRS-105 in the architecture docs and the ISME paper as an outside warrant for "model for judgment, code and review for guarantees"; (2) get the Worthy Successor transcript before using PRS-109 against Stump; (3) consider raising wolfram PRS-92 from Speculative in an attended pass.
+
+- One program gives both halves: an engineering warrant for the network's own shell-around-the-model design, and a challenge to the detector's premise (if value is observer-local, progress can be detected only within a shared observer frame).
+- **Not escalated:** the challenge half is show-notes evidence.
+
+## FINDING-127 - Consent and story: Rohr adds the receiving side of union, and the Rohr-Wright fault line moves from atonement to history
+**Signals:** CROSS-193, CROSS-194 · **Sources:** rohr PRS-129..132; wright held questions · **Confidence:** MEDIUM · **Recommended action:** put the corporate-consent question to the Stump agent with ST III Q.30 a.1; hear the 12-13 Ask NTW audio (question 3) before stating Wright's side.
+
+- CROSS-193 gives the Summa 2026 theme its agency condition (union invited and received, not imposed).
+- CROSS-194 is the second Rohr-Wright tension in a week (after CROSS-184); both turn on whether Christ is a pattern or an event.
+- **Not escalated:** Wright's side is unverified again (see FINDING-075 on Wright retrieval).
+
+## FINDING-128 - Looping effects: the first simulation of the failure mode C2A2 is built to prevent
+**Signals:** CROSS-195 · **Sources:** friston PRS-104, PRS-105 (abstract-level) · **Confidence:** MEDIUM · **Recommended action:** read the full preprint; if the reframe-vs-reject result holds, write it into the C2A2 dialogue protocol as a candidate conversational norm and test it in a first inter-tradition run (cf. FINDING-124, The Sunflower).
+
+- Credibility asymmetry between interlocutors from different traditions is exactly what blocks a shared ascription; the model makes it simulable and gives a cheap intervention.
+- **Not escalated:** abstract only, single paper, clinical dyad rather than traditions. Strongest escalation candidate once read in full.
+
+## FINDING-129 - Defection as competence, and a candidate biomedical test for trace logic
+**Signals:** CROSS-196; WATCH items (Hoffman-Levin dialogue; frame transform) · **Sources:** levin PRS-186, PRS-187; hoffman PRS-70, PRS-71; hawkins PRS-100 · **Confidence:** SPECULATIVE-MEDIUM · **Recommended action:** pull the Trace Podcast ep. 4 transcript; check whether "could trace logic spot cancer cells?" is a concrete proposal.
+
+- Levin's engineering paper and Hoffman's chapter point at the same object (defecting collectives) from opposite ends: one repurposes it, the other might detect it.
+- **Not escalated:** conceptual paper plus chapter titles.
+

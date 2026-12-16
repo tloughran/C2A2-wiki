@@ -1,11 +1,11 @@
 {
- "signals": 2234,
+ "signals": 2265,
  "pairs": 93,
  "span_first": "2026-04-03",
- "span_last": "2026-12-11",
- "stale_days": 4,
+ "span_last": "2026-12-15",
+ "stale_days": 1,
  "by_source": {
-  "card": 1992,
+  "card": 2023,
   "finding": 147,
   "index": 95
  }

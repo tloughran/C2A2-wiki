@@ -948,7 +948,61 @@ PRS-104:
   Confidence: Speculative (only the headline phrase is attested on the page; the argument itself is unreviewed)
   Evidence: Episode page quotes "You've gotta believe your own paradigm"
 
-*Total PRS triplets: 104*
+PRS-105:
+  Problem: If capable AI cannot be certified in advance (PRS-92), where can reliability for critical behaviour come from at all?
+  Resource: Computational irreducibility, plus the self-driving-car pattern of guardrail systems that sit outside the learned model.
+  Solution: Move the guarantee off the AI and onto an external containment layer. The AI stays an unpredictable "wild horse" that is useful once harnessed; safety comes from bounding the consequences of its outputs, not from understanding its internals.
+  Date Added: 2026-12-16
+  Source: AI's Biggest Problem May Be Mathematically Impossible to Solve (Digital Disruption with Geoff Nielson, ep. #89, podcast, 2026-11-02); PROP-2026-12-12-001
+  Confidence: High (as a statement of Wolfram's position; primary timestamped transcript). Corroborates PRS-92 on primary evidence (PRS-92 itself not edited).
+  Evidence: "you've got to put something outside of that, that sort of AI technology" (00;40;36); "What was discovered in AI was essentially a wild horse" (00;00;31); understanding the machine inside is over (00;36;37); irreducibility invoked (00;37;08).
+
+PRS-106:
+  Problem: When should an LLM be trusted with a task, and when should it not?
+  Resource: A breadth/depth distinction: LLMs are "broad but not computationally deep"; tasks sorted by whether partial success has value.
+  Solution: Use LLMs where about 90% accuracy is useful; route tasks where only 100% is acceptable to precise computation, written as computational-language code a human can read and check. Sharpens PRS-11 (Foundation Tool) into a selection rule.
+  Date Added: 2026-12-16
+  Source: AI's Biggest Problem May Be Mathematically Impossible to Solve (Digital Disruption with Geoff Nielson, ep. #89, podcast, 2026-11-02); PROP-2026-12-12-001
+  Confidence: Medium (clear statement; overlaps PRS-11)
+  Evidence: "modern AI is broad but not computationally deep" (00;20;06); "if you have a task where a 100% success is the only thing that's acceptable" (00;21;32); readable computational language (00;08;12).
+
+PRS-107:
+  Problem: How should people (and education) relate to systems they cannot understand from inside?
+  Resource: The thunderstorm analogy: we live with irreducible natural systems we do not understand and adapt structurally ("build a house with a roof").
+  Solution: Adaptation, not comprehension, is the normal stance toward irreducible systems. Understanding at the level of what to want and how to frame it gains value as mechanics are automated; education should teach "learning to think in general."
+  Date Added: 2026-12-16
+  Source: AI's Biggest Problem May Be Mathematically Impossible to Solve (Digital Disruption with Geoff Nielson, ep. #89, podcast, 2026-11-02); PROP-2026-12-12-001
+  Confidence: Medium
+  Evidence: (00;44;06); "the value of actually understanding things has gone up" (00;29;49); (00;48;52).
+
+PRS-108:
+  Problem: Is there an objective ranking of intelligences, so that some post-human successor could be shown to be "higher" or "worthier" than humanity?
+  Resource: Principle of Computational Equivalence; intelligence as one instance of ubiquitous sophisticated computation (weather, geology).
+  Solution: No ladder of ascent. Computational sophistication is roughly flat across non-trivial systems, so "more intelligent" is not a computation-level fact; it names alignment with a particular observer's purposes.
+  Date Added: 2026-12-16
+  Source: In a Sea of Complexity, Does a "Successor" Exist? (The Trajectory / Worthy Successor ep. 22, podcast, 2026-02-13; publisher show notes only); PROP-2026-12-12-002
+  Confidence: Medium (publisher's notes; consistent with long-standing PCE claims; no transcript read)
+  Evidence: Show notes: intelligence "not as a privileged human trait, but as one expression of a vast computational universe".
+
+PRS-109:
+  Problem: Do moral concepts (goodness, suffering, moral progress) have meaning outside the human situation, e.g. for AI or successors?
+  Resource: Observer-relativity in the ruliad: human concepts are coarse-grainings belonging to computationally bounded observers like us.
+  Solution: Proposed: such concepts may be local to the present human context and need not carry over to minds sited elsewhere in rulial space; any "worthy successor" criterion imports human values rather than discovering them.
+  Date Added: 2026-12-16
+  Source: In a Sea of Complexity, Does a "Successor" Exist? (The Trajectory / Worthy Successor ep. 22, podcast, 2026-02-13; publisher show notes only); PROP-2026-12-12-002
+  Confidence: Medium-Speculative (publisher paraphrase of a "provocative claim"; wording and hedges unchecked against the recording)
+  Evidence: Show notes: concepts like goodness, suffering and moral progress "may not extend beyond the present human context".
+
+PRS-110:
+  Problem: How should evolving AI systems be specified and governed when their behaviour is computationally irreducible?
+  Resource: Adaptive evolution under coarse fitness; "bulk orchestration" at molecular and digital scale.
+  Solution: Specify coarse, outcome-level objectives and let adaptive search find the mechanism, accepting limits on predictability and control; consistent with PRS-105's external-guardrail architecture.
+  Date Added: 2026-12-16
+  Source: In a Sea of Complexity, Does a "Successor" Exist? (The Trajectory / Worthy Successor ep. 22, podcast, 2026-02-13; publisher show notes only); PROP-2026-12-12-002
+  Confidence: Speculative (Emerj RSS summary only)
+  Evidence: Emerj description: "why coarse, outcome-driven objectives often outperform overly rigid design in machine learning".
+
+*Total PRS triplets: 110*
 ## Agentic Calls
 *Added by Sewing Agent on 2026-06-07*
 

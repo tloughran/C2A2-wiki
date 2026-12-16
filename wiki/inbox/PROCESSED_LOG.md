@@ -2850,3 +2850,25 @@ Phase 2: Hawkins + Hoffman carded by Tuesday specialists (PROP-2026-12-15-001..0
 
 ### 2026-12-15 second orchestrator firing (04:37 local, verification only)
 Fired ~1 min after the primary run finished (PROCESSED_LOG, master, review_log, level2 stream, review page all 04:36). No pipeline writes by this firing: Gmail search for [C2A2-review-decision] (unread/newer_than:2d and newer_than:3d) returned none; pending still 11, all already on review/2026-12-15_review.html; review_log.html address-clean (0 matches); no Phase 2 re-search, no second Gmail draft, no review page reopen, no 5.5/5.6 rerun. Phase 6: no git.
+
+### 2026-12-16 orchestrator run (Wednesday)
+Decision email 1a27b711f616ca4d ([C2A2-review-decision] 2026-12-15, was UNREAD, now marked read) applied: 11 APPROVE. No card has a `prop_id:` line; all located by the filename-date fallback (unique proposal_id match each). Moved to approved/, copied to inbox/; archive review/archive/2026-12-16_decisions.md; email stored in provenance/decision_emails.json (37 emails); review/2026-12-15_review.html retired to review/_trash.
+Ingested:
+- 2026-12-12_wolfram_digital-disruption-ai-unpredictable-external-guardrails.md / PROP-2026-12-12-001 -> wolfram PRS-105..107
+- 2026-12-12_wolfram_trajectory-worthy-successor-sea-of-complexity.md / PROP-2026-12-12-002 -> wolfram PRS-108..110 (show notes only)
+- 2026-12-13_rohr_gods-promise-to-mary-corporate-yes.md / PROP-2026-12-13-002 -> rohr PRS-129, PRS-130
+- 2026-12-13_rohr_one-sacred-storyline-christ-archetype.md / PROP-2026-12-13-003 -> rohr PRS-131, PRS-132
+- 2026-12-13_wright_ask-ntw-dec13-john-historicity-microchurches-other-paths.md / PROP-2026-12-13-001 -> 0 triplets; 3 questions held as open questions in the wright wiki (show notes only; answers unheard)
+- 2026-12-14_friston_looping-effects-epistemic-injustice.md / PROP-2026-12-14-003 -> friston PRS-104, PRS-105
+- 2026-12-14_friston_worry-persistent-uninformative-search.md / PROP-2026-12-14-004 -> friston PRS-106
+- 2026-12-14_levin_limb-regeneration-reshapes-brain-transcription.md / PROP-2026-12-14-002 -> levin PRS-185
+- 2026-12-14_levin_oncomorphic-computing.md / PROP-2026-12-14-001 -> levin PRS-186, PRS-187
+- 2026-12-15_hawkins_coco-part-two-tangent-to-world-frame.md / PROP-2026-12-15-001 -> hawkins PRS-100 (candidate 2 held as open question)
+- 2026-12-15_hoffman_trace-podcast-ep4-levin-minds-beyond-spacetime.md / PROP-2026-12-15-002 -> hoffman PRS-70, PRS-71
+Total new triplets: 19.
+Cross/flags: CROSS-191..196; FINDING-126..129 (none escalated). Legacy unlogged backlog left under standing deferral.
+Phase 2: McGilchrist + Kastrup carded by Wednesday specialists (PROP-2026-12-16-001..002); Chris Fields, Arkani-Hamed, Stump, Fredrickson searched, 0 orchestrator proposals. Pending: 2 -> review/2026-12-16_review.html (opened). Gmail draft r-1309555142232980495. Retired 2026-12-12_review.html to review/_trash. Phase 6: no git.
+
+
+### 2026-12-16 second orchestrator firing (04:36 local, verification only)
+Fired while the primary run was mid-flight (decisions archive written 04:35:44); waited for it to settle (last writes 04:39:48) instead of running in parallel. No pipeline writes by this firing: Gmail [C2A2-review-decision] is:unread returned none after the primary marked 1a27b711f616ca4d read; pending 2 (PROP-2026-12-16-001..002), both on review/2026-12-16_review.html; review_log.html address-clean (0 matches). No Phase 2 re-search, no second Gmail draft, no review page reopen, no 5.5/5.6 rerun. Phase 6: no git.

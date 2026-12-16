@@ -941,7 +941,16 @@ PRS-99:
   Confidence: Medium (TBP staff presenter, not Hawkins himself)
   Evidence: Forum description; chapters 3:03 SalienceSM, 8:51 voxels/weights/goal filtering, 14:02 decay, 18:02 merging, 22:54 goal filter
 
-*Total PRS triplets: 99*
+PRS-100:
+  Problem: 2D sensor modules report child-object pose in a local tangent frame, but higher learning modules need world-frame poses; without this, COCO's top-down pose consistency fails between 2D and 3D modules.
+  Resource: An explicit orientation transform informed by subcortical and cortical signals, mapped onto TBT 2.0 Fig. 5 (egocentric to object-centric).
+  Solution: Proposed, not yet prototyped: send the tangent frame's orientation relative to the world with the pose, and give pose its own class with signed and unsigned kinds handled separately.
+  Date Added: 2026-12-16
+  Source: TBP research meeting '2026/10 - COCO Part Two' (presenter hlee; forum post 2026-12-09; TBP team meeting, Hawkins's participation not shown); PROP-2026-12-15-001
+  Confidence: Speculative (chapter titles and forum description; no transcript; TBP team, not Hawkins himself)
+  Evidence: Forum description and chapter titles.
+
+*Total PRS triplets: 100*
 ## Agentic Calls
 *Added by Sewing Agent on 2026-06-07*
 

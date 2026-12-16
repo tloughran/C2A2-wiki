@@ -1667,7 +1667,34 @@ PRS-184:
   Confidence: Medium (aim of a research program, not a new result)
   Evidence: Talk's stated three aims and its cancer and planaria examples.
 
-*Total PRS triplets: 184*
+PRS-185:
+  Problem: Does triggering regeneration at a limb stay local, or does the whole organism, the brain included, register and take part in the new anatomical goal?
+  Resource: Paired brain and amputation-site transcriptomics after 24-hour multi-drug treatment by wearable bioreactor in adult Xenopus; comparison with axolotl and mammalian injury signatures.
+  Solution: Limb-only treatment produced distinct, time-dependent brain transcriptional states (24 h and 7 DPT) partly overlapping an axolotl regenerative glutamatergic signature, pointing to brain-body communication channels during engineered regeneration.
+  Date Added: 2026-12-16
+  Source: Russell, Miller, Kaplan, Levin & Murugan, 'Limb-localized induction of regeneration reshapes brain and amputation-site transcriptional states in adult Xenopus laevis' (bioRxiv, 2026-10-24); PROP-2026-12-14-002
+  Confidence: Medium
+  Evidence: Treated brains: higher vascular, OXPHOS and mTORC1 programs at 24 h; higher immune/biosynthetic and lower synaptic-transmission programs at 7 DPT, vs amputation-only.
+
+PRS-186:
+  Problem: Today's AI is fragile outside stable, resource-rich settings; spacecraft, implants, sensor networks and swarms must keep working through partial failure and fragmentation.
+  Resource: Cancer biology read as a library of decentralized survival strategies: plasticity, migration of function, resource recruitment, heterogeneous specialization.
+  Solution: Oncomorphic computing: agents compete for memory, power and bandwidth and restructure themselves, so resilience emerges without central control.
+  Date Added: 2026-12-16
+  Source: Moreddu et al. (incl. Levin), 'Oncomorphic computing: a bioinspired paradigm for decentralized adaptation across software and hardware' (Research Square preprint, 2026-10-29); PROP-2026-12-14-001
+  Confidence: Speculative (conceptual perspective; no experiments)
+  Evidence: Abstract proposes the paradigm and its two-way use; no quantitative results.
+
+PRS-187:
+  Problem: Pathological biology (cancer) is treated only as a failure to fix, never as a source of design knowledge about multiscale agency.
+  Resource: The agential-material framing applied to defecting sub-agents.
+  Solution: Read defection from the collective as a competence that can be repurposed, not only suppressed, linking Levin's cancer-as-dissociation thesis to engineering.
+  Date Added: 2026-12-16
+  Source: Moreddu et al. (incl. Levin), 'Oncomorphic computing: a bioinspired paradigm for decentralized adaptation across software and hardware' (Research Square preprint, 2026-10-29); PROP-2026-12-14-001
+  Confidence: Medium
+  Evidence: The paper frames cancer survival principles as design principles transferable across software and hardware.
+
+*Total PRS triplets: 187*
 ## Agentic Calls
 *Added by Sewing Agent on 2026-05-18*
 

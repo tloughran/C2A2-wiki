@@ -297,3 +297,16 @@ Open question: is the 'server' behind the thin client mind-like (idealism: Kastr
 - [PRS-180] Interfaces to biological agents risk over-claiming control ("hiding" what an intervention cannot do).
 - [PRS-182] "Goal" talk in biology is usually dismissed as storytelling; there is no operational, testable definition of a goal that applies across substrates.
 - [PRS-183] How to decide how much intelligence or agency to attribute to an unfamiliar system (cells, tissues, synthetic beings).
+
+## Ingestion — 2026-12-16 (approved via [C2A2-review-decision] 2026-12-15)
+
+- PROP-2026-12-14-002 (`2026-12-14_levin_limb-regeneration-reshapes-brain-transcription.md`) -> PRS-185
+- PROP-2026-12-14-001 (`2026-12-14_levin_oncomorphic-computing.md`) -> PRS-186, PRS-187
+
+**Advanced:**
+- [PRS-185, Medium] A limb-only regenerative intervention is "heard" in the brain's transcription: molecular evidence for the body as one integrated collective. WATCH with Friston's embodied DCM.
+- [PRS-187, Medium] Defection from the collective read as a repurposable competence (extends the uncaptured 2025 "cancermorphic computing" proposal).
+
+**Open:**
+- [PRS-186, Speculative] Oncomorphic computing as a design regime for resilient decentralized agents (CROSS-196).
+

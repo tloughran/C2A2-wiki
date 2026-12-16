@@ -1185,4 +1185,40 @@ PRS-128:
   Confidence: Medium
   Evidence: Practice paragraph 3.
 
-*Total PRS triplets: 128*
+PRS-129:
+  Problem: In the Universal-Christ frame, if Christ is already present in all matter, what role is left for the creature's response?
+  Resource: Mary as "the archetype for our yes to God": Christ shows what God does, Mary how it is received and passed on.
+  Solution: Incarnation is two-sided: divine self-gift (Christ pattern) plus free reception (Marian pattern). Universal presence does not make response redundant; it makes it the point.
+  Date Added: 2026-12-16
+  Source: God's Promise to Mary (CAC Daily Meditation, 2026-12-06; adapted from The Universal Christ pp. 127-128, a reprint); PROP-2026-12-13-002
+  Confidence: High (Rohr's stated claim; reprint of anchor work)
+  Evidence: Universal Christ pp. 127-128 as excerpted.
+
+PRS-130:
+  Problem: Does loving unity as telos override individual agents' perspectives?
+  Resource: "God never comes uninvited"; humanity's "corporate yes that overrides our many noes."
+  Solution: Union is consented to, not imposed; consent can be corporate (one representative yes counting for the many) without cancelling individual noes.
+  Date Added: 2026-12-16
+  Source: God's Promise to Mary (CAC Daily Meditation, 2026-12-06; adapted from The Universal Christ pp. 127-128, a reprint); PROP-2026-12-13-002
+  Confidence: Medium (the corporate-consent step is Rohr's phrasing; its metaphysics is not worked out)
+  Evidence: Same passage.
+
+PRS-131:
+  Problem: If union with the cosmic Christ is already the case, why does recognizing it require a change in the person, and what brings that change about?
+  Resource: Jung's thesis that transformation happens "only in the presence of story, myth, and image"; the Christ Archetype as an integrating ruling image (Aion p. 68).
+  Solution: Recognition is carried by narrative participation: taking the Christ storyline as one's own map lets a person see a union already there. Argument can clear the way but cannot do the work.
+  Date Added: 2026-12-16
+  Source: One Sacred Storyline (CAC Daily Meditation, 2026-12-13; adapted from Rohr's 2015 staff talk 'Art and Spiritual Transformation'); PROP-2026-12-13-003
+  Confidence: Medium
+  Evidence: Direct statements in the meditation; Jung, Aion 68.
+
+PRS-132:
+  Problem: Does Christ's saving role pick out a set of worshippers, or name a pattern every human life already follows?
+  Resource: Rohr's contrast between "an exclusive Savior to worship" and "an inclusive Savior with whom we are already joined."
+  Solution: Soteriology as joining: salvation is recognizing and consenting to a participation that already holds, not entry into a closed group.
+  Date Added: 2026-12-16
+  Source: One Sacred Storyline (CAC Daily Meditation, 2026-12-13; adapted from Rohr's 2015 staff talk 'Art and Spiritual Transformation'); PROP-2026-12-13-003
+  Confidence: Speculative (doctrinally contested; Wright's covenant reading would push back; see CROSS-194)
+  Evidence: Single paragraph in the meditation; consistent with The Universal Christ (2019).
+
+*Total PRS triplets: 132*

@@ -226,3 +226,15 @@ Ingested 1 triplet(s): PRS-66. See prs_triplets.md. Confidence labels preserved 
 **Solved / advanced (High-confidence triplets):**
 - [PRS-67] What would count as failure for conscious realism's claim that spacetime and QFT can be derived from conscious-agent dynamics?
 - [PRS-69] Is conscious realism just panpsychism?
+
+## Ingestion — 2026-12-16 (approved via [C2A2-review-decision] 2026-12-15)
+
+- PROP-2026-12-15-002 (`2026-12-15_hoffman_trace-podcast-ep4-levin-minds-beyond-spacetime.md`) -> PRS-70, PRS-71 (description and chapter titles only; no transcript)
+
+First recorded two-way Hoffman-Levin dialogue in the wiki (the April talk, PRS-08, was Hoffman presenting).
+
+**Open:**
+- [PRS-70, Medium] "Policies all the way up": agency before spacetime, restated with Levin's biology as target.
+- [PRS-71, Speculative] Could trace logic tell defecting (cancerous) collectives from cooperative ones? A candidate first biomedical prediction (Q20). Pairs with Levin PRS-186/187 (CROSS-196).
+- Q23 (do Levin's interfaces add while Hoffman's subtract?) is addressed by the chapter "Who's the agent and who's the interface?", but no answer is captured; stays open pending transcript.
+

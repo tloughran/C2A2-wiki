@@ -206,3 +206,12 @@ Ingested 3 triplet(s): PRS-96, PRS-97, PRS-98. See prs_triplets.md. Confidence l
 ### Update 2026-12-02 — New attention system in Monty (PROP-2026-12-01-001)
 Ingested 1 triplet: PRS-99 (salience segmentation, voxel weights, decay, merging, goal filter; Medium, TBP staff presenter). Advances the open attention question from hackathon prototype (2026-10-06) to documented feature.
 Open question: can the weight pooler be re-described as precision estimation (Friston)? What does a 'broadened' goal-filter setting do to learning (Fredrickson)? Logged as CROSS-179.
+
+## Ingestion — 2026-12-16 (approved via [C2A2-review-decision] 2026-12-15)
+
+- PROP-2026-12-15-001 (`2026-12-15_hawkins_coco-part-two-tangent-to-world-frame.md`) -> PRS-100 (Speculative; TBP team meeting, Hawkins's participation not shown; chapter titles only)
+
+**Open:**
+- [PRS-100, Speculative] Tangent-frame to world-frame pose transform for 2D sensor modules; proposed, not prototyped.
+- **Held as open question, not minted (card candidate 2, unresolved in the source):** is the egocentric-to-world orientation transform computed in the cortical learning module or by thalamus between modules (first-order vs higher-order thalamic signals)? Bears on Active Questions 7 and 9 and the standing Friston precision-weighting rivalry (CROSS-095); WATCH.
+

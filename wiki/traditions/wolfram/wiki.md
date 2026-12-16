@@ -250,3 +250,19 @@ Ingested 3 triplet(s): PRS-92, PRS-93, PRS-94. See prs_triplets.md. Confidence l
 
 **Solved / advanced (High-confidence triplets):**
 - [PRS-101] In an age of AI theorem provers, what is the human role in mathematics?
+
+## Ingestion — 2026-12-16 (approved via [C2A2-review-decision] 2026-12-15)
+
+- PROP-2026-12-12-001 (`2026-12-12_wolfram_digital-disruption-ai-unpredictable-external-guardrails.md`) -> PRS-105..PRS-107
+- PROP-2026-12-12-002 (`2026-12-12_wolfram_trajectory-worthy-successor-sea-of-complexity.md`) -> PRS-108..PRS-110
+
+**Solved / advanced:**
+- [PRS-105, High] Reliability for critical behaviour comes from an external guardrail layer, not from understanding the AI's internals. Primary timestamped transcript; **corroborates PRS-92** (still marked Speculative there; the triplet itself is not edited, upgrade left for review).
+- [PRS-106, Medium] Selection rule: LLMs where ~90% is useful; readable computational-language code where only 100% will do.
+- [PRS-107, Medium] Adaptation, not comprehension, is the human stance toward irreducible systems; education should teach thinking in general.
+
+**Open (show-notes evidence only; transcript of YouTube tlNXYUzgdNg not read):**
+- [PRS-108, Medium] No ladder of intelligences under the PCE.
+- [PRS-109, Medium-Speculative] Moral concepts may be local to the human observer. Sharpest Wolfram-side rival to Stump's realism about the good (CROSS-192).
+- [PRS-110, Speculative] Coarse outcome-level objectives for governing irreducible AI.
+

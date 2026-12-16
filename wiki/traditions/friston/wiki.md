@@ -272,3 +272,16 @@ Open question (no triplet minted, CANDIDATE-02): can market selection favour saf
 
 **Solved / advanced (High-confidence triplets):**
 - [PRS-103] A 30+-year research tool must stay reproducible as it grows.
+
+## Ingestion — 2026-12-16 (approved via [C2A2-review-decision] 2026-12-15)
+
+- PROP-2026-12-14-003 (`2026-12-14_friston_looping-effects-epistemic-injustice.md`) -> PRS-104, PRS-105
+- PROP-2026-12-14-004 (`2026-12-14_friston_worry-persistent-uninformative-search.md`) -> PRS-106
+
+**Advanced:**
+- [PRS-104, Medium] Two-agent looping microdynamics under unequal credibility; reframing beats rejecting. Formal model of the failure C2A2 exists to prevent (CROSS-195).
+- [PRS-106, Medium] Worry as a failed stopping rule over uninformative search (card caveat: verify against the v3 preprint).
+
+**Open:**
+- [PRS-105, Speculative] Alignment as joint belief updating whose disagreement move (reframe vs reject) sets convergence.
+

@@ -275,3 +275,17 @@ Ingested 2 triplet(s): PRS-122, PRS-123. See prs_triplets.md. Confidence labels 
 - [PRS-124] What is theological hope, psychologically and spiritually, beyond optimism?
 - [PRS-126] Is Christian faith an individual's belief state, or participation in something already accomplished on everyone's behalf?
 - [PRS-127] If union with God is already the case, what does contemplative practice add?
+
+## Ingestion — 2026-12-16 (approved via [C2A2-review-decision] 2026-12-15)
+
+- PROP-2026-12-13-002 (`2026-12-13_rohr_gods-promise-to-mary-corporate-yes.md`) -> PRS-129, PRS-130 (reprint of *The Universal Christ* pp. 127-128; provenance tagged)
+- PROP-2026-12-13-003 (`2026-12-13_rohr_one-sacred-storyline-christ-archetype.md`) -> PRS-131, PRS-132 (adapted 2015 staff talk)
+
+**Advanced:**
+- [PRS-129, High] Incarnation is two-sided: Christ as divine self-gift, Mary as the receiving pattern.
+- [PRS-131, Medium] First claim in this wiki about *how* awakening is passed on: narrative participation, not argument. Read with PRS-129: the storyline is Christ; the "yes" is Mary's.
+
+**Open:**
+- [PRS-130, Medium] Non-coercive, possibly corporate, consent to union ("God never comes uninvited"). The metaphysics of a corporate yes is not worked out; routed to Stump (CROSS-193).
+- [PRS-132, Speculative] Inclusive vs exclusive Savior. Tension with Wright's history-as-event reading (CROSS-194).
+

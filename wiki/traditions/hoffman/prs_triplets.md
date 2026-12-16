@@ -654,5 +654,23 @@ PRS-69:
   Confidence: High
   Evidence: Direct quote. Gallimore separately calls conscious realism "really a form of idealism" (with a Brahman genealogy). Hoffman does not say this himself.
 
-*Total PRS triplets: 69*
+PRS-70:
+  Problem: Science has no theory of the scientist (the observer), so it cannot say where agency enters before spacetime is assumed.
+  Resource: Recursive trace logic: two starting assumptions (experiences, and that they change), with policies and meta-policies stacked recursively.
+  Solution: Agency modelled as "policies all the way up": one formal language for hierarchies of intelligence from cells to organisms, prior to any spacetime description; restated here with Levin's biology as the target.
+  Date Added: 2026-12-16
+  Source: Minds Beyond Spacetime: Hoffman and Levin (The Trace Podcast, ep. 4, 2026-12-08; description and chapter titles only); PROP-2026-12-15-002
+  Confidence: Medium (framework already in the wiki via PRS-30; new biological target)
+  Evidence: Episode description; chapters 09:10-23:02.
+
+PRS-71:
+  Problem: Can a consciousness-first formalism make contact with experiment in biology, not only physics or DMT phenomenology?
+  Resource: Levin's systems (planaria, Xenobots, gene regulatory networks) as test beds for trace logic.
+  Solution: Raised as a possibility, not demonstrated: using trace-logic structure to tell defecting (cancerous) cell collectives from cooperative ones. If confirmed it would be the programme's first proposed biomedical prediction (bears on Q20).
+  Date Added: 2026-12-16
+  Source: Minds Beyond Spacetime: Hoffman and Levin (The Trace Podcast, ep. 4, 2026-12-08; description and chapter titles only); PROP-2026-12-15-002
+  Confidence: Speculative (chapter title only)
+  Evidence: Chapter "Could trace logic spot cancer cells?" (1:27:04).
+
+*Total PRS triplets: 71*
 *(Note: an earlier run left the running total at 26 while PRS-27 was already present, and PRS-27 sits out of sequence higher in this file alongside a stale "Total PRS triplets: 16" line. Neither existing entry has been renumbered or edited; only the closing total is corrected here.)*

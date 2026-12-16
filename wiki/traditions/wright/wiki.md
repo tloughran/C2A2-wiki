@@ -235,3 +235,13 @@ Open questions (approved, no triplet minted because the card Solutions read 'to 
 - What does Isaiah 53 say the Servant's death accomplishes, read in its own setting?
 - Should the network treat prophetic fulfilment as prediction-verified, or as retrospective reading?
 - Is Paul's gospel of justification a different message from Jesus's Kingdom proclamation?
+
+## Ingestion — 2026-12-16 (approved via [C2A2-review-decision] 2026-12-15)
+
+- PROP-2026-12-13-001 (`2026-12-13_wright_ask-ntw-dec13-john-historicity-microchurches-other-paths.md`) -> **0 triplets minted.** Only the show notes were read; both candidate solutions are labelled "Expected (unverified)" and are built from Wright's earlier books, not this episode. Approved, but held as open questions under the prior-run convention (cf. 2026-12-10).
+
+**Held as open questions, not minted (audio/transcript needed):**
+- Is John's Gospel less historically reliable than the Synoptics, or does it preserve something real about how Jesus taught? (question 1 of the episode)
+- Can microchurches of the like-minded replace Sunday worship, and what is lost if the church stops meeting difference at one table? (question 2; Stump corporate-persons pairing)
+- Are other traditions (e.g. Buddhism) genuine paths to God, or signposts toward a unique event? (question 3; the network's first direct anchor on Wright and religious pluralism; WATCH against Rohr PRS-132, CROSS-194)
+
