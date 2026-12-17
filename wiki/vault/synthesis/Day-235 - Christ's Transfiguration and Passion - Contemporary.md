@@ -10,7 +10,7 @@ length_tier: medium
 karpathy_wiki_sources:
   - "traditions/stump/prs_triplets.md (PRS-05 suffering and divine permission, Medium; PRS-08 suffering reframed through narrative phenomenology, High; PRS-11 Grains of Wheat, High)"
   - "traditions/wright/prs_triplets.md (PRS-03 inaugurated eschatology, High; PRS-05 salvation as incorporation, High; PRS-04 resurrection as historical, Medium)"
-  - "traditions/rohr/prs_triplets.md (PRS-02 order-disorder-reorder; PRS-03 the Universal Christ)"
+  - "traditions/rohr/prs_triplets.md (PRS-02 order-disorder-reorder, High. PRS-03 withdrawn from this line 2026-12-16: the body never cites it, and its record is a warrant for multi-tradition inquiry rather than the cosmic-scope claim its Label suggests; same withdrawal as Day 231)"
   - "traditions/fredrickson/prs_triplets.md (PRS-02 love reduced to sentiment; PRS-03 scale-bridging in agent coupling)"
   - "traditions/kastrup/prs_triplets.md (PRS-02 individual identity within monism; PRS-08 the Daimon as principle of individuation)"
   - "master/cross_program_index.md (CROSS-005 love/union as fundamental category — Fredrickson/Stump/Kastrup; CROSS-018 positivity resonance ↔ Thomistic union)"
@@ -18,8 +18,8 @@ evidence_strength_summary: "The a.3 hinge — deliverance perfected by love free
 mind_first_reframe: "The passion is read as the cost the loving-unity computation pays under its own constraint — that union must be freely computed by each limited perspective, so love can only be evoked, never imposed; the transfiguration is the foretaste installed in a few so the many can endure the cost."
 central_theme_thread: "This is the day the central theme stops being structure and becomes price: 'work out your salvation in fear and trembling' is Philippians' own commentary on the obedience-unto-death hymn that precedes it — the loving unity is obtained from within limitation, at full cost, and the perfection of salvation is Aquinas's own a.3 claim: to know how much one is loved, and be stirred to love in return."
 tags: [synthesis, day/235, theme/love-evoked-not-imposed]
-last_qc_at: "2026-12-09T02:18:10"
-last_qc_outcome: "pass"
+last_qc_at: "2026-12-16T18:17:29"
+last_qc_outcome: "rewrote"
 ---
 
 # Day 235 — Contemporary Parallel: The Cost of Evoking Love

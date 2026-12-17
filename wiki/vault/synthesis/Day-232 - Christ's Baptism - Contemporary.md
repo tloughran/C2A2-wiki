@@ -9,7 +9,7 @@ length_note: "OUTSIDE the -25% floor (0.675), with a length_note, and NOT escala
 length_tier: medium
 karpathy_wiki_sources:
   - "traditions/wright/prs_triplets.md (PRS-05 salvation as incorporation, High; PRS-03 inaugurated eschatology, High)"
-  - "traditions/rohr/prs_triplets.md (PRS-04 embodied love as epistemology; PRS-03 the Universal Christ)"
+  - "traditions/rohr/prs_triplets.md (PRS-04 embodied love as epistemology, Medium. PRS-03 withdrawn from this line 2026-12-16: the body never cites it, and its record is a warrant for multi-tradition inquiry rather than the cosmic-scope claim its Label suggests; same withdrawal as Day 231)"
   - "traditions/friston/prs_triplets.md (PRS-06 multi-agent coherence via mutual modeling)"
   - "traditions/fredrickson/prs_triplets.md (PRS-06 democratizing participation; PRS-08 high-quality listening as resonance enabler)"
   - "master/cross_program_index.md (CROSS-018 positivity resonance as the biological measurement of Thomistic union — Fredrickson/Stump)"
@@ -17,8 +17,8 @@ evidence_strength_summary: "Exemplarity as causation (do-first-thyself) ~ learni
 mind_first_reframe: "The baptism of the sinless one is read as the fullest perspective entering the practice-space built for limited perspectives — because limited agents learn by coupling with an exemplar present in their own medium, not by receiving propositions from outside it."
 central_theme_thread: "The descent into the Jordan inverts Day 231's ascent: where John (the limited perspective) reached toward the fuller one, here the fullest perspective submits to the pedagogy of the limited — and the voice from heaven names what the coupling produces: adopted sons, perspectives grafted into the unity without being erased."
 tags: [synthesis, day/232, theme/exemplarity-as-coupling]
-last_qc_at: "2026-12-08T22:18:24"
-last_qc_outcome: "pass"
+last_qc_at: "2026-12-16T18:17:28"
+last_qc_outcome: "rewrote"
 ---
 
 # Day 232 — Contemporary Parallel: The Exemplar in the Water
