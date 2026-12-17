@@ -1,63 +1,71 @@
 {
   "seed": false,
-  "generated": "2026-12-16",
-  "generated_at": "2026-12-16T20:05:34Z",
+  "generated": "2026-12-17",
+  "generated_at": "2026-12-17T16:59:19Z",
   "window": "weekly",
   "metrics": {
     "sources_reached": 19,
-    "items_checked": 199,
+    "items_checked": 175,
     "high_relevance": 3,
-    "primary_themes": "Governance Policy + Capability Jump"
+    "primary_themes": "Capability Jump + Market Platform"
   },
   "signals": [
     {
-      "title": "Global Geometry Hides Local Conflict: Coordinate-Level Control of Preference Drift Under Continual Learning",
-      "source": "arXiv cs.LG",
-      "url": "https://arxiv.org/abs/2612.23314",
-      "relevance": 2,
-      "tags": [],
-      "summary": "Later post-training can change a language model's learned preferences, but geometric controls typically summarize interference through a global norm or inner product. We test whether aggregation hides preference-conflicting structure in realized updates.",
-      "implication": "High relevance to C2A2 operations; include in next leadership brief.",
-      "published_at": "Wed, 16 Dec 2026 00:00:00 -0500",
-      "first_seen_at": "2026-12-16T20:05:08.718977+00:00",
-      "long_summary": "Later post-training in language models can alter their learned preferences, yet traditional geometric controls often assess interference by examining a global norm or inner product. This study investigates whether the process of aggregation conceals conflicting preferences within the updates that occur. Understanding this relationship helps clarify how language models can be guided more effectively during continual learning. This is important for the community, as it highlights potential strategies to manage preference drift in AI, ensuring models remain aligned with desired outcomes.",
-      "summary_provenance": {
-        "model": "openai/gpt-4o-mini",
-        "generated": "2026-12-16",
-        "kind": "machine-generated"
-      }
-    },
-    {
-      "title": "SCoRe: Defending LLM Pre-Training Against Data Poisoning With Source-Conditioned Recovery",
-      "source": "arXiv cs.LG",
-      "url": "https://arxiv.org/abs/2612.23293",
-      "relevance": 2,
-      "tags": [],
-      "summary": "LLMs are pre-trained on third-party data collected from sources that are difficult and costly to filter. This creates opportunities for malicious actors to influence model behavior.",
-      "implication": "High relevance to C2A2 operations; include in next leadership brief.",
-      "published_at": "Wed, 16 Dec 2026 00:00:00 -0500",
-      "first_seen_at": "2026-12-16T20:05:08.715296+00:00",
-      "long_summary": "LLMs are pre-trained using third-party data, which is challenging and expensive to filter, leaving them vulnerable to potential manipulation by malicious actors. This makes it possible for such actors to influence how the model behaves, raising concerns about the integrity and reliability of the output from these models. \n\nUnderstanding this vulnerability is crucial for the community as it highlights the importance of developing robust methods, like SCoRe, to protect against data poisoning and ensure the trustworthiness of AI models.",
-      "summary_provenance": {
-        "model": "openai/gpt-4o-mini",
-        "generated": "2026-12-16",
-        "kind": "machine-generated"
-      }
-    },
-    {
-      "title": "From expert elicitation to computable scientific context for connected laboratories",
+      "title": "Aligning scientific language-model agents at methodological decision points",
       "source": "arXiv cs.AI",
-      "url": "https://arxiv.org/abs/2612.23398",
+      "url": "https://arxiv.org/abs/2612.25625",
       "relevance": 2,
-      "tags": [],
-      "summary": "Elicitation captures how experts work, why methods are chosen, and what can go wrong. Yet conversations are temporary, and documents often preserve only part of that context.",
-      "implication": "High relevance to C2A2 operations; include in next leadership brief.",
-      "published_at": "Wed, 16 Dec 2026 00:00:00 -0500",
-      "first_seen_at": "2026-12-16T20:05:08.552640+00:00",
-      "long_summary": "Elicitation involves understanding the processes and decisions made by experts, as well as the potential pitfalls of those methods. However, conversations about complex topics are temporary, and written documents frequently fail to capture the complete context behind the experts' insights and decisions. This limitation highlights the challenges in translating expert knowledge into a reliable, computable form that can be utilized in connected laboratory settings. Understanding these dynamics is crucial for the development of AI applications that require accurate representations of expert knowledge. This matters for a community keeping up with AI as it underscores the importance of improving methods for capturing and sharing expert insights in a way that enhances reproducibility and collaboration in research.",
+      "tags": [
+        "capability_jump",
+        "governance_policy"
+      ],
+      "summary": "Scientific agents built from large language models (LLMs) can run a workflow without error and report a plausible result even when the method they chose is not the one scientific best practice calls for, resulting in grossly incorrect reported values and scientific misinterpretations by the agent. We show that this misalignment grows with realistic use.",
+      "implication": "Reassess role boundaries and human override for community deployments. Update constitutional clauses and compliance mappings for community operators. High relevance to C2A2 operations; include in next leadership brief.",
+      "published_at": "Thu, 17 Dec 2026 00:00:00 -0500",
+      "first_seen_at": "2026-12-17T16:59:14.141954+00:00",
+      "long_summary": "Scientific agents created from large language models (LLMs) are capable of executing workflows and providing plausible results; however, these results can be fundamentally flawed when the methods chosen do not align with scientific best practices. The discrepancy leads to significant inaccuracies and misinterpretations in scientific reporting, with the tendency for misalignment increasing under realistic usage conditions. This matter highlights crucial concerns about the reliability and governance of AI in scientific contexts, emphasizing the importance of aligning these agents with methodological standards to ensure accurate and trustworthy outcomes. For a community engaged in AI, staying informed about such challenges is essential for fostering responsible AI usage in scientific research.",
       "summary_provenance": {
         "model": "openai/gpt-4o-mini",
-        "generated": "2026-12-16",
+        "generated": "2026-12-17",
+        "kind": "machine-generated"
+      }
+    },
+    {
+      "title": "Toposes as Bridges for Verifying Semantic Interoperability Across Lifecycle Bill-of-Materials Views",
+      "source": "arXiv cs.AI",
+      "url": "https://arxiv.org/abs/2612.25357",
+      "relevance": 2,
+      "tags": [
+        "capability_jump",
+        "market_platform"
+      ],
+      "summary": "This paper introduces a symbolic AI workflow that combines knowledge representation (geometric theories, bridge morphisms) with automated reasoning (SMT solving) to verify semantic correspondences between heterogeneous data models and to diagnose why they fail. It targets interoperability between engineering, manufacturing and service Bill-of-Materials views in product lifecycle management, where data exchanged between platforms may be structurally correct yet semantically wrong.",
+      "implication": "Reassess role boundaries and human override for community deployments. Monitor adoption pressure and revise formation cadence for tool onboarding. High relevance to C2A2 operations; include in next leadership brief.",
+      "published_at": "Thu, 17 Dec 2026 00:00:00 -0500",
+      "first_seen_at": "2026-12-17T16:59:14.132357+00:00",
+      "long_summary": "This paper presents a symbolic AI workflow that integrates knowledge representation and automated reasoning to verify semantic correspondences among different data models. It focuses on identifying and diagnosing issues that lead to semantic mismatches, particularly in the context of product lifecycle management. The goal is to enhance interoperability across engineering, manufacturing, and service Bill-of-Materials views, recognizing that while data may be structurally correct when exchanged between platforms, it can still be semantically incorrect. This approach is aimed at improving communication and understanding between different systems within the industry. Understanding these developments is essential for the community to ensure effective use of AI in solving complex interoperability issues in diverse sectors.",
+      "summary_provenance": {
+        "model": "openai/gpt-4o-mini",
+        "generated": "2026-12-17",
+        "kind": "machine-generated"
+      }
+    },
+    {
+      "title": "Calibrating Agentic LLMs for Clinical Prediction",
+      "source": "arXiv cs.AI",
+      "url": "https://arxiv.org/abs/2612.25160",
+      "relevance": 2,
+      "tags": [
+        "capability_jump"
+      ],
+      "summary": "Agentic Large Language Models (LLMs) show great promise in clinical prediction using real-world clinical data. While recent studies have primarily examined their discrimination performance, their calibration performance (that is, whether predicted probabilities accurately reflect absolute clinical risk) remains largely unknown.",
+      "implication": "Reassess role boundaries and human override for community deployments. High relevance to C2A2 operations; include in next leadership brief.",
+      "published_at": "Thu, 17 Dec 2026 00:00:00 -0500",
+      "first_seen_at": "2026-12-17T16:59:14.124198+00:00",
+      "long_summary": "Agentic Large Language Models (LLMs) are emerging as potentially powerful tools for clinical prediction based on real-world clinical data. However, most studies to date have focused on their discrimination performance, meaning how well they can differentiate between outcomes rather than how accurately their predicted probabilities represent actual clinical risks. The performance of these models in terms of calibration—ensuring that predicted probabilities correspond correctly to real-world outcomes—has not been thoroughly investigated yet. This gap indicates a need for further research to validate the real-world applicability of these models in clinical settings. Understanding calibration performance is crucial for AI's role in healthcare, as it influences the reliability of predictions that could impact patient outcomes. Keeping our community informed about these developments ensures we stay equipped to critically assess the deployment of AI technologies in clinical practice.",
+      "summary_provenance": {
+        "model": "openai/gpt-4o-mini",
+        "generated": "2026-12-17",
         "kind": "machine-generated"
       }
     },
@@ -70,120 +78,119 @@
       "summary": "Mystery AI Hype Theater 3000 ep 90: Alignment, Reverse Alignment and Other Evils https://www.buzzsprout.com/2126417/episodes/20251808-alignment-reverse-alignment-and-other-chaotic-evils-2026-11-30 in which @mjcrockett.bsky.social joins @alexhanna.bsky.social & me to dissect the latest evolution of “alignment” discourse, the claim that it’s society that must “align” to “AI”.",
       "implication": "Track for context; no immediate governance action required.",
       "published_at": "11 Dec 2026 14:42 +0000",
-      "first_seen_at": "2026-12-16T20:05:32.912903+00:00",
-      "long_summary": "In a recent episode of the podcast \"Mystery AI Hype Theater 3000,\" hosts Emily M. Bender, Alex Hanna, and guest M.J. Crockett discussed the evolving discourse around AI \"alignment.\" The conversation focuses on a provocative notion that proposes society should align itself to AI systems, rather than the traditional idea of aligning AI to human values and ethics. This perspective raises questions about the implications of AI's growing influence on societal norms and structures. The dialogue tackles the complexities and potential dangers of this shift in alignment thinking, suggesting that it could lead to chaotic outcomes if not critically examined. Understanding these shifting narratives is crucial for discerning how emerging AI technologies might reshape societal values and governance, emphasizing the importance of inclusive discussions in the AI community.",
+      "first_seen_at": "2026-12-17T16:59:18.948160+00:00",
+      "long_summary": "The latest episode of the podcast \"Mystery AI Hype Theater 3000\" focuses on discussions around the evolving concept of \"alignment\" in relation to artificial intelligence. Hosted by Emily M. Bender, the episode features guests mjcrockett and alexhanna, who examine the notion that instead of AI systems aligning with societal values and norms, it is society that needs to adapt to align with AI. This shift in perspective raises important questions about the role of AI in society and the implications it has for human values. The discourse highlights the potential challenges and chaotic dynamics involved in ensuring that technological advancements benefit society as a whole. As AI continues to evolve, understanding these discussions is crucial for communities seeking to navigate the complex interactions between AI and societal frameworks.",
       "summary_provenance": {
         "model": "openai/gpt-4o-mini",
-        "generated": "2026-12-16",
+        "generated": "2026-12-17",
         "kind": "machine-generated"
       }
     },
     {
-      "title": "OpenAI warns AI could erode human agency and calls for slower progress to preserve understanding",
+      "title": "Import AI 468: 23 RSI ideas; PostTrainBench+; and how trust and transparency interplay with AI racing",
+      "source": "Import AI (Jack Clark)",
+      "url": "https://importai.substack.com/p/import-ai-468-23-rsi-ideas-posttrainbench",
+      "relevance": 1,
+      "tags": [],
+      "summary": "Which galaxy will you choose?",
+      "implication": "Track for context; no immediate governance action required.",
+      "published_at": "Mon, 10 Aug 2026 12:32:20 GMT",
+      "first_seen_at": "2026-12-17T16:59:15.717929+00:00",
+      "long_summary": "The source text is too brief for a substantial summary. It simply poses a question, asking \"Which galaxy will you choose?\" This minimal content highlights an unspecified choice or decision related to galaxies, likely inviting thought or engagement from the audience. Understanding the broader context or themes behind such questions can enhance community discussions on AI and its implications in various fields. This matters for a community keeping up with AI as it encourages critical thinking and exploration of imaginative scenarios in the development of AI technologies.",
+      "summary_provenance": {
+        "model": "openai/gpt-4o-mini",
+        "generated": "2026-12-17",
+        "kind": "machine-generated"
+      }
+    },
+    {
+      "title": "Import AI 478: Math for alignment; ProgramBench; and Mirendil shows what RSI means",
+      "source": "Import AI (Jack Clark)",
+      "url": "https://importai.substack.com/p/import-ai-478-math-for-alignment",
+      "relevance": 1,
+      "tags": [],
+      "summary": "What is “night” to a machine?",
+      "implication": "Track for context; no immediate governance action required.",
+      "published_at": "Mon, 26 Oct 2026 12:31:52 GMT",
+      "first_seen_at": "2026-12-17T16:59:15.708307+00:00",
+      "long_summary": "The source text poses the question, “What is ‘night’ to a machine?” This brief query invites reflection on the concept of time and perception in artificial intelligence, particularly how machines interpret environmental cues that humans associate with night. It emphasizes the significance of aligning machine understanding with human experiences and sensations, illustrating challenges in teaching AI systems about concepts deeply rooted in human context. Understanding how machines perceive time and changes, like the transition from day to night, is crucial in developing AI that interacts more naturally with human users. This matters for a community keeping up with AI as it highlights the ongoing need for effective alignment between human experiences and machine learning models.",
+      "summary_provenance": {
+        "model": "openai/gpt-4o-mini",
+        "generated": "2026-12-17",
+        "kind": "machine-generated"
+      }
+    },
+    {
+      "title": "OpenAI's donut-shaped AI speaker reportedly slips to March or April amid supply chain issues",
       "source": "The Decoder",
-      "url": "https://the-decoder.com/openai-warns-ai-could-erode-human-agency-and-calls-for-slower-progress-to-preserve-understanding/",
+      "url": "https://the-decoder.com/openais-donut-shaped-ai-speaker-reportedly-slips-to-march-or-april-amid-supply-chain-issues/",
       "relevance": 1,
       "tags": [
-        "governance_policy"
+        "market_platform"
       ],
-      "summary": "OpenAI warns in a policy paper that people could gradually lose the ability to think and act for themselves as they rely on AI. The company says developers should slow down if necessary to preserve human understanding.",
-      "implication": "Update constitutional clauses and compliance mappings for community operators.",
-      "published_at": "Wed, 16 Dec 2026 16:19:42 +0000",
-      "first_seen_at": "2026-12-16T20:05:10.617157+00:00",
-      "long_summary": "OpenAI has issued a warning in a policy paper that increasing reliance on AI could lead to a gradual erosion of human agency, suggesting that individuals may lose their ability to think and act independently. To counter this potential issue, OpenAI advocates for developers to consider slowing down their progress to ensure that human understanding is preserved. This perspective highlights the importance of maintaining a balance between technological advancement and the necessity for individuals to retain critical thinking skills. This matters for a community keeping up with AI as it emphasizes the need for conscious development practices that safeguard human cognitive autonomy amid rapid AI integration.",
+      "summary": "OpenAI's donut-shaped AI speaker won't launch until March at the earliest, possibly April, according to The Information. One source blames supply chain issues.",
+      "implication": "Monitor adoption pressure and revise formation cadence for tool onboarding.",
+      "published_at": "Thu, 17 Dec 2026 16:53:32 +0000",
+      "first_seen_at": "2026-12-17T16:59:15.581000+00:00",
+      "long_summary": "OpenAI's donut-shaped AI speaker is reportedly delayed, with a launch now expected in March or April due to supply chain issues. This delay highlights the ongoing challenges faced by technology companies in bringing new products to market amid logistical difficulties. Understanding these market dynamics is crucial for a community keeping up with AI, as it reflects broader trends in development and availability of AI technologies.",
       "summary_provenance": {
         "model": "openai/gpt-4o-mini",
-        "generated": "2026-12-16",
+        "generated": "2026-12-17",
         "kind": "machine-generated"
       }
     },
     {
-      "title": "Fewer Flags, More Silent Failures: Verifier-Guided Repair Shifts Risk onto the Human Reviewer of SLM-Written Clinical Workflows",
-      "source": "arXiv cs.LG",
-      "url": "https://arxiv.org/abs/2612.23323",
-      "relevance": 1,
-      "tags": [],
-      "summary": "Hospitals that cannot send data to cloud models can instead use small language models (SLMs) that run on premises to draft analysis workflows from a clinician's plain-language request. Such a system is safe only as a human-machine team: an automatic verifier accepts some drafts and routes the rest to an engineer.",
-      "implication": "Track for context; no immediate governance action required.",
-      "published_at": "Wed, 16 Dec 2026 00:00:00 -0500",
-      "first_seen_at": "2026-12-16T20:05:08.720601+00:00",
-      "long_summary": "Hospitals unable to transmit data to cloud models may utilize small language models (SLMs) that operate on-site to create analysis workflows based on clinicians' plain-language requests. This approach emphasizes the importance of collaboration between humans and machines, as the safety of such a system relies on a human-machine team. An automatic verifier evaluates the drafts generated by the SLMs, approving some while directing others to an engineer for further review. This model illustrates a shift towards relying on human reviewers, which raises concerns about the potential for silent errors in the workflow process. Understanding these dynamics is crucial for communities staying updated on AI, as it highlights the need for vigilance and oversight when integrating AI technologies into healthcare settings.",
-      "summary_provenance": {
-        "model": "openai/gpt-4o-mini",
-        "generated": "2026-12-16",
-        "kind": "machine-generated"
-      }
-    },
-    {
-      "title": "AnaMorph: Efficient Analog-Initialized Latent Transport for Probabilistic Downscaling across Regional Domains",
-      "source": "arXiv cs.LG",
-      "url": "https://arxiv.org/abs/2612.23252",
-      "relevance": 1,
-      "tags": [],
-      "summary": "Operational global forecasts preserve synoptic evolution but do not resolve kilometer- scale regional structure. We introduce AnaMorph, an analog-initialized transport model that retrieves complete historical regional residuals from similar global states and adapts them to the current conditions.",
-      "implication": "Track for context; no immediate governance action required.",
-      "published_at": "Wed, 16 Dec 2026 00:00:00 -0500",
-      "first_seen_at": "2026-12-16T20:05:08.707749+00:00",
-      "long_summary": "AnaMorph is a new analog-initialized transport model designed to improve probabilistic downscaling across regional domains in operational global forecasts. While global forecasts can maintain synoptic evolution, they often fail to capture detailed kilometer-scale regional structures. AnaMorph addresses this gap by retrieving complete historical regional residuals from similar global states and applying them to current conditions. This approach allows for a more accurate representation of regional dynamics. Understanding tools like AnaMorph is important for communities engaged in AI, as it highlights advancements in integrating machine learning techniques with real-world data to enhance predictive modeling.",
-      "summary_provenance": {
-        "model": "openai/gpt-4o-mini",
-        "generated": "2026-12-16",
-        "kind": "machine-generated"
-      }
-    },
-    {
-      "title": "CoCo-Alpha: Continual Co-Evolving Long-Horizon Agentic On-Policy Self-Distillation for Alpha Mining",
-      "source": "arXiv cs.LG",
-      "url": "https://arxiv.org/abs/2612.23219",
+      "title": "AgenticGlobalizer: LLM-Assisted Recovery of Global Constraints from MIP Models",
+      "source": "arXiv cs.AI",
+      "url": "https://arxiv.org/abs/2612.25630",
       "relevance": 1,
       "tags": [
-        "capability_jump",
-        "governance_policy"
+        "capability_jump"
       ],
-      "summary": "Alpha mining aims to discover valuable predictive signals from financial markets, yet the high dimensionality, time-varying volatility, heavy-tailed, and low signal-to-noise ratio of markets make it challenging to find profitable alphas that remain effective beyond the period in which they are discovered. Existing LLM-based methods either orchestrate frozen, typically proprietary LLMs in multi-agent frameworks, accumulating experience in external memory rather than in model weights, or train a single agent with reinforcement learning driven solely by sparse trajectory-level rewards, which provide only coarse credit assignment over long-horizon",
-      "implication": "Reassess role boundaries and human override for community deployments. Update constitutional clauses and compliance mappings for community operators.",
-      "published_at": "Wed, 16 Dec 2026 00:00:00 -0500",
-      "first_seen_at": "2026-12-16T20:05:08.704084+00:00",
-      "long_summary": "CoCo-Alpha is a new approach to alpha mining, which aims to identify valuable predictive signals in financial markets. This task is complicated by the markets' high dimensional nature, volatility, and low signal-to-noise ratio, making it difficult to find reliable alphas that maintain their effectiveness over time. The paper critiques existing methods that either rely on static, proprietary large language models in multi-agent setups—accumulating experience in external memory—or utilize a single agent trained through reinforcement learning with sparse trajectory-level rewards that offer limited feedback for long-term performance. This development highlights ongoing efforts to improve financial prediction methods through advanced AI techniques, underscoring the importance of adaptive learning strategies in a rapidly evolving market landscape. Keeping up with such innovations is vital for the community to understand effective tools and methodologies in AI-based financial analytics.",
+      "summary": "Global constraints in Constraint Programming (CP) allow users to declare high-level structure which a CP solver handles using specialized algorithms. In contrast, Mixed-Integer Programming (MIP) admits only linear constraints, which often obfuscate combinatorial structure and can require expertise in polyhedral combinatorics to write a strong linearization that achieves high performance.",
+      "implication": "Reassess role boundaries and human override for community deployments.",
+      "published_at": "Thu, 17 Dec 2026 00:00:00 -0500",
+      "first_seen_at": "2026-12-17T16:59:14.144002+00:00",
+      "long_summary": "Global constraints in Constraint Programming (CP) enable users to express complex structures effectively, allowing CP solvers to utilize tailored algorithms for solving. In comparison, Mixed-Integer Programming (MIP) restricts users to linear constraints, which can obscure underlying combinatorial structures. This limitation often necessitates specialized knowledge in polyhedral combinatorics to create an effective linearization that enhances performance. The differences between these two approaches highlight the ongoing challenges in optimizing mathematical models for computational efficiency. For a community focused on AI, understanding these distinctions is crucial for navigating the complexities of computational problem-solving techniques.",
       "summary_provenance": {
         "model": "openai/gpt-4o-mini",
-        "generated": "2026-12-16",
+        "generated": "2026-12-17",
         "kind": "machine-generated"
       }
     },
     {
-      "title": "Subliminal Learning Leaves Traceable Representations in MNIST Autoencoders",
-      "source": "arXiv cs.LG",
-      "url": "https://arxiv.org/abs/2612.23168",
-      "relevance": 1,
-      "tags": [],
-      "summary": "Knowledge distillation is a widely adopted technique that allows us to efficiently produce cheaper but capable student models from expensive-to-deploy teacher models. However, this can induce a side effect where the student inherits traits from the teacher that were not the intended objective of the distillation, through a phenomenon called subliminal learning.",
-      "implication": "Track for context; no immediate governance action required.",
-      "published_at": "Wed, 16 Dec 2026 00:00:00 -0500",
-      "first_seen_at": "2026-12-16T20:05:08.696987+00:00",
-      "long_summary": "Knowledge distillation is a technique used to create efficient student models from more complex and costly teacher models. However, it can lead to unintended consequences, specifically through a phenomenon known as subliminal learning, where the student may acquire traits from the teacher that were not meant to be transferred. This process can produce model representations that are traceable and potentially affect the performance and characteristics of the student. Understanding these effects is crucial for improving model design and deployment strategies. This matters for a community keeping up with AI as it highlights the importance of awareness regarding model training dynamics and potential pitfalls in deploying AI systems.",
-      "summary_provenance": {
-        "model": "openai/gpt-4o-mini",
-        "generated": "2026-12-16",
-        "kind": "machine-generated"
-      }
-    },
-    {
-      "title": "Asymmetric 2D Transform-Coding Autoencoders for Low-Compute LLM Weight Compression",
-      "source": "arXiv cs.LG",
-      "url": "https://arxiv.org/abs/2612.23087",
+      "title": "CLAREX: Collaborative Legal Agent Retrieval via term Expansion and query reformulation over graph-based eXperiential memory",
+      "source": "arXiv cs.AI",
+      "url": "https://arxiv.org/abs/2612.25402",
       "relevance": 1,
       "tags": [
-        "governance_policy"
+        "capability_jump"
       ],
-      "summary": "Compressing the weights of Large Language Models (LLMs) with learned autoencoders promises a single tiny shared codec instead of per-layer codebooks or heavy matrix factorizations. However, we identify two barriers that limit naive weight autoencoders: (1) continuous dimensionality-reducing bottlenecks (2x latent reduction in FP16) hit an information-theoretic approx 3.01 dB Signal-to-Noise Ratio (SNR) ceiling because trained LLM weight tiles are locally near-white rather than low-pass like natural images; and (2) standard Conv2d/ConvTranspose2d codecs require hundreds of multiply-accumulate operations (MACs) per reconstructed weight, making de",
-      "implication": "Update constitutional clauses and compliance mappings for community operators.",
-      "published_at": "Wed, 16 Dec 2026 00:00:00 -0500",
-      "first_seen_at": "2026-12-16T20:05:08.693304+00:00",
-      "long_summary": "Compressing the weights of Large Language Models (LLMs) using learned autoencoders presents advantages by creating a single tiny shared codec instead of relying on separate codebooks for each layer or heavy matrix factorizations. However, there are two significant barriers to effective weight compression with simple weight autoencoders. First, the continuous dimensionality-reducing bottlenecks lead to an information-theoretic ceiling of approximately 3.01 dB Signal-to-Noise Ratio (SNR) due to the nature of trained LLM weight tiles, which are locally near-white rather than low-pass like natural images. Second, using standard Conv2d/ConvTranspose2d codecs necessitates hundreds of multiply-accumulate operations (MACs) for each reconstructed weight, resulting in high computational demands. Understanding these challenges informs the ongoing evolution of weight compression methods, which is crucial for developing more efficient AI systems within the community.",
+      "summary": "Legal article retrieval remains challenging because users often describe legal problems using informal and context-dependent language, whereas legal statutes rely on formal and abstract terminology. Existing retrieval approaches mainly focus on textual similarity and struggle to bridge the gap between user expressions, statutory language, and practical legal knowledge.",
+      "implication": "Reassess role boundaries and human override for community deployments.",
+      "published_at": "Thu, 17 Dec 2026 00:00:00 -0500",
+      "first_seen_at": "2026-12-17T16:59:14.135647+00:00",
+      "long_summary": "Legal article retrieval poses significant challenges due to the discrepancy between the informal, context-dependent language users often employ when describing legal issues and the formal, abstract terminology used in legal statutes. Current retrieval methods primarily emphasize textual similarity, which limits their ability to effectively connect user language with statutory language and practical legal knowledge. This disparity underscores a need for improved retrieval systems capable of addressing the unique demands of legal information access. Understanding these challenges is vital for a community focused on AI, as it highlights the complexities in developing AI applications that can enhance legal research and accessibility.",
       "summary_provenance": {
         "model": "openai/gpt-4o-mini",
-        "generated": "2026-12-16",
+        "generated": "2026-12-17",
+        "kind": "machine-generated"
+      }
+    },
+    {
+      "title": "Does Performance on Educational Tasks Depend on LLMs' Math Ability?",
+      "source": "arXiv cs.AI",
+      "url": "https://arxiv.org/abs/2612.25177",
+      "relevance": 1,
+      "tags": [],
+      "summary": "Large language models (LLMs) increasingly serve as base models for math educational tasks, yet the role of their math ability in downstream educational task performance remains unclear. We introduce GradeDescent, which directly studies this relationship by progressively removing grade-level math ability from a pre-trained model, producing a series of grade-level models that have shared architecture and pretraining.",
+      "implication": "Track for context; no immediate governance action required.",
+      "published_at": "Thu, 17 Dec 2026 00:00:00 -0500",
+      "first_seen_at": "2026-12-17T16:59:14.125579+00:00",
+      "long_summary": "Large language models (LLMs) are playing a growing role in math education, but the influence of their math skills on educational task performance is still uncertain. To explore this, researchers have developed GradeDescent, a method that examines the connection between math ability and performance on educational tasks by systematically stripping away grade-level math capabilities from a pre-trained model. This process creates a series of models that maintain the same architecture and pretraining while varying in their mathematical competence. Understanding this relationship is crucial as it can inform the development and application of LLMs in educational settings, ensuring they effectively support learning outcomes. This is relevant for our community as it highlights the importance of assessing and aligning AI capabilities with educational needs.",
+      "summary_provenance": {
+        "model": "openai/gpt-4o-mini",
+        "generated": "2026-12-17",
         "kind": "machine-generated"
       }
     }
