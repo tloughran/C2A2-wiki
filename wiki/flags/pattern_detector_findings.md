@@ -1582,3 +1582,10 @@ Eleven of 42 triplets are Speculative (wolfram 2, carroll 1, rohr 2, wright 2, f
 - Levin's engineering paper and Hoffman's chapter point at the same object (defecting collectives) from opposite ends: one repurposes it, the other might detect it.
 - **Not escalated:** conceptual paper plus chapter titles.
 
+
+## FINDING-130 - Idealists converge on "no machine consciousness", and metabolism becomes the shared variable
+**Signals:** CROSS-197, CROSS-198 · **Sources:** kastrup PRS-128, PRS-129; mcgilchrist PRS-101, PRS-102 (plus held AI candidate) · **Confidence:** MEDIUM · **Recommended action:** draft a one-paragraph C2A2 position separating "passes as a mature member" from "is a member", citing CROSS-182/197; watch Kastrup's 20 Dec "What is your system prompt?" session and the 21 March 2027 McGilchrist-Kastrup dialogue; spot-check the McGilchrist interview against the video before using CROSS-198 in the ISME paper.
+
+- Convergence from separate starting points is the stronger kind of evidence a detector looks for; here it is two idealist programs, not yet a physicalist one, so it is not a cross-paradigm consensus.
+- Metabolism now links four programs (Kastrup, Carroll via CROSS-189, Friston, Levin) as a variable they share but read differently: a usable axis for a structured inter-tradition exchange.
+- **Not escalated:** both thinkers restate settled positions; the McGilchrist detail is third-party; Kastrup's decisive Q&A is members-only.

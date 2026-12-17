@@ -264,3 +264,13 @@ Open questions (no triplet minted; both approved cards had Solution 'to be extra
 **Open questions added (speculative or unresolved triplets):**
 - [PRS-98] Why do modern institutions drift toward bureaucratic rigidity, risk aversion and degraded everyday products, even when nobody wants that?
 - [PRS-100] How should a culture in decline respond?
+
+## Ingestion — 2026-12-17 (approved via [C2A2-review-decision] 2026-12-16)
+
+- PROP-2026-12-16-001 (`2026-12-16_mcgilchrist_throne-never-empty-jalili.md`) -> PRS-101..PRS-102 (CANDIDATE-03, "Can AI be conscious?", not minted: restates P22 / PRS-18 and the 2026-11-04 Faustian-bargain material; counted as one more reinforcing statement of his settled view)
+
+**Open questions added:**
+- [PRS-101] Why did Enlightenment truth-seeking not keep modernity from sliding into relativism and new idolatries? (Medium; check against the video, detail is from a third-party summary)
+- [PRS-102] Should a civilisation read the consequences of its value inversion as punishment or as information?
+
+**Caveat:** both triplets rest on a third-party transcript summary (sozai.app), not McGilchrist's own text.

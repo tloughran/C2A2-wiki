@@ -934,7 +934,25 @@ PRS-100:
   Confidence: Speculative
   Evidence: Chapter titles and lengths only.
 
-*Total PRS triplets: 100*
+PRS-101:
+  Problem: Why did Enlightenment truth-seeking not keep modernity from sliding into relativism and new idolatries?
+  Resource: Max Scheler's hierarchy of values (sacred above truth), with Chesterton's "when people stop believing in God they believe in anything"; the host's thesis that "the throne is never empty."
+  Solution: Truth is protected only when it serves something higher. When the sacred is removed, the top of the value hierarchy is not left empty: utility, pleasure and power take its place, which is the left hemisphere's re-presentation ranking itself above the whole it came from.
+  Date Added: 2026-12-17
+  Source: The Throne Is Never Empty: Iain McGilchrist on what rules a civilisation that dismissed the sacred (Jafar Jalili interview, 2026-12-09 repost); PROP-2026-12-16-001
+  Confidence: Medium (the "throne" framing is the host's; McGilchrist endorses it in large part)
+  Evidence: Chapters "Root Cause: Dismissing the Sacred and Moral Collapse" (03:00) and "Enlightenment, Truth, and Scheler's Hierarchy of Values" (10:40). Detail from a third-party transcript summary (sozai.app); not spot-checked against the video.
+
+PRS-102:
+  Problem: How should a civilisation read the bad consequences of its own value inversion, as punishment or as information?
+  Resource: McGilchrist's rejection of a punitive deity ("consequences are to be learned from, not punishment"), with three corrective dispositions: humility in place of hubris, awe, compassion.
+  Solution: Treat consequences as feedback, and set recovery as a shift in dispositions of attention, not doctrinal repentance. Agnosticism is called more honourable than dogmatism in either direction.
+  Date Added: 2026-12-17
+  Source: The Throne Is Never Empty (Jafar Jalili interview); PROP-2026-12-16-001
+  Confidence: Medium
+  Evidence: Third-party transcript summary (sozai.app) of the "Hubris, Awe, and Compassion" chapter (07:00) and the Q&A on divine punishment; not spot-checked against the video.
+
+*Total PRS triplets: 102*
 ---
 
 ## CORRECTION — 2026-09-02: Ralston symposium delivery date

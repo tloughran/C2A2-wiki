@@ -236,3 +236,16 @@ Open question (no triplet minted, PROP-2026-11-25-003, approved): did Kastrup's 
 
 **Held as open questions, not minted (prior-run convention for 'to verify' / unresolved solutions):**
 - What empirical sign, if any, could show that an AI is conscious?
+
+## Ingestion — 2026-12-17 (approved via [C2A2-review-decision] 2026-12-16)
+
+- PROP-2026-12-16-002 (`2026-12-16_kastrup_how-ai-actually-works.md`) -> PRS-128..PRS-129 (CANDIDATE-03 held as open question: members-only, no content seen)
+
+**Solved / advanced (High-confidence triplets):**
+- [PRS-128] If consciousness is fundamental, why aren't sophisticated AI systems conscious? (metabolism criterion made explicit)
+
+**Open questions added:**
+- [PRS-129] What evidence could, even in principle, overturn the "no machine consciousness" verdict? (partly answers the held 2026-12-10 question "What empirical sign, if any, could show that an AI is conscious?"; members-only portion unverified)
+- [held, not minted] How should a practitioner who denies AI consciousness actually instruct and work with AI agents? (closing segment, 2:07:24; members-only)
+
+**Follow-up:** 20 Dec session "What is your system prompt?" likely extends this.

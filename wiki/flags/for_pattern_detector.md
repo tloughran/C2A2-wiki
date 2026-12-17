@@ -1066,3 +1066,7 @@ Arkani-Hamed (amplituhedron, positive geometry): direct. Carroll: opposition on 
 [forwarded by orchestrator; bridge signal + watch items] [EVALUATED: 2026-12-16 -> FINDING-129]
 - **Levin x Hoffman x Friston x Wolfram** (CROSS-196); WATCH: Hoffman-Levin dialogue, frame transform (Hawkins x Friston).
 
+
+### 2026-12-17 — PROP-2026-12-16-001/-002 (mcgilchrist, kastrup): convergent AI-consciousness verdict; the empty throne
+[forwarded by orchestrator; C2A2-core bridge + ISME problem statement] [EVALUATED: 2026-12-17 -> FINDING-130]
+- **Kastrup x McGilchrist x Carroll x Friston x Levin** (CROSS-197); **McGilchrist x MacIntyre x Stump x Wolfram** (CROSS-198).

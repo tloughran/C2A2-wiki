@@ -2872,3 +2872,15 @@ Phase 2: McGilchrist + Kastrup carded by Wednesday specialists (PROP-2026-12-16-
 
 ### 2026-12-16 second orchestrator firing (04:36 local, verification only)
 Fired while the primary run was mid-flight (decisions archive written 04:35:44); waited for it to settle (last writes 04:39:48) instead of running in parallel. No pipeline writes by this firing: Gmail [C2A2-review-decision] is:unread returned none after the primary marked 1a27b711f616ca4d read; pending 2 (PROP-2026-12-16-001..002), both on review/2026-12-16_review.html; review_log.html address-clean (0 matches). No Phase 2 re-search, no second Gmail draft, no review page reopen, no 5.5/5.6 rerun. Phase 6: no git.
+
+### 2026-12-17 orchestrator run (Thursday)
+Decision email 1a27fcf886e078e0 ([C2A2-review-decision] 2026-12-16, was UNREAD, now marked read) applied: 2 APPROVE. Neither card has a `prop_id:` line; both located by the filename-date fallback (unique proposal_id match). Moved to approved/, copied to inbox/; archive review/archive/2026-12-17_decisions.md; email stored in provenance/decision_emails.json (38 emails); review/2026-12-16_review.html retired to review/_trash.
+Ingested:
+- 2026-12-16_mcgilchrist_throne-never-empty-jalili.md / PROP-2026-12-16-001 -> mcgilchrist PRS-101, PRS-102 (CANDIDATE-03 not minted: restates P22/PRS-18; content from third-party summary, spot-check against video)
+- 2026-12-16_kastrup_how-ai-actually-works.md / PROP-2026-12-16-002 -> kastrup PRS-128, PRS-129 (CANDIDATE-03 held as open question: members-only)
+Total new triplets: 4.
+Cross/flags: CROSS-197..198; FINDING-130 (not escalated). Legacy unlogged backlog left under standing deferral.
+Phase 2: Fredrickson carded by Thursday specialist (PROP-2026-12-17-001); Stump specialist filed none, Stump searched by orchestrator; 9 traditions searched, 0 orchestrator proposals. Pending: 1 -> review/2026-12-17_review.html (opened). Gmail draft r-189633300929396165. Retired 2026-12-13_review.html to review/_trash. Phase 6: no git.
+
+### 2026-12-17 second orchestrator firing (04:36 local, verification only)
+Fired while the primary run was mid-flight (decisions archive 04:35:32, tradition files 04:36:55); waited for it to settle (last write 04:37:57, quiet through 04:41) instead of running in parallel. No pipeline writes by this firing: Gmail [C2A2-review-decision] is:unread returned none after the primary marked 1a27fcf886e078e0 read; pending 1 (PROP-2026-12-17-001) on review/2026-12-17_review.html; review_log.html address-clean (0 matches); level2 meta 2274 signals / 93 pairs / span to 2026-12-16, stale_days 1. No Phase 2 re-search, no second Gmail draft, no review page reopen, no 5.5/5.6 rerun. Phase 6: no git.

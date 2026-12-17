@@ -1157,4 +1157,22 @@ PRS-127:
   Confidence: Speculative (Kastrup's segment is members-only; the convergence is the host's framing plus the chapter title)
   Evidence: Write-up: "as Bernardo points out, the whole orientation is idealist." Chapter 0:59:57 "Bernardo on what Levin's work suggests about mind and matter."
 
-*Total PRS triplets: 127*
+PRS-128:
+  Problem: If consciousness is fundamental, why aren't sophisticated AI systems conscious too?
+  Resource: A mechanistic account of transformer LLMs (token embeddings as geometry, attention, system-prompt-set personas), plus the analytic-idealist criterion that a dissociated alter's outward image is a metabolizing living organism.
+  Solution: Fluent first-person language ("I") is a product of how the system is engineered, not evidence of an alter. Only systems whose outward image is metabolism are candidates for a private point of view; LLMs are "a simulation of mental processes with no more feeling than an abacus."
+  Date Added: 2026-12-17
+  Source: How AI actually works — An informed argument against conscious machines (With Reality in Mind recording, 2026-12-13); PROP-2026-12-16-002
+  Confidence: High (his own stated thesis, in the free preview)
+  Evidence: Free-preview chapters 0:03:15 to 0:44:31; Q&A chapter 0:49:20 "Why Bernardo links metabolism to consciousness."
+
+PRS-129:
+  Problem: What evidence could, even in principle, overturn the "no machine consciousness" verdict?
+  Resource: Audience challenges: what would convince you a robot had a point of view? What would count as a will to survive? Could intelligence be built into nature's laws?
+  Solution: Kastrup separates two questions: private consciousness in artifacts (denied, with named conditions that would count against him) and intelligence inherent in nature (left open). That leaves room for Levin-style "intelligence everywhere" while still denying artifacts a point of view. What exactly would convince him is in the members-only portion and is unverified.
+  Date Added: 2026-12-17
+  Source: How AI actually works (With Reality in Mind recording, 2026-12-13); PROP-2026-12-16-002
+  Confidence: Medium (chapter titles public; content past the preview members-only)
+  Evidence: Chapters 0:54:08, 1:19:28, 1:30:58, 1:36:19.
+
+*Total PRS triplets: 129*
