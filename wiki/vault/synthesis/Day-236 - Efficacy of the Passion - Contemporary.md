@@ -3,13 +3,13 @@ day: 236
 title: Efficacy of the Passion (Contemporary)
 pairs_with: "[[Day-236 - Efficacy of the Passion]]"
 length_target_words: 1500
-length_actual_words: 1736
-length_ratio_to_target: 1.157
-length_note: "Over ±10% only because of reviewer citation repair (2026-08-25): the barrier-removal claim was split off PRS-03 onto its true home PRS-49 with its evidence grade stated, and a frontmatter-declared but body-uncited Rohr source was given a real bridge. Body-recount verified at 1670; no prose was added for its own sake. QC 2026-09-18: the id-less Hoffman bullet and sources line anchored to PRS-01 (High) with PRS-42 (Speculative) named for the not-nothing-is-real clarification; body recount 1736, ratio 1.157, counted after the closing frontmatter line to end of file (no auto-link footer on this day), regex letters-and-apostrophes. Still inside +25%; the overshoot is apparatus."
+length_actual_words: 1741
+length_ratio_to_target: 1.161
+length_note: "Over ±10% only because of reviewer citation repair (2026-08-25): the barrier-removal claim was split off PRS-03 onto its true home PRS-49 with its evidence grade stated, and a frontmatter-declared but body-uncited Rohr source was given a real bridge. Body-recount verified at 1670; no prose was added for its own sake. QC 2026-09-18: the id-less Hoffman bullet and sources line anchored to PRS-01 (High) with PRS-42 (Speculative) named for the not-nothing-is-real clarification; body recount 1736, ratio 1.157, counted after the closing frontmatter line to end of file (no auto-link footer on this day), regex letters-and-apostrophes. Still inside +25%; the overshoot is apparatus. RECOUNT 2026-12-16 (reviewer): +5 words, the Stump PRS-05 bridge now carries its register grade (Medium, Implicit); arithmetic from the stored 1736 -> 1741, ratio 1.161. No argument added."
 length_tier: short
 karpathy_wiki_sources:
   - "traditions/stump/prs_triplets.md (PRS-05 suffering and divine permission / union as final cause — the record actually cited in the body at Q.48 a.2. PRS-08, suffering reframed through narrative phenomenology, was consulted as the nearest neighbour and is NOT cited in the body; it is listed as read, not as used — disclosed 2026-09-03 rather than forced into a bridge.)"
-  - "traditions/wright/prs_triplets.md (PRS-05 salvation as incorporation; PRS-03 inaugurated eschatology)"
+  - "traditions/wright/prs_triplets.md (PRS-05 salvation as incorporation)"
   - "traditions/levin/prs_triplets.md (PRS-03 morphological attractor formalism, Conf High; PRS-49 HCN2 electroceutical repair despite persisting mutation, Conf High; PRS-09 principled framework for cognitive attribution across scales, Conf High)"
   - "traditions/hoffman/prs_triplets.md (PRS-01 conscious realism, matter as perceptual interface, High — action rendered at the interface; PRS-42 the interface is not 'nothing is real', Speculative, added 2026-09-10)"
   - "traditions/rohr/prs_triplets.md (PRS-04 embodied love as epistemology)"
@@ -18,8 +18,8 @@ evidence_strength_summary: "Instrumental causality as nested agency = structural
 mind_first_reframe: "The passion's efficiency is read as nested agency all the way down: the principal cause works through an instrument that is itself a full agent, and salvation operates not by adding something missing but by removing the obstacles that block limited perspectives from an attractor already established — union already merited, blockage locally cleared."
 central_theme_thread: "Q.47's agents — Judas, the rulers, Pilate, the Father, Christ's own two wills — are perspectives at different scales acting in one event without collapsing into each other; the deicide verdict turns on what each limited perspective could and could not see, and culpability tracks the limitation each agent chose to keep."
 tags: [synthesis, day/236, theme/nested-agency]
-last_qc_at: "2026-12-09T02:18:10"
-last_qc_outcome: "pass"
+last_qc_at: "2026-12-16T22:17:39"
+last_qc_outcome: "rewrote"
 ---
 
 # Day 236 — Contemporary Parallel: How the One Act Works Through Many Agents
@@ -64,7 +64,7 @@ The central claim holds that conscious agents are individuated by the limitation
 - **PRS-03, Levin-tradition wiki** (morphological attractor formalism — free-energy/Lagrangian modeling of a stored target) — the *attractor* half of Q.48 a.1's merit-complete-obstacles-remain logic. Evidence: formal, Confidence High; analogy marked speculative.
 - **PRS-49, Levin-tradition wiki** (HCN2 electroceutical correction: voltage-gradient re-sharpening fully repairs the defect while the mutation persists) — the *barrier-removal* half; correction at the pattern layer overriding the damage beneath. Evidence: empirical in-domain, Confidence High; analogy marked speculative.
 - **PRS-04, Rohr-tradition wiki** (embodied love as epistemology — the body as a site of knowing, Franciscan incarnational theology) — why the passion's efficacy is transacted in a body at all rather than by decree; the obstacle is cleared bodily because bodily is how the love is known. Evidence: theological, Confidence Medium.
-- **PRS-05, Stump-tradition wiki** (suffering and divine permission; union as final cause) — Q.48 a.2 atonement as superabundant disclosure enabling reunion. Evidence: contemporary philosophy, theological in force.
+- **PRS-05, Stump-tradition wiki** (suffering and divine permission; union as final cause) — Q.48 a.2 atonement as superabundant disclosure enabling reunion. Evidence: record **Medium**, marked *(Implicit)*; contemporary philosophy, theological in force.
 - **PRS-05, Wright-tradition wiki + PROP-2026-05-31-002 dispatch** (salvation as incorporation) — "all those incorporated in him" as the covenanted-unity frame the efficiency presupposes. Evidence: strong historical-exegetical scholarship.
 - **PRS-01, Hoffman-tradition wiki** (conscious realism — consciousness ontologically primary, matter a perceptual interface; Confidence High) — instrumental causality as multi-level act rendered at the interface; the stick really moves the stone. PRS-42 (Speculative, added 2026-09-10) carries the clarification the stone-and-stick image needs — the interface theory is not the claim that nothing is real; spacetime is how the observer is equipped, not what there is. Evidence: speculative metaphysics, consistent with the program; anchored 2026-09-18, previously cited at the tradition file with no id.
 

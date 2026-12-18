@@ -16,7 +16,7 @@ fetch_path: sandbox youtube-transcript-api (re-fetch; egress restored)
 synthesis: "[[Day-293 - Suffrages - Contemporary]]"
 fidelity_checked: true
 tags: [summa, day/293, pars/suppl, q/71-72]
-last_qc_at: "2026-12-02T22:19:02"
+last_qc_at: "2026-12-17T20:18:29"
 last_qc_outcome: "pass"
 ---
 

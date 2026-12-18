@@ -16,7 +16,7 @@ length_ratio_to_target: 0.887
 mind_first_reframe: "The marriage debt is the formalization of symmetric mutual self-gift — each agent ceding sole self-authority to the other equally — and this symmetry is what makes the union a real 'we' rather than a possession of one by the other."
 central_theme_thread: "Loving unity is achieved when each limited perspective gives itself wholly to the other without being erased; the symmetric mutual self-gift of the marriage debt is that claim in its most concrete human form."
 tags: [synthesis, day/289, theme/symmetric-self-giving-as-paradigm-of-unity]
-last_qc_at: "2026-12-10T22:18:02"
+last_qc_at: "2026-12-17T16:18:15"
 last_qc_outcome: "rewrote"
 ---
 
@@ -24,7 +24,7 @@ last_qc_outcome: "rewrote"
 
 ## Frame
 
-Q.63–64 take up the **marriage debt** (debitum) — the mutual conjugal obligation drawn directly from 1 Corinthians 7. Aquinas, following Paul, makes the striking claim that the debt is *mutual and equal*: "the husband does not have power over his own body, but the wife; and likewise the wife does not have power over her own body, but the husband" (1 Cor 7:4). Neither spouse may unilaterally withhold; each has, in the conjugal matter, ceded sole self-possession to the other, and the obligation runs symmetrically. In a deeply hierarchical text, this is a moment of arresting equality. The contemporary version: **what is symmetric mutual self-giving, structurally — and why might it be the paradigm case of two limited perspectives forming a real loving unity?**
+Q.63–64 take up the **marriage debt** (debitum) — the mutual conjugal obligation drawn directly from 1 Corinthians 7. Aquinas, following Paul, makes the striking claim that the debt is *mutual and equal*: "The wife hath not power of her own body, but the husband. And in like manner the husband also hath not power of his own body, but the wife" (1 Cor 7:4, Douay-Rheims). Neither spouse may unilaterally withhold; each has, in the conjugal matter, ceded sole self-possession to the other, and the obligation runs symmetrically. In a deeply hierarchical text, this is a moment of arresting equality. The contemporary version: **what is symmetric mutual self-giving, structurally — and why might it be the paradigm case of two limited perspectives forming a real loving unity?**
 
 ## Problem
 

@@ -3,10 +3,10 @@ day: 267
 title: Minister of the Keys (Contemporary)
 pairs_with: "[[Day-267 - Minister of the Keys]]"
 length_target_words: 1500
-length_actual_words: 1233
+length_actual_words: 1238
 length_tier: short
-length_ratio_to_target: 0.822
-length_note: "Compact by design: Suppl. Q.19-20 (minister and subjects of the keys) develops the order/jurisdiction distinction and the membership-bounded reach of authority completely; brief because the articles are short — padding would violate the no-padding rule. Substance complete per the five-question review. RECOUNTED 2026-09-16 PRE-EDIT AT EXACTLY 1137, reproducing the stored figure to the word, so nothing here is attributable to arithmetic staleness. This run then added 53 words of citation apparatus repointing the Rohr anchor from PRS-03 to PRS-21: 1137 to 1190, ratio 0.758 to 0.793. No argument added, removed or reweighted. Boundary used: top frontmatter stripped, the Related-tradition-records auto-linker trailer excluded, bare horizontal-rule separator lines dropped, regex of ASCII letters plus apostrophe. RECOUNTED 2026-11-16 PRE-EDIT AT EXACTLY 1190, zero residual, same boundary. Reviewer pass then added 43 words anchoring the Frame to specific articles announced in the transcript (Q(a)): 1190 to 1233, ratio 0.822. No argument added, removed or reweighted."
+length_ratio_to_target: 0.825
+length_note: "Compact by design: Suppl. Q.19-20 (minister and subjects of the keys) develops the order/jurisdiction distinction and the membership-bounded reach of authority completely; brief because the articles are short — padding would violate the no-padding rule. Substance complete per the five-question review. RECOUNTED 2026-09-16 PRE-EDIT AT EXACTLY 1137, reproducing the stored figure to the word, so nothing here is attributable to arithmetic staleness. This run then added 53 words of citation apparatus repointing the Rohr anchor from PRS-03 to PRS-21: 1137 to 1190, ratio 0.758 to 0.793. No argument added, removed or reweighted. Boundary used: top frontmatter stripped, the Related-tradition-records auto-linker trailer excluded, bare horizontal-rule separator lines dropped, regex of ASCII letters plus apostrophe. RECOUNTED 2026-11-16 PRE-EDIT AT EXACTLY 1190, zero residual, same boundary. Reviewer pass then added 43 words anchoring the Frame to specific articles announced in the transcript (Q(a)): 1190 to 1233, ratio 0.822. No argument added, removed or reweighted. REVIEWER 2026-12-17: recount 1233 exact pre-edit, same boundary; the Friston PRS-06 bullet now discloses the register's (Implicit) mark beside its Medium grade, matching siblings 269-271: +5 words, 1238, ratio 0.825. Apparatus only."
 karpathy_wiki_sources:
   - "traditions/friston/prs_triplets.md (PRS-22 the group-level Markov blanket as the collective's own inside/outside boundary; PRS-23 the degree-of-unity criterion; PRS-06 the coupled collective)"
   - "traditions/levin/prs_triplets.md (PRS-02 cancer as defection; bioelectric coherence as restoration of cells to the body's collective morphogenetic field)"
@@ -16,8 +16,8 @@ evidence_strength_summary: "The scope of corrective authority tracking the bound
 mind_first_reframe: "Who can wield the keys, and over whom, is reframed as a fact about coupling: a collective agent's corrective power reaches exactly the members inside its own group-level Markov blanket (Friston PRS-22) — the morphogenetic field commands its own coupled cells and no others (Levin PRS-02) — so jurisdiction = the boundary of the perspective-sharing whole."
 central_theme_thread: "The reach of authority traces the reach of shared perspective: a member can be guided toward the whole only insofar as he is coupled into it; the keys bind the living subject, not the stranger or the dead."
 tags: [synthesis, day/267, theme/jurisdiction-as-the-boundary-of-the-coupled-whole]
-last_qc_at: "2026-12-10T10:18:14"
-last_qc_outcome: "pass"
+last_qc_at: "2026-12-17T10:17:06"
+last_qc_outcome: "rewrote"
 ---
 
 # Day 267 — Minister of the Keys (Contemporary Parallel)
@@ -50,7 +50,7 @@ The scope of the keys states the central claim's converse. If a perspective-limi
 
 - **PRS-22 in the Friston-tradition wiki (the group-level Markov blanket, distinct from the blankets of its members)** — *formal, high confidence.* Corrective reach = the membership inside the collective's own boundary.
 - **PRS-23 in the Friston-tradition wiki (a tradition is "one agent" to the degree it sustains a group-level blanket)** — *formal, medium confidence.* Makes jurisdiction a matter of degree of coupling, and fragmentation a degradation of the boundary.
-- **PRS-06 in the Friston-tradition wiki (the coupled collective agent)** — *formal, medium confidence.* The whole acts on its coupled members, not on what lies across its boundary.
+- **PRS-06 in the Friston-tradition wiki (the coupled collective agent)** — *formal; the record is marked (Implicit), Confidence Medium.* The whole acts on its coupled members, not on what lies across its boundary.
 - **PRS-02 in the Levin-tradition wiki (cancer as defection; bioelectric coherence restoring cells to the collective field)** — *empirical-in-domain.* The biological mirror of "only one's own subjects" — an uncoupled cell is not commanded.
 - **PRS-34 in the Wright-tradition wiki (justification as God's declaration of covenant membership; table fellowship, not badge-keeping, as the test of belonging)** — *theological / historical.* The church acts within its own covenanted body.
 - **PRS-21 in the Rohr-tradition wiki (Universal-Christ-in-creation — creation as the first incarnation)** — *theological / contemplative; the record is **Confidence Medium**.* Authority over subjects ministers a pattern that exceeds the minister; it is not ownership of persons. [Repointed from PRS-03 on 2026-09-16: PRS-03's Problem and Solution argue a warrant for multi-tradition inquiry, whereas this bullet claims something about the ontological standing of what the minister ministers — that the pattern exceeds him. Object-type mismatch; PRS-21 is the substantive record and is also Medium, so no evidence strength changes.]

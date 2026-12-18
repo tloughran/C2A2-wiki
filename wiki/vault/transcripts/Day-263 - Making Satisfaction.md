@@ -16,8 +16,8 @@ fetched_at: 2026-06-17
 fetch_path: youtube-transcript-api (bash sandbox)
 synthesis: "[[Day-263 - Making Satisfaction - Contemporary]]"
 tags: [summa, day/263, pars/supplement, q/penance]
-last_qc_at: "2026-12-02T08:18:12"
-last_qc_outcome: "rewrote"
+last_qc_at: "2026-12-17T08:17:48"
+last_qc_outcome: "pass"
 ---
 
 # Day 263 — Making Satisfaction

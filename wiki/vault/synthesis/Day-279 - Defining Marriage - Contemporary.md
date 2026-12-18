@@ -16,8 +16,8 @@ length_ratio_to_target: 0.581
 mind_first_reframe: "The marriage bond is constituted by an act of mutual intentional adoption — two generative models electing to be one — which is why consent, not consummation, makes the marriage."
 central_theme_thread: "Marriage begins not with achieved union but with a vow to pursue it: two perspectives that cannot see the whole elect a shared whole and bind themselves to compute their lives from it together."
 tags: [synthesis, day/279, theme/consent-as-constitutive-act]
-last_qc_at: "2026-12-10T18:17:15"
-last_qc_outcome: "rewrote"
+last_qc_at: "2026-12-17T12:17:01"
+last_qc_outcome: "pass"
 ---
 
 # Day 279 — Defining Marriage (Contemporary Parallel)

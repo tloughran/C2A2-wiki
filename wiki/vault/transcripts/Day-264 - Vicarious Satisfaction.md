@@ -15,8 +15,8 @@ fetched_at: 2026-06-17
 fetch_path: youtube-transcript-api (bash sandbox)
 synthesis: "[[Day-264 - Vicarious Satisfaction - Contemporary]]"
 fidelity_checked: true
-last_qc_at: "2026-12-02T08:18:12"
-last_qc_outcome: "rewrote"
+last_qc_at: "2026-12-17T08:17:48"
+last_qc_outcome: "pass"
 tags: [summa, day/264, pars/supplement, q/penance]
 ---
 
