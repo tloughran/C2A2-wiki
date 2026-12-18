@@ -241,9 +241,9 @@ friston,PRS-100,,2026-12-02,2026-12-02,fbcae5fc,1,wiki/traditions/friston/prs_tr
 friston,PRS-101,,2026-12-02,2026-12-02,fbcae5fc,1,wiki/traditions/friston/prs_triplets.md
 friston,PRS-102,,2026-12-10,2026-12-10,d1a8d667,1,wiki/traditions/friston/prs_triplets.md
 friston,PRS-103,,2026-12-10,2026-12-10,d1a8d667,1,wiki/traditions/friston/prs_triplets.md
-friston,PRS-104,,2026-12-16,2026-12-16,98dc4b69,1,wiki/traditions/friston/prs_triplets.md
-friston,PRS-105,,2026-12-16,2026-12-16,98dc4b69,1,wiki/traditions/friston/prs_triplets.md
-friston,PRS-106,,2026-12-16,2026-12-16,98dc4b69,1,wiki/traditions/friston/prs_triplets.md
+friston,PRS-104,,2026-12-16,2026-12-16,aeaf9cc7,1,wiki/traditions/friston/prs_triplets.md
+friston,PRS-105,,2026-12-16,2026-12-16,aeaf9cc7,1,wiki/traditions/friston/prs_triplets.md
+friston,PRS-106,,2026-12-16,2026-12-16,aeaf9cc7,1,wiki/traditions/friston/prs_triplets.md
 friston,PRS-11,P11 (PROP-2026-04-13-006) — Differential flatness parameterization for scalable active inference control,2026-04-16,2026-04-16,446a5672,1,wiki/traditions/friston/prs_triplets.md
 friston,PRS-12,P12 (PROP-2026-04-13-005) — Predictive coding as viable neuro-mimetic AI paradigm,2026-04-16,2026-04-16,446a5672,1,wiki/traditions/friston/prs_triplets.md
 friston,PRS-13,"P13 (PROP-2026-04-27-009) — The Body Does Not Keep the Score: Trauma, Predictive Coding, and the Restoration",2026-05-11,2026-04-28,a0f86118,1,wiki/traditions/friston/prs_triplets.md
@@ -343,7 +343,7 @@ hawkins,PRS-07,P7 (PROP-2026-04-08-006) — AI architectural heterarchy,2026-04-
 hawkins,PRS-08,P8 (PROP-2026-04-08-005) — Sensorimotor learning and data efficiency,2026-04-16,2026-04-08,446a5672,1,wiki/traditions/hawkins/prs_triplets.md
 hawkins,PRS-09,P9 (PROP-2026-04-08-005) — HTM implementation in silicon,2026-04-16,2026-04-08,446a5672,1,wiki/traditions/hawkins/prs_triplets.md
 hawkins,PRS-10,P10 (PROP-2026-04-09-SUPP-001) — C2A2 as a thousand-brains system,2026-04-16,2026-04-09,446a5672,1,wiki/traditions/hawkins/prs_triplets.md
-hawkins,PRS-100,,2026-12-16,2026-12-16,98dc4b69,1,wiki/traditions/hawkins/prs_triplets.md
+hawkins,PRS-100,,2026-12-16,2026-12-16,aeaf9cc7,1,wiki/traditions/hawkins/prs_triplets.md
 hawkins,PRS-11,P11 (PROP-2026-04-09-SUPP-001) — PRS triplets as reference frames,2026-04-16,2026-04-09,446a5672,1,wiki/traditions/hawkins/prs_triplets.md
 hawkins,PRS-12,P12 (PROP-2026-04-09-SUPP-001) — Reference frames and Hoffman's interfaces,2026-04-16,2026-04-09,446a5672,1,wiki/traditions/hawkins/prs_triplets.md
 hawkins,PRS-13,P13 (PROP-2026-04-09-SUPP-001) — Sensorimotor learning in C2A2,2026-04-16,2026-04-09,446a5672,1,wiki/traditions/hawkins/prs_triplets.md
@@ -502,8 +502,8 @@ hoffman,PRS-66,,2026-11-25,2026-11-25,76e0f0f1,1,wiki/traditions/hoffman/prs_tri
 hoffman,PRS-67,,2026-12-10,2026-12-10,d1a8d667,1,wiki/traditions/hoffman/prs_triplets.md
 hoffman,PRS-68,,2026-12-10,2026-12-10,d1a8d667,1,wiki/traditions/hoffman/prs_triplets.md
 hoffman,PRS-69,,2026-12-10,2026-12-10,d1a8d667,1,wiki/traditions/hoffman/prs_triplets.md
-hoffman,PRS-70,,2026-12-16,2026-12-16,98dc4b69,1,wiki/traditions/hoffman/prs_triplets.md
-hoffman,PRS-71,,2026-12-16,2026-12-16,98dc4b69,1,wiki/traditions/hoffman/prs_triplets.md
+hoffman,PRS-70,,2026-12-16,2026-12-16,aeaf9cc7,1,wiki/traditions/hoffman/prs_triplets.md
+hoffman,PRS-71,,2026-12-16,2026-12-16,aeaf9cc7,1,wiki/traditions/hoffman/prs_triplets.md
 kastrup,PRS-01,"P1 (Text, p.407) — Hard problem of consciousness",2026-04-07,2026-04-03,134bdc53,1,wiki/traditions/kastrup/prs_triplets.md
 kastrup,PRS-02,"P2 (Text, pp.102–103) — Individual identity within monism",2026-04-07,2026-04-03,134bdc53,1,wiki/traditions/kastrup/prs_triplets.md
 kastrup,PRS-03,"P3 (Text, p.110) — Quantum anomalies under physicalism",2026-04-07,2026-04-03,134bdc53,1,wiki/traditions/kastrup/prs_triplets.md
@@ -544,6 +544,8 @@ kastrup,PRS-124,,2026-12-10,2026-12-10,d1a8d667,1,wiki/traditions/kastrup/prs_tr
 kastrup,PRS-125,,2026-12-10,2026-12-10,d1a8d667,1,wiki/traditions/kastrup/prs_triplets.md
 kastrup,PRS-126,,2026-12-10,2026-12-10,d1a8d667,1,wiki/traditions/kastrup/prs_triplets.md
 kastrup,PRS-127,,2026-12-10,2026-12-10,d1a8d667,1,wiki/traditions/kastrup/prs_triplets.md
+kastrup,PRS-128,,2026-12-17,2026-12-17,749bf42e,1,wiki/traditions/kastrup/prs_triplets.md
+kastrup,PRS-129,,2026-12-17,2026-12-17,749bf42e,1,wiki/traditions/kastrup/prs_triplets.md
 kastrup,PRS-13,P13 (PROP-2026-04-27-013) — Explanation vs Computation — Q&A with Bernardo Kastrup,2026-05-11,2026-04-28,a0f86118,1,wiki/traditions/kastrup/prs_triplets.md
 kastrup,PRS-14,P14 (PROP-2026-05-13-004) — Kastrup-Levin dialogue on dissociative-boundary individuation,2026-05-22,2026-05-16,fc797397,1,wiki/traditions/kastrup/prs_triplets.md
 kastrup,PRS-15,P15 (PROP-2026-05-13-004) — Canonical Kastrup-Levin alignment-and-divergence reference,2026-05-22,2026-05-16,fc797397,1,wiki/traditions/kastrup/prs_triplets.md
@@ -734,9 +736,9 @@ levin,PRS-181,,2026-12-10,2026-12-10,d1a8d667,1,wiki/traditions/levin/prs_triple
 levin,PRS-182,,2026-12-10,2026-12-10,d1a8d667,1,wiki/traditions/levin/prs_triplets.md
 levin,PRS-183,,2026-12-10,2026-12-10,d1a8d667,1,wiki/traditions/levin/prs_triplets.md
 levin,PRS-184,,2026-12-10,2026-12-10,d1a8d667,1,wiki/traditions/levin/prs_triplets.md
-levin,PRS-185,,2026-12-16,2026-12-16,98dc4b69,1,wiki/traditions/levin/prs_triplets.md
-levin,PRS-186,,2026-12-16,2026-12-16,98dc4b69,1,wiki/traditions/levin/prs_triplets.md
-levin,PRS-187,,2026-12-16,2026-12-16,98dc4b69,1,wiki/traditions/levin/prs_triplets.md
+levin,PRS-185,,2026-12-16,2026-12-16,aeaf9cc7,1,wiki/traditions/levin/prs_triplets.md
+levin,PRS-186,,2026-12-16,2026-12-16,aeaf9cc7,1,wiki/traditions/levin/prs_triplets.md
+levin,PRS-187,,2026-12-16,2026-12-16,aeaf9cc7,1,wiki/traditions/levin/prs_triplets.md
 levin,PRS-19,"P19 (PROP-2026-04-20-004) — Bioelectrical Interfaces Beyond Excitable Cells: Cancer, Aging, and Gene Express",2026-05-11,2026-04-28,a0f86118,1,wiki/traditions/levin/prs_triplets.md
 levin,PRS-20,P20 (PROP-2026-04-20-003) — BraiNCA: brain-inspired neural cellular automata and applications to morphogenes,2026-05-11,2026-04-28,a0f86118,1,wiki/traditions/levin/prs_triplets.md
 levin,PRS-21,P21 (PROP-2026-04-20-002) — Who's the data? Implications of thoughts-are-thinkers continuum for developmenta,2026-05-11,2026-04-28,a0f86118,1,wiki/traditions/levin/prs_triplets.md
@@ -856,6 +858,8 @@ mcgilchrist,PRS-08,P8 (PROP-2026-04-08-002) — Paradox as ontological signal,20
 mcgilchrist,PRS-09,P9 (PROP-2026-04-08-005) — Value and the sacred in attention,2026-04-16,2026-04-08,446a5672,1,wiki/traditions/mcgilchrist/prs_triplets.md
 mcgilchrist,PRS-10,P10 (PROP-2026-04-08-005) — AI and the simulation-participation divide,2026-04-16,2026-04-08,446a5672,1,wiki/traditions/mcgilchrist/prs_triplets.md
 mcgilchrist,PRS-100,,2026-12-10,2026-12-10,d1a8d667,1,wiki/traditions/mcgilchrist/prs_triplets.md
+mcgilchrist,PRS-101,,2026-12-17,2026-12-17,749bf42e,1,wiki/traditions/mcgilchrist/prs_triplets.md
+mcgilchrist,PRS-102,,2026-12-17,2026-12-17,749bf42e,1,wiki/traditions/mcgilchrist/prs_triplets.md
 mcgilchrist,PRS-11,P11 (PROP-2026-04-08-006) — Religion and right-hemisphere epistemic access,2026-04-16,2026-04-08,446a5672,1,wiki/traditions/mcgilchrist/prs_triplets.md
 mcgilchrist,PRS-12,P12 (PROP-2026-04-08-006) — Embodied tradition transmission,2026-04-16,2026-04-08,446a5672,1,wiki/traditions/mcgilchrist/prs_triplets.md
 mcgilchrist,PRS-13,P13 (PROP-2026-04-09-001) — Participatory vs. representational idealism,2026-04-16,2026-04-09,446a5672,1,wiki/traditions/mcgilchrist/prs_triplets.md
@@ -986,11 +990,11 @@ rohr,PRS-125,,2026-12-10,2026-12-10,d1a8d667,1,wiki/traditions/rohr/prs_triplets
 rohr,PRS-126,,2026-12-10,2026-12-10,d1a8d667,1,wiki/traditions/rohr/prs_triplets.md
 rohr,PRS-127,,2026-12-10,2026-12-10,d1a8d667,1,wiki/traditions/rohr/prs_triplets.md
 rohr,PRS-128,,2026-12-10,2026-12-10,d1a8d667,1,wiki/traditions/rohr/prs_triplets.md
-rohr,PRS-129,,2026-12-16,2026-12-16,98dc4b69,1,wiki/traditions/rohr/prs_triplets.md
+rohr,PRS-129,,2026-12-16,2026-12-16,aeaf9cc7,1,wiki/traditions/rohr/prs_triplets.md
 rohr,PRS-13,,2026-06-30,2026-03-28,3d77f63e,1,wiki/traditions/rohr/prs_triplets.md
-rohr,PRS-130,,2026-12-16,2026-12-16,98dc4b69,1,wiki/traditions/rohr/prs_triplets.md
-rohr,PRS-131,,2026-12-16,2026-12-16,98dc4b69,1,wiki/traditions/rohr/prs_triplets.md
-rohr,PRS-132,,2026-12-16,2026-12-16,98dc4b69,1,wiki/traditions/rohr/prs_triplets.md
+rohr,PRS-130,,2026-12-16,2026-12-16,aeaf9cc7,1,wiki/traditions/rohr/prs_triplets.md
+rohr,PRS-131,,2026-12-16,2026-12-16,aeaf9cc7,1,wiki/traditions/rohr/prs_triplets.md
+rohr,PRS-132,,2026-12-16,2026-12-16,aeaf9cc7,1,wiki/traditions/rohr/prs_triplets.md
 rohr,PRS-14,,2026-06-30,2026-03-28,3d77f63e,1,wiki/traditions/rohr/prs_triplets.md
 rohr,PRS-15,,2026-06-30,,3d77f63e,1,wiki/traditions/rohr/prs_triplets.md
 rohr,PRS-16,,2026-06-30,,3d77f63e,1,wiki/traditions/rohr/prs_triplets.md
@@ -1144,13 +1148,13 @@ wolfram,PRS-101,,2026-12-10,2026-12-10,d1a8d667,1,wiki/traditions/wolfram/prs_tr
 wolfram,PRS-102,,2026-12-10,2026-12-10,d1a8d667,1,wiki/traditions/wolfram/prs_triplets.md
 wolfram,PRS-103,,2026-12-10,2026-12-10,d1a8d667,1,wiki/traditions/wolfram/prs_triplets.md
 wolfram,PRS-104,,2026-12-10,2026-12-10,d1a8d667,1,wiki/traditions/wolfram/prs_triplets.md
-wolfram,PRS-105,,2026-12-16,2026-12-16,98dc4b69,1,wiki/traditions/wolfram/prs_triplets.md
-wolfram,PRS-106,,2026-12-16,2026-12-16,98dc4b69,1,wiki/traditions/wolfram/prs_triplets.md
-wolfram,PRS-107,,2026-12-16,2026-12-16,98dc4b69,1,wiki/traditions/wolfram/prs_triplets.md
-wolfram,PRS-108,,2026-12-16,2026-12-16,98dc4b69,1,wiki/traditions/wolfram/prs_triplets.md
-wolfram,PRS-109,,2026-12-16,2026-12-16,98dc4b69,1,wiki/traditions/wolfram/prs_triplets.md
+wolfram,PRS-105,,2026-12-16,2026-12-16,aeaf9cc7,1,wiki/traditions/wolfram/prs_triplets.md
+wolfram,PRS-106,,2026-12-16,2026-12-16,aeaf9cc7,1,wiki/traditions/wolfram/prs_triplets.md
+wolfram,PRS-107,,2026-12-16,2026-12-16,aeaf9cc7,1,wiki/traditions/wolfram/prs_triplets.md
+wolfram,PRS-108,,2026-12-16,2026-12-16,aeaf9cc7,1,wiki/traditions/wolfram/prs_triplets.md
+wolfram,PRS-109,,2026-12-16,2026-12-16,aeaf9cc7,1,wiki/traditions/wolfram/prs_triplets.md
 wolfram,PRS-11,P11 (PROP-2026-04-13-013) — Computation-Augmented Generation for AI systems,2026-04-16,2026-04-16,446a5672,1,wiki/traditions/wolfram/prs_triplets.md
-wolfram,PRS-110,,2026-12-16,2026-12-16,98dc4b69,1,wiki/traditions/wolfram/prs_triplets.md
+wolfram,PRS-110,,2026-12-16,2026-12-16,aeaf9cc7,1,wiki/traditions/wolfram/prs_triplets.md
 wolfram,PRS-12,P12 (PROP-2026-04-13-014) — Consciousness as computational persistence,2026-04-16,2026-04-16,446a5672,1,wiki/traditions/wolfram/prs_triplets.md
 wolfram,PRS-13,"P13 (PROP-2026-04-18-002) — Stephen Wolfram & Matt Mullenweg: AI, and What Frontier Labs Are Getting Wrong (",2026-05-11,2026-04-28,a0f86118,1,wiki/traditions/wolfram/prs_triplets.md
 wolfram,PRS-14,P14 (PROP-2026-04-18-001) — Philosophy Discussion with Stephen Wolfram and Luz Christopher Seiberth [Ep. 2],2026-05-11,2026-04-28,a0f86118,1,wiki/traditions/wolfram/prs_triplets.md

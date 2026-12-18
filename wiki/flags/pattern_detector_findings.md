@@ -1589,3 +1589,11 @@ Eleven of 42 triplets are Speculative (wolfram 2, carroll 1, rohr 2, wright 2, f
 - Convergence from separate starting points is the stronger kind of evidence a detector looks for; here it is two idealist programs, not yet a physicalist one, so it is not a cross-paradigm consensus.
 - Metabolism now links four programs (Kastrup, Carroll via CROSS-189, Friston, Levin) as a variable they share but read differently: a usable axis for a structured inter-tradition exchange.
 - **Not escalated:** both thinkers restate settled positions; the McGilchrist detail is third-party; Kastrup's decisive Q&A is members-only.
+
+
+## FINDING-131 - Fredrickson's lab names collective well-being as its frontier, which is C2A2's unit of analysis
+**Signals:** CROSS-199 · **Sources:** fredrickson PRS-56, PRS-57 (with PRS-45/46, PRS-53, PRS-55) · **Confidence:** MEDIUM for the agenda statement; SPECULATIVE for any measurement claim · **Recommended action:** get the chapter text (DOI 10.4324/9781003584575-4) and check whether it proposes any group-level measure; if it does, set it beside FLAG-019 before any C2A2 metric uses positivity resonance.
+
+- The tradition has moved from person (PRS-47) to dyad (PRS-53/54) to group boundary (PRS-55) and now to collective; a steady scale-up of the same construct is the kind of trajectory the detector should register.
+- No group-level measure exists yet in this tradition, so the bridge is an agenda match, not a method C2A2 can borrow.
+- **Not escalated:** review chapter, abstract only, no new data.

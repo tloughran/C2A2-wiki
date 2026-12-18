@@ -2884,3 +2884,14 @@ Phase 2: Fredrickson carded by Thursday specialist (PROP-2026-12-17-001); Stump 
 
 ### 2026-12-17 second orchestrator firing (04:36 local, verification only)
 Fired while the primary run was mid-flight (decisions archive 04:35:32, tradition files 04:36:55); waited for it to settle (last write 04:37:57, quiet through 04:41) instead of running in parallel. No pipeline writes by this firing: Gmail [C2A2-review-decision] is:unread returned none after the primary marked 1a27fcf886e078e0 read; pending 1 (PROP-2026-12-17-001) on review/2026-12-17_review.html; review_log.html address-clean (0 matches); level2 meta 2274 signals / 93 pairs / span to 2026-12-16, stale_days 1. No Phase 2 re-search, no second Gmail draft, no review page reopen, no 5.5/5.6 rerun. Phase 6: no git.
+
+### 2026-12-18 orchestrator run (Friday)
+Decision email 1a284d8eae6c9353 ([C2A2-review-decision] 2026-12-17, was UNREAD, now marked read) applied: 1 APPROVE. Card has no `prop_id:` line; located by the filename-date fallback (unique proposal_id match). Moved to approved/, copied to inbox/; archive review/archive/2026-12-18_decisions.md; email stored in provenance/decision_emails.json (39 emails); review/2026-12-17_review.html retired to review/_trash.
+Ingested:
+- 2026-12-17_fredrickson_positive-emotions-well-being-collective.md / PROP-2026-12-17-001 -> fredrickson PRS-56, PRS-57 (abstract only; check against chapter)
+Total new triplets: 2.
+Cross/flags: CROSS-199; FINDING-131 (not escalated). Legacy unlogged backlog left under standing deferral.
+Phase 2: Carroll (PROP-2026-12-18-001) and Arkani-Hamed (-002, -003; both 2024 papers) carded by Friday specialists; 9 traditions searched by orchestrator, 0 proposals. Pending: 3 -> review/2026-12-18_review.html (opened). Gmail draft r4798434528192025178. Retired 2026-12-14_review.html to review/_trash. 5.5 parser triplets=1345 vs status-line 1333 (gap unreconciled). Phase 6: no git.
+
+### 2026-12-18 second orchestrator firing (04:37 local, verification only)
+Fired while the primary run was mid-flight (review page 04:36, PROCESSED_LOG/master writes to ~04:38:54); waited for it to settle (quiet 04:39:22 through 04:41:39) instead of running in parallel. No pipeline writes by this firing: Gmail [C2A2-review-decision] is:unread returned none after the primary marked 1a284d8eae6c9353 read; pending 3 (PROP-2026-12-18-001..003) on review/2026-12-18_review.html; review_log.html address-clean (0 matches); level2 meta 2278 signals / 93 pairs / span to 2026-12-17, stale_days 1. No Phase 2 re-search, no second Gmail draft, no review page reopen, no 5.5/5.6 rerun. Phase 6: no git.

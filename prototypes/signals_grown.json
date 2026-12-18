@@ -31834,5 +31834,61 @@
   "card": "PROP-2026-12-16-002",
   "text": "Friston:: The metabolism and self-maintenance criterion connects to free-energy and autopoiesis accounts of the self. Friston could serve as a neutral referee on \"will to survive\" as evidence.",
   "action": ""
+ },
+ {
+  "a": "Fredrickson",
+  "b": "Stump",
+  "date": "2026-12-17",
+  "source_date": "2026-10-30",
+  "strength": "Unlabeled",
+  "weight": 1.5,
+  "nature": "card resonance",
+  "source": "card",
+  "sid": "PROP-2026-12-17-001",
+  "card": "PROP-2026-12-17-001",
+  "text": "Stump:: Collective flourishing next to Stump's Thomistic account of flourishing and second-personal relationship. This is a possible empirical counterpart to her \"knowledge of persons\" theme.",
+  "action": ""
+ },
+ {
+  "a": "Fredrickson",
+  "b": "McGilchrist",
+  "date": "2026-12-17",
+  "source_date": "2026-10-30",
+  "strength": "Unlabeled",
+  "weight": 1.5,
+  "nature": "card resonance",
+  "source": "card",
+  "sid": "PROP-2026-12-17-001",
+  "card": "PROP-2026-12-17-001",
+  "text": "McGilchrist:: Cultural variation in how well-being is conceived may connect to his claims about culture-level attentional (hemispheric) bias.",
+  "action": ""
+ },
+ {
+  "a": "Fredrickson",
+  "b": "Friston",
+  "date": "2026-12-17",
+  "source_date": "2026-10-30",
+  "strength": "Speculative",
+  "weight": 1.0,
+  "nature": "card resonance",
+  "source": "card",
+  "sid": "PROP-2026-12-17-001",
+  "card": "PROP-2026-12-17-001",
+  "text": "Friston: The health-mechanism thread is a possible bridge to predictive and allostatic accounts. This is weak and needs the full text to confirm.",
+  "action": ""
+ },
+ {
+  "a": "Fredrickson",
+  "b": "Hawkins",
+  "date": "2026-12-17",
+  "source_date": "2026-10-30",
+  "strength": "Speculative",
+  "weight": 1.0,
+  "nature": "card resonance",
+  "source": "card",
+  "sid": "PROP-2026-12-17-001",
+  "card": "PROP-2026-12-17-001",
+  "text": "Hawkins:: The health-mechanism thread is a possible bridge to predictive and allostatic accounts. This is weak and needs the full text to confirm.",
+  "action": ""
  }
 ]

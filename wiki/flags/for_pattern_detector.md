@@ -1070,3 +1070,8 @@ Arkani-Hamed (amplituhedron, positive geometry): direct. Carroll: opposition on 
 ### 2026-12-17 — PROP-2026-12-16-001/-002 (mcgilchrist, kastrup): convergent AI-consciousness verdict; the empty throne
 [forwarded by orchestrator; C2A2-core bridge + ISME problem statement] [EVALUATED: 2026-12-17 -> FINDING-130]
 - **Kastrup x McGilchrist x Carroll x Friston x Levin** (CROSS-197); **McGilchrist x MacIntyre x Stump x Wolfram** (CROSS-198).
+
+
+### 2026-12-18 — PROP-2026-12-17-001 (fredrickson): collective well-being as the unit of analysis
+[forwarded by orchestrator; C2A2-core bridge] [EVALUATED: 2026-12-18 -> FINDING-131]
+- **Fredrickson x Stump x McGilchrist (x Friston weak)** (CROSS-199); related FLAG-019 (valence metric boundary).

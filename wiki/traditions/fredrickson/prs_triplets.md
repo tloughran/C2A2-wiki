@@ -517,4 +517,22 @@ PRS-55:
   Confidence: Speculative (event description only; recording not reviewed). Caution: White, Fredrickson et al. 2023 found meditation frequency did not raise positivity resonance
   Evidence: Event description's four topics: stepping out of 'us vs. them' habits; contemplative practice under social friction; micro-moments of joy and curiosity; everyday compassion
 
-*Total PRS triplets: 55*
+PRS-56:
+  Problem: Well-being research rests mostly on individual measures and Western (WEIRD) samples, so it cannot say what makes a group, rather than a person, flourish.
+  Resource: Positivity resonance and its "conducive conditions" framework, set beside cross-cultural evidence on how well-being is conceived
+  Solution: Reframes the lab's agenda toward the social, environmental and systemic conditions that support collective well-being, naming cultural zones such as the Global South as priority evidence gaps
+  Date Added: 2026-12-18
+  Source: Positive Emotions and Well-Being (Berman, Le Nguyen & Fredrickson, Routledge *Positive Psychology* 2nd ed., ch. 4, DOI 10.4324/9781003584575-4); PROP-2026-12-17-001
+  Confidence: Medium (publisher abstract only; full chapter paywalled, not read)
+  Evidence: Abstract: "to study the social and environmental conditions, behaviors, and systems that support collective well-being, beyond individual well-being."
+
+PRS-57:
+  Problem: The link between positive emotions and physical health has been spread across separate findings with no single account of mechanism.
+  Resource: Broaden-and-build theory joined to health-behavior and physical-health evidence
+  Solution: Brings these together in one review alongside positivity resonance, so that shared positive emotion counts as a health-relevant pathway, not only a private feeling
+  Date Added: 2026-12-18
+  Source: Positive Emotions and Well-Being (Berman, Le Nguyen & Fredrickson, Routledge *Positive Psychology* 2nd ed., ch. 4, DOI 10.4324/9781003584575-4); PROP-2026-12-17-001
+  Confidence: Speculative (review-level, no new data; synthesis claim inferred from the abstract's structure)
+  Evidence: The abstract lists "links between positive emotions, health behavior, and physical health" as one of four reviewed areas.
+
+*Total PRS triplets: 57*
