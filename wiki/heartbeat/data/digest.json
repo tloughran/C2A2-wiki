@@ -1,91 +1,15 @@
 {
   "seed": false,
-  "generated": "2026-12-17",
-  "generated_at": "2026-12-17T16:59:19Z",
+  "generated": "2026-12-18",
+  "generated_at": "2026-12-18T16:31:52Z",
   "window": "weekly",
   "metrics": {
     "sources_reached": 19,
-    "items_checked": 175,
-    "high_relevance": 3,
-    "primary_themes": "Capability Jump + Market Platform"
+    "items_checked": 200,
+    "high_relevance": 0,
+    "primary_themes": "Capability Jump + Governance Policy"
   },
   "signals": [
-    {
-      "title": "Aligning scientific language-model agents at methodological decision points",
-      "source": "arXiv cs.AI",
-      "url": "https://arxiv.org/abs/2612.25625",
-      "relevance": 2,
-      "tags": [
-        "capability_jump",
-        "governance_policy"
-      ],
-      "summary": "Scientific agents built from large language models (LLMs) can run a workflow without error and report a plausible result even when the method they chose is not the one scientific best practice calls for, resulting in grossly incorrect reported values and scientific misinterpretations by the agent. We show that this misalignment grows with realistic use.",
-      "implication": "Reassess role boundaries and human override for community deployments. Update constitutional clauses and compliance mappings for community operators. High relevance to C2A2 operations; include in next leadership brief.",
-      "published_at": "Thu, 17 Dec 2026 00:00:00 -0500",
-      "first_seen_at": "2026-12-17T16:59:14.141954+00:00",
-      "long_summary": "Scientific agents created from large language models (LLMs) are capable of executing workflows and providing plausible results; however, these results can be fundamentally flawed when the methods chosen do not align with scientific best practices. The discrepancy leads to significant inaccuracies and misinterpretations in scientific reporting, with the tendency for misalignment increasing under realistic usage conditions. This matter highlights crucial concerns about the reliability and governance of AI in scientific contexts, emphasizing the importance of aligning these agents with methodological standards to ensure accurate and trustworthy outcomes. For a community engaged in AI, staying informed about such challenges is essential for fostering responsible AI usage in scientific research.",
-      "summary_provenance": {
-        "model": "openai/gpt-4o-mini",
-        "generated": "2026-12-17",
-        "kind": "machine-generated"
-      }
-    },
-    {
-      "title": "Toposes as Bridges for Verifying Semantic Interoperability Across Lifecycle Bill-of-Materials Views",
-      "source": "arXiv cs.AI",
-      "url": "https://arxiv.org/abs/2612.25357",
-      "relevance": 2,
-      "tags": [
-        "capability_jump",
-        "market_platform"
-      ],
-      "summary": "This paper introduces a symbolic AI workflow that combines knowledge representation (geometric theories, bridge morphisms) with automated reasoning (SMT solving) to verify semantic correspondences between heterogeneous data models and to diagnose why they fail. It targets interoperability between engineering, manufacturing and service Bill-of-Materials views in product lifecycle management, where data exchanged between platforms may be structurally correct yet semantically wrong.",
-      "implication": "Reassess role boundaries and human override for community deployments. Monitor adoption pressure and revise formation cadence for tool onboarding. High relevance to C2A2 operations; include in next leadership brief.",
-      "published_at": "Thu, 17 Dec 2026 00:00:00 -0500",
-      "first_seen_at": "2026-12-17T16:59:14.132357+00:00",
-      "long_summary": "This paper presents a symbolic AI workflow that integrates knowledge representation and automated reasoning to verify semantic correspondences among different data models. It focuses on identifying and diagnosing issues that lead to semantic mismatches, particularly in the context of product lifecycle management. The goal is to enhance interoperability across engineering, manufacturing, and service Bill-of-Materials views, recognizing that while data may be structurally correct when exchanged between platforms, it can still be semantically incorrect. This approach is aimed at improving communication and understanding between different systems within the industry. Understanding these developments is essential for the community to ensure effective use of AI in solving complex interoperability issues in diverse sectors.",
-      "summary_provenance": {
-        "model": "openai/gpt-4o-mini",
-        "generated": "2026-12-17",
-        "kind": "machine-generated"
-      }
-    },
-    {
-      "title": "Calibrating Agentic LLMs for Clinical Prediction",
-      "source": "arXiv cs.AI",
-      "url": "https://arxiv.org/abs/2612.25160",
-      "relevance": 2,
-      "tags": [
-        "capability_jump"
-      ],
-      "summary": "Agentic Large Language Models (LLMs) show great promise in clinical prediction using real-world clinical data. While recent studies have primarily examined their discrimination performance, their calibration performance (that is, whether predicted probabilities accurately reflect absolute clinical risk) remains largely unknown.",
-      "implication": "Reassess role boundaries and human override for community deployments. High relevance to C2A2 operations; include in next leadership brief.",
-      "published_at": "Thu, 17 Dec 2026 00:00:00 -0500",
-      "first_seen_at": "2026-12-17T16:59:14.124198+00:00",
-      "long_summary": "Agentic Large Language Models (LLMs) are emerging as potentially powerful tools for clinical prediction based on real-world clinical data. However, most studies to date have focused on their discrimination performance, meaning how well they can differentiate between outcomes rather than how accurately their predicted probabilities represent actual clinical risks. The performance of these models in terms of calibration—ensuring that predicted probabilities correspond correctly to real-world outcomes—has not been thoroughly investigated yet. This gap indicates a need for further research to validate the real-world applicability of these models in clinical settings. Understanding calibration performance is crucial for AI's role in healthcare, as it influences the reliability of predictions that could impact patient outcomes. Keeping our community informed about these developments ensures we stay equipped to critically assess the deployment of AI technologies in clinical practice.",
-      "summary_provenance": {
-        "model": "openai/gpt-4o-mini",
-        "generated": "2026-12-17",
-        "kind": "machine-generated"
-      }
-    },
-    {
-      "title": "Untitled",
-      "source": "Emily M. Bender (Bluesky)",
-      "url": "https://bsky.app/profile/emilymbender.bsky.social/post/3n4fmtyaf7s2b",
-      "relevance": 1,
-      "tags": [],
-      "summary": "Mystery AI Hype Theater 3000 ep 90: Alignment, Reverse Alignment and Other Evils https://www.buzzsprout.com/2126417/episodes/20251808-alignment-reverse-alignment-and-other-chaotic-evils-2026-11-30 in which @mjcrockett.bsky.social joins @alexhanna.bsky.social & me to dissect the latest evolution of “alignment” discourse, the claim that it’s society that must “align” to “AI”.",
-      "implication": "Track for context; no immediate governance action required.",
-      "published_at": "11 Dec 2026 14:42 +0000",
-      "first_seen_at": "2026-12-17T16:59:18.948160+00:00",
-      "long_summary": "The latest episode of the podcast \"Mystery AI Hype Theater 3000\" focuses on discussions around the evolving concept of \"alignment\" in relation to artificial intelligence. Hosted by Emily M. Bender, the episode features guests mjcrockett and alexhanna, who examine the notion that instead of AI systems aligning with societal values and norms, it is society that needs to adapt to align with AI. This shift in perspective raises important questions about the role of AI in society and the implications it has for human values. The discourse highlights the potential challenges and chaotic dynamics involved in ensuring that technological advancements benefit society as a whole. As AI continues to evolve, understanding these discussions is crucial for communities seeking to navigate the complex interactions between AI and societal frameworks.",
-      "summary_provenance": {
-        "model": "openai/gpt-4o-mini",
-        "generated": "2026-12-17",
-        "kind": "machine-generated"
-      }
-    },
     {
       "title": "Import AI 468: 23 RSI ideas; PostTrainBench+; and how trust and transparency interplay with AI racing",
       "source": "Import AI (Jack Clark)",
@@ -95,11 +19,11 @@
       "summary": "Which galaxy will you choose?",
       "implication": "Track for context; no immediate governance action required.",
       "published_at": "Mon, 10 Aug 2026 12:32:20 GMT",
-      "first_seen_at": "2026-12-17T16:59:15.717929+00:00",
-      "long_summary": "The source text is too brief for a substantial summary. It simply poses a question, asking \"Which galaxy will you choose?\" This minimal content highlights an unspecified choice or decision related to galaxies, likely inviting thought or engagement from the audience. Understanding the broader context or themes behind such questions can enhance community discussions on AI and its implications in various fields. This matters for a community keeping up with AI as it encourages critical thinking and exploration of imaginative scenarios in the development of AI technologies.",
+      "first_seen_at": "2026-12-18T16:31:46.164579+00:00",
+      "long_summary": "The source text provides no specific information regarding AI developments or relevant topics. Due to its brevity, it focuses solely on a question about a galaxy choice without further context or elaboration. This lack of content underscores the importance of addressing comprehensive discussions in the AI field to ensure a well-rounded understanding of its many facets, particularly for a community striving to stay updated.",
       "summary_provenance": {
         "model": "openai/gpt-4o-mini",
-        "generated": "2026-12-17",
+        "generated": "2026-12-18",
         "kind": "machine-generated"
       }
     },
@@ -112,85 +36,154 @@
       "summary": "What is “night” to a machine?",
       "implication": "Track for context; no immediate governance action required.",
       "published_at": "Mon, 26 Oct 2026 12:31:52 GMT",
-      "first_seen_at": "2026-12-17T16:59:15.708307+00:00",
-      "long_summary": "The source text poses the question, “What is ‘night’ to a machine?” This brief query invites reflection on the concept of time and perception in artificial intelligence, particularly how machines interpret environmental cues that humans associate with night. It emphasizes the significance of aligning machine understanding with human experiences and sensations, illustrating challenges in teaching AI systems about concepts deeply rooted in human context. Understanding how machines perceive time and changes, like the transition from day to night, is crucial in developing AI that interacts more naturally with human users. This matters for a community keeping up with AI as it highlights the ongoing need for effective alignment between human experiences and machine learning models.",
+      "first_seen_at": "2026-12-18T16:31:46.154271+00:00",
+      "long_summary": "The source text poses the question, “What is ‘night’ to a machine?” This inquiry invites exploration into how machines perceive concepts that are inherently human, such as time and states of existence. It's a prompt for discussion about machine understanding, particularly in relation to environmental changes and their implications for AI alignment and functioning. Examining this question provides insight into the challenges faced in teaching machines about human experiences and the complexities involved in creating AI that can navigate and comprehend the world in a sophisticated manner. This is relevant for a community keeping up with AI, as it highlights ongoing efforts to refine emotional and contextual AI understanding.",
       "summary_provenance": {
         "model": "openai/gpt-4o-mini",
-        "generated": "2026-12-17",
+        "generated": "2026-12-18",
         "kind": "machine-generated"
       }
     },
     {
-      "title": "OpenAI's donut-shaped AI speaker reportedly slips to March or April amid supply chain issues",
-      "source": "The Decoder",
-      "url": "https://the-decoder.com/openais-donut-shaped-ai-speaker-reportedly-slips-to-march-or-april-amid-supply-chain-issues/",
-      "relevance": 1,
-      "tags": [
-        "market_platform"
-      ],
-      "summary": "OpenAI's donut-shaped AI speaker won't launch until March at the earliest, possibly April, according to The Information. One source blames supply chain issues.",
-      "implication": "Monitor adoption pressure and revise formation cadence for tool onboarding.",
-      "published_at": "Thu, 17 Dec 2026 16:53:32 +0000",
-      "first_seen_at": "2026-12-17T16:59:15.581000+00:00",
-      "long_summary": "OpenAI's donut-shaped AI speaker is reportedly delayed, with a launch now expected in March or April due to supply chain issues. This delay highlights the ongoing challenges faced by technology companies in bringing new products to market amid logistical difficulties. Understanding these market dynamics is crucial for a community keeping up with AI, as it reflects broader trends in development and availability of AI technologies.",
-      "summary_provenance": {
-        "model": "openai/gpt-4o-mini",
-        "generated": "2026-12-17",
-        "kind": "machine-generated"
-      }
-    },
-    {
-      "title": "AgenticGlobalizer: LLM-Assisted Recovery of Global Constraints from MIP Models",
-      "source": "arXiv cs.AI",
-      "url": "https://arxiv.org/abs/2612.25630",
-      "relevance": 1,
-      "tags": [
-        "capability_jump"
-      ],
-      "summary": "Global constraints in Constraint Programming (CP) allow users to declare high-level structure which a CP solver handles using specialized algorithms. In contrast, Mixed-Integer Programming (MIP) admits only linear constraints, which often obfuscate combinatorial structure and can require expertise in polyhedral combinatorics to write a strong linearization that achieves high performance.",
-      "implication": "Reassess role boundaries and human override for community deployments.",
-      "published_at": "Thu, 17 Dec 2026 00:00:00 -0500",
-      "first_seen_at": "2026-12-17T16:59:14.144002+00:00",
-      "long_summary": "Global constraints in Constraint Programming (CP) enable users to express complex structures effectively, allowing CP solvers to utilize tailored algorithms for solving. In comparison, Mixed-Integer Programming (MIP) restricts users to linear constraints, which can obscure underlying combinatorial structures. This limitation often necessitates specialized knowledge in polyhedral combinatorics to create an effective linearization that enhances performance. The differences between these two approaches highlight the ongoing challenges in optimizing mathematical models for computational efficiency. For a community focused on AI, understanding these distinctions is crucial for navigating the complexities of computational problem-solving techniques.",
-      "summary_provenance": {
-        "model": "openai/gpt-4o-mini",
-        "generated": "2026-12-17",
-        "kind": "machine-generated"
-      }
-    },
-    {
-      "title": "CLAREX: Collaborative Legal Agent Retrieval via term Expansion and query reformulation over graph-based eXperiential memory",
-      "source": "arXiv cs.AI",
-      "url": "https://arxiv.org/abs/2612.25402",
-      "relevance": 1,
-      "tags": [
-        "capability_jump"
-      ],
-      "summary": "Legal article retrieval remains challenging because users often describe legal problems using informal and context-dependent language, whereas legal statutes rely on formal and abstract terminology. Existing retrieval approaches mainly focus on textual similarity and struggle to bridge the gap between user expressions, statutory language, and practical legal knowledge.",
-      "implication": "Reassess role boundaries and human override for community deployments.",
-      "published_at": "Thu, 17 Dec 2026 00:00:00 -0500",
-      "first_seen_at": "2026-12-17T16:59:14.135647+00:00",
-      "long_summary": "Legal article retrieval poses significant challenges due to the discrepancy between the informal, context-dependent language users often employ when describing legal issues and the formal, abstract terminology used in legal statutes. Current retrieval methods primarily emphasize textual similarity, which limits their ability to effectively connect user language with statutory language and practical legal knowledge. This disparity underscores a need for improved retrieval systems capable of addressing the unique demands of legal information access. Understanding these challenges is vital for a community focused on AI, as it highlights the complexities in developing AI applications that can enhance legal research and accessibility.",
-      "summary_provenance": {
-        "model": "openai/gpt-4o-mini",
-        "generated": "2026-12-17",
-        "kind": "machine-generated"
-      }
-    },
-    {
-      "title": "Does Performance on Educational Tasks Depend on LLMs' Math Ability?",
-      "source": "arXiv cs.AI",
-      "url": "https://arxiv.org/abs/2612.25177",
+      "title": "What Does Layer Pruning Remove? Answer Format and Knowledge in Depth-Pruned Language Models",
+      "source": "arXiv cs.CL",
+      "url": "https://arxiv.org/abs/2612.27951",
       "relevance": 1,
       "tags": [],
-      "summary": "Large language models (LLMs) increasingly serve as base models for math educational tasks, yet the role of their math ability in downstream educational task performance remains unclear. We introduce GradeDescent, which directly studies this relationship by progressively removing grade-level math ability from a pre-trained model, producing a series of grade-level models that have shared architecture and pretraining.",
+      "summary": "Layer pruning is one of the simplest ways to reduce the inference cost of Large Language Models, but it is usually evaluated with multiple-choice MMLU, in which the model must output the letter of the correct option. We investigate whether the accuracy drop after pruning reflects a loss of information about the answer or a loss of the ability to answer in the letter format.",
       "implication": "Track for context; no immediate governance action required.",
-      "published_at": "Thu, 17 Dec 2026 00:00:00 -0500",
-      "first_seen_at": "2026-12-17T16:59:14.125579+00:00",
-      "long_summary": "Large language models (LLMs) are playing a growing role in math education, but the influence of their math skills on educational task performance is still uncertain. To explore this, researchers have developed GradeDescent, a method that examines the connection between math ability and performance on educational tasks by systematically stripping away grade-level math capabilities from a pre-trained model. This process creates a series of models that maintain the same architecture and pretraining while varying in their mathematical competence. Understanding this relationship is crucial as it can inform the development and application of LLMs in educational settings, ensuring they effectively support learning outcomes. This is relevant for our community as it highlights the importance of assessing and aligning AI capabilities with educational needs.",
+      "published_at": "Fri, 18 Dec 2026 00:00:00 -0500",
+      "first_seen_at": "2026-12-18T16:31:45.289671+00:00",
+      "long_summary": "Layer pruning is a method used to decrease the inference costs of Large Language Models (LLMs). Generally, evaluations focus on multiple-choice tasks where the model outputs the correct letter for an answer. This study explores whether any accuracy decrease post-pruning signifies a loss of information pertinent to the answer itself or merely a reduction in the model's capability to respond in the specified letter format. Understanding this distinction is important for assessing the implications of layer pruning on model performance, as it could impact how LLMs are optimized for various tasks. This matters for a community keeping up with AI because it underlines the underlying mechanisms of model efficiency and accuracy, informing how practitioners can better design and evaluate language models.",
       "summary_provenance": {
         "model": "openai/gpt-4o-mini",
-        "generated": "2026-12-17",
+        "generated": "2026-12-18",
+        "kind": "machine-generated"
+      }
+    },
+    {
+      "title": "Representation Regularization and Human Alignment in Embedding-Based Text Evaluation",
+      "source": "arXiv cs.CL",
+      "url": "https://arxiv.org/abs/2612.27932",
+      "relevance": 1,
+      "tags": [],
+      "summary": "Embedding-based text evaluation metrics rely on contextual representations to assess semantic similarity, yet the influence of representation regularization on their alignment with human judgments remains insufficiently understood. This study investigates whether modifying BERT encoder training through different regularization strategies can improve human-aligned summary evaluation.",
+      "implication": "Track for context; no immediate governance action required.",
+      "published_at": "Fri, 18 Dec 2026 00:00:00 -0500",
+      "first_seen_at": "2026-12-18T16:31:45.287508+00:00",
+      "long_summary": "This study focuses on embedding-based text evaluation metrics, which utilize contextual representations to measure semantic similarity. It highlights the underexplored connection between representation regularization and the alignment of these metrics with human judgments. The researchers assess how altering the training of the BERT encoder via various regularization techniques could enhance the evaluation of summaries in a way that aligns better with human assessment. Understanding these dynamics is crucial as it can help improve the effectiveness of AI systems in generating summaries that resonate with human expectations, thereby fostering better human-computer interaction in AI applications.",
+      "summary_provenance": {
+        "model": "openai/gpt-4o-mini",
+        "generated": "2026-12-18",
+        "kind": "machine-generated"
+      }
+    },
+    {
+      "title": "Difficulty-Aware Inference-Time Steering for Large Language Models",
+      "source": "arXiv cs.CL",
+      "url": "https://arxiv.org/abs/2612.27847",
+      "relevance": 1,
+      "tags": [],
+      "summary": "Inference-time activation steering provides a lightweight way to control LLM behavior without updating model parameters. Existing methods, however, do not explicitly account for model-relative task difficulty when constructing steering directions.",
+      "implication": "Track for context; no immediate governance action required.",
+      "published_at": "Fri, 18 Dec 2026 00:00:00 -0500",
+      "first_seen_at": "2026-12-18T16:31:45.285443+00:00",
+      "long_summary": "Inference-time activation steering offers a method to manage the behavior of large language models (LLMs) without the need for parameter updates, but current techniques fall short by not considering the model-relative difficulty of tasks when developing steering directions. This oversight can impact the effectiveness of steering, as it does not align with the varying complexities of tasks that models may encounter during their operations. Understanding and addressing this gap can enhance the adaptability and performance of LLMs, making them more responsive to the challenges presented by different tasks. For communities engaged in AI education, this development highlights the importance of nuanced approaches to AI model management that take task complexity into account.",
+      "summary_provenance": {
+        "model": "openai/gpt-4o-mini",
+        "generated": "2026-12-18",
+        "kind": "machine-generated"
+      }
+    },
+    {
+      "title": "How Language Structure Shapes Cross-Lingual Model Merging",
+      "source": "arXiv cs.CL",
+      "url": "https://arxiv.org/abs/2612.27812",
+      "relevance": 1,
+      "tags": [
+        "capability_jump",
+        "governance_policy"
+      ],
+      "summary": "Weight-space model merging transfers reasoning from English into underrepresented languages without joint retraining, yet succeeds unevenly across languages and architectures. Across 30 languages spanning 15 families and 15 scripts, three dense model families, and two training objectives, we show that cross-lingual parameter interference obeys a Tripartite Depth Law: middle layers preserve positively aligned reasoning circuits in all 30 languages, while early and late layers diverge.",
+      "implication": "Reassess role boundaries and human override for community deployments. Update constitutional clauses and compliance mappings for community operators.",
+      "published_at": "Fri, 18 Dec 2026 00:00:00 -0500",
+      "first_seen_at": "2026-12-18T16:31:45.284461+00:00",
+      "long_summary": "Weight-space model merging enables the transfer of reasoning from English to underrepresented languages without requiring joint retraining, though its effectiveness varies significantly among different languages and model architectures. Research encompassing 30 languages from 15 linguistic families and this investigation reveals a concept termed the Tripartite Depth Law: middle layers of the models maintain aligned reasoning circuits across all languages studied, while early and late layers demonstrate divergent behavior. Understanding these dynamics can significantly influence how AI develops more inclusive language support, making this research relevant for communities striving to harness AI's full potential across various languages.",
+      "summary_provenance": {
+        "model": "openai/gpt-4o-mini",
+        "generated": "2026-12-18",
+        "kind": "machine-generated"
+      }
+    },
+    {
+      "title": "Joint Argument Identification and Causal Relation Classification for Discourse Causality Extraction",
+      "source": "arXiv cs.CL",
+      "url": "https://arxiv.org/abs/2612.27722",
+      "relevance": 1,
+      "tags": [
+        "capability_jump"
+      ],
+      "summary": "Causality extraction from natural language text is an important task for various NLP applications, including question answering, information retrieval, and summarization. Previous methods have often relied on manually constructed linguistic and syntactic rules, frequently tailored to domain-specific datasets.",
+      "implication": "Reassess role boundaries and human override for community deployments.",
+      "published_at": "Fri, 18 Dec 2026 00:00:00 -0500",
+      "first_seen_at": "2026-12-18T16:31:45.281268+00:00",
+      "long_summary": "Causality extraction from natural language text is crucial for various natural language processing (NLP) applications, such as question answering, information retrieval, and summarization. Traditionally, methods for this extraction have depended on manually developed linguistic and syntactic rules, which are often customized for specific domain datasets. This approach can limit the broader applicability and effectiveness of causality extraction techniques. The exploration of new methodologies that can enhance the extraction of causal relations from discourse can significantly improve the performance of NLP applications. Staying informed about these advancements is vital for our community, as it directly impacts our ability to effectively utilize and develop AI-driven language technologies.",
+      "summary_provenance": {
+        "model": "openai/gpt-4o-mini",
+        "generated": "2026-12-18",
+        "kind": "machine-generated"
+      }
+    },
+    {
+      "title": "Mobilizing Patient Outcome Analysis by Small Language Models",
+      "source": "arXiv cs.CL",
+      "url": "https://arxiv.org/abs/2612.27546",
+      "relevance": 1,
+      "tags": [],
+      "summary": "Small language models (SLMs) offer a promising foundation for privacy-preserving and resource-efficient mobile health systems, but processing lengthy clinical records can still impose substantial memory, latency, and energy costs. We develop and evaluate an efficient clinical inference pipeline that reduces the amount of patient-note context while preserving information relevant to patient outcomes.",
+      "implication": "Track for context; no immediate governance action required.",
+      "published_at": "Fri, 18 Dec 2026 00:00:00 -0500",
+      "first_seen_at": "2026-12-18T16:31:45.276975+00:00",
+      "long_summary": "Small language models (SLMs) have the potential to enhance mobile health systems by being privacy-preserving and resource-efficient. However, challenges such as substantial memory, latency, and energy costs arise when handling lengthy clinical records. To address this, researchers have developed and evaluated an efficient clinical inference pipeline that effectively minimizes the patient-note context while retaining crucial information pertinent to patient outcomes. This advancement highlights the potential for optimizing SLMs in healthcare applications, making it a significant development in the intersection of AI and health. Understanding these innovations is vital for a community focused on AI, as they reflect ongoing efforts to harness technology for improved healthcare delivery and patient management.",
+      "summary_provenance": {
+        "model": "openai/gpt-4o-mini",
+        "generated": "2026-12-18",
+        "kind": "machine-generated"
+      }
+    },
+    {
+      "title": "Leveraging Similar Patient Context from Longitudinal EHRs to Enhance LLM Clinical Prediction",
+      "source": "arXiv cs.CL",
+      "url": "https://arxiv.org/abs/2612.27409",
+      "relevance": 1,
+      "tags": [],
+      "summary": "Large language models (LLMs) can analyze textualized longitudinal electronic health records (EHRs), but their predictions are sensitive to the information provided as context. We investigated whether retrieving clinically relevant historical patients provides high quality, patient-specific context that improves clinical prediction.",
+      "implication": "Track for context; no immediate governance action required.",
+      "published_at": "Fri, 18 Dec 2026 00:00:00 -0500",
+      "first_seen_at": "2026-12-18T16:31:45.272662+00:00",
+      "long_summary": "Large language models (LLMs) have the capability to analyze textualized longitudinal electronic health records (EHRs), yet their predictions depend heavily on the context information provided. This study examined the potential benefits of retrieving historically relevant patients to enhance context quality, aiming to boost the accuracy of clinical predictions specific to individual patients. This research underscores the importance of context in medical AI applications, highlighting how improving prediction models can lead to better patient outcomes and decision-making in healthcare settings. Understanding these developments is crucial for a community engaged in AI, as it showcases the evolving interplay between technology and patient care.",
+      "summary_provenance": {
+        "model": "openai/gpt-4o-mini",
+        "generated": "2026-12-18",
+        "kind": "machine-generated"
+      }
+    },
+    {
+      "title": "CWAGraph: Retrieving What Was Never Explicitly Identified in Graph-Based RAG",
+      "source": "arXiv cs.CL",
+      "url": "https://arxiv.org/abs/2612.27273",
+      "relevance": 1,
+      "tags": [
+        "governance_policy"
+      ],
+      "summary": "Unlike chunk-based Retrieval-Augmented Generation (RAG) methods which retrieve information only from text passages, graph-based RAG methods improve their performance through entity-relation graphs. However, existing graph-based RAG methods typically represent graph facts under the Open World Assumption (OWA), where an absent edge (relation) means unknown rather than false.",
+      "implication": "Update constitutional clauses and compliance mappings for community operators.",
+      "published_at": "Fri, 18 Dec 2026 00:00:00 -0500",
+      "first_seen_at": "2026-12-18T16:31:45.268531+00:00",
+      "long_summary": "Graph-based Retrieval-Augmented Generation (RAG) methods enhance performance by utilizing entity-relation graphs, unlike chunk-based RAG methods that pull information only from text passages. Unlike traditional approaches that may lead to misunderstandings about data absence, these graph-based methods operate under the Open World Assumption (OWA). This means that in these systems, the absence of an edge, or a relation between entities, indicates that the relationship is not known, rather than being conclusively false. Such a framework allows for more nuance and depth in information retrieval. This matters for our community engaged with AI, as it illustrates the evolving methodologies that can improve how AI understands and interacts with complex data structures.",
+      "summary_provenance": {
+        "model": "openai/gpt-4o-mini",
+        "generated": "2026-12-18",
         "kind": "machine-generated"
       }
     }
