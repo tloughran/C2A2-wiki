@@ -474,6 +474,7 @@
     <span class="row2-label">Accelerator&nbsp;Tools</span>
     <button class="tab-btn active" data-src="wiki_narration.html">Sociogram</button>
     <button class="tab-btn" data-src="prs_3d.html">Narrative Connectome</button>
+    <button class="tab-btn" data-src="formal.html">Formal</button>
     <button class="tab-btn" data-src="agents_tab.html">Agent Map</button>
     <button class="tab-btn" data-src="metabolism/metabolism_view.html">Metabolism</button>
     <button class="tab-btn" data-src="summa_explorer.html">Curriculum Tools</button>
@@ -1084,6 +1085,10 @@ function showHelp() {
     'prs_3d.html': {
       title: 'Narrative (PRS) Connectome',
       body: 'A 3D connectome of the C2A2 traditions in which each node is a Problem-Resource-Solution narrative -- a small model of a problem a tradition faces, the resource it brings, and the solution that follows. Edges are shared resources, plus the synergistic coils where one tradition\'s solution answers another tradition\'s problem. The claim the view is making is that rival master sciences are emerging side by side: each tradition growing toward a full account of reality, and the coils showing where they already reach into one another.'
+    },
+    'formal.html': {
+      title: 'Formal (machine-checked first principles)',
+      body: 'Each thinker\'s first principles written as explicit axioms and checked by the Isabelle proof assistant, with a model finder confirming that each theory is consistent and that what should not follow does not. The propositions are a further compression of the Problem-Resource-Solution narratives in the Narrative Connectome, and every one links back to the triplets it compresses. Six views: a map of the theories and what joins them (bridges, proved collisions, named assumptions), each thinker\'s propositions against their triplets, coverage, the graph of theory files, build history, and the rulings still open. Nothing is asserted as a bridge until Tom has ruled on it.'
     },
     'rc_document_explorer.html': {
       title: 'RC Document Explorer',
@@ -1965,6 +1970,7 @@ var VoiceGuide = (function() {
     { key: 'community_interactions', kind: 'chapter', id: 'chap-interaction', words: 'community interactions, four levels, road ahead' },
     { key: 'sociogram',            kind: 'tools',   src: 'wiki_narration.html',      words: 'sociogram, knowledge graph, wiki graph' },
     { key: 'narrative_connectome', kind: 'tools',   src: 'prs_3d.html',              words: 'narrative connectome, prs connectome, 3d' },
+    { key: 'formal',               kind: 'tools',   src: 'formal.html',              words: 'formal, formal accounting, first principles, isabelle, axioms' },
     { key: 'agent_map',            kind: 'tools',   src: 'agents_tab.html',          words: 'agent map, agents' },
     { key: 'metabolism',           kind: 'tools',   src: 'metabolism/metabolism_view.html', words: 'metabolism, agent pulse, telemetry' },
     { key: 'curriculum_tools',     kind: 'tools',   src: 'summa_explorer.html',      words: 'curriculum tools, summa, curriculum dashboard' },
