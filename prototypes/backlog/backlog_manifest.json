@@ -128,6 +128,14 @@
   "processed": false
  },
  {
+  "card": "PROP-2026-12-18-003",
+  "tradition": "arkanihamed",
+  "source_date": "2024-08-21",
+  "title": "Surface Kinematics and \\",
+  "file": "inbox/proposals/approved/2026-12-18_arkanihamed_surface-kinematics-yang-mills-integrand.md",
+  "processed": false
+ },
+ {
   "card": "PROP-2026-07-21-002",
   "tradition": "hoffman",
   "source_date": "2024-10",
@@ -173,6 +181,14 @@
   "source_date": "2024-12-12",
   "title": "Can an Algorithm Tell How Spiritual You Are? Using Generative Pretrained Transformers for ",
   "file": "inbox/proposals/approved/2026-09-24_fredrickson_gpt-measures-spirituality-from-text.md",
+  "processed": false
+ },
+ {
+  "card": "PROP-2026-12-18-002",
+  "tradition": "arkanihamed",
+  "source_date": "2024-12-30",
+  "title": "The Cut Equation",
+  "file": "inbox/proposals/approved/2026-12-18_arkanihamed_cut-equation.md",
   "processed": false
  },
  {
@@ -4765,6 +4781,14 @@
   "source_date": "2026-12-13",
   "title": "One Sacred Storyline",
   "file": "inbox/proposals/approved/2026-12-13_rohr_one-sacred-storyline-christ-archetype.md",
+  "processed": false
+ },
+ {
+  "card": "PROP-2026-12-18-001",
+  "tradition": "carroll",
+  "source_date": "2026-12-14",
+  "title": "377 | Slavoj Zizek on Ideology, Fascism, Humanism, and History",
+  "file": "inbox/proposals/approved/2026-12-18_carroll_mindscape-377-zizek-ideology-history.md",
   "processed": false
  }
 ]

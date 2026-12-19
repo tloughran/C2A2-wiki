@@ -258,3 +258,14 @@ Open question (no triplet minted, card CANDIDATE-03): Carroll's Millian harm-pri
 - [PRS-125] Reliance on a field's original texts should track its formalizability ("the sentences matter" in philosophy). See CROSS-190.
 
 Supporting note (no triplet minted, per the card): at 0:15:47 a single "now" can hold conscious experience whether time is fundamental or emergent; at 0:20:33 meaning, like time, "can be emergent and nevertheless real."
+
+## Ingestion — 2026-12-19 (approved via [C2A2-review-decision] 2026-12-18)
+
+- PROP-2026-12-18-001 (`2026-12-18_carroll_mindscape-377-zizek-ideology-history.md`) -> PRS-127..PRS-128
+
+**Open (Medium):**
+- [PRS-127] Liberal democracy against "enlightened authoritarianism" for civilization-scale risk: collective wisdom over concentrated foresight; no final victory. Accepts authority as distinct from authoritarianism. See CROSS-200.
+- [PRS-128] Inaction before a correct diagnosis as an adaptation gap; practical program over symbolic victory; conversation across disagreement as part of the remedy.
+
+Supporting note (no triplet minted, per the card): at 0:01:21 Carroll gives listeners a rule for a provocateur from a rival tradition: success is coming away thinking in new ways "even if you come out with the same beliefs but slightly more focused and polished." The quantum-metaphysics thread in this episode is Zizek's, not Carroll's. Follow-up lead, unverified: the earlier Carroll-Zizek appearance on Robinson Erhardt's podcast on quantum mechanics and the multiverse.
+

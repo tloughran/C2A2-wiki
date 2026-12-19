@@ -1597,3 +1597,10 @@ Eleven of 42 triplets are Speculative (wolfram 2, carroll 1, rohr 2, wright 2, f
 - The tradition has moved from person (PRS-47) to dyad (PRS-53/54) to group boundary (PRS-55) and now to collective; a steady scale-up of the same construct is the kind of trajectory the detector should register.
 - No group-level measure exists yet in this tradition, so the bridge is an agenda match, not a method C2A2 can borrow.
 - **Not escalated:** review chapter, abstract only, no new data.
+
+## FINDING-132 - A worked template for rival-tradition encounter, and a physics case where the pre-spacetime layer does the work
+**Signals:** CROSS-200, CROSS-201 · **Sources:** carroll PRS-127, PRS-128; arkanihamed PRS-36, PRS-37 · **Confidence:** MEDIUM (CROSS-200, template reading); MEDIUM for the physics results, SPECULATIVE for the emergence reading (CROSS-201) · **Recommended action:** for the ISME paper, pull Carroll's opening rule (0:01:21) and the closing exchange (1:37:52-1:42:26) as a quoted example of an encounter that sharpens without converting; for CROSS-201, put the "what is the identification map?" question to the Wolfram agent on its next run before treating it as a bridge.
+
+- CROSS-200 is the first source in the network where a tradition-holder states, unprompted, a success criterion for a rival-tradition encounter that matches C2A2's. It is one short passage in a mostly-Zizek episode, so it is an example, not evidence of a pattern.
+- CROSS-201 is the strongest form yet of the "spacetime is not fundamental" signal on the physics side: not a reinterpretation, but a calculation that only works in the pre-spacetime variables. The philosophical gloss is the proposer's; the authors claim only that the obstruction is "essentially kinematical".
+- **Not escalated:** CROSS-200 rests on a few minutes of Carroll's speech; CROSS-201's papers are 2024 backlog read at abstract level, and its cross-tradition reading is unendorsed by the authors.

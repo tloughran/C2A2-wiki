@@ -2895,3 +2895,16 @@ Phase 2: Carroll (PROP-2026-12-18-001) and Arkani-Hamed (-002, -003; both 2024 p
 
 ### 2026-12-18 second orchestrator firing (04:37 local, verification only)
 Fired while the primary run was mid-flight (review page 04:36, PROCESSED_LOG/master writes to ~04:38:54); waited for it to settle (quiet 04:39:22 through 04:41:39) instead of running in parallel. No pipeline writes by this firing: Gmail [C2A2-review-decision] is:unread returned none after the primary marked 1a284d8eae6c9353 read; pending 3 (PROP-2026-12-18-001..003) on review/2026-12-18_review.html; review_log.html address-clean (0 matches); level2 meta 2278 signals / 93 pairs / span to 2026-12-17, stale_days 1. No Phase 2 re-search, no second Gmail draft, no review page reopen, no 5.5/5.6 rerun. Phase 6: no git.
+
+### 2026-12-19 orchestrator run (Saturday)
+Decision email 1a28a50fc62227cf ([C2A2-review-decision] 2026-12-18, was UNREAD, now marked read) applied: 3 APPROVE. No card has a `prop_id:` line; all located by the filename-date fallback (unique proposal_id match). Moved to approved/, copied to inbox/; archive review/archive/2026-12-19_decisions.md; email stored in provenance/decision_emails.json (40 emails); review/2026-12-18_review.html retired to review/_trash.
+Ingested:
+- 2026-12-18_carroll_mindscape-377-zizek-ideology-history.md / PROP-2026-12-18-001 -> carroll PRS-127, PRS-128 (Medium; Carroll's part is the last ten minutes)
+- 2026-12-18_arkanihamed_cut-equation.md / PROP-2026-12-18-002 -> arkanihamed PRS-36 (CANDIDATE-02 held as open question in wiki.md)
+- 2026-12-18_arkanihamed_surface-kinematics-yang-mills-integrand.md / PROP-2026-12-18-003 -> arkanihamed PRS-37 (CANDIDATE-02 held: proposer's philosophical reading, carried as CROSS-201)
+Total new triplets: 4. arkanihamed closing total set to 38 (heading count 38; the stale mid-file `23` line untouched); carroll total 128.
+Cross/flags: CROSS-200, CROSS-201; FINDING-132 (not escalated). Legacy unlogged backlog left under standing deferral.
+Phase 2: Wolfram (PROP-2026-12-19-002, 2024 source) and Chris Fields (-001) carded by specialists; 7 traditions searched by orchestrator, 0 proposals. Pending: 2 -> review/2026-12-19_review.html (opened). Gmail draft r-1017951605457076109. 5.5 parser triplets=1349 vs status-line 1337 (same 12 gap). 5.6 2293 signals / 93 pairs / span to 2026-12-18. Phase 6: no git.
+
+### 2026-12-19 second orchestrator firing (04:37 local, verification only)
+Fired while the primary run was mid-flight (decisions archive 04:35:37, review page 04:37:08, PROCESSED_LOG/master writes to 04:37:58); waited for it to settle (quiet 04:38:41 through 04:40:59) instead of running in parallel. No pipeline writes by this firing: Gmail [C2A2-review-decision] is:unread returned none after the primary marked 1a28a50fc62227cf read; pending 2 (PROP-2026-12-19-001, -002) on review/2026-12-19_review.html; review_log.html address-clean (0 matches); level2 meta 2293 signals / 93 pairs / span to 2026-12-18, stale_days 1. No Phase 2 re-search, no second Gmail draft, no review page reopen, no 5.5/5.6 rerun. Phase 6: no git.

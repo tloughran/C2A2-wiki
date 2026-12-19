@@ -1145,4 +1145,22 @@ PRS-126:
   Confidence: High
   Evidence: Transcript 1:05:15 onward.
 
-*Total PRS triplets: 126*
+PRS-127:
+  Problem: Can liberal democracy deal with long-horizon, civilization-scale risks (ecology, AI) fast enough, or do they require authority concentrated in a few far-sighted hands (Zizek's "enlightened authoritarianism")?
+  Resource: The claim that collective wisdom spread across many people beats judgment concentrated in "a very tiny number of people"; Churchill's line on democracy; the diagnosis that power over AI has ended up "in places where it's not very liberal or democratic"; Zizek's distinction between authority and authoritarianism, which Carroll accepts.
+  Solution: Liberal democracy has to "assert itself over capitalism" and restore a division of labour in which builders build and someone else regulates. There is no final victory: "We have to fight for it forever ... and that's gonna be the best possible future history."
+  Date Added: 2026-12-19
+  Source: Mindscape 377 | Slavoj Zizek on Ideology, Fascism, Humanism, and History (podcast, 2026-12-14; live, recorded 2026-11-02); PROP-2026-12-18-001
+  Confidence: Medium (stated directly, but in brief live exchange; Carroll's own contribution is short)
+  Evidence: Transcript 1:37:52, 1:38:19, 1:38:30, 1:39:16, 1:41:17-1:41:30 ("Collective wisdom is more important"), 1:42:26.
+
+PRS-128:
+  Problem: Why does a correct diagnosis of a coming disaster so often fail to produce action, politically and individually?
+  Resource: An evolutionary-mismatch framing: "the world is changing much faster than our essential natures are changing."
+  Solution: Treat the failure as an adaptation gap, not a moral failing, so the remedy is a practical program rather than a symbolic victory; conversation across deep disagreement is part of that program ("not even joking").
+  Date Added: 2026-12-19
+  Source: Mindscape 377 | Slavoj Zizek (podcast, 2026-12-14); PROP-2026-12-18-001
+  Confidence: Medium
+  Evidence: Transcript 1:20:50, 1:39:51, 1:42:26.
+
+*Total PRS triplets: 128*

@@ -362,7 +362,25 @@ PRS-35:
   Confidence: Medium (stated in returned fragments of the paper; plural-times reading is this agent's gloss on the title)
   Evidence: Paper text as returned by search; abstract.
 
-*Total PRS triplets: 36*
+PRS-36:
+  Problem: Can the curve-on-surface ("surfaceology") description of scattering amplitudes produce full loop integrands by its own internal logic, or does it still lean on summing Feynman diagrams?
+  Resource: Surface functions, which generate every distinct triangulation of a surface, and the cut equation, a universal recursion relation they satisfy.
+  Solution: The cut equation is solved to all orders in the genus expansion without spurious poles. It gives all-loop planar integrands for general colored theories, tree-level results for uncolored theories, and the all-order planar integrand for the non-linear sigma model, with explicit results up to four loops.
+  Date Added: 2026-12-19
+  Source: The Cut Equation (paper, arXiv:2412.21027, 2024-12-30; Arkani-Hamed, Frost, Salvatori); PROP-2026-12-18-002
+  Confidence: High (the paper's stated results; abstract and secondary summaries, full text not read)
+  Evidence: arXiv:2412.21027 abstract; the recursion is described as "quite different" from the topological recursion of matrix models.
+
+PRS-37:
+  Problem: Non-supersymmetric Yang-Mills theory has had no canonical loop integrand: single cuts are ill-defined (1/0 pathologies), so the integrand-level object the amplituhedron gives for N=4 SYM has not existed for ordinary gluons.
+  Resource: Surface kinematics: kinematic variables attached to curves on a punctured surface, imposed before momentum-space identifications; together with the scalar-scaffolded-gluon formulation (arXiv:2401.00041).
+  Solution: "The" Yang-Mills integrand: surface-gauge-invariant, consistent with every single cut at generic kinematics, vanishing at infinity, and so rebuildable from single cuts by new recursion relations (not BCFW) in any number of dimensions. Shown through one loop at all multiplicity and for the simplest two-loop case. Momentum-space kinematics appears as a specialization of the surface variables.
+  Date Added: 2026-12-19
+  Source: Surface Kinematics and "The" Yang-Mills Integrand (paper, arXiv:2408.11891, 2024-08-21; later PRL as "Surface Kinematics and the Canonical Yang-Mills All-Loop Integrand"; Arkani-Hamed, Cao, Dong, Figueiredo, He); PROP-2026-12-18-003
+  Confidence: High (stated results; abstract, opening of the paper and a citing paper; full text not read)
+  Evidence: Abstract: surface kinematics makes it possible "to define 'the' integrand satisfying both a (surface generalized) notion of gauge-invariance and consistent loop-cuts"; the obstruction is "essentially kinematical".
+
+*Total PRS triplets: 38*
 ## Agentic Calls
 *Added by Sewing Agent on 2026-05-10*
 

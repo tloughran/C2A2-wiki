@@ -1075,3 +1075,8 @@ Arkani-Hamed (amplituhedron, positive geometry): direct. Carroll: opposition on 
 ### 2026-12-18 — PROP-2026-12-17-001 (fredrickson): collective well-being as the unit of analysis
 [forwarded by orchestrator; C2A2-core bridge] [EVALUATED: 2026-12-18 -> FINDING-131]
 - **Fredrickson x Stump x McGilchrist (x Friston weak)** (CROSS-199); related FLAG-019 (valence metric boundary).
+
+### 2026-12-19 — PROP-2026-12-18-001..003 (carroll, arkanihamed): rival-tradition encounter template; pre-spacetime variables doing work
+[forwarded by orchestrator; C2A2-core bridge + physics bridge] [EVALUATED: 2026-12-19 -> FINDING-132]
+- **Carroll x Zizek x MacIntyre x Loughran** (CROSS-200): live encounter of rival traditions, civil disagreement, authority vs authoritarianism.
+- **Arkani-Hamed x Wolfram x Hoffman x Carroll** (CROSS-201): surface kinematics; momenta as specialization of combinatorial variables.

@@ -137,3 +137,19 @@ Ingested 3 triplet(s): PRS-31, PRS-32, PRS-33. See prs_triplets.md. Confidence l
 
 **Solved / advanced (High-confidence triplets):**
 - [PRS-34] If the cosmological wavefunction is fundamentally the canonical form of a timeless positive geometry, how does the conventional picture of fields evolving in time emerge from it?
+
+## Ingestion — 2026-12-19 (approved via [C2A2-review-decision] 2026-12-18)
+
+- PROP-2026-12-18-002 (`2026-12-18_arkanihamed_cut-equation.md`) -> PRS-36
+- PROP-2026-12-18-003 (`2026-12-18_arkanihamed_surface-kinematics-yang-mills-integrand.md`) -> PRS-37
+
+Both are 2024 papers taken in as backlog ("significant work not yet captured", from the IAS CV sweep), not new work. They turn surfaceology (PROP-2026-06-19-002) from a framework into a computing tool.
+
+**Solved / advanced (High-confidence triplets):**
+- [PRS-36] The cut equation: surface functions obey one universal recursion, solvable to all genus orders without spurious poles; all-loop planar integrands for colored theories and the non-linear sigma model.
+- [PRS-37] Surface kinematics gives "the" Yang-Mills loop integrand, which momentum-space variables could not define; momenta come out as a specialization of curve-labelled variables.
+
+**Open (held, not minted):**
+- What do surface functions mean physically? They count triangulations; is that count itself a physical quantity? Also: a cut equation at finite alpha-prime (string length). The paper's own open questions (PROP-2026-12-18-002 CANDIDATE-02).
+- Does PRS-37 make "spacetime is emergent" operational rather than interpretive, since the pre-spacetime variables solve a problem the spacetime variables cannot cleanly pose? The proposer's reading, not the authors' claim (PROP-2026-12-18-003 CANDIDATE-02, Speculative); carried as CROSS-201.
+
