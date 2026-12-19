@@ -16,7 +16,7 @@ fetch_path: sandbox youtube-transcript-api (re-fetch; egress restored)
 synthesis: "[[Day-297 - Returning Flesh - Contemporary]]"
 fidelity_checked: true
 tags: [summa, day/297, pars/suppl, q/79-80]
-last_qc_at: "2026-12-02T22:19:03"
+last_qc_at: "2026-12-18T00:17:12"
 last_qc_outcome: "pass"
 ---
 
