@@ -166,3 +166,19 @@ Harpur's objection to the cockpit metaphor is, in effect, an objection to the **
 **Open question the wiki cannot yet answer:** Does McGilchrist's Jung mapping place the shadow in either hemisphere, and would Kastrup accept a neural location for it?
 
 **Wikilinks (sewing, 2026-11-29):** [[2026-11-25_mcgilchrist_bapt-jung-and-the-brain-recording]]
+
+
+---
+
+## Same verdict on AI, different routes
+*Sewing Agent, 2026-12-20*
+
+**Orphaned page at the intersection:** `inbox/2026-12-16_kastrup_how-ai-actually-works.md` (0 backlinks).
+
+**Why it sits here:** Kastrup denies AI consciousness through engineering and the metabolism criterion; McGilchrist the same week through hemispheres and attention.
+
+**Synthesis claim.** Two idealist-leaning traditions reach one verdict on independent grounds, which strengthens it more than either argument alone.
+
+**Open question the wiki cannot yet answer:** Would either criterion admit a metabolising synthetic organism with an LLM-like controller?
+
+**Wikilinks (sewing, 2026-12-20):** [[2026-12-16_kastrup_how-ai-actually-works]]

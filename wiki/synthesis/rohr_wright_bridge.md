@@ -35,3 +35,19 @@
 **Open question the wiki cannot yet answer:** Can a story be both once-for-all (Wright) and the pattern of every life (Rohr)? The wiki has no account of how an archetype relates to a singular historical event. Wright's pending pluralism answer in [[2026-12-13_wright_ask-ntw-dec13-john-historicity-microchurches-other-paths]] should supply evidence.
 
 **Wikilinks (sewing, 2026-12-13):** [[2026-12-13_rohr_one-sacred-storyline-christ-archetype]]
+
+
+---
+
+## Truth-conditions of the sacred story
+*Sewing Agent, 2026-12-20*
+
+**Orphaned page at the intersection:** `inbox/proposals/pending/2026-12-20_rohr_stories-work-in-the-unconscious-myth-true-because-it-works.md` (0 backlinks).
+
+**Why it sits here:** Rohr calls the Cross and Resurrection myths "true because they work" and historicity unimportant; Wright's program rests on the Resurrection being true in particular.
+
+**Synthesis claim.** The Dec 13 history-as-pattern vs history-as-event tension is a disagreement about truth-conditions, not only emphasis.
+
+**Open question the wiki cannot yet answer:** Is there a case where a story's healing function depends on hearers believing it happened, so that Rohr's criterion presupposes Wright's?
+
+**Wikilinks (sewing, 2026-12-20):** [[2026-12-20_rohr_stories-work-in-the-unconscious-myth-true-because-it-works]]

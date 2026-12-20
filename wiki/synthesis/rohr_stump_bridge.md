@@ -226,3 +226,19 @@ The second card sharpens this into a decidable question. Rohr grounds human dign
 **Open question the wiki cannot yet answer:** How does one representative consent count for a corporate body without overriding the individual noes it covers? Aquinas, ST III Q.30 a.1, says Mary consented "in place of all human nature"; the wiki has no account of how that representation works.
 
 **Wikilinks (sewing, 2026-12-13):** [[2026-12-13_rohr_gods-promise-to-mary-corporate-yes]]
+
+
+---
+
+## Forgiving reality: which pairs are split
+*Sewing Agent, 2026-12-20*
+
+**Orphaned page at the intersection:** `inbox/proposals/pending/2026-12-20_rohr_2027-theme-forgiving-reality.md` (0 backlinks).
+
+**Why it sits here:** CAC's 2027 theme joins forgiveness to reconciliation and splits it from excusing; Stump splits forgiveness from reconciliation.
+
+**Synthesis claim.** Both reject forgiveness-as-excusing; they differ on whether forgiveness carries a desire for union that must be acted on.
+
+**Open question the wiki cannot yet answer:** Can reality itself be the object of forgiveness on Stump's two-desires account, given there is no wrongdoer whose good is desired?
+
+**Wikilinks (sewing, 2026-12-20):** [[2026-12-20_rohr_2027-theme-forgiving-reality]]

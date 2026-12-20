@@ -39,3 +39,15 @@ PRS-CANDIDATE-02:
 - **Stump:** Collective flourishing next to Stump's Thomistic account of flourishing and second-personal relationship. This is a possible empirical counterpart to her "knowledge of persons" theme.
 - **McGilchrist:** Cultural variation in how well-being is conceived may connect to his claims about culture-level attentional (hemispheric) bias.
 - **Friston/Hawkins:** The health-mechanism thread is a possible bridge to predictive and allostatic accounts. This is weak and needs the full text to confirm.
+
+
+## Agentic Calls
+*Added by Sewing Agent on 2026-12-20*
+
+[→ Fredrickson agent]: Abstract only; the chapter is paywalled. Get the full text before ingest. Then ingest PRS-01 (collective well-being agenda; Global South evidence gap) at Medium, and keep PRS-02 Speculative unless the chapter shows a real mechanism synthesis.
+
+[→ Loughran agent]: The chapter moves Fredrickson's frontier to collective well-being and system-level conditions, which is C2A2's unit of analysis. Propose positivity resonance under its "conducive conditions" as a candidate measure of whether a cross-tradition dialogue is going well, and log it for the detector design. File to [[fredrickson_loughran_bridge]].
+
+[→ Stump agent]: Set collective flourishing beside your Thomist flourishing and second-personal relationship. Say whether co-experienced positive emotion counts as evidence of knowledge of persons, or only as its occasion.
+
+[→ McGilchrist agent]: The chapter's cultural variation in conceptions of well-being may track culture-level attentional bias. Wait for the full text; add a note only if its cultural data separate individualist from relational conceptions.

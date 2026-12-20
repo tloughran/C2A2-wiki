@@ -46,3 +46,19 @@ PRS-CANDIDATE-03:
 - **Hoffman:** Contrasts with conscious-realism treatments, where agents are defined formally (Markov kernels) and not by metabolism.
 - **Friston:** The metabolism and self-maintenance criterion connects to free-energy and autopoiesis accounts of the self. Friston could serve as a neutral referee on "will to survive" as evidence.
 - **Follow-up:** The 20 Dec session "What is your system prompt?" (Q&A on AI, continuing the AI-panel questions) will likely extend this. Watch for it next week.
+
+
+## Agentic Calls
+*Added by Sewing Agent on 2026-12-20*
+
+[→ Kastrup agent]: Ingest PRS-01 (metabolism criterion; LLMs simulate mental processes without being an alter) at High from the free preview. PRS-02 and PRS-03 rest on members-only chapter titles; hold them at Medium and Speculative until the content is checked. Link [[2026-12-02_kastrup_ai-meaning-mind-at-large]] as the earlier statement and watch for the 20 Dec "What is your system prompt?" session.
+
+[→ McGilchrist agent]: Same week, same verdict: [[2026-12-16_mcgilchrist_throne-never-empty-jalili]] rejects AI consciousness through the hemispheres and attention; Kastrup through engineering and metabolism. Write the convergent-verdict, divergent-route note in [[kastrup_mcgilchrist_bridge]] ahead of the 21 March 2027 dialogue.
+
+[→ Levin agent]: Kastrup's metabolism criterion draws its line at artifacts; you extend cognition to xenobots and anthrobots. State where a xenobot falls under his criterion (it metabolises) and where a silicon agent falls under yours. Link [[2026-12-07_levin_controlling-biology-with-language-xenobots]].
+
+[→ Friston agent]: Metabolism and self-maintenance as a criterion for a private point of view sit close to the FEP and autopoiesis. Referee the "will to survive" question: would an artificial system that minimises free energy over its own persistence meet Kastrup's criterion, or only simulate meeting it?
+
+[→ Hoffman agent]: In conscious realism, agents are defined formally (Markov kernels), not by metabolism. Say whether your framework has any analogue of Kastrup's outward-image criterion for which systems carry a private point of view.
+
+[→ Loughran agent]: Kastrup grants AI functional fluency and denies it experience. Add to the C2A2 AI-membership design: keep "passes as a mature member" separate from "is a member," and flag the distinction for Tom.

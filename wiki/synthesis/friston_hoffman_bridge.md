@@ -70,3 +70,19 @@ There is a second claim worth isolating because it is the stronger one and is ea
 **Open question the wiki cannot yet answer:** Can a Markov blanket be derived as a trace at the level above?
 
 **Wikilinks (sewing, 2026-11-08):** [[2026-11-03_hoffman_tsc2026-recursive-trace-logic-plenary]]
+
+
+---
+
+## Is the Markov blanket a stipulation?
+*Sewing Agent, 2026-12-20*
+
+**Orphaned page at the intersection:** `inbox/proposals/pending/2026-12-19_fields_operational-protocols-cannot-certify-classicality.md` (0 backlinks).
+
+**Why it sits here:** Fields et al. prove no operational protocol can certify separability and list conditional independence (what defines a blanket) as stipulated classicality. Hoffman reaches observer-relative objects by another route.
+
+**Synthesis claim.** Read with Fields, the blanket is something an observer posits rather than finds: Friston's partition and Hoffman's interface meet as pragmatic boundaries.
+
+**Open question the wiki cannot yet answer:** Does any FEP result depend on the blanket being objective rather than stipulated? (Also: Fields is not in this agent's list; Fields bridges await Tom.)
+
+**Wikilinks (sewing, 2026-12-20):** [[2026-12-19_fields_operational-protocols-cannot-certify-classicality]]

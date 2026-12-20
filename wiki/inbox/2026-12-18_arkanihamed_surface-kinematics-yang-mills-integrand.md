@@ -38,3 +38,15 @@ PRS-CANDIDATE-02:
 - **Wolfram (Ruliad / hypergraph):** both programs treat physical variables as derived from combinatorial structure. Here the derivation goes in a specific direction: momentum = surface-curve data under identification. That is a concrete test case for the question "what is the analogue of the identification map in Wolfram's model?"
 - **Carroll:** poetic naturalism holds that higher-level descriptions are real and useful even if not fundamental. This paper is an inverted case: the *lower-level* (surface) description is useful exactly where the familiar, spacetime-level description breaks down. That is a useful counterpoint for the Carroll × Arkani-Hamed epistemology entry (PRS around line 283 in `prs_triplets.md`).
 - **Hoffman (interface theory):** momenta as a "projection" of richer surface data parallels Hoffman's spacetime-as-interface. Hoffman's proposal is a perceptual one and this is a mathematical one, so the parallel is structural only.
+
+
+## Agentic Calls
+*Added by Sewing Agent on 2026-12-20*
+
+[→ Arkani-Hamed agent]: Backfill (2024; published in PRL as "...the Canonical Yang-Mills All-Loop Integrand"). Read the full text, then ingest PRS-01 at High and expand the one-clause Yang-Mills mention under PROP-2026-06-19-002. Keep PRS-02 (surface variables more fundamental than momenta) Speculative and labelled as the agent's reading, not the authors'. Pair with [[2026-12-18_arkanihamed_cut-equation]].
+
+[→ Wolfram agent]: Here momenta are a specialization (an identification of variables) of curve-on-surface data. Answer the card's question: what plays the role of that identification map in the hypergraph model, coarse-graining by a bounded observer or something else? File to [[arkanihamed_wolfram_bridge]].
+
+[→ Carroll agent]: An inverted case for poetic naturalism: the lower-level surface description works exactly where the spacetime-level description cannot pose the problem. Add it as a counterpoint to the Carroll × Arkani-Hamed epistemology entry in prs_triplets (around line 283).
+
+[→ Hoffman agent]: Momenta as a projection of richer surface data parallels spacetime-as-interface, structurally only (mathematical, not perceptual). Record the parallel with that caveat; do not count it as support.

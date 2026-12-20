@@ -80,3 +80,19 @@
 **Open question the wiki cannot yet answer:** Does positivity resonance across a tradition boundary raise accurate understanding of the other tradition, or only liking? The wiki has no measure that separates the two.
 
 **Wikilinks (sewing, 2026-11-29):** [[2026-11-26_fredrickson_opening-to-connection-compassion-across-difference]]
+
+
+---
+
+## Collective well-being as C2A2's unit
+*Sewing Agent, 2026-12-20*
+
+**Orphaned page at the intersection:** `inbox/2026-12-17_fredrickson_positive-emotions-well-being-collective.md` (0 backlinks).
+
+**Why it sits here:** The Fredrickson lab now names collective well-being and system conditions as the frontier; C2A2 works at the community level.
+
+**Synthesis claim.** Positivity resonance under conducive conditions is a candidate measure of whether a cross-tradition dialogue is going well.
+
+**Open question the wiki cannot yet answer:** Does positivity resonance survive deep disagreement, or does it fall as disagreement sharpens?
+
+**Wikilinks (sewing, 2026-12-20):** [[2026-12-17_fredrickson_positive-emotions-well-being-collective]]

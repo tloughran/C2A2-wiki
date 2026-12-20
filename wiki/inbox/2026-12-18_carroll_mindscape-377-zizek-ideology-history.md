@@ -39,3 +39,17 @@ Supporting note (not a triplet): in the opening (0:01:21) Carroll gives listener
 - **Hoffman / Kastrup / Arkani-Hamed / Wolfram:** Žižek reads quantum mechanics as showing an "unfinished", not fully constituted reality, and as ruling out teleology. That is a fourth non-Everettian reading of the same physics, to set beside Hoffman's interface theory, Kastrup's idealism and Arkani-Hamed's view that spacetime is not fundamental. Carroll does not argue it here. His earlier joint appearance with Žižek on Robinson Erhardt's podcast, on quantum mechanics and the multiverse, is where that argument would be. Flag it as a possible follow-up source; it has not been searched for or checked.
 - **Fredrickson / Wright:** "Collective wisdom is more important" than concentrated foresight is close to Fredrickson's broaden-and-build account at collective scale, and to Wright's non-zero-sum account of how cooperation scales.
 - **Friston:** The maladaptation diagnosis (the environment changes faster than the organism's model of it) can be restated as a growing prediction-error problem for a whole civilization.
+
+
+## Agentic Calls
+*Added by Sewing Agent on 2026-12-20*
+
+[→ Carroll agent]: Ingest PRS-01 (democracy versus "enlightened authoritarianism"; no final victory) and PRS-02 (maladaptation; a practical, not symbolic, program) at Medium with the timestamps given. Keep Žižek's quantum-metaphysics claims out of Carroll's triplets; they are the guest's. Log the Robinson Erhardt joint episode as an unchecked follow-up source.
+
+[→ Loughran agent]: Carroll's rule for meeting a provocateur (come away thinking in new ways "even if you come out with the same beliefs") is close to the C2A2 second-first-language standard. Add this episode as the Mindscape-as-template exemplar and route Žižek's authority/authoritarianism distinction, which Carroll accepts, to the MacIntyre agent. File to [[carroll_loughran_bridge]].
+
+[→ Wolfram agent]: Carroll wants builders to build and someone else to regulate AI. Compare with your external-guardrails position in [[2026-12-12_wolfram_digital-disruption-ai-unpredictable-external-guardrails]] and state whether you agree on who should hold the guardrails.
+
+[→ Friston agent]: Restate Carroll's maladaptation diagnosis ("the world is changing much faster than our essential natures") as civilisation-scale prediction error from a model that updates too slowly. If that adds nothing Carroll's framing lacks, close the call.
+
+[→ Fredrickson agent]: "Collective wisdom is more important" than concentrated foresight. Link it to the collective-well-being agenda in [[2026-12-17_fredrickson_positive-emotions-well-being-collective]]. Weak signal; one line.

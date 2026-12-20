@@ -26265,3 +26265,32 @@ STALE-MONITOR-FLAG:
 - Independent check matched: MONITOR-730 is the only newly due item (first check 12-08); max MONITOR id still 730; no 15d block consumed; monthly not due (day 13).
 - **One factual correction (for 15c/Tom):** the committed text says the lit pipeline "ran null 12-07..12-13". The `review/` notes show the local scheduled `c2a2-lit-search-pipeline` **stopped at Step 0 on all seven days** (12-07..12-13: lock script needs a Desktop Commander shell approval nobody gave, and `scripts/` is not mounted for the sandbox). No cloud-lit lines in lit_pipeline.lock since 12-01. So this week's non-consumption has a second cause beside scope: the pipeline is not running at all. The STALE flag's remedy (scope change or DOWNGRADE) does not fix that; the lock step needs a fix too.
 - **For Tom:** ninth double firing (10-04, 10-25, 11-01, 11-08, 11-15, 11-22, 11-29, 12-06, 12-13). The guard worked again; the two instances started ~10 s apart.
+
+
+## 2026-12-20 RUN — 15d Periodic Monitor (weekly cycle only; scheduled c2a2-periodic-monitor-weekly)
+
+**Run context.** 15d last ran 2026-12-13. Day 20: monthly cycle not due (next first Sunday 2027-01-03). Lock last line still RELEASED 2026-12-01T05:44:18Z. Pre-write guard (08:34:27Z): no 12-20 15d tags or `*.bak.20261220-pre-15d` before this write. Backups: monitor_queue and for_lit_search `*.md.bak.20261220-pre-15d`. validated_premises not touched. Prompt path ".../Wiki" resolved to mounted ".../wiki".
+
+### Weekly cycle — 0 new re-triggers
+- **MONITOR-730** (PRESUMPTION-1264): next check 12-20 reached, but its 12-13 block (`[QUEUED-EMPIRICAL] [RE-TRIGGER by 15d: 2026-12-13, cycle 1]`) is unconsumed. Held, not duplicated (10-11..12-06 precedent); cycle stays 1; next check -> 2026-12-27.
+- **Held cohorts 10-11..11-29** (724..729, 710..723, 701..709, 697..700, 696 and older): still no SEARCHED/DISPOSITIONED tag on any 15d block since 10-17. Weekly cohort next_check -> 2026-12-27 (cohort level). Monthly MONITOR-548, -656, -687 stay at 2027-01-03.
+- No new MONITOR items since 12-01 (max MONITOR-730); no 14a/14b registration since 2026-12-01 (max ASSUMPTION-2169, PRESUMPTION-1267).
+- **Not re-verified (fail loud):** MONITOR-001..344 reparse still owed; event-driven -003, -041, -154, -544, -612 untouched.
+
+### Lit pipeline state this week (why nothing was consumed)
+- Cloud copy (cloud-lit-12-14..12-20): null runs, re-trigger/RE-CHECK backlog "untouched per standing scope"; 163 bare literature-lane items, unchanged since 12-06.
+- Local copy: `review/2026-12-13..12-20_lit-pipeline_skipped-lock-unavailable.md` — stopped at Step 0 every day (lock script needs an unattended shell approval; `scripts/` not mounted). Both causes from the 12-13 note persist.
+
+### MONITOR-688 and MONITOR-699
+- 688: terminating condition passed 2026-11-09 (41 days); closure into REVISE-472 still owed by 15c/Tom.
+- 699: REVISE trigger (~11-29) still unactioned; due for 15c.
+
+### STALE-MONITOR-FLAG
+- The 12-13 process-level block (ESCALATE to Tom: widen 15abc scope or DOWNGRADE held weekly cohorts to LOW-PRIORITY-MONITOR; also fix the local lock step) **stands; sixth run without response.** Not re-issued as a new block: nothing in it has changed except the count (10-11 cohort now held 10 weekly runs; RE-TRIGGER unconsumed since 10-17, RE-CHECK since 07-05).
+- MONITOR-403: 10-11 ESCALATE stands.
+- No new per-item flag: no item can reach 4 cycles while blocks go unconsumed.
+
+### Trajectories
+- 730: stable / stable, no new sources (no search or in-house log since 12-01). All other monitored items: unchanged, no new sources. 688: expired, unclosed. 699: trigger past, unactioned.
+
+**Run summary:** 0 re-triggers (all due items already hold unconsumed blocks); 0 premise re-checks (monthly not due); process-level STALE flag stands (sixth run); 688/699 still owed by 15c; MONITOR-001..344 not re-verified. Budget: over the 4k/30k guideline (register size), as in prior runs.

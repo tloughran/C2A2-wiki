@@ -77,3 +77,19 @@
 **Open question the wiki cannot yet answer:** What evidence would show a tradition changing collective behaviour, not just describing it?
 
 **Wikilinks (sewing, 2026-10-25):** [[2026-10-23_carroll_mindscape-371-harper-last-animal]]
+
+
+---
+
+## Mindscape as template for rival-tradition encounter
+*Sewing Agent, 2026-12-20*
+
+**Orphaned page at the intersection:** `inbox/2026-12-18_carroll_mindscape-377-zizek-ideology-history.md` (0 backlinks).
+
+**Why it sits here:** Carroll and Žižek end in civil, explicit disagreement; Carroll's success criterion is sharpened thinking, not conversion.
+
+**Synthesis claim.** A cross-tradition encounter can succeed with no belief change, which is the C2A2 standard.
+
+**Open question the wiki cannot yet answer:** How would the C2A2 detector measure "thinking in new ways" when stated beliefs stay the same?
+
+**Wikilinks (sewing, 2026-12-20):** [[2026-12-18_carroll_mindscape-377-zizek-ideology-history]]

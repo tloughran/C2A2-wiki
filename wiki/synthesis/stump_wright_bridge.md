@@ -260,3 +260,19 @@ If the church is a real corporate substance whose members retain their distinct 
 **Open question the wiki cannot yet answer:** Where exactly would a Thomist and Wright still disagree on justification once both are stated in terms of union? Verification pending audio.
 
 **Wikilinks (sewing, 2026-12-06):** [[2026-12-06_wright_ask-ntw-100-reformation-kingdom-paul-ad70]]
+
+
+---
+
+## Atonement for indwelling
+*Sewing Agent, 2026-12-20*
+
+**Orphaned page at the intersection:** `inbox/proposals/pending/2026-12-20_wright_ask-ntw-dec20-angels-blood-forgiveness-assisted-dying.md` (0 backlinks).
+
+**Why it sits here:** Wright reads Levitical blood as purification so God can dwell with his people (Heb 9:22 question, audio pending). Stump's *Atonement* argues atonement is for mutual indwelling, not penalty.
+
+**Synthesis claim.** From the text (Wright) and the metaphysics (Stump), atonement is the removal of obstacles to presence; penalty is not its point.
+
+**Open question the wiki cannot yet answer:** If atonement is for indwelling, what does the cross do that an act of divine presence without death could not?
+
+**Wikilinks (sewing, 2026-12-20):** [[2026-12-20_wright_ask-ntw-dec20-angels-blood-forgiveness-assisted-dying]]

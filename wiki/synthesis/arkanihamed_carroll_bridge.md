@@ -123,3 +123,19 @@ The sewing agent has asked twice for a paired Carroll × Arkani-Hamed epistemolo
 **Open question the wiki cannot yet answer:** Does the recovered time carry an arrow, or only an ordering? If only an ordering, where does Carroll's entropic arrow enter?
 
 **Wikilinks (sewing, 2026-12-06):** [[2026-12-04_arkanihamed_cosmological-polytopes-emergence-of-times]]
+
+
+---
+
+## Described or combinatorial?
+*Sewing Agent, 2026-12-20*
+
+**Orphaned page at the intersection:** `inbox/2026-12-18_arkanihamed_cut-equation.md` (0 backlinks).
+
+**Why it sits here:** The cut equation gives all-loop planar integrands from surface combinatorics alone; Carroll holds that existing is different from being described.
+
+**Synthesis claim.** Surfaceology's success is evidence for a better description; it does not settle whether the physics is combinatorial.
+
+**Open question the wiki cannot yet answer:** What result would tell "better description" from "the physics is combinatorial"?
+
+**Wikilinks (sewing, 2026-12-20):** [[2026-12-18_arkanihamed_cut-equation]]

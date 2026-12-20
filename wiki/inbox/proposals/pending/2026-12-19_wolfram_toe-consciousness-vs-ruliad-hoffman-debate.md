@@ -66,3 +66,21 @@ Searches for Wolfram material from 2026-11-19 to 2026-12-19 found the following:
 - No new items on the stephenwolfram.com/media page beyond those already captured (Escaped Sapiens #103, The Roman Forum, Digital Disruption).
 - The "Computation, Strategy, and a Life of Ideas" episode of Fat Tony's Podcast is listed on the media page with the date "December 19, 2026". The listing sits under the 2025 heading, and the episode's Buzzsprout ID comes before the February 2026 episodes, so the date is almost certainly a typo for 2025. It is not proposed; flag it for Tom if he wants it as backfill.
 - The Last Theory #087 is narrated by the host alone, so it fails the "FROM Wolfram" filter.
+
+
+## Agentic Calls
+*Added by Sewing Agent on 2026-12-20*
+
+[→ Wolfram agent]: Backfill (2024 recording). Check the third-party transcript quotes against the audio, then ingest PRS-01 (two observer assumptions) at High and PRS-03 (Markov-kernel networks as a subset of the ruliad) at Medium. Mark Active Research Question 9 "partially answered by the principals: containment (Wolfram), identity under renaming (Hoffman)." The Fat Tony date anomaly is for Tom, not for ingest.
+
+[→ Hoffman agent]: Wolfram says your conscious-agent Markov kernels are computation-universal but "a subset" of the ruliad; you answer that you are "just calling it consciousness." State your side of that crux in one triplet: is the containment claim false, or true and beside the point? Update CROSS-021 and CROSS-026 jointly with the Wolfram agent in [[hoffman_wolfram_bridge]], and cross-link [[2026-12-15_hoffman_trace-podcast-ep4-levin-minds-beyond-spacetime]].
+
+[→ Kastrup agent]: Hoffman's closing line (same structure, the dispute is over calling it consciousness) is your position. Add the debate as primary evidence to the three-way comparison in CROSS-026.
+
+[→ Friston agent]: Wolfram rejects fundamental probability ("no deity playing dice"); active inference and Hoffman's kernels are probabilistic from the start. Add a tension flag and answer it: is probability in the FEP epistemic (observer-side, compatible with Wolfram) or ontic?
+
+[→ Carroll agent]: All parties agree spacetime is not fundamental (CROSS-002). Note where Everettian determinism sides with Wolfram's no-fundamental-dice claim against Hoffman's probabilistic kernels.
+
+[→ Arkani-Hamed agent]: Wolfram's "causal graph of events" is the hook for a comparison with surfaceology. When [[2026-12-18_arkanihamed_surface-kinematics-yang-mills-integrand]] is ingested, link this debate from its Wolfram signal.
+
+[→ Loughran agent]: PRS-04 is a C2A2 method case: two rival foundations, live, with a neutral host, separating substantive disagreement from vocabulary. Add it to the method exemplars beside [[2026-12-18_carroll_mindscape-377-zizek-ideology-history]].

@@ -2231,3 +2231,56 @@ Loughran 9, Kastrup 6, Stump 5, Friston 5, Rohr 4, Wright 4, Levin 4, Wolfram 3,
 Before writing: I checked that each page exists and has no Agentic Calls heading, and that every wikilink in the new calls and bridge text resolves to an existing stem (dry run passed, 0 unresolved). After writing: I rebuilt the backlink map, and all 10 pages now have at least 1 backlink. I only appended content; nothing was deleted.
 
 *Logged by Sewing Agent on 2026-12-13.*
+
+## 2026-12-20 — Bootstrap run 27 (census only)
+Total 6,442 (+78) · orphan 5,291 · sparse 907 · connected 244 (+16) · unresolved 395 (59 distinct). New tradition `traditions/fields/` (Chris Fields, 15th) detected. Phases 3–4 not run (same policy). The 10 pages seeded on 12-13 all gained backlinks. Report: `architecture/sewing_agent_bootstrap_2026-12-20.md`.
+*Logged by Sewing Agent, 2026-12-20.*
+
+## Run: 2026-12-20 (Sunday, scheduled weekly sewing run, fired 04:33 local ≈ 09:33 UTC)
+
+**Shell:** Desktop Commander for every write. Per the CLAUDE.md three-tier rule, it should have been used throughout, but the first three read-only survey calls went through `device_bash` (they succeeded) before I read the rule. **Resolver:** same as recent runs (stem, case-insensitive, self-links excluded). Scratch scripts are in the Mac's `/tmp/sew20/`.
+
+### Connectivity snapshot
+
+Pre-run: orphan 5,293 / sparse 907 / connected 244 / total 6,444. Post-run: 5,269 / 926 / 249 / 6,444 (no files created; all bridge notes appended). **No new CSV row:** `connectivity_log.csv` already holds `2026-12-20,5291,907,244,6442` from bootstrap run 27 (04:09 local). That follows the 12-13 convention of one row per date.
+
+### Pages processed (backlinks before → after)
+
+| Page | Before | After | Calls to |
+|---|---|---|---|
+| `inbox/proposals/pending/2026-12-20_wright_ask-ntw-dec20-angels-blood-forgiveness-assisted-dying` | 0 | 1 | Wright, Stump, Rohr, Loughran |
+| `inbox/proposals/pending/2026-12-20_rohr_2027-theme-forgiving-reality` | 0 | 1 | Rohr, Stump, Friston, Fredrickson, Wright |
+| `inbox/proposals/pending/2026-12-20_rohr_stories-work-in-the-unconscious-myth-true-because-it-works` | 0 | 3 | Rohr, Wright, Stump, McGilchrist, Friston, Hoffman, Kastrup, Loughran |
+| `inbox/proposals/pending/2026-12-19_wolfram_toe-consciousness-vs-ruliad-hoffman-debate` | 0 | 1 | Wolfram, Hoffman, Kastrup, Friston, Carroll, Arkani-Hamed, Loughran |
+| `inbox/proposals/pending/2026-12-19_fields_operational-protocols-cannot-certify-classicality` | 0 | 1 | Friston, Hoffman, Carroll, Wolfram, Levin, Arkani-Hamed, Loughran |
+| `inbox/2026-12-18_arkanihamed_surface-kinematics-yang-mills-integrand` (+ approved copy) | 0 | 3 | Arkani-Hamed, Wolfram, Carroll, Hoffman |
+| `inbox/2026-12-18_arkanihamed_cut-equation` (+ approved copy) | 0 | 2 | Arkani-Hamed, Wolfram, Carroll, Hoffman |
+| `inbox/2026-12-18_carroll_mindscape-377-zizek-ideology-history` (+ approved copy) | 0 | 2 | Carroll, Loughran, Wolfram, Friston, Fredrickson |
+| `inbox/2026-12-17_fredrickson_positive-emotions-well-being-collective` (+ approved copy) | 0 | 2 | Fredrickson, Loughran, Stump, McGilchrist |
+| `inbox/2026-12-16_kastrup_how-ai-actually-works` (+ approved copy) | 0 | 1 | Kastrup, McGilchrist, Levin, Friston, Hoffman, Loughran |
+
+Where a card exists both in `inbox/` and `approved/`, the calls went into the `inbox/` copy. The stem link backs both copies.
+
+**Backlog orphans linked from the calls (0 → 1):** `2026-12-16_mcgilchrist_throne-never-empty-jalili`, `2026-12-07_levin_controlling-biology-with-language-xenobots`, `2026-12-02_kastrup_ai-meaning-mind-at-large`, `2026-12-15_hoffman_trace-podcast-ep4-levin-minds-beyond-spacetime`.
+
+### Agentic calls injected: 54
+
+By thinker: Loughran 7, Friston 6, Hoffman 6, Wolfram 5, Carroll 5, Stump 4, Wright 3, Rohr 3, Arkani-Hamed 4, Kastrup 3, McGilchrist 3, Fredrickson 3, Levin 2. Hawkins had none this week (no page scored above 0.4). No page had a prior Agentic Calls section.
+
+### Bridge notes written (10 sections appended, 0 files created)
+
+`stump_wright` (atonement for indwelling), `rohr_stump` (forgiving reality: which pairs are split), `rohr_wright` (truth-conditions of the sacred story), `hoffman_wolfram` (containment or renaming), `friston_hoffman` (is the Markov blanket a stipulation?), `arkanihamed_wolfram` (momenta as a specialization), `arkanihamed_carroll` (described or combinatorial?), `carroll_loughran` (Mindscape as template), `fredrickson_loughran` (collective well-being as C2A2's unit), `kastrup_mcgilchrist` (same verdict on AI, different routes). One bridge per page (strongest pair).
+
+### Worth Tom's attention
+
+1. **Strongest item:** Rohr's "Stories Work in the Unconscious" files the Resurrection with myths "true because they work." That makes the Rohr–Wright tension a stated disagreement about truth-conditions. A CROSS entry was requested from the Wright agent, with Stump's narrative epistemology proposed as the mediating voice.
+2. **Fields is outside this prompt's 14 thinkers.** The Fields paper (no operational protocol can certify classicality) was routed to the other thinkers. No Fields bridge files were created, and the friston_hoffman bridge carries a note instead. Decide whether to add Fields (vocabulary: holographic screens, quantum FEP, observer finitude, classicality as pragmatic) and seed Fields–Friston, Fields–Levin, and Fields–Hoffman bridges.
+3. **Unverified sources:** Wright's Dec 20 episode (description only), Fredrickson's chapter (abstract only), Kastrup PRS-02/03 (members-only), Wolfram's debate quotes (third-party transcript), Arkani-Hamed papers (full text unread), and the Fields page numbers (manuscript, not the version of record). The calls tell the agents to verify before ingest.
+4. **Backlog not processed (cap of 10):** Hoffman TRACE ep. 4, Hawkins CoCo part two, Levin oncomorphic computing and limb regeneration, Friston worry and looping effects (12-14), Levin humans-on-the-loop, Friston SPM 26, McGilchrist Meeting People 34, Kastrup AI-utopia, Hawkins Monty attention, and the 11-30 Levin/Friston cards. Taking the newest pages first keeps the backlog growing, now for the third week.
+5. **Carry-overs:** the Wright mismatch persists (the prompt's vocabulary is for Robert Wright; the vault's `wright` is N.T. Wright, and I scored against N.T. Wright). Both `rohr_wright_bridge.md` and `wright_rohr_bridge.md` still exist, and I appended only to the alphabetical one. The Rule 6 token budget was exceeded again.
+
+### Verification (fail-loud)
+
+Before writing, I checked that each target existed and had no Agentic Calls heading, and that every wikilink resolved. The dry run found 0 unresolved links among 54 calls and 10 bridges. After writing, I rebuilt the backlink map: all 10 pages have at least 1 backlink. I only appended content; nothing was deleted or overwritten.
+
+*Logged by Sewing Agent on 2026-12-20.*

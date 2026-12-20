@@ -71,3 +71,19 @@
 **Open question the wiki cannot yet answer:** Is Jasso reduction a rule in the Wolfram-model sense, or only an analogue of one?
 
 **Wikilinks (sewing, 2026-11-08):** [[2026-11-06_arkanihamed_configuration-spaces-finite-rep-type]]
+
+
+---
+
+## Momenta as a specialization
+*Sewing Agent, 2026-12-20*
+
+**Orphaned page at the intersection:** `inbox/2026-12-18_arkanihamed_surface-kinematics-yang-mills-integrand.md` (0 backlinks).
+
+**Why it sits here:** Surface kinematics makes momenta an identification of richer curve-on-surface variables and solves the Yang-Mills integrand problem; Wolfram derives physics from combinatorial rewriting.
+
+**Synthesis claim.** Both programs make spacetime variables a coarse view of combinatorial data; Arkani-Hamed's has a working payoff the spacetime view cannot reach.
+
+**Open question the wiki cannot yet answer:** What in the hypergraph model plays the role of the identification map from surface variables to momenta?
+
+**Wikilinks (sewing, 2026-12-20):** [[2026-12-18_arkanihamed_surface-kinematics-yang-mills-integrand]]
