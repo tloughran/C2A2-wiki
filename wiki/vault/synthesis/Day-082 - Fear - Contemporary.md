@@ -90,8 +90,8 @@ karpathy_wiki_sources:
   - "traditions/kastrup/prs_triplets.md (PRS-02 individual identity within monism, dissociated points of view; PRS-07 analytic idealism applied to psychopathology, boundary dysregulation)"
 evidence_strength_summary: "Intolerance-of-uncertainty as anxiety mechanism, co-regulation reducing fear, and exposure-reduces-fear are empirically robust; the predictive-processing account of fear/surprise is firm as formalism (Friston PRS-01 High) with suggestive fear-specific evidence (PRS-04 Medium), and its mapping onto Q.42's four conditions is this commentary's. Hemispheric account is clinically supported. Hell-as-state-not-place is theological reading consistent with Wright and Rohr but not a unanimous Christian position."
 tags: [synthesis, day/082, theme/fear, theme/anxiety, theme/irascible-passions, theme/love-causes-fear]
-last_qc_at: "2026-12-12T10:18:05"
-last_qc_outcome: "rewrote"
+last_qc_at: "2026-12-19T18:16:59"
+last_qc_outcome: "pass"
 
 ---
 **Related tradition records** (auto-linked 2026-06-11): [[traditions/friston/prs_triplets|Friston PRS]] · [[traditions/hawkins/prs_triplets|Hawkins PRS]] · [[traditions/fredrickson/prs_triplets|Fredrickson PRS]] · [[traditions/stump/prs_triplets|Stump PRS]]
