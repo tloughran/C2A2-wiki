@@ -21,5 +21,5 @@ A reading tool for Pope Leo XIV's encyclical Magnifica Humanitas, with a running
 
 ## Must not claim
 - This is not an official Vatican publication. The commentary is Tom Loughran's.
-- Do not quote counts from memory. The page footer carries the build date and counts (143 questions, 28 sections, 245 paragraphs at the 2026-10-13 build).
+- Do not quote counts from memory. The page footer carries the build date and counts (186 questions, 28 sections, 245 paragraphs at the 2026-12-21 build).
 - The Summa days and Papers filters do nothing while References is off.
