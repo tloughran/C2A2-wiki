@@ -16,7 +16,7 @@ fetch_path: youtube-transcript-api via bash sandbox
 synthesis: "[[Day-133 - Mercy and Beneficence - Contemporary]]"
 fidelity_checked: true
 tags: [summa, day/133, pars/2, q/30-31]
-last_qc_at: "2026-12-13T12:18:13"
+last_qc_at: "2026-12-20T20:19:17"
 last_qc_outcome: "pass"
 ---
 

@@ -16,8 +16,8 @@ fetch_path: youtube-transcript-api via bash sandbox
 synthesis: "[[Day-131 - The Order of Charity - Contemporary]]"
 fidelity_checked: true
 tags: [summa, day/131, pars/2, q/26-27]
-last_qc_at: "2026-12-05T08:18:47"
-last_qc_outcome: "rewrote"
+last_qc_at: "2026-12-20T20:19:16"
+last_qc_outcome: "pass"
 ---
 
 # Day 131 — The Order of Charity

@@ -3,7 +3,7 @@ day: 107
 title: Eternal Law (Contemporary)
 pairs_with: "[[Day-107 - Eternal Law]]"
 length_target_words: 1500
-length_actual_words: 1789
+length_actual_words: 1811
 length_tier: short
 karpathy_wiki_sources:
   - "wiki/traditions/levin/wiki.md (morphogenetic-field target morphology)"
@@ -15,12 +15,12 @@ karpathy_wiki_sources:
   - "wiki/traditions/rohr/prs_triplets.md (PRS-21 Universal-Christ-in-creation, Confidence Medium — the network's spirituality pairing for its metaphysical monism; anchored 2026-09-17 from the bare canonical-work citation. NOT PRS-03: that record's Problem and Solution are a warrant for multi-tradition inquiry, the wrong object type for a claim about what the pattern is.) Canonical work: Rohr, The Universal Christ (eternal Logos as cosmic pattern)"
   - "wiki/traditions/wright/prs_triplets.md (PRS-06 resurrection as the firstfruits of new creation, High — the 'new creation as realization of the pattern' clause; PRS-05 God's homecoming / salvation as inclusion in a renewed-creation people, High — the covenantal clause; anchored 2026-09-17 from the bare canonical-work citation.) Canonical work: Wright, Surprised by Hope (Christ as the telos of creation)"
 evidence_strength_summary: "The form-as-real claim is empirically grounded in morphogenetic and developmental work; the identification with mind-stuff is metaphysical interpretation; the Christological reading is theological."
-length_ratio_to_target: 1.193
-length_note: "Short tier (1500). RECOUNTED 2026-09-17 after the Wright/Rohr id-anchoring repair (PRS-06/05 and PRS-21 replacing bare canonical-work citations; apparatus only): body 1789 words, ratio 1.193 — outside +-10%, inside +-25%; the +97 words are citation notes, not argument. Counting boundary: every word below the frontmatter block and above the auto-linked footer, headings included, letters-and-apostrophes; it reproduced the prior 1692 exactly pre-edit. Earlier: RECOUNTED 2026-09-01 after a citation-standing repair: body-only 1692 words, ratio 1.128 — outside +-10%, well inside +-25%, and all of the growth is evidence surfacing (the Stump PRS-04 standing note, the Kastrup PRS-01 repoint) rather than new argument. Prior note recorded 1532 words / 1.02x. Q.93's single ambitious claim (eternal pattern, a.4-a.6) developed in full; lean by design, no padding warranted (better short than padded). NOTE: re-tiered short during the 2026-06-07 cluster word_count de-inflation; prior note referenced the superseded medium-2200 target."
+length_ratio_to_target: 1.207
+length_note: "RECOUNTED 2026-12-20 (reviewer): 1789 -> 1811, ratio 1.193 -> 1.207. The 2026-12-12 22:1x criterion-(c) grading edits added prose without recomputing these fields; same boundary as below (top frontmatter stripped, auto-linked trailer excluded, hr lines dropped, A-Za-z+apostrophe tokens), which reproduces Day 102 exactly. Short tier (1500). RECOUNTED 2026-09-17 after the Wright/Rohr id-anchoring repair (PRS-06/05 and PRS-21 replacing bare canonical-work citations; apparatus only): body 1789 words, ratio 1.193 — outside +-10%, inside +-25%; the +97 words are citation notes, not argument. Counting boundary: every word below the frontmatter block and above the auto-linked footer, headings included, letters-and-apostrophes; it reproduced the prior 1692 exactly pre-edit. Earlier: RECOUNTED 2026-09-01 after a citation-standing repair: body-only 1692 words, ratio 1.128 — outside +-10%, well inside +-25%, and all of the growth is evidence surfacing (the Stump PRS-04 standing note, the Kastrup PRS-01 repoint) rather than new argument. Prior note recorded 1532 words / 1.02x. Q.93's single ambitious claim (eternal pattern, a.4-a.6) developed in full; lean by design, no padding warranted (better short than padded). NOTE: re-tiered short during the 2026-06-07 cluster word_count de-inflation; prior note referenced the superseded medium-2200 target."
 mind_first_reframe: "The eternal law on a mind-monist reading is the structural pattern of mind-at-large that constrains what counts as flourishing for kinds of agents — Aquinas's type/exemplar in the divine mind cashed out as the deepest computational specification of well-functioning, real and prior to created things but internal to reality rather than a transcendent extra entity."
 central_theme_thread: "Q.93 a.6's distinction between the wicked and the good reads as differing degrees of generative-model alignment with the eternal pattern; agents are individuated by their perspective-limitations relative to that pattern, and the loving-unity telos is the pattern as fully accessed — the simple whole seen, containing every limited perspective."
 tags: [synthesis, day/107, theme/eternal-law-as-pattern]
-last_qc_at: "2026-12-12T22:18:56"
+last_qc_at: "2026-12-20T14:17:22"
 last_qc_outcome: "rewrote"
 ---
 
