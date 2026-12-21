@@ -3,23 +3,23 @@
   "generated_from": "extract_agent_node_refs.py",
   "db_path": "/Users/tomloughran/Documents/Non-Claude Projects/OpenStory/data/open-story.db",
   "vault": "/Users/tomloughran/Documents/Claude/Projects/RC Karpathy Wiki Project/wiki",
-  "canonical_nodes": 6530,
+  "canonical_nodes": 6540,
   "roster_size": 34,
   "roster_captured": 27,
   "human_node": true,
-  "human_sessions": 1337,
-  "unattributed_continuations": 117,
-  "sessions_mapped": 5588,
-  "events_scanned": 266468,
+  "human_sessions": 1338,
+  "unattributed_continuations": 116,
+  "sessions_mapped": 5600,
+  "events_scanned": 266700,
   "session_resolution": {
    "no_label": 1194,
    "unmatched": 260,
    "excluded": 45,
-   "exact": 3945,
-   "prefix": 306
+   "exact": 3955,
+   "prefix": 307
   },
   "layers": {
-   "coref_substrate": 6980,
+   "coref_substrate": 6990,
    "coref_projected": 309,
    "flow": 56
   },
@@ -33,8 +33,8 @@
    "group": "agents",
    "kind": "human",
    "category": "human",
-   "sessions": 1335,
-   "events": 98946,
+   "sessions": 1336,
+   "events": 99022,
    "node_refs": 2112
   },
   {
@@ -66,9 +66,9 @@
    "group": "agents",
    "kind": "scheduled",
    "category": "c2a2-pipeline",
-   "sessions": 194,
-   "events": 10544,
-   "node_refs": 978
+   "sessions": 195,
+   "events": 10555,
+   "node_refs": 979
   },
   {
    "id": "agents/c2a2-self-awareness-daily",
@@ -77,9 +77,9 @@
    "group": "agents",
    "kind": "scheduled",
    "category": "c2a2-pipeline",
-   "sessions": 197,
-   "events": 10123,
-   "node_refs": 620
+   "sessions": 198,
+   "events": 10136,
+   "node_refs": 622
   },
   {
    "id": "agents/c282-wiki-agent-daily-run",
@@ -88,9 +88,9 @@
    "group": "agents",
    "kind": "scheduled",
    "category": "c2a2-pipeline",
-   "sessions": 189,
-   "events": 9126,
-   "node_refs": 240
+   "sessions": 190,
+   "events": 9144,
+   "node_refs": 241
   },
   {
    "id": "agents/summa-2026-nightly-verification",
@@ -99,8 +99,8 @@
    "group": "agents",
    "kind": "scheduled",
    "category": "project",
-   "sessions": 187,
-   "events": 7406,
+   "sessions": 188,
+   "events": 7419,
    "node_refs": 118
   },
   {
@@ -110,9 +110,9 @@
    "group": "agents",
    "kind": "scheduled",
    "category": "bridge",
-   "sessions": 183,
-   "events": 5958,
-   "node_refs": 515
+   "sessions": 184,
+   "events": 5969,
+   "node_refs": 517
   },
   {
    "id": "agents/summa-2026-daily-batch",
@@ -121,8 +121,8 @@
    "group": "agents",
    "kind": "scheduled",
    "category": "project",
-   "sessions": 181,
-   "events": 4728,
+   "sessions": 182,
+   "events": 4733,
    "node_refs": 64
   },
   {
@@ -132,9 +132,9 @@
    "group": "agents",
    "kind": "scheduled",
    "category": "c2a2-pipeline",
-   "sessions": 191,
-   "events": 4654,
-   "node_refs": 298
+   "sessions": 192,
+   "events": 4672,
+   "node_refs": 300
   },
   {
    "id": "agents/c2a2-morning-chat-scrape",
@@ -143,9 +143,9 @@
    "group": "agents",
    "kind": "scheduled",
    "category": "bridge",
-   "sessions": 192,
-   "events": 4280,
-   "node_refs": 173
+   "sessions": 193,
+   "events": 4306,
+   "node_refs": 174
   },
   {
    "id": "agents/morning-walk-cowork-handoff",
@@ -242,8 +242,8 @@
    "group": "agents",
    "kind": "scheduled",
    "category": "c2a2-pipeline",
-   "sessions": 30,
-   "events": 1499,
+   "sessions": 31,
+   "events": 1511,
    "node_refs": 10
   },
   {
@@ -275,9 +275,9 @@
    "group": "agents",
    "kind": "scheduled",
    "category": "c2a2-thinker",
-   "sessions": 28,
-   "events": 950,
-   "node_refs": 61
+   "sessions": 29,
+   "events": 973,
+   "node_refs": 62
   },
   {
    "id": "agents/c2a2-sewing-agent-weekly",
@@ -10908,6 +10908,11 @@
   },
   {
    "source": "agents/c282-wiki-agent-daily-run",
+   "target": "architecture/sewing_agent_log.md",
+   "weight": 2
+  },
+  {
+   "source": "agents/c282-wiki-agent-daily-run",
    "target": "c2a2-wiki-narration/README.md",
    "weight": 16
   },
@@ -10929,7 +10934,7 @@
   {
    "source": "agents/c282-wiki-agent-daily-run",
    "target": "flags/for_pattern_detector.md",
-   "weight": 986
+   "weight": 992
   },
   {
    "source": "agents/c282-wiki-agent-daily-run",
@@ -10939,7 +10944,7 @@
   {
    "source": "agents/c282-wiki-agent-daily-run",
    "target": "flags/pattern_detector_findings.md",
-   "weight": 680
+   "weight": 684
   },
   {
    "source": "agents/c282-wiki-agent-daily-run",
@@ -11654,7 +11659,7 @@
   {
    "source": "agents/c282-wiki-agent-daily-run",
    "target": "inbox/PROCESSED_LOG.md",
-   "weight": 1644
+   "weight": 1656
   },
   {
    "source": "agents/c282-wiki-agent-daily-run",
@@ -11714,7 +11719,7 @@
   {
    "source": "agents/c282-wiki-agent-daily-run",
    "target": "master/C2A2_master_wiki.md",
-   "weight": 1145
+   "weight": 1150
   },
   {
    "source": "agents/c282-wiki-agent-daily-run",
@@ -11724,7 +11729,7 @@
   {
    "source": "agents/c282-wiki-agent-daily-run",
    "target": "master/cross_program_index.md",
-   "weight": 703
+   "weight": 707
   },
   {
    "source": "agents/c282-wiki-agent-daily-run",
@@ -12084,12 +12089,12 @@
   {
    "source": "agents/c282-wiki-agent-daily-run",
    "target": "traditions/wright/prs_triplets.md",
-   "weight": 569
+   "weight": 571
   },
   {
    "source": "agents/c282-wiki-agent-daily-run",
    "target": "traditions/wright/wiki.md",
-   "weight": 369
+   "weight": 371
   },
   {
    "source": "agents/c282-wiki-agent-daily-run",
@@ -13993,8 +13998,13 @@
   },
   {
    "source": "agents/c2a2-agent-wright-rohr",
+   "target": "inbox/proposals/approved/2026-11-15_wright_ask-ntw-nov09-ai-antichrist-thiel-spiritual-gifts.md",
+   "weight": 1
+  },
+  {
+   "source": "agents/c2a2-agent-wright-rohr",
    "target": "master/C2A2_master_wiki.md",
-   "weight": 42
+   "weight": 44
   },
   {
    "source": "agents/c2a2-agent-wright-rohr",
@@ -14004,12 +14014,12 @@
   {
    "source": "agents/c2a2-agent-wright-rohr",
    "target": "master/cross_program_index.md",
-   "weight": 42
+   "weight": 44
   },
   {
    "source": "agents/c2a2-agent-wright-rohr",
    "target": "master/paradigm_flags.md",
-   "weight": 42
+   "weight": 44
   },
   {
    "source": "agents/c2a2-agent-wright-rohr",
@@ -14024,17 +14034,17 @@
   {
    "source": "agents/c2a2-agent-wright-rohr",
    "target": "traditions/wright/prs_triplets.md",
-   "weight": 308
+   "weight": 322
   },
   {
    "source": "agents/c2a2-agent-wright-rohr",
    "target": "traditions/wright/wiki.md",
-   "weight": 220
+   "weight": 230
   },
   {
    "source": "agents/c2a2-deferred-action-monitor",
    "target": "agents/16_deferred_action_monitor_agent.md",
-   "weight": 650
+   "weight": 653
   },
   {
    "source": "agents/c2a2-deferred-action-monitor",
@@ -14484,7 +14494,7 @@
   {
    "source": "agents/c2a2-deferred-action-monitor",
    "target": "architecture/sewing_agent_log.md",
-   "weight": 136
+   "weight": 138
   },
   {
    "source": "agents/c2a2-deferred-action-monitor",
@@ -14504,7 +14514,7 @@
   {
    "source": "agents/c2a2-deferred-action-monitor",
    "target": "deferred/watch_list.md",
-   "weight": 2453
+   "weight": 2462
   },
   {
    "source": "agents/c2a2-deferred-action-monitor",
@@ -15278,6 +15288,11 @@
   },
   {
    "source": "agents/c2a2-deferred-action-monitor",
+   "target": "review/2026-12-20_lit-pipeline_skipped-lock-unavailable.md",
+   "weight": 5
+  },
+  {
+   "source": "agents/c2a2-deferred-action-monitor",
    "target": "review/archive/2026-04-28_decisions.md",
    "weight": 3
   },
@@ -15468,6 +15483,11 @@
   },
   {
    "source": "agents/c2a2-deferred-action-monitor",
+   "target": "review/archive/2026-12-19_decisions.md",
+   "weight": 1
+  },
+  {
+   "source": "agents/c2a2-deferred-action-monitor",
    "target": "synthesis/friston_rohr_bridge.md",
    "weight": 1
   },
@@ -15499,7 +15519,7 @@
   {
    "source": "agents/c2a2-deferred-action-monitor",
    "target": "traditions/macintyre/prs_triplets.md",
-   "weight": 65
+   "weight": 66
   },
   {
    "source": "agents/c2a2-deferred-action-monitor",
@@ -15509,7 +15529,7 @@
   {
    "source": "agents/c2a2-deferred-action-monitor",
    "target": "traditions/wright/prs_triplets.md",
-   "weight": 57
+   "weight": 58
   },
   {
    "source": "agents/c2a2-deferred-action-monitor",
@@ -16029,6 +16049,11 @@
   {
    "source": "agents/c2a2-evening-cowork-to-chat",
    "target": "architecture/changelog/2026-12-17_changes.md",
+   "weight": 1
+  },
+  {
+   "source": "agents/c2a2-evening-cowork-to-chat",
+   "target": "architecture/changelog/2026-12-19_changes.md",
    "weight": 1
   },
   {
@@ -17268,8 +17293,13 @@
   },
   {
    "source": "agents/c2a2-evening-cowork-to-chat",
+   "target": "architecture/daily_sync/cowork_to_chat/2026-12-19_cowork_summary.md",
+   "weight": 6
+  },
+  {
+   "source": "agents/c2a2-evening-cowork-to-chat",
    "target": "architecture/decisions.md",
-   "weight": 486
+   "weight": 488
   },
   {
    "source": "agents/c2a2-evening-cowork-to-chat",
@@ -17284,7 +17314,7 @@
   {
    "source": "agents/c2a2-evening-cowork-to-chat",
    "target": "architecture/for_lit_search.md",
-   "weight": 705
+   "weight": 707
   },
   {
    "source": "agents/c2a2-evening-cowork-to-chat",
@@ -17594,7 +17624,7 @@
   {
    "source": "agents/c2a2-evening-cowork-to-chat",
    "target": "architecture/open_questions.md",
-   "weight": 489
+   "weight": 491
   },
   {
    "source": "agents/c2a2-evening-cowork-to-chat",
@@ -17714,7 +17744,7 @@
   {
    "source": "agents/c2a2-evening-cowork-to-chat",
    "target": "deferred/watch_list.md",
-   "weight": 573
+   "weight": 575
   },
   {
    "source": "agents/c2a2-evening-cowork-to-chat",
@@ -18109,17 +18139,17 @@
   {
    "source": "agents/c2a2-lit-search-pipeline",
    "target": "agents/15a_lit_search_for_agent.md",
-   "weight": 587
+   "weight": 589
   },
   {
    "source": "agents/c2a2-lit-search-pipeline",
    "target": "agents/15b_lit_search_against_agent.md",
-   "weight": 593
+   "weight": 595
   },
   {
    "source": "agents/c2a2-lit-search-pipeline",
    "target": "agents/15c_net_evaluator_agent.md",
-   "weight": 564
+   "weight": 566
   },
   {
    "source": "agents/c2a2-lit-search-pipeline",
@@ -18189,7 +18219,7 @@
   {
    "source": "agents/c2a2-lit-search-pipeline",
    "target": "architecture/for_lit_search.md",
-   "weight": 2621
+   "weight": 2623
   },
   {
    "source": "agents/c2a2-lit-search-pipeline",
@@ -22649,7 +22679,7 @@
   {
    "source": "agents/c2a2-lit-search-pipeline",
    "target": "architecture/lit_search_returns.md",
-   "weight": 1313
+   "weight": 1315
   },
   {
    "source": "agents/c2a2-lit-search-pipeline",
@@ -22664,7 +22694,7 @@
   {
    "source": "agents/c2a2-lit-search-pipeline",
    "target": "architecture/monitor_queue.md",
-   "weight": 1041
+   "weight": 1043
   },
   {
    "source": "agents/c2a2-lit-search-pipeline",
@@ -22679,17 +22709,17 @@
   {
    "source": "agents/c2a2-lit-search-pipeline",
    "target": "architecture/provenance_protocol.md",
-   "weight": 555
+   "weight": 557
   },
   {
    "source": "agents/c2a2-lit-search-pipeline",
    "target": "architecture/revision_flags.md",
-   "weight": 957
+   "weight": 959
   },
   {
    "source": "agents/c2a2-lit-search-pipeline",
    "target": "architecture/validated_premises.md",
-   "weight": 1028
+   "weight": 1030
   },
   {
    "source": "agents/c2a2-lit-search-pipeline",
@@ -22964,6 +22994,11 @@
   {
    "source": "agents/c2a2-lit-search-pipeline",
    "target": "review/2026-12-19_lit-pipeline_skipped-lock-unavailable.md",
+   "weight": 5
+  },
+  {
+   "source": "agents/c2a2-lit-search-pipeline",
+   "target": "review/2026-12-20_lit-pipeline_skipped-lock-unavailable.md",
    "weight": 4
   },
   {
@@ -23833,6 +23868,11 @@
   },
   {
    "source": "agents/c2a2-morning-chat-scrape",
+   "target": "architecture/daily_sync/chat_to_cowork/2026-12-19_chat_summary.md",
+   "weight": 2
+  },
+  {
+   "source": "agents/c2a2-morning-chat-scrape",
    "target": "architecture/daily_sync/cowork_to_chat/2026-10-28_cowork_summary.md",
    "weight": 1
   },
@@ -23854,7 +23894,7 @@
   {
    "source": "agents/c2a2-periodic-monitor-weekly",
    "target": "agents/15d_periodic_monitor_agent.md",
-   "weight": 106
+   "weight": 110
   },
   {
    "source": "agents/c2a2-periodic-monitor-weekly",
@@ -23864,7 +23904,7 @@
   {
    "source": "agents/c2a2-periodic-monitor-weekly",
    "target": "architecture/for_lit_search.md",
-   "weight": 494
+   "weight": 500
   },
   {
    "source": "agents/c2a2-periodic-monitor-weekly",
@@ -23874,7 +23914,7 @@
   {
    "source": "agents/c2a2-periodic-monitor-weekly",
    "target": "architecture/monitor_queue.md",
-   "weight": 656
+   "weight": 667
   },
   {
    "source": "agents/c2a2-periodic-monitor-weekly",
@@ -23884,7 +23924,7 @@
   {
    "source": "agents/c2a2-periodic-monitor-weekly",
    "target": "architecture/validated_premises.md",
-   "weight": 227
+   "weight": 231
   },
   {
    "source": "agents/c2a2-periodic-monitor-weekly",
@@ -23909,12 +23949,12 @@
   {
    "source": "agents/c2a2-self-awareness-daily",
    "target": "agents/14a_assumption_extractor_agent.md",
-   "weight": 592
+   "weight": 595
   },
   {
    "source": "agents/c2a2-self-awareness-daily",
    "target": "agents/14b_presumption_detector_agent.md",
-   "weight": 617
+   "weight": 620
   },
   {
    "source": "agents/c2a2-self-awareness-daily",
@@ -23949,7 +23989,7 @@
   {
    "source": "agents/c2a2-self-awareness-daily",
    "target": "architecture/assumptions.md",
-   "weight": 1655
+   "weight": 1659
   },
   {
    "source": "agents/c2a2-self-awareness-daily",
@@ -24784,11 +24824,16 @@
   {
    "source": "agents/c2a2-self-awareness-daily",
    "target": "architecture/changelog/2026-12-18_changes.md",
-   "weight": 11
+   "weight": 12
   },
   {
    "source": "agents/c2a2-self-awareness-daily",
    "target": "architecture/changelog/2026-12-19_changes.md",
+   "weight": 11
+  },
+  {
+   "source": "agents/c2a2-self-awareness-daily",
+   "target": "architecture/changelog/2026-12-20_changes.md",
    "weight": 3
   },
   {
@@ -25609,7 +25654,7 @@
   {
    "source": "agents/c2a2-self-awareness-daily",
    "target": "architecture/decisions.md",
-   "weight": 1085
+   "weight": 1089
   },
   {
    "source": "agents/c2a2-self-awareness-daily",
@@ -25639,7 +25684,7 @@
   {
    "source": "agents/c2a2-self-awareness-daily",
    "target": "architecture/for_lit_search.md",
-   "weight": 1503
+   "weight": 1506
   },
   {
    "source": "agents/c2a2-self-awareness-daily",
@@ -26599,7 +26644,12 @@
   {
    "source": "agents/c2a2-self-awareness-daily",
    "target": "architecture/metrics/2026-12-18_snapshot.md",
-   "weight": 5
+   "weight": 6
+  },
+  {
+   "source": "agents/c2a2-self-awareness-daily",
+   "target": "architecture/metrics/2026-12-19_snapshot.md",
+   "weight": 6
   },
   {
    "source": "agents/c2a2-self-awareness-daily",
@@ -26619,7 +26669,7 @@
   {
    "source": "agents/c2a2-self-awareness-daily",
    "target": "architecture/open_questions.md",
-   "weight": 1301
+   "weight": 1305
   },
   {
    "source": "agents/c2a2-self-awareness-daily",
@@ -26629,12 +26679,12 @@
   {
    "source": "agents/c2a2-self-awareness-daily",
    "target": "architecture/presumptions.md",
-   "weight": 1755
+   "weight": 1759
   },
   {
    "source": "agents/c2a2-self-awareness-daily",
    "target": "architecture/provenance_protocol.md",
-   "weight": 464
+   "weight": 466
   },
   {
    "source": "agents/c2a2-self-awareness-daily",
@@ -28734,22 +28784,22 @@
   {
    "source": "agents/summa-2026-daily-batch",
    "target": "master/C2A2_master_wiki.md",
-   "weight": 576
+   "weight": 580
   },
   {
    "source": "agents/summa-2026-daily-batch",
    "target": "master/cross_program_index.md",
-   "weight": 589
+   "weight": 593
   },
   {
    "source": "agents/summa-2026-daily-batch",
    "target": "master/incoming_dispatches.md",
-   "weight": 288
+   "weight": 290
   },
   {
    "source": "agents/summa-2026-daily-batch",
    "target": "master/paradigm_flags.md",
-   "weight": 289
+   "weight": 291
   },
   {
    "source": "agents/summa-2026-daily-batch",
@@ -28809,17 +28859,17 @@
   {
    "source": "agents/summa-2026-daily-batch",
    "target": "traditions/wright/prs_triplets.md",
-   "weight": 906
+   "weight": 912
   },
   {
    "source": "agents/summa-2026-daily-batch",
    "target": "traditions/wright/wiki.md",
-   "weight": 584
+   "weight": 588
   },
   {
    "source": "agents/summa-2026-daily-batch",
    "target": "vault/refs/index_summary.md",
-   "weight": 288
+   "weight": 290
   },
   {
    "source": "agents/summa-2026-daily-batch",
@@ -29129,7 +29179,7 @@
   {
    "source": "agents/summa-2026-nightly-verification",
    "target": "master/C2A2_master_wiki.md",
-   "weight": 1329
+   "weight": 1334
   },
   {
    "source": "agents/summa-2026-nightly-verification",
@@ -29139,12 +29189,12 @@
   {
    "source": "agents/summa-2026-nightly-verification",
    "target": "master/cross_program_index.md",
-   "weight": 1367
+   "weight": 1373
   },
   {
    "source": "agents/summa-2026-nightly-verification",
    "target": "master/paradigm_flags.md",
-   "weight": 1152
+   "weight": 1156
   },
   {
    "source": "agents/summa-2026-nightly-verification",
@@ -29264,12 +29314,12 @@
   {
    "source": "agents/summa-2026-nightly-verification",
    "target": "traditions/wright/prs_triplets.md",
-   "weight": 1420
+   "weight": 1426
   },
   {
    "source": "agents/summa-2026-nightly-verification",
    "target": "traditions/wright/wiki.md",
-   "weight": 1164
+   "weight": 1171
   },
   {
    "source": "agents/summa-2026-nightly-verification",
@@ -35241,7 +35291,7 @@
   {
    "source": "agents/H-Admin-Interactive",
    "target": "agents/c282-wiki-agent-daily-run",
-   "weight": 135
+   "weight": 136
   },
   {
    "source": "agents/H-Admin-Interactive",
@@ -35411,12 +35461,12 @@
   {
    "source": "agents/c282-wiki-agent-daily-run",
    "target": "agents/c2a2-deferred-action-monitor",
-   "weight": 105
+   "weight": 107
   },
   {
    "source": "agents/c282-wiki-agent-daily-run",
    "target": "agents/c2a2-evening-cowork-to-chat",
-   "weight": 45
+   "weight": 46
   },
   {
    "source": "agents/c282-wiki-agent-daily-run",
@@ -35441,12 +35491,12 @@
   {
    "source": "agents/c282-wiki-agent-daily-run",
    "target": "agents/c2a2-self-awareness-daily",
-   "weight": 38
+   "weight": 39
   },
   {
    "source": "agents/c282-wiki-agent-daily-run",
    "target": "agents/c2a2-sewing-agent-weekly",
-   "weight": 61
+   "weight": 62
   },
   {
    "source": "agents/c282-wiki-agent-daily-run",
@@ -35466,7 +35516,7 @@
   {
    "source": "agents/c282-wiki-agent-daily-run",
    "target": "agents/reviewer-review-weekly",
-   "weight": 10
+   "weight": 11
   },
   {
    "source": "agents/c282-wiki-agent-daily-run",
@@ -36131,7 +36181,7 @@
   {
    "source": "agents/c2a2-deferred-action-monitor",
    "target": "agents/c2a2-lit-search-pipeline",
-   "weight": 25
+   "weight": 26
   },
   {
    "source": "agents/c2a2-deferred-action-monitor",
@@ -36231,7 +36281,7 @@
   {
    "source": "agents/c2a2-evening-cowork-to-chat",
    "target": "agents/c2a2-self-awareness-daily",
-   "weight": 307
+   "weight": 308
   },
   {
    "source": "agents/c2a2-evening-cowork-to-chat",
