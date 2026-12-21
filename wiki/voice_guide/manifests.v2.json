@@ -573,7 +573,7 @@
       "identity": {
         "key": "ai_heartbeat",
         "title": "AI Heartbeat",
-        "aka": ["ai heartbeat", "heartbeat", "pulse"],
+        "aka": ["ai heartbeat", "heartbeat"],
         "path": "wiki/heartbeat/index.html",
         "route": { "kind": "tab", "parent": null, "row": "row2-edu",
                    "selector": ".tab-btn[data-src=\"heartbeat/index.html\"]", "button_id": null,
