@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <key>Label</key>
+    <string>com.c2a2.formal-publish</string>
+
+    <key>ProgramArguments</key>
+    <array>
+        <string>/bin/bash</string>
+        <string>/Users/tomloughran/Documents/Claude/Projects/RC Karpathy Wiki Project/scripts/publish_formal.sh</string>
+    </array>
+
+    <!-- DRAFT, not installed. On install this file moves to scripts/launchd/
+         without the .draft suffix (the repo is the inventory of installed agents).
+         Daily, 04:50 local: after the connectome publish (04:30), before the CCL
+         shell suite (05:20) and the commit check (05:45). The build takes seconds
+         and the job does nothing unless the theory repository has pushed a change,
+         so a daily poll costs nothing on a quiet day. -->
+    <key>StartCalendarInterval</key>
+    <dict>
+        <key>Hour</key>
+        <integer>4</integer>
+        <key>Minute</key>
+        <integer>50</integer>
+    </dict>
+
+    <key>RunAtLoad</key>
+    <false/>
+
+    <key>EnvironmentVariables</key>
+    <dict>
+        <key>PATH</key>
+        <string>/opt/homebrew/bin:/usr/local/bin:/usr/bin:/bin:/usr/sbin:/sbin</string>
+    </dict>
+
+    <key>WorkingDirectory</key>
+    <string>/Users/tomloughran/Documents/Claude/Projects/RC Karpathy Wiki Project</string>
+
+    <key>StandardOutPath</key>
+    <string>/Users/tomloughran/Library/Logs/c2a2-formal-publish.log</string>
+    <key>StandardErrorPath</key>
+    <string>/Users/tomloughran/Library/Logs/c2a2-formal-publish.log</string>
+</dict>
+</plist>
