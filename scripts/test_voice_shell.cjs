@@ -1230,7 +1230,10 @@ async function main() {
     { ok: false, spoken: /cannot be fit to everything/ });
   await row(page, 'F7d close on the CARDS view -> refuses without naming dismissRightPanel', 'close',
     { ok: false, spoken: /no way to close what is open/ });
-  await row(page, 'F8 go graph -> back to the other sub-view', 'go graph', { ok: true, spoken: /^go graph$/ });
+  // "graph" also names the Sociogram, so the local view wins and the reply says
+  // how to reach the other one.
+  await row(page, 'F8 go graph -> back to the other sub-view', 'go graph',
+    { ok: true, spoken: /^go graph \(this tab's graph view -- say "go Sociogram tab"/ });
   await sleep(1500);
   await row(page, 'F9 what -> the roster changed with the view', 'what', { ok: true, spoken: /graph view/ });
   await row(page, 'F10 only levin -> a tradition is not a community type here', 'only levin',
