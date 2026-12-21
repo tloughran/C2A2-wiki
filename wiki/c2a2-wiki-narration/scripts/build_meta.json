@@ -1,19 +1,19 @@
 {
   "agent_actor_nodes": 28,
   "agent_data": true,
-  "bytes": 81491052,
+  "bytes": 83069303,
   "flow": 56,
-  "links": 230065,
-  "nodes": 6406,
+  "links": 236631,
+  "nodes": 6482,
   "nodes_by_group": {
     "agent-activity": 28,
-    "agents": 33,
-    "architecture": 4100,
+    "agents": 34,
+    "architecture": 4130,
     "deferred": 3,
     "flags": 7,
-    "inbox": 1308,
+    "inbox": 1340,
     "master": 5,
-    "review": 111,
+    "review": 122,
     "root": 89,
     "sessions": 1,
     "summa": 619,
@@ -21,6 +21,7 @@
     "tradition-index": 1,
     "traditions/arkanihamed": 2,
     "traditions/carroll": 2,
+    "traditions/fields": 2,
     "traditions/fredrickson": 2,
     "traditions/friston": 2,
     "traditions/hawkins": 2,
@@ -36,7 +37,7 @@
     "traditions/wright": 2
   },
   "projected": 309,
-  "substrate_kept": 6916,
+  "substrate_kept": 6984,
   "substrate_skipped": 6,
   "summa_nodes": 619
 }
