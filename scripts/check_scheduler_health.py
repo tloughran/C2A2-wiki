@@ -162,6 +162,21 @@ ARTIFACTS = [
         ),
     },
     {
+        # Liveness only: `checked_at` is stamped on every fire, including the days
+        # the job finds nothing to publish or holds. Whether the Formal tab is
+        # wrong or stuck is formal_site.FAILED below.
+        "owner": "com.c2a2.formal-publish",
+        "path": "scheduler/formal_site.json",
+        "field": "checked_at",
+        "max_age_hours": 26,
+        "failure_means": (
+            "nothing has compared the Formal tab with the theory repository for that "
+            "long. The page was hand-built 2026-12-18 and three days later showed the "
+            "wrong source lines for Levin. Look at ~/Library/Logs/c2a2-formal-publish.log, "
+            "then `launchctl print gui/$(id -u)/com.c2a2.formal-publish`."
+        ),
+    },
+    {
         # The agents tab's telemetry was frozen 06-08..06-26 while the job that builds
         # it reported runs. The feed dates itself.
         "owner": "com.loughran.openstory-feeds-refresh",
@@ -483,6 +498,14 @@ FAILURE_MARKERS = [
         "note": "written by check_pages_live.py while a Pages deploy is stuck or failed, or "
                 "the live explorer.html differs from main past a 2h grace; removed on the next "
                 "OK/WARN. Every deploy 2026-10-06..10-25 queued behind one stuck run, unseen.",
+    },
+    {
+        "owner": "com.c2a2.formal-publish",
+        "path": "formal_site.FAILED",
+        "note": "written by publish_formal.sh when a gate, the build or the push fails, or "
+                "when it has HELD for 7 days (theory work unpushed, or the PRS-Formal links "
+                "json older than the theory files); removed on the next run that publishes, "
+                "finds the page current, or starts a fresh hold.",
     },
     {
         "owner": "com.tloughran.summa-vault-sync",

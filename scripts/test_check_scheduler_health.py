@@ -741,6 +741,13 @@ def main():
     # The shipped roster must actually point at something a producer writes.
     expect("sync_vault.FAILED is on the shipped marker roster",
            any(s["path"] == "sync_vault.FAILED" for s in mod.FAILURE_MARKERS), True)
+    # The Formal tab's publisher: a job with a verdict nobody reads is the failure
+    # this script exists to end, so both of its rows must be on the shipped rosters.
+    expect("formal_site.FAILED is on the shipped marker roster",
+           any(s["path"] == "formal_site.FAILED" for s in mod.FAILURE_MARKERS), True)
+    expect("scheduler/formal_site.json has a liveness row on checked_at",
+           any(s["path"] == "scheduler/formal_site.json" and s["field"] == "checked_at"
+               for s in mod.ARTIFACTS), True)
 
     # The unattended permission mode. Nothing else in this script notices a task
     # that hangs on a prompt: the run commits its work BEFORE it blocks, so

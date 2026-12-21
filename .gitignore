@@ -171,3 +171,8 @@ narration/
 # The file is still in history; removing it from HEAD does not remove it there.
 wiki/inbox/**/*.xlsx
 wiki/inbox/*.xlsx
+
+# Formal site: staging build and screenshots (the published page is wiki/formal.html)
+formal/c2a2_formal.html
+formal/_shots/
+formal/_check.html

@@ -182,6 +182,115 @@
                       "ask": false, "state_bus": false, "describe_view": false },
       "coverage": { "v1_present": true, "swept": "unknown" }
     },
+    "formal": {
+      "identity": {
+        "key": "formal",
+        "title": "Formal",
+        "aka": [
+          "formal",
+          "formal accounting",
+          "first principles",
+          "isabelle",
+          "axioms"
+        ],
+        "path": "wiki/formal.html",
+        "route": {
+          "kind": "tab",
+          "parent": null,
+          "row": "row2",
+          "selector": ".tab-btn[data-src=\"formal.html\"]",
+          "button_id": null,
+          "data_src": "formal.html",
+          "preset": null
+        },
+        "authored": "generated",
+        "generator": {
+          "script": "formal/build_formal_site.py",
+          "inputs": [
+            "formal/template.html",
+            "~/C2A2-Formal (theory files, ROOT, RULINGS_LEDGER.md, prs-formal-links/prs_formal_links.json, git log)"
+          ],
+          "regen": "scripts/publish_formal.sh",
+          "idempotent": false
+        },
+        "status": "live",
+        "family": [
+          "graph",
+          "prose"
+        ],
+        "tier": "unknown",
+        "v1_key": null
+      },
+      "purpose": "Each thinker's first principles written as explicit axioms and checked by the Isabelle proof assistant, with the propositions joined to the Problem-Resource-Solution triplets they compress and to the bridges, named assumptions and proved collisions between thinkers.",
+      "data": {
+        "sources": [
+          {
+            "path": "wiki/formal.html",
+            "mode": "baked",
+            "note": "one self-contained page; all data in a single `const D=` line, CSS and JS inline"
+          }
+        ],
+        "counts": "unknown"
+      },
+      "entities": "unknown",
+      "cut": {
+        "no_cut": false,
+        "dims": "unknown",
+        "address": "hash routing: #v=map|thinker|coverage|theories|history|rulings with a, b, t, p, f parameters",
+        "serialize": "unknown",
+        "items": "unknown",
+        "views": [
+          "map",
+          "thinker",
+          "coverage",
+          "theories",
+          "history",
+          "rulings"
+        ],
+        "frames": [],
+        "filters": [],
+        "families": [],
+        "camera": null
+      },
+      "change": {
+        "grain": "regen",
+        "key_field": null,
+        "stamp": "`built` and `head` in the page data",
+        "detect": "none",
+        "cadence": "daily poll at 04:50; publishes only when the theory repository has pushed a change",
+        "staleness_warn_days": null,
+        "announces_on_page": true,
+        "subscribable": false
+      },
+      "export": {
+        "records": [],
+        "existing": []
+      },
+      "explain": {
+        "shell_entry": true,
+        "title": "Formal (machine-checked first principles)",
+        "source_of_truth": "unknown",
+        "mirrored_in": null,
+        "in_page": []
+      },
+      "narration": {
+        "knowledge_file": "voice_guide/knowledge/formal.default.md",
+        "page_prose": "unknown",
+        "needs_writing": false
+      },
+      "capability": {
+        "find_contract": "none",
+        "find_expected": null,
+        "find_probe": null,
+        "ask": false,
+        "state_bus": false,
+        "describe_view": false
+      },
+      "coverage": {
+        "v1_present": false,
+        "swept": "unknown"
+      }
+    },
     "agent_map": {
       "identity": {
         "key": "agent_map",
