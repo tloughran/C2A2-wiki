@@ -16460,3 +16460,43 @@ REVISE-550: [2026-12-01] Source item: PRESUMPTION-1266 (DISPOSITION-1159)
   Status: AWAITING TOM
   PROVENANCE: Origin: 14b | Chain: [14b -> 15a, 15b -> 15c] | Original item: PRESUMPTION-1266 | Item type: PRESUMPTION (unstated - surfaced by inference) | Transform at this step: Net evaluation and disposition | Current status: REVISION-FLAGGED
   Results: wiki/architecture/lit_search_results/for/PRESUMPTION-1266_for.md ; wiki/architecture/lit_search_results/against/PRESUMPTION-1266_against.md
+
+
+REVISE-551: [2026-12-22] Source item: PRESUMPTION-1268 (DISPOSITION-1161)
+  What is at risk: How the Formal Map reports integration, and any use of line count or "missing pairs" as progress.
+  Recommended action (for Tom): (1) Give each tradition pair three possible states: line; examined, no line (with a one-line reason and date); not examined. (2) Report "pairs examined", not lines drawn. (3) Enter Levin-MacIntyre as the first examined, no-line pair.
+  Urgency: Medium
+  Related: ASSUMPTION-2171; PREMISE-063; SYSTEMIC-RISK 2026-12-22
+  Status: AWAITING TOM
+  PROVENANCE: Origin: 14b | Chain: [14b -> 15a, 15b -> 15c] | Original item: PRESUMPTION-1268 | Item type: PRESUMPTION (unstated - surfaced by inference) | Transform at this step: Net evaluation and disposition | Current status: REVISION-FLAGGED
+  Results: wiki/architecture/lit_search_results/for/PRESUMPTION-1268_for.md ; wiki/architecture/lit_search_results/against/PRESUMPTION-1268_against.md
+
+
+REVISE-552: [2026-12-22] Source item: PRESUMPTION-1269 (DISPOSITION-1162)
+  What is at risk: What a matched row on the Formal page means, and any count of matched rows (24 of 57 now).
+  Recommended action (for Tom): Before linking the new triplets: (1) add a "same origin" mark to rows whose triplet and proposition come from the same ruling. (2) Report matched rows as two numbers: earlier-sourced and same-origin. (3) Adjust the page header, or exempt these rows from "the PRS triplets they compress". Approving the proposals as records of your positions is a separate question and is not affected.
+  Urgency: High
+  Related: ASSUMPTION-2173; ASSUMPTION-2175; OPEN-312; REVISE-550; PREMISE-096; PREMISE-120; SYSTEMIC-RISK 2026-12-22
+  Status: AWAITING TOM
+  PROVENANCE: Origin: 14b | Chain: [14b -> 15a, 15b -> 15c] | Original item: PRESUMPTION-1269 | Item type: PRESUMPTION (unstated - surfaced by inference) | Transform at this step: Net evaluation and disposition | Current status: REVISION-FLAGGED
+  Results: wiki/architecture/lit_search_results/for/PRESUMPTION-1269_for.md ; wiki/architecture/lit_search_results/against/PRESUMPTION-1269_against.md
+
+
+REVISE-553: [2026-12-22] Source item: PRESUMPTION-1270 (DISPOSITION-1163)
+  What is at risk: The 24 published proposition-to-triplet matches and the 33 empty rows.
+  Recommended action (for Tom): (1) Do a sample version of the blind check proposed in ASSUMPTION-2173: about 15 rows, matched and empty mixed, rated by you or another person before seeing Claude's answers. (2) Until then, label the matches "matched by Claude, not yet reviewed" on the page.
+  Urgency: Medium
+  Related: ASSUMPTION-2173; PRESUMPTION-1266 / REVISE-550; PREMISE-096; PREMISE-234; SYSTEMIC-RISK 2026-12-22
+  Status: AWAITING TOM
+  PROVENANCE: Origin: 14b | Chain: [14b -> 15a, 15b -> 15c] | Original item: PRESUMPTION-1270 | Item type: PRESUMPTION (unstated - surfaced by inference) | Transform at this step: Net evaluation and disposition | Current status: REVISION-FLAGGED
+  Results: wiki/architecture/lit_search_results/for/PRESUMPTION-1270_for.md ; wiki/architecture/lit_search_results/against/PRESUMPTION-1270_against.md
+
+
+REVISE-554: [2026-12-22] Source item: PRESUMPTION-1271 (DISPOSITION-1164)
+  What is at risk: The unattended 04:50 daily publish of the Formal page (DECISION-087; ASSUMPTION-2172).
+  Recommended action (for Tom): (1) Add one gate that compares each theory file's thinker pair with a short list you have checked by hand, and hold on mismatch. (2) Run the seeded-fault test in ASSUMPTION-2172 once. (3) Have the job report what it checked ("builds, parses, count within 10%, attribution"), not that it is safe.
+  Urgency: High
+  Related: ASSUMPTION-2172; DECISION-087; PRESUMPTION-1088 / REVISE-493; PREMISE-091; PREMISE-231; SYSTEMIC-RISK 2026-12-22
+  Status: AWAITING TOM
+  PROVENANCE: Origin: 14b | Chain: [14b -> 15a, 15b -> 15c] | Original item: PRESUMPTION-1271 | Item type: PRESUMPTION (unstated - surfaced by inference) | Transform at this step: Net evaluation and disposition | Current status: REVISION-FLAGGED
+  Results: wiki/architecture/lit_search_results/for/PRESUMPTION-1271_for.md ; wiki/architecture/lit_search_results/against/PRESUMPTION-1271_against.md

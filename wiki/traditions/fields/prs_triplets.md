@@ -138,6 +138,36 @@ PRS-12:
   Confidence: Medium (co-authored position paper; Fields is not first author)
   Evidence: Abstract. Cross-tradition: Levin (lead program), Hawkins, Wolfram.
 
+PRS-13:
+  Label: P13 — No operational certificate of separability
+  Problem: Operational protocols can certify entanglement. Can any certify its absence, i.e. that a shared state is separable and an interaction purely classical?
+  Resource: A purely topological definition of locality (operations act only on one's own boundary, with no background space); LOCC drawn as two bounded agents joined by a quantum and a nominally classical channel through a shared environment.
+  Solution: Theorem 4: no operational protocol certifies separability of shared states. Showing the quantum channel separable relies on assuming the classical channel is, so a protocol's being LOCC is always a stipulation; spatial separation does not help.
+  Date Added: 2026-12-22
+  Source: Fields, Glazebrook & Marciano, 'Operational Protocols Cannot Certify Classicality', Foundations of Physics 57:1 (online 2026-12-10), doi:10.1007/s10701-026-00951-9; PROP-2026-12-19-001
+  Confidence: High (as a theorem within its stated assumptions; the short proof rests on Theorems 1-3, only sketched in this paper)
+  Evidence: Authors' revised manuscript of 2026-06-28, pp. 9-12 (not the Springer version of record, which was not opened).
+
+PRS-14:
+  Label: P14 — A finite observer cannot certify its own separateness
+  Problem: Can a finite observer establish by its own measurements that it is separate from its environment, or that it is one party among several?
+  Resource: The observer-environment boundary as a holographic screen of finitely many qubits, too narrow to measure the joint state beyond it.
+  Solution: Theorems 1-3: no finite system can measure the entanglement entropy of its environment or across its own boundary, so it cannot determine whether it is separate from that environment or show without further assumptions that it is in a multi-agent protocol.
+  Date Added: 2026-12-22
+  Source: Fields, Glazebrook & Marciano, 'Operational Protocols Cannot Certify Classicality', Foundations of Physics 57:1 (online 2026-12-10), doi:10.1007/s10701-026-00951-9; PROP-2026-12-19-001
+  Confidence: Medium (proof sketches only; the full proofs are in earlier papers not read)
+  Evidence: Same manuscript, pp. 7-9.
+
+PRS-15:
+  Label: P15 — Classicality as pragmatic stipulation
+  Problem: If classicality cannot be certified from inside, what is its status?
+  Resource: The no-go results read through Bohr and Quine.
+  Solution: Separability, decoherence, classical communication, classical memory and conditional independence are pragmatic stipulations; the question becomes how some states can function, in some contexts, as classical memories.
+  Date Added: 2026-12-22
+  Source: Fields, Glazebrook & Marciano, 'Operational Protocols Cannot Certify Classicality', Foundations of Physics 57:1 (online 2026-12-10), doi:10.1007/s10701-026-00951-9; PROP-2026-12-19-001
+  Confidence: Speculative (the authors' interpretation, not a further theorem; they grant classicality might be objective from a global, non-operational view)
+  Evidence: Same manuscript, Section 5 and Conclusion, pp. 12-13. Cross-tradition: Friston, Carroll, MacIntyre (CROSS-202).
+
 ---
 
-*Total PRS triplets: 12*
+*Total PRS triplets: 15*

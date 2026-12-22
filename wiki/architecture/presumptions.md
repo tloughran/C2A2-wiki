@@ -27538,3 +27538,125 @@ PRESUMPTION-1267:
     Current status: UNTESTED
 
 *2026-11-30 14b (local pass): PRESUMPTION-1264 (epistemic, Medium), 1265 (structural, High), 1266 (methodological, Medium), 1267 (scaling, Low). Checked against 14a 2167-2169 (1265 extends 2168 to durability; 1264/1266 sit beneath 2167). All second-hand. Not re-surfaced: double-firing (PRESUMPTION-1196 family), deliverable-triggered handoff candidate from the 11-29 Chat plan (still a Chat-only scrape; not registered). Max PRESUMPTION-1267.*
+
+PRESUMPTION-1268:
+  Date surfaced: 2026-12-21
+  Statement: [inferred] More lines on the Formal Map are taken to mean a more complete integration of the traditions. A missing line reads as work not yet done, not as a finding that two traditions do not meet. Is a sparse ring a deficit, or could it be the right answer?
+  Evidence it was operative: Tom's "only about half of the interconnections are made" and the reply counting "missing" pairs. Counter-evidence in the same session: for Levin-MacIntyre, "No line is the right answer."
+  Why it was unstated: culturally embedded
+  Type: normative
+  Related decisions: ASSUMPTION-2171; cf. the 14b definition's own example, "cross-tradition connections are good"
+  Testability: testable via literature
+  Risk if wrong: Medium: effort flows to drawing lines; real non-contact between traditions goes unrecorded.
+  Confidence: high
+  Status: UNTESTED
+  Provenance:
+    Origin: 14b
+    Chain: [14b]
+    Original item: PRESUMPTION-1268
+    Item type: PRESUMPTION (unstated — surfaced by inference)
+    Transform at each step:
+      14b: Inferred from claude.ai session "C2A2 Formal GitHub links" (chat/88d61c77), read 2026-12-21 ~23:35 EST in Claude in Chrome (PRIMARY transcript; collapsed tool steps not read)
+    Current status: UNTESTED
+
+PRESUMPTION-1269:
+  Date surfaced: 2026-12-21
+  Statement: [inferred] Triplets drafted to fill empty Formal rows are presumed to give those rows a source. The propositions and the new triplets both derive from the same December rulings, so once linked they would restate one origin twice. Does a filled row then still mean what the page header says, first principles "tied to the PRS triplets they compress"?
+  Evidence it was operative: The reason given for drafting first was that "25 of the 33 empty rows are your own propositions"; the plan is to "link the new triplets to your empty rows" after approval. The cards cite the theory repo as source.
+  Why it was unstated: oversight (coverage was the visible gap)
+  Type: epistemic
+  Related decisions: ASSUMPTION-2173; ASSUMPTION-2175; OPEN-312; cf. PRESUMPTION-1266 (independence)
+  Testability: testable via literature
+  Risk if wrong: High: matched-row counts would overstate independent support for Loughran propositions.
+  Confidence: high
+  Status: UNTESTED
+  Provenance:
+    Origin: 14b
+    Chain: [14b]
+    Original item: PRESUMPTION-1269
+    Item type: PRESUMPTION (unstated — surfaced by inference)
+    Transform at each step:
+      14b: Inferred from claude.ai session "Formal-site handoff and matching" (chat/a805bbbc), read 2026-12-21 ~23:35 EST in Claude in Chrome (PRIMARY transcript; collapsed tool steps not read)
+    Current status: UNTESTED
+
+PRESUMPTION-1270:
+  Date surfaced: 2026-12-21
+  Statement: [inferred] One rater, Claude, is presumed adequate for deciding which triplets state or contest a proposition. The same assistant line wrote the links-map rows and the matching rule. Correction after publication ("tell me which. It's a one-line fix") is presumed to be an equal substitute for a second reading.
+  Evidence it was operative: 24 matches were pushed after Claude noted Tom had not reviewed them. Same-day self-corrections (18 to 16 pairs; the Levin-MacIntyre "fault" withdrawn) show the error rate is not zero.
+  Why it was unstated: obvious to participants (solo-plus-assistant workflow)
+  Type: methodological
+  Related decisions: ASSUMPTION-2173; PRESUMPTION-1266
+  Testability: testable via literature
+  Risk if wrong: Medium: mismatches publish as formal-to-narrative evidence.
+  Confidence: high
+  Status: UNTESTED
+  Provenance:
+    Origin: 14b
+    Chain: [14b]
+    Original item: PRESUMPTION-1270
+    Item type: PRESUMPTION (unstated — surfaced by inference)
+    Transform at each step:
+      14b: Inferred from claude.ai session "Formal-site handoff and matching" (chat/a805bbbc), read 2026-12-21 ~23:35 EST in Claude in Chrome (PRIMARY transcript; collapsed tool steps not read)
+    Current status: UNTESTED
+
+PRESUMPTION-1271:
+  Date surfaced: 2026-12-21
+  Statement: [inferred] Passing form checks (builds, parses, proposition count within 10%) is presumed to mean the page is right. Would these gates notice a page that is complete and wrong?
+  Evidence it was operative: "Can we publish now, safely?" was answered with "The job carries its own safety checks". The attribution bug found that day put two files on the wrong thinker pairs, and none of the gates listed in the session tests attribution. (Line drift is covered, by the hold rule.)
+  Why it was unstated: too foundational to notice
+  Type: structural
+  Related decisions: ASSUMPTION-2172; DECISION-087; extends PRESUMPTION-1088 (structural checks as proxy for a semantic re-read)
+  Testability: testable via literature
+  Risk if wrong: Medium: meaning-level errors publish daily under a green health check.
+  Confidence: high
+  Status: UNTESTED
+  Provenance:
+    Origin: 14b
+    Chain: [14b]
+    Original item: PRESUMPTION-1271
+    Item type: PRESUMPTION (unstated — surfaced by inference)
+    Transform at each step:
+      14b: Inferred from claude.ai session "C2A2 Formal GitHub links" (chat/88d61c77), read 2026-12-21 ~23:35 EST in Claude in Chrome (PRIMARY transcript; collapsed tool steps not read)
+    Current status: UNTESTED
+
+PRESUMPTION-1272:
+  Date surfaced: 2026-12-21
+  Statement: [inferred] Publication is presumed to be cheap and reversible, so it is the default and review comes after. Is "pending" still a gate on publication when pending drafts go public by themselves at about 05:45?
+  Evidence it was operative: Drafts "will be public before you've approved them" unless Tom objects the same night; opening the repo, HANDOFF.md included, was handled as a broken-link fix; unreviewed matching was no bar to pushing.
+  Why it was unstated: culturally embedded (open-source habit)
+  Type: normative
+  Related decisions: ASSUMPTION-2170; ASSUMPTION-2175; DECISION-086; OPEN-313
+  Testability: testable empirically (in-house); partly a value commitment
+  Risk if wrong: Medium: words framed by Claude circulate under Tom's name before he has read them; candour of working notes may change.
+  Confidence: high
+  Status: UNTESTED
+  Provenance:
+    Origin: 14b
+    Chain: [14b]
+    Original item: PRESUMPTION-1272
+    Item type: PRESUMPTION (unstated — surfaced by inference)
+    Transform at each step:
+      14b: Inferred from claude.ai session "Formal-site handoff and matching" (chat/a805bbbc), read 2026-12-21 ~23:35 EST in Claude in Chrome (PRIMARY transcript; collapsed tool steps not read)
+    Current status: UNTESTED
+
+PRESUMPTION-1273:
+  Date surfaced: 2026-12-21
+  Statement: [inferred] A limitation written as a comment in a theory header is presumed to reach the people who read the axiom. Do Formal-tab readers of LV6 see it?
+  Evidence it was operative: The remedy for a known gap was "comment only. No axiom, definition or check changed"; no reader-facing surface was discussed in the text read. Partial check by this pass: in the data behind formal.html (built 17:56), LV6's own entry does not carry the Limitation, but it lists PRS-184 as a qualifying triplet, and the History view's commit message states the limit. Rendered page not opened.
+  Why it was unstated: oversight
+  Type: epistemic
+  Related decisions: ASSUMPTION-2174; DECISION-088
+  Testability: testable empirically (in-house)
+  Risk if wrong: Low: readers may take LV6 as Levin's whole account of how collectives fail.
+  Confidence: medium (speculative on readers)
+  Status: UNTESTED
+  Provenance:
+    Origin: 14b
+    Chain: [14b]
+    Original item: PRESUMPTION-1273
+    Item type: PRESUMPTION (unstated — surfaced by inference)
+    Transform at each step:
+      14b: Inferred from claude.ai session "Resume C2A2 formal handoff" (chat/cc790d18), read 2026-12-21 ~23:35 EST in Claude in Chrome (PRIMARY transcript; collapsed tool steps not read)
+    Current status: UNTESTED
+
+*2026-12-21 14b (cloud pass): PRESUMPTION-1268 to -1273 (6). Checked against 14a 2170-2175. Max PRESUMPTION-1273.*

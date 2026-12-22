@@ -1002,7 +1002,25 @@ PRS-110:
   Confidence: Speculative (Emerj RSS summary only)
   Evidence: Emerj description: "why coarse, outcome-driven objectives often outperform overly rigid design in machine learning".
 
-*Total PRS triplets: 110*
+PRS-111:
+  Problem: Can mind arise from non-mind, as any computational foundation seems to require?
+  Resource: Wolfram's own cellular-automaton record: simple rules produced complexity he had judged impossible.
+  Solution: The intuition that complex outcomes need complex ingredients is empirically refuted for complexity, and Wolfram extends that refutation, defeasibly, to the emergence of mind.
+  Date Added: 2026-12-22
+  Source: 'Consciousness vs The Ruliad', Wolfram and Hoffman, Theories of Everything with Curt Jaimungal (2024-06-26, backlog); PROP-2026-12-19-002
+  Confidence: Medium (the step from complexity to consciousness is asserted, and Hoffman disputes exactly that step)
+  Evidence: Reply to Hoffman's no-emergence argument; read from a third-party transcript, quotes not checked against the audio.
+
+PRS-112:
+  Problem: How does Hoffman's formalism of conscious agents as Markov kernels relate to the ruliad?
+  Resource: The principle of computational equivalence; the ruliad as the limit of all rules.
+  Solution: Containment, not identity: conscious-agent networks can be computation-universal but are a subset of the ruliad. Fundamental probability is rejected, since chance would have to come from outside the system.
+  Date Added: 2026-12-22
+  Source: 'Consciousness vs The Ruliad', Wolfram and Hoffman, Theories of Everything with Curt Jaimungal (2024-06-26, backlog); PROP-2026-12-19-002
+  Confidence: Medium (clearly stated, no formal construction given; Hoffman does not concede it)
+  Evidence: Late-debate exchange; same transcript caveat. Partial answer to Active Research Question 9 (CROSS-203).
+
+*Total PRS triplets: 112*
 ## Agentic Calls
 *Added by Sewing Agent on 2026-06-07*
 

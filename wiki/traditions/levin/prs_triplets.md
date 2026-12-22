@@ -1694,7 +1694,34 @@ PRS-187:
   Confidence: Medium
   Evidence: The paper frames cancer survival principles as design principles transferable across software and hardware.
 
-*Total PRS triplets: 187*
+PRS-188:
+  Problem: Is computation an intrinsic property of a physical system, or does it depend on who is reading it?
+  Resource: Polycomputing in an evolved granular metamaterial: the same vibration events read from 256 observer perspectives.
+  Solution: One substrate implements many gates at once: 64 readings match the gates that were selected for and 192 are unselected 'spandrel' gates, so computation is observer-relative and over-supplied by the physics.
+  Date Added: 2026-12-22
+  Source: Levin & Bongard, 'It Doesn't Take Much: Latent Computation and Basal Cognition in Minimal Systems', Preprints.org (2026-12-14, not peer-reviewed), doi:10.20944/preprints202612.1381.v1; PROP-2026-12-21-001
+  Confidence: High (as the essay's reported result; preprint, not peer-reviewed)
+  Evidence: The essay's metamaterial analysis, 64 matching vs 192 spandrel readings (CROSS-206).
+
+PRS-189:
+  Problem: How can coordination be measured in a novel living construct whose goals are unknown?
+  Resource: Directed-information analysis of calcium imaging in a motile frog-skin organoid, with surrogate controls, compared with brain-region pairs.
+  Solution: A first quantitative baseline for an aneural collective (2.8% of cell pairs vs 78% of brain-region pairs), making integration a measured quantity instead of a yes/no attribution.
+  Date Added: 2026-12-22
+  Source: Levin & Bongard, 'It Doesn't Take Much: Latent Computation and Basal Cognition in Minimal Systems', Preprints.org (2026-12-14, not peer-reviewed), doi:10.20944/preprints202612.1381.v1; PROP-2026-12-21-001
+  Confidence: Medium (the authors state the organoid's goals are unknown)
+  Evidence: Organoid information-flow comparison in the essay.
+
+PRS-190:
+  Problem: Why do evolved and trained systems so often meet their objectives in unintended ways ('perverse instantiation')?
+  Resource: Eight candidate explanations, including proxy failure and a wrong observer vantage point, plus a specification-vs-steering distinction.
+  Solution: Unintended solutions are evidence of latent competencies the engineer did not specify, which argues for steering agential material over fully specifying it.
+  Date Added: 2026-12-22
+  Source: Levin & Bongard, 'It Doesn't Take Much: Latent Computation and Basal Cognition in Minimal Systems', Preprints.org (2026-12-14, not peer-reviewed), doi:10.20944/preprints202612.1381.v1; PROP-2026-12-21-001
+  Confidence: Medium
+  Evidence: The essay's discussion of perverse instantiation and two traditions of engineering.
+
+*Total PRS triplets: 190*
 ## Agentic Calls
 *Added by Sewing Agent on 2026-05-18*
 

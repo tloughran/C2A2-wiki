@@ -1221,4 +1221,22 @@ PRS-132:
   Confidence: Speculative (doctrinally contested; Wright's covenant reading would push back; see CROSS-194)
   Evidence: Single paragraph in the meditation; consistent with The Universal Christ (2019).
 
-*Total PRS triplets: 132*
+PRS-133:
+  Problem: In what sense is a sacred story true if it need not be a factual record?
+  Resource: Rohr's criterion that myths are true because they work: true in general rather than in particular, and judged by whether they heal and orient.
+  Solution: Sacred narrative truth is pragmatic and participatory, validated by its effects on persons and communities, on a different axis from historical reference.
+  Date Added: 2026-12-22
+  Source: Stories Work in the Unconscious (CAC Daily Meditation, 2026-12-18; adapted from Falling Upward, rev. ed. 2024, pp. xxiv-xxvi); PROP-2026-12-20-001
+  Confidence: Medium (clear in the source; philosophically contestable; older book text, not new writing)
+  Evidence: Direct statements in the meditation. Pairs with PRS-131; the truth-criterion is what separates Rohr from Wright (CROSS-204).
+
+PRS-134:
+  Problem: What separates a life-giving sacred story from a destructive ideology, since both organize a people around a narrative?
+  Resource: Rohr's contrast between myth that holds paradox and keeps the soul an open system, and ideology that offers a watertight explanation and refuses critique.
+  Solution: Openness is the test: a healthy tradition-narrative keeps admitting the unexplainable and keeps critique alive inside itself; a pathological one closes.
+  Date Added: 2026-12-22
+  Source: Stories Work in the Unconscious (CAC Daily Meditation, 2026-12-18; adapted from Falling Upward, rev. ed. 2024, pp. xxiv-xxvi); PROP-2026-12-20-001
+  Confidence: Medium
+  Evidence: The meditation's list of modern ideologies and its 'open system' phrase. Candidate C2A2 tradition-health criterion (CROSS-205).
+
+*Total PRS triplets: 134*

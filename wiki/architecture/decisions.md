@@ -1559,3 +1559,51 @@ DECISION-085:
     Transform at each step:
       14a: Recorded from the addendum's 'Done today' section. [stated]
     Current status: ADOPTED
+
+
+DECISION-086:
+  Date: 2026-12-21 (attended; primary transcript)
+  Title: C2A2-Formal repository made public
+  Decision: Tom chose option 1 of 3 ("I'll do 1...brb"; "now public") over mirroring the theory files or dropping the links.
+  Status: ADOPTED, executed
+  Related: ASSUMPTION-2170; PRESUMPTION-1272
+  Provenance:
+    Origin: 14a
+    Chain: [14a]
+    Original item: DECISION-086
+    Item type: DECISION
+    Transform at each step:
+      14a: Recorded from Tom's replies in claude.ai session "C2A2 Formal GitHub links" (chat/88d61c77), read 2026-12-21 ~23:35 EST in Claude in Chrome (PRIMARY transcript; collapsed tool steps not read). [stated]
+    Current status: ADOPTED
+
+
+DECISION-087:
+  Date: 2026-12-21 (attended; primary transcript)
+  Title: Formal tab may publish unattended
+  Decision: Tom approved ("yes to 2") a carve-out in CLAUDE.md letting a scripted job push wiki/formal.html daily at 04:50, subject to its gates. Tom ran the install; the first publish of a change through the scheduler was reported at 17:56.
+  Status: ADOPTED, executed
+  Related: ASSUMPTION-2172; PRESUMPTION-1271
+  Provenance:
+    Origin: 14a
+    Chain: [14a]
+    Original item: DECISION-087
+    Item type: DECISION
+    Transform at each step:
+      14a: Recorded from Tom's replies in claude.ai session "C2A2 Formal GitHub links" (chat/88d61c77), read 2026-12-21 ~23:35 EST in Claude in Chrome (PRIMARY transcript; collapsed tool steps not read). [stated]
+    Current status: ADOPTED
+
+
+DECISION-088:
+  Date: 2026-12-21 (attended; primary transcript)
+  Title: Levin LV6: Limitation comment only
+  Decision: "yes to comment as worded": record that LV6 covers one failure mode (decoupling); no axiom. Goal-content disorders wait for the "time in Levin" build.
+  Status: ADOPTED, executed (2ffc167, pushed)
+  Related: ASSUMPTION-2174; PRESUMPTION-1273
+  Provenance:
+    Origin: 14a
+    Chain: [14a]
+    Original item: DECISION-088
+    Item type: DECISION
+    Transform at each step:
+      14a: Recorded from Tom's replies in claude.ai session "Resume C2A2 formal handoff" (chat/cc790d18), read 2026-12-21 ~23:35 EST in Claude in Chrome (PRIMARY transcript; collapsed tool steps not read). [stated]
+    Current status: ADOPTED

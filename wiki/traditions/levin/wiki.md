@@ -310,3 +310,13 @@ Open question: is the 'server' behind the thin client mind-like (idealism: Kastr
 **Open:**
 - [PRS-186, Speculative] Oncomorphic computing as a design regime for resilient decentralized agents (CROSS-196).
 
+## Ingestion — 2026-12-22 (approved via [C2A2-review-decision] 2026-12-21)
+
+- PROP-2026-12-21-001 (`2026-12-21_levin_it-doesnt-take-much-latent-computation-minimal-systems.md`) -> PRS-188..PRS-190 (preprint, not peer-reviewed)
+
+**Advanced:**
+- [PRS-188, High] Spandrel gates: a counted case of one substrate computing many things for different readers.
+- [PRS-189, Medium] A first coordination baseline for an aneural collective.
+
+**Open:**
+- [PRS-190, Medium] Steering vs specifying: when is an unintended solution a latent competence, and when only a badly chosen proxy?

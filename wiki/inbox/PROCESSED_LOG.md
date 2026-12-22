@@ -2920,3 +2920,19 @@ No decision email in range (newest 1a28a50fc62227cf for 2026-12-18 already appli
 Phase 2: Levin (PROP-2026-12-21-001) and Friston (-002) carded by Monday specialists; 10 traditions searched by orchestrator, 0 proposals. Pending: 7 -> review/2026-12-21_review.html (opened). Gmail draft r-6790823357934449491. 5.5 parser triplets=1349 vs status-line 1337 (same 12 gap). 5.6 2293 signals / 93 pairs / span to 2026-12-18, stale_days 3. Phase 6: no git.
 
 2026-12-21 duplicate firing (~04:37): the primary 2026-12-21 run had finished at 04:36:53 (review page 04:36:15, master/PROCESSED_LOG 04:36:53). Quiet window confirmed 04:37:42-04:38:42 (no files moved). No pipeline writes: Gmail search found no [C2A2-review-decision] email (unread or last 2 days); pending 7; review_log.html address-clean (0 matches). No Phase 2 re-search, no second Gmail draft, no review page reopen, no 5.5/5.6 rerun. Phase 6: no git.
+
+### 2026-12-22 orchestrator run (Tuesday)
+Decision email 1a299c3742ae04da ([C2A2-review-decision] 2026-12-21, was UNREAD, now marked read) applied: 7 APPROVE. No card has a `prop_id:` line; all located by the filename-date fallback (unique proposal_id match). Moved to approved/, copied to inbox/; archive review/archive/2026-12-22_decisions.md; email stored in provenance/decision_emails.json (41 emails); review/2026-12-21_review.html retired to review/_trash.
+Ingested:
+- 2026-12-19_fields_operational-protocols-cannot-certify-classicality.md / PROP-2026-12-19-001 -> fields PRS-13..PRS-15
+- 2026-12-19_wolfram_toe-consciousness-vs-ruliad-hoffman-debate.md / PROP-2026-12-19-002 -> wolfram PRS-111, PRS-112 (CANDIDATE-01 already in wiki; CANDIDATE-04 carried as CROSS-203)
+- 2026-12-20_rohr_stories-work-in-the-unconscious-myth-true-because-it-works.md / PROP-2026-12-20-001 -> rohr PRS-133, PRS-134 (CANDIDATE-3 held)
+- 2026-12-20_rohr_2027-theme-forgiving-reality.md / PROP-2026-12-20-002 -> 0 triplets (tracking record; theme noted in rohr wiki.md)
+- 2026-12-20_wright_ask-ntw-dec20-angels-blood-forgiveness-assisted-dying.md / PROP-2026-12-20-003 -> 0 triplets (episode description only; held as open questions)
+- 2026-12-21_friston_really-dark-room-cult-of-one.md / PROP-2026-12-21-002 -> friston PRS-107 (abstract only; CANDIDATE-02 held)
+- 2026-12-21_levin_it-doesnt-take-much-latent-computation-minimal-systems.md / PROP-2026-12-21-001 -> levin PRS-188..PRS-190
+Total new triplets: 11.
+Cross/flags: CROSS-202..206; FINDING-133, FINDING-134 (not escalated). Legacy unlogged backlog left under standing deferral.
+Phase 2: Hawkins (PROP-2026-12-22-001, -002) and Hoffman (-003) carded by Tuesday specialists; 10 traditions searched by orchestrator, 1 proposal (PROP-2026-12-22-004, Carroll 'Holiday Message 2026', 2026-12-21). Pending: 10 (incl. 6 Loughran C2A2 Formal cards of 12-21, not yet decided) -> review/2026-12-22_review.html (opened). Gmail draft r-1054445052501904286. 5.5 parser triplets=1360 vs status-line 1348 (same 12 gap). 5.6 2326 signals / 100 pairs / span to 2026-12-21, stale_days 1. Phase 6: no git.
+
+2026-12-22 duplicate firing (~04:36): the primary 2026-12-22 run was mid-flight (decisions archive 04:35:55) and finished at 04:39:21 (review page 04:38:40, 5.5/5.6 04:38:44, master/PROCESSED_LOG 04:39:21). Quiet window confirmed 04:39:21-04:47+ (no files moved). No pipeline writes: Gmail [C2A2-review-decision] is:unread returned none after the primary applied 1a299c3742ae04da; pending 10; review_log.html address-clean (0 matches); level2 meta 2326 signals / 100 pairs / span to 2026-12-21, stale_days 1. No Phase 2 re-search, no second Gmail draft, no review page reopen, no 5.5/5.6 rerun. Phase 6: no git.

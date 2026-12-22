@@ -970,7 +970,16 @@ PRS-106:
   Confidence: Medium (card caveat carried: details from the associated UCL thesis, not yet verified against the v3 preprint)
   Evidence: Sampling predicted by both state (within-subject) and trait (between-subject) worry, per the thesis.
 
-*Total PRS triplets: 106*
+PRS-107:
+  Problem: The dark-room problem: if agents minimise surprise, what keeps them from settling into states of zero novelty?
+  Resource: Belief-confirming (sycophantic) AI chatbots as artificial social environments that validate without challenge.
+  Solution: The dark room is not ruled out in principle. Other minds normally prevent it by supplying corrective friction, and it can be built artificially once that friction is removed.
+  Date Added: 2026-12-22
+  Source: Frith & Friston, 'The Really Dark Room (a cult of one)', SocArXiv preprint (2026-12-18), doi:10.31235/osf.io/z3xq5; PROP-2026-12-21-002
+  Confidence: Medium (abstract only)
+  Evidence: Preprint abstract. Cross-tradition: C2A2 core, McGilchrist, Fredrickson (CROSS-205).
+
+*Total PRS triplets: 107*
 ## Agentic Calls
 *Added by Sewing Agent on 2026-06-07*
 

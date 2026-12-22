@@ -245,3 +245,11 @@ Open questions (approved, no triplet minted because the card Solutions read 'to 
 - Can microchurches of the like-minded replace Sunday worship, and what is lost if the church stops meeting difference at one table? (question 2; Stump corporate-persons pairing)
 - Are other traditions (e.g. Buddhism) genuine paths to God, or signposts toward a unique event? (question 3; the network's first direct anchor on Wright and religious pluralism; WATCH against Rohr PRS-132, CROSS-194)
 
+## Ingestion — 2026-12-22 (approved via [C2A2-review-decision] 2026-12-21)
+
+- PROP-2026-12-20-003 (`2026-12-20_wright_ask-ntw-dec20-angels-blood-forgiveness-assisted-dying.md`) -> **0 triplets minted.** Only the episode description was read; the card itself recommends waiting for the audio. Approved, but held as open questions under the prior-run convention (cf. 2026-12-10, 2026-12-16).
+
+**Held as open questions, not minted (audio/transcript needed):**
+- Does Hebrews 9:22 commit Christians to a transactional account of atonement, or is blood about cleansing so that God can dwell with his people? (the second reading is Wright's in *The Day the Revolution Began*, 2016; whether he states it here is unverified; possible Stump/Rohr convergence)
+- On what ground can a Christian resist assisted dying without dismissing suffering?
+- Should reported appearances of angels today be taken seriously, and on what test?

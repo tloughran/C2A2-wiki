@@ -26294,3 +26294,17 @@ STALE-MONITOR-FLAG:
 - 730: stable / stable, no new sources (no search or in-house log since 12-01). All other monitored items: unchanged, no new sources. 688: expired, unclosed. 699: trigger past, unactioned.
 
 **Run summary:** 0 re-triggers (all due items already hold unconsumed blocks); 0 premise re-checks (monthly not due); process-level STALE flag stands (sixth run); 688/699 still owed by 15c; MONITOR-001..344 not re-verified. Budget: over the 4k/30k guideline (register size), as in prior runs.
+
+
+MONITOR-731:
+  Date: 2026-12-22
+  Source item: ASSUMPTION-2174 (DISPOSITION-1160)
+  Item type: ASSUMPTION (stated)
+  Priority: Medium
+  Disposition basis: 15a PARTIALLY-SUPPORTED (Moderate, preliminary); 15b PARTIALLY-CHALLENGED (Moderate, preliminary). The core point (error needs a standard) is well supported across rival accounts. The challenge narrows it: the standard need not be a goal or involve time, and Levin's published work has materials the file is said to lack.
+  What would change the disposition: (-> INCORPORATE, narrowed to "attributing error needs a reference standard; this file declares none") the comment is confirmed to name the file, not Levin; (-> REVISE) PRS-184 turns out to concern goal scope, or a time-free axiom expresses it.
+  Owed check: In-house: read the LV6 Limitation wording and PRS-184 side by side; try a scope-comparison axiom in a scratch copy.
+  Monitoring cadence: Weekly (default); first check due 2026-12-29
+  Related: DECISION-088; PRESUMPTION-1273; PRS-184
+  PROVENANCE: Origin: 14a | Chain: [14a -> 15a, 15b -> 15c] | Original item: ASSUMPTION-2174 | Item type: ASSUMPTION (stated) | Transform at this step: Net evaluation and disposition | Current status: MONITORING
+  Results: wiki/architecture/lit_search_results/for/ASSUMPTION-2174_for.md ; wiki/architecture/lit_search_results/against/ASSUMPTION-2174_against.md

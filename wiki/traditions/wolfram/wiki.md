@@ -32,7 +32,7 @@ Wolfram's computational irreducibility is philosophically significant for the pr
 6. What is the relationship between hypergraph rewriting and Friston's free energy minimization?
 7. Is a bug the software analogue of surprise / free energy, and is debugging a form of active inference over a program's rulial neighbourhood? *(added 2026-08-09, PROP-2026-07-25-001)*
 8. If reliability is bought only by confining a system to computationally reducible regions, where does biological robustness come from — Levin's systems error-correct toward bioelectric setpoints without giving up reach. *(added 2026-08-09, PROP-2026-07-25-001)*
-9. Is Wolfram's input-compressing observer the *same object* as Hoffman's conscious agent — is the "single slow thread" the codomain of Hoffman's decision kernel, and the "enormous input" his perception space? If yes, CROSS-021/CROSS-026 stop being analogies. *(added 2026-08-09, PROP-2026-08-01-001)*
+9. Is Wolfram's input-compressing observer the *same object* as Hoffman's conscious agent — is the "single slow thread" the codomain of Hoffman's decision kernel, and the "enormous input" his perception space? If yes, CROSS-021/CROSS-026 stop being analogies. *(added 2026-08-09, PROP-2026-08-01-001)* **PARTIALLY ANSWERED (2026-12-22):** by the principals, in the 2024 TOE debate: containment, not identity (Wolfram); the same structure under another name (Hoffman). See PRS-112, CROSS-203.
 10. Does rulial proximity supply a formal model of tradition boundaries — a tradition as a cluster of observers at nearby rulial locations — and therefore of what inter-tradition dialogue must overcome? *(added 2026-08-09, PROP-2026-08-01-001)*
 11. Can the plurality account of objective reality be made to bite on anything measurable? The night-sky analogy predicts that observers widely separated in branchial space fail to agree on an objective world; is any version of that testable? *(added 2026-08-09, PROP-2026-08-01-001)*
 12. Does computational adequacy of *description* entail ontological completeness? McGilchrist's challenge concedes the ruliad's descriptive reach and denies only that description exhausts what there is — a distinct debt from Carroll's missing prediction (Question 5), and one that producing a prediction would not discharge. *(added 2026-08-10, PROP-2026-08-05-002)*
@@ -266,3 +266,12 @@ Ingested 3 triplet(s): PRS-92, PRS-93, PRS-94. See prs_triplets.md. Confidence l
 - [PRS-109, Medium-Speculative] Moral concepts may be local to the human observer. Sharpest Wolfram-side rival to Stump's realism about the good (CROSS-192).
 - [PRS-110, Speculative] Coarse outcome-level objectives for governing irreducible AI.
 
+## Ingestion — 2026-12-22 (approved via [C2A2-review-decision] 2026-12-21)
+
+- PROP-2026-12-19-002 (`2026-12-19_wolfram_toe-consciousness-vs-ruliad-hoffman-debate.md`) -> PRS-111, PRS-112 (2024 recording, backlog; third-party transcript, quotes not checked against the audio)
+
+**Held, not minted:** CANDIDATE-01 (two observer assumptions) restates Observer Theory already in this wiki; CANDIDATE-04 (telling substantive disagreement from vocabulary) is the proposer's method reading, carried in CROSS-203.
+
+**Open:**
+- Active Research Question 9, partially answered by the principals (PRS-112): containment on Wolfram's side, sameness under another name on Hoffman's. No formal construction exists on either side.
+- [PRS-111, Medium] Does refuting "complexity needs complex ingredients" carry over to consciousness?

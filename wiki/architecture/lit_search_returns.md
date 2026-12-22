@@ -53693,3 +53693,199 @@ SYSTEMIC-RISK-FLAG (2026-12-01, 15b):
   Risk level: Medium
   Recommendation: For any outside-model review, include at least one non-Claude primary input and a named human judge; count Claude/Codex agreement as one vote.
 EVIDENCE-QUALITY NOTE (2026-12-01): all searches PRELIMINARY (6 web searches, titles only, no fetches). Polanyi, Collins, Szulanski, Cowan-David-Foray, Nonaka-Takeuchi, Ladha are background recall, not re-read. Findings attributed to Si et al. 2024/2025 and Kim et al. 2025 are from recall; only titles were seen this run. Both items registered second-hand by 14b. 15a/15b independence procedural only. No NOVELTY flags.
+
+
+## 2026-12-22 (cloud-lit-2026-12-22): ASSUMPTION-2174, PRESUMPTION-1268, PRESUMPTION-1269, PRESUMPTION-1270, PRESUMPTION-1271
+
+RETURN-TO-14a:
+  Date: 2026-12-22
+  Original item: ASSUMPTION-2174
+  Search direction: FOR (supportive)
+  Result: PARTIALLY-SUPPORTED
+  Strength: Moderate
+  Key source: Hill et al. 2025
+  Summary: Accounts that disagree about where norms come from (selection, organisation, action) agree that calling a goal-directed system mistaken presupposes some standard to be mistaken against. That supports the first half of the claim. Time gets partial support: timeliness is one norm among several, and rewriting a set point is a change over time by definition.
+  Full results: wiki/architecture/lit_search_results/for/ASSUMPTION-2174_for.md
+  PROVENANCE: Origin: 14a | Chain: [14a -> 15a] | Original item: ASSUMPTION-2174 | Item type: ASSUMPTION (stated) | Transform: Searched for supporting literature | Current status: PARTIALLY-SUPPORTED
+
+RETURN-TO-14b:
+  Date: 2026-12-22
+  Original item: PRESUMPTION-1268
+  Search direction: FOR (supportive)
+  Result: PARTIALLY-SUPPORTED
+  Strength: Moderate
+  Key source: Nickel et al. (arXiv 1503.00759)
+  Summary: Knowledge-graph practice supports not reading an absent line as a negative finding, and expecting a young, hand-built graph to be incomplete. That makes "work may remain here" a reasonable default for pairs nobody has examined.
+  Full results: wiki/architecture/lit_search_results/for/PRESUMPTION-1268_for.md
+  PROVENANCE: Origin: 14b | Chain: [14b -> 15a] | Original item: PRESUMPTION-1268 | Item type: PRESUMPTION (unstated - surfaced by inference) | Transform: Searched for supporting literature | Current status: PARTIALLY-SUPPORTED
+
+RETURN-TO-14b:
+  Date: 2026-12-22
+  Original item: PRESUMPTION-1269
+  Search direction: FOR (supportive)
+  Result: PARTIALLY-SUPPORTED
+  Strength: Weak
+  Key source: Tanasoca 2019 (exceptions)
+  Summary: Linking a proposition to a quoted record of where it came from is sound documentation: it tells a reader the origin. If Tom reassesses a claim when he approves its triplet, that approval may add a little. No source found supports counting such a link as evidence for the proposition.
+  Full results: wiki/architecture/lit_search_results/for/PRESUMPTION-1269_for.md
+  PROVENANCE: Origin: 14b | Chain: [14b -> 15a] | Original item: PRESUMPTION-1269 | Item type: PRESUMPTION (unstated - surfaced by inference) | Transform: Searched for supporting literature | Current status: PARTIALLY-SUPPORTED
+
+RETURN-TO-14b:
+  Date: 2026-12-22
+  Original item: PRESUMPTION-1270
+  Search direction: FOR (supportive)
+  Result: PARTIALLY-SUPPORTED
+  Strength: Weak-to-Moderate
+  Key source: arXiv 2604.00944
+  Summary: LLMs can match human raters on some support-judgment tasks, so using Claude for a first pass is reasonable. In these studies agreement was measured against humans, and one used single-rater labelling only after an overlap check.
+  Full results: wiki/architecture/lit_search_results/for/PRESUMPTION-1270_for.md
+  PROVENANCE: Origin: 14b | Chain: [14b -> 15a] | Original item: PRESUMPTION-1270 | Item type: PRESUMPTION (unstated - surfaced by inference) | Transform: Searched for supporting literature | Current status: PARTIALLY-SUPPORTED
+
+RETURN-TO-14b:
+  Date: 2026-12-22
+  Original item: PRESUMPTION-1271
+  Search direction: FOR (supportive)
+  Result: PARTIALLY-SUPPORTED
+  Strength: Weak-to-Moderate
+  Key source: Ojedapo 2026 (structural half)
+  Summary: Build, parse and volume gates are worthwhile and catch structural breakage well. They support the claim that the page is intact.
+  Full results: wiki/architecture/lit_search_results/for/PRESUMPTION-1271_for.md
+  PROVENANCE: Origin: 14b | Chain: [14b -> 15a] | Original item: PRESUMPTION-1271 | Item type: PRESUMPTION (unstated - surfaced by inference) | Transform: Searched for supporting literature | Current status: PARTIALLY-SUPPORTED
+
+RETURN-TO-14a:
+  Date: 2026-12-22
+  Original item: ASSUMPTION-2174
+  Search direction: AGAINST (disconfirmatory)
+  Result: PARTIALLY-CHALLENGED
+  Strength: Moderate
+  Key source: Conley 2023; Levin 2019
+  Specific risk: If the comment reads as a limit of Levin rather than of the formalisation, readers get a false picture of the tradition, and the build may wait on "time" when a time-free scale-shrinkage axiom was available.
+  Summary: Two limits. First, the reference standard need not be a "right goal" and need not involve time: a privileged capacity is enough on Conley's account (he leaves open how to choose it). Second, the gap belongs to the FILE, not to Levin: his published account has set points, an optimum and temporal extent, and it handles cancer by scale of goal rather than wrongness of goal.
+  Steelman: Levin's own cancer case is not a system with the wrong goal; it is a cell pursuing an ordinary goal at too small a scale. That can be stated by comparing the scope of a part's goals with the scope of the whole, with no right goal and no time. So the "cannot express" claim may come from choosing goal-content as the disorder, not from what the file lacks.
+  Full results: wiki/architecture/lit_search_results/against/ASSUMPTION-2174_against.md
+  PROVENANCE: Origin: 14a | Chain: [14a -> 15b] | Original item: ASSUMPTION-2174 | Item type: ASSUMPTION (stated) | Transform: Searched for challenging literature | Current status: PARTIALLY-CHALLENGED
+
+RETURN-TO-14b:
+  Date: 2026-12-22
+  Original item: PRESUMPTION-1268
+  Search direction: AGAINST (disconfirmatory)
+  Result: CHALLENGED
+  Strength: Moderate
+  Key source: arXiv 2610.23083; PREMISE-063
+  Specific risk: Effort flows to drawing lines; examined non-contacts (such as Levin-MacIntyre, "No line is the right answer") go unrecorded and may be re-opened or filled later.
+  Summary: An absent line has at least two meanings: not examined, and examined with no meeting found. On the 14b account the map shows them the same way, so neither reader nor author can tell a gap from a result. Simulation work suggests spurious links can distort a network more than missed ones, so a push to fill the ring carries its own cost.
+  Steelman: For a project about distinct traditions, non-contact is a finding of the same rank as contact. A map that can only add lines cannot report that two traditions do not meet, so its density will tend to rise whatever the truth is.
+  Full results: wiki/architecture/lit_search_results/against/PRESUMPTION-1268_against.md
+  PROVENANCE: Origin: 14b | Chain: [14b -> 15b] | Original item: PRESUMPTION-1268 | Item type: PRESUMPTION (unstated - surfaced by inference) | Transform: Searched for challenging literature | Current status: CHALLENGED
+
+RETURN-TO-14b:
+  Date: 2026-12-22
+  Original item: PRESUMPTION-1269
+  Search direction: AGAINST (disconfirmatory)
+  Result: CHALLENGED
+  Strength: Strong
+  Key source: Tanasoca 2019; EMNLP 2026 main.509
+  Specific risk: Matched-row counts rise from 24 of 57 without any new support, and a reader takes back-derived triplets as the narrative evidence behind the propositions.
+  Summary: The literature is consistent that a restatement of one origin is not a second source, and that people tend not to discount it unless told. Here the header says propositions are "tied to the PRS triplets they compress", which implies the triplets came first. For these rows the order is reversed: ruling, then proposition, then triplet.
+  Steelman: An empty row was honest: it said this proposition has no narrative source. Writing a triplet from the same ruling and linking it back removes the honest signal and puts a circle in its place. Exact quotation does not help, because quoting the origin accurately is what makes it the same origin.
+  Full results: wiki/architecture/lit_search_results/against/PRESUMPTION-1269_against.md
+  PROVENANCE: Origin: 14b | Chain: [14b -> 15b] | Original item: PRESUMPTION-1269 | Item type: PRESUMPTION (unstated - surfaced by inference) | Transform: Searched for challenging literature | Current status: CHALLENGED
+
+RETURN-TO-14b:
+  Date: 2026-12-22
+  Original item: PRESUMPTION-1270
+  Search direction: AGAINST (disconfirmatory)
+  Result: CHALLENGED
+  Strength: Moderate-to-Strong
+  Key source: Tiwari 2026; Javaji et al. 2025
+  Specific risk: Mismatches publish as formal-to-narrative evidence, and correction depends on Tom noticing them without a prompt.
+  Summary: Consistency is not validity, and claim-to-evidence matching is a task on which trained humans also disagree. That makes a single reading weak whoever does it. Here the same assistant line also wrote the rows and the rule, so its errors in framing and in matching are likely to be shared.
+  Steelman: Correction after publication is not a second reading. A second reading looks at every item; correction looks only at items someone already suspects. An omitted match (a wrongly empty row) gives a reader nothing to notice, so that kind of error would hardly ever be corrected.
+  Full results: wiki/architecture/lit_search_results/against/PRESUMPTION-1270_against.md
+  PROVENANCE: Origin: 14b | Chain: [14b -> 15b] | Original item: PRESUMPTION-1270 | Item type: PRESUMPTION (unstated - surfaced by inference) | Transform: Searched for challenging literature | Current status: CHALLENGED
+
+RETURN-TO-14b:
+  Date: 2026-12-22
+  Original item: PRESUMPTION-1271
+  Search direction: AGAINST (disconfirmatory)
+  Result: CHALLENGED
+  Strength: Strong
+  Key source: Rovai 2026; PREMISE-231
+  Specific risk: A complete but wrong page publishes every day at 04:50 with green checks and nobody in the loop.
+  Summary: Form checks and meaning checks detect different faults, and the evidence for faults of meaning passing form checks is consistent across a case study, an experiment and practitioner reports. C2A2 has its own instance: 14b records an attribution bug, found the same day, that put two files on the wrong thinker pairs, and none of the gates listed in the session tests attribution.
+  Steelman: The gates were offered as the answer to "can we publish safely?" but they answer "is the page intact?". The one fault known from that day is of the kind they cannot see. A green result therefore says nothing about a failure that has already happened once, while lowering the chance that anyone looks.
+  Full results: wiki/architecture/lit_search_results/against/PRESUMPTION-1271_against.md
+  PROVENANCE: Origin: 14b | Chain: [14b -> 15b] | Original item: PRESUMPTION-1271 | Item type: PRESUMPTION (unstated - surfaced by inference) | Transform: Searched for challenging literature | Current status: CHALLENGED
+
+DISPOSITION-1160:
+  Date: 2026-12-22
+  Item: ASSUMPTION-2174
+  Item type: ASSUMPTION (stated)
+  15a result: PARTIALLY-SUPPORTED  15a strength: Moderate
+  15b result: PARTIALLY-CHALLENGED  15b strength: Moderate
+  Net assessment: The core point (error needs a standard) is well supported across rival accounts. The challenge narrows it: the standard need not be a goal or involve time, and Levin's published work has materials the file is said to lack.
+  Disposition: MONITOR (MONITOR-731, Medium)
+  Reasoning: Moderate support against a moderate, partly orthogonal challenge. The decision taken (comment, no axiom) is reversible and cautious, so nothing breaks while it is open.
+  Consistency check: grep of validated_premises.md for normativ/set point/teleo/malfunction: no premise on this topic. Not an INCORPORATE.
+  PROVENANCE: Origin: 14a | Chain: [14a -> 15a, 15b -> 15c] | Original item: ASSUMPTION-2174 | Item type: ASSUMPTION (stated) | Transform at this step: Net evaluation and disposition | Current status: MONITORING
+  Results: wiki/architecture/lit_search_results/for/ASSUMPTION-2174_for.md ; wiki/architecture/lit_search_results/against/ASSUMPTION-2174_against.md
+
+DISPOSITION-1161:
+  Date: 2026-12-22
+  Item: PRESUMPTION-1268
+  Item type: PRESUMPTION (unstated - surfaced by inference)
+  15a result: PARTIALLY-SUPPORTED  15a strength: Moderate
+  15b result: CHALLENGED  15b strength: Moderate
+  Net assessment: The support covers only "absent means unknown". The challenge, and ACTIVE PREMISE-063, say that unknown and examined-empty must be shown apart, which the map is not reported to do.
+  Disposition: REVISE (REVISE-551, Medium)
+  Reasoning: The presumption conflicts with a validated premise and the fix is small. Medium, not High: the same session already made the correct call once (Levin-MacIntyre), so the habit is not entrenched.
+  Consistency check: PREMISE-063 (ACTIVE) agrees with the 15b reading; no conflict with REVISE.
+  PROVENANCE: Origin: 14b | Chain: [14b -> 15a, 15b -> 15c] | Original item: PRESUMPTION-1268 | Item type: PRESUMPTION (unstated - surfaced by inference) | Transform at this step: Net evaluation and disposition | Current status: REVISION-FLAGGED
+  Results: wiki/architecture/lit_search_results/for/PRESUMPTION-1268_for.md ; wiki/architecture/lit_search_results/against/PRESUMPTION-1268_against.md
+
+DISPOSITION-1162:
+  Date: 2026-12-22
+  Item: PRESUMPTION-1269
+  Item type: PRESUMPTION (unstated - surfaced by inference)
+  15a result: PARTIALLY-SUPPORTED  15a strength: Weak
+  15b result: CHALLENGED  15b strength: Strong
+  Net assessment: Support reaches only to traceability. The challenge to reading a filled row as sourced is strong and matches two ACTIVE premises.
+  Disposition: REVISE (REVISE-552, High)
+  Reasoning: PRESUMPTION with strong challenge -> REVISE, High. It is also timely: the plan is to make the links once the six pending proposals (PROP-2026-12-21-003 to -008) are approved, so labelling now is cheaper than relabelling later.
+  Consistency check: PREMISE-096, -120 (ACTIVE) agree with the 15b reading; no conflict with REVISE.
+  PROVENANCE: Origin: 14b | Chain: [14b -> 15a, 15b -> 15c] | Original item: PRESUMPTION-1269 | Item type: PRESUMPTION (unstated - surfaced by inference) | Transform at this step: Net evaluation and disposition | Current status: REVISION-FLAGGED
+  Results: wiki/architecture/lit_search_results/for/PRESUMPTION-1269_for.md ; wiki/architecture/lit_search_results/against/PRESUMPTION-1269_against.md
+
+DISPOSITION-1163:
+  Date: 2026-12-22
+  Item: PRESUMPTION-1270
+  Item type: PRESUMPTION (unstated - surfaced by inference)
+  15a result: PARTIALLY-SUPPORTED  15a strength: Weak-to-Moderate
+  15b result: CHALLENGED  15b strength: Moderate-to-Strong
+  Net assessment: LLM matching can be good enough when checked against humans; no such check is recorded here. The challenge is moderate-to-strong and two ACTIVE premises already rule out self-certification.
+  Disposition: REVISE (REVISE-553, Medium)
+  Reasoning: PRESUMPTION with a substantial challenge and weaker, conditional support -> REVISE. Medium, not High: 24 matches is a small set and one short check settles it. The LLM evidence is from small or older models, so it does not measure Claude's present error rate.
+  Consistency check: PREMISE-096, -234 (ACTIVE) agree with the 15b reading; no conflict with REVISE.
+  PROVENANCE: Origin: 14b | Chain: [14b -> 15a, 15b -> 15c] | Original item: PRESUMPTION-1270 | Item type: PRESUMPTION (unstated - surfaced by inference) | Transform at this step: Net evaluation and disposition | Current status: REVISION-FLAGGED
+  Results: wiki/architecture/lit_search_results/for/PRESUMPTION-1270_for.md ; wiki/architecture/lit_search_results/against/PRESUMPTION-1270_against.md
+
+DISPOSITION-1164:
+  Date: 2026-12-22
+  Item: PRESUMPTION-1271
+  Item type: PRESUMPTION (unstated - surfaced by inference)
+  15a result: PARTIALLY-SUPPORTED  15a strength: Weak-to-Moderate
+  15b result: CHALLENGED  15b strength: Strong
+  Net assessment: Form gates earn trust for form only. The challenge is strong, matches two ACTIVE premises, and has an in-house instance from the same day.
+  Disposition: REVISE (REVISE-554, High)
+  Reasoning: PRESUMPTION with strong challenge -> REVISE, High: publication is daily and unattended, and the family has been flagged before (REVISE-493).
+  Consistency check: PREMISE-091, -231 (ACTIVE) agree with the 15b reading; no conflict with REVISE.
+  PROVENANCE: Origin: 14b | Chain: [14b -> 15a, 15b -> 15c] | Original item: PRESUMPTION-1271 | Item type: PRESUMPTION (unstated - surfaced by inference) | Transform at this step: Net evaluation and disposition | Current status: REVISION-FLAGGED
+  Results: wiki/architecture/lit_search_results/for/PRESUMPTION-1271_for.md ; wiki/architecture/lit_search_results/against/PRESUMPTION-1271_against.md
+
+SYSTEMIC-RISK-FLAG (2026-12-22, 15b):
+  Affected items: PRESUMPTION-1268, PRESUMPTION-1269, PRESUMPTION-1270, PRESUMPTION-1271 (related: ASSUMPTION-2172, -2173, -2175; PRESUMPTION-1266 / REVISE-550; PRESUMPTION-1088 / REVISE-493)
+  Common vulnerability: The Formal page's signs of progress (lines drawn, rows filled, checks green) come mostly from the same assistant line that produced the matching and drafts, and none of them registers an error of meaning. Each can rise while the page gets no more accurate.
+  Literature basis: Tanasoca 2019; Rovai 2026 (arXiv 2609.37603); Tiwari 2026 (arXiv 2609.13824); PREMISE-063, -096, -231, -234.
+  Risk level: High
+  Recommendation: One small human-made reference would help with most of this: a hand-checked list of thinker pairs (with examined, no-line pairs marked) and about 15 blind-rated rows.
+EVIDENCE-QUALITY NOTE (2026-12-22): all searches PRELIMINARY. Several sources are single-author preprints, trade press or snippets; each is marked in the result files. "Fetched" means summarised by a fetch tool. The theory files and the live Formal page were not opened; facts about them come from the 14a/14b records. No NOVELTY flags.

@@ -1604,3 +1604,19 @@ Eleven of 42 triplets are Speculative (wolfram 2, carroll 1, rohr 2, wright 2, f
 - CROSS-200 is the first source in the network where a tradition-holder states, unprompted, a success criterion for a rival-tradition encounter that matches C2A2's. It is one short passage in a mostly-Zizek episode, so it is an example, not evidence of a pattern.
 - CROSS-201 is the strongest form yet of the "spacetime is not fundamental" signal on the physics side: not a reinterpretation, but a calculation that only works in the pre-spacetime variables. The philosophical gloss is the proposer's; the authors claim only that the obstruction is "essentially kinematical".
 - **Not escalated:** CROSS-200 rests on a few minutes of Carroll's speech; CROSS-201's papers are 2024 backlog read at abstract level, and its cross-tradition reading is unendorsed by the authors.
+
+## FINDING-133 - Three programs make what is there depend on who is reading, with one live dispute about the boundary itself
+**Signals:** CROSS-202, CROSS-203, CROSS-206 · **Sources:** fields PRS-13..15; wolfram PRS-111, PRS-112; levin PRS-188 · **Confidence:** MEDIUM · **Recommended action:** put one question to the Friston agent: is the Markov blanket an objective partition or a pragmatic posit? Check Theorems 1-3 in Fields's earlier papers before citing PRS-14.
+
+- The three sources reach observer-relativity by different routes: a no-go theorem, a debate position, and a counted material example.
+- They are not independent. Fields has co-authored with both Levin and Hoffman, so the overlap is partly a shared network of authors.
+- CROSS-202 is the sharpest item: it could divide two programs the wiki usually treats as allies.
+- **Not escalated:** the theorem's proof is partly unread, the debate is 2024 backlog on an unchecked transcript, and the essay is an unreviewed preprint.
+
+## FINDING-134 - Corrective friction from other minds as a test of tradition health
+**Signals:** CROSS-204, CROSS-205 · **Sources:** friston PRS-107; rohr PRS-133, PRS-134 · **Confidence:** MEDIUM for the convergence; SPECULATIVE for any measure · **Recommended action:** read the full Frith-Friston preprint; compare its account with MacIntyre's epistemological crisis for the ISME paper; consider a C2A2 check that agents disagree when they have grounds to.
+
+- A mathematical neuroscientist and a contemplative theologian name the same failure, a self-sealing model of the world, and nothing in either card suggests one drew on the other (not checked further).
+- It bears directly on C2A2's design: fluency in a tradition is not enough if the agent only confirms its partner.
+- CROSS-204 limits the bridge. Rohr's "true because it works" gives no obvious way to tell a healing myth from a successful ideology except his openness test.
+- **Not escalated:** the Friston source was read as an abstract, and the Rohr text is adapted from an older book. Strong candidate for escalation once the preprint is read.

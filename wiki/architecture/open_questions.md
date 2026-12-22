@@ -4223,3 +4223,59 @@ OPEN-310:
     Transform at each step:
       14a: Raised from local pass 2026-11-30 (second-hand: daily_sync/cowork_to_chat/2026-11-30_cowork_summary.md; primary transcript of "C2A2 explorer experiment design" not reachable via session_info)
     Current status: OPEN
+
+OPEN-311:
+  Raised: 2026-12-21 by 14a (asked of Tom in session, unanswered)
+  Question: Do the Nested Observation hypotheses (conscious realist monism) count as "Loughran" on the Formal Map? They are left off for now: they are described as Tom's CRm but "not any thinker's".
+  Needs: Tom
+  Status: OPEN
+  Provenance:
+    Origin: 14a
+    Chain: [14a]
+    Original item: OPEN-311
+    Item type: OPEN QUESTION
+    Transform at each step:
+      14a: Raised in claude.ai session "C2A2 Formal GitHub links" (chat/88d61c77) and claude.ai session "Formal-site handoff and matching" (chat/a805bbbc), read 2026-12-21 ~23:35 EST in Claude in Chrome (PRIMARY transcript; collapsed tool steps not read)
+    Current status: OPEN
+
+OPEN-312:
+  Raised: 2026-12-21 by 14b (PRESUMPTION-1269)
+  Question: When a triplet is drafted from the same ruling as the proposition it is linked to, should the links map mark it as derived rather than as a source?
+  Needs: Tom
+  Status: OPEN
+  Provenance:
+    Origin: 14b
+    Chain: [14b]
+    Original item: OPEN-312
+    Item type: OPEN QUESTION
+    Transform at each step:
+      14b: Inferred from claude.ai session "Formal-site handoff and matching" (chat/a805bbbc), read 2026-12-21 ~23:35 EST in Claude in Chrome (PRIMARY transcript; collapsed tool steps not read)
+    Current status: OPEN
+
+OPEN-313:
+  Raised: 2026-12-21 by 14b (PRESUMPTION-1272)
+  Question: Should unapproved proposals stay out of the public repo until Tom decides on them, or is public-while-pending intended?
+  Needs: Tom
+  Status: OPEN
+  Provenance:
+    Origin: 14b
+    Chain: [14b]
+    Original item: OPEN-313
+    Item type: OPEN QUESTION
+    Transform at each step:
+      14b: Inferred from claude.ai session "Formal-site handoff and matching" (chat/a805bbbc), read 2026-12-21 ~23:35 EST in Claude in Chrome (PRIMARY transcript; collapsed tool steps not read)
+    Current status: OPEN
+
+OPEN-314:
+  Raised: 2026-12-21 by 14a
+  Question: Should this pass read claude.ai sessions through Claude in Chrome as a standing source? It worked on 2026-12-21, after 42 cloud firings that recorded no transcript access. If yes, should 12-01 to 12-20 be backfilled (for example "Founding a tradition", "Resume C2A2 Formal", "AH7 and A2 critique")?
+  Needs: Tom
+  Status: OPEN
+  Provenance:
+    Origin: 14a
+    Chain: [14a]
+    Original item: OPEN-314
+    Item type: OPEN QUESTION
+    Transform at each step:
+      14a: Raised from this run's own source check (changelog/2026-12-21_changes.md)
+    Current status: OPEN

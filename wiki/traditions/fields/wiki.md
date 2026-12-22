@@ -41,3 +41,15 @@ Fields already appears in the vault as a voice inside other programs: in Levin's
 
 ## Ingestion Log — 2026-12-14 (seed)
 - Seeded 12 PRS triplets from the Dec 13 talk and four verified papers. Approved by Tom 2026-12-14.
+
+## Ingestion — 2026-12-22 (approved via [C2A2-review-decision] 2026-12-21)
+
+- PROP-2026-12-19-001 (`2026-12-19_fields_operational-protocols-cannot-certify-classicality.md`) -> PRS-13..PRS-15
+
+**Advanced:**
+- [PRS-13, High] No operational protocol certifies separability: the program's boundary-observer view stated as a no-go result.
+
+**Open:**
+- [PRS-14, Medium] Check the full proofs of Theorems 1-3 in the earlier papers.
+- [PRS-15, Speculative] If conditional independence holds only by stipulation, is the Markov blanket itself a pragmatic posit, and would Friston accept that? (CROSS-202)
+- Check the published text against the June 2026 manuscript (author list differs).

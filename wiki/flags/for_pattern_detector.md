@@ -1080,3 +1080,11 @@ Arkani-Hamed (amplituhedron, positive geometry): direct. Carroll: opposition on 
 [forwarded by orchestrator; C2A2-core bridge + physics bridge] [EVALUATED: 2026-12-19 -> FINDING-132]
 - **Carroll x Zizek x MacIntyre x Loughran** (CROSS-200): live encounter of rival traditions, civil disagreement, authority vs authoritarianism.
 - **Arkani-Hamed x Wolfram x Hoffman x Carroll** (CROSS-201): surface kinematics; momenta as specialization of combinatorial variables.
+
+### 2026-12-22 — PROP-2026-12-19-001 (fields) + PROP-2026-12-19-002 (wolfram) + PROP-2026-12-21-001 (levin): observer-relativity in three programs
+[forwarded by orchestrator; bridge + tension signals] [EVALUATED: 2026-12-22 -> FINDING-133]
+- **Fields x Friston x Carroll x Levin** (CROSS-202); **Wolfram x Hoffman x Kastrup** (CROSS-203); **Levin x Fields x Wolfram x Hoffman** (CROSS-206).
+
+### 2026-12-22 — PROP-2026-12-20-001 (rohr) + PROP-2026-12-21-002 (friston): truth by function; friction as tradition health
+[forwarded by orchestrator; C2A2-core bridge + tension] [EVALUATED: 2026-12-22 -> FINDING-134]
+- **Rohr x Wright x Stump** (CROSS-204); **Friston x Rohr x MacIntyre x McGilchrist** (CROSS-205).

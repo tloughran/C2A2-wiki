@@ -285,3 +285,12 @@ Open question (no triplet minted, CANDIDATE-02): can market selection favour saf
 **Open:**
 - [PRS-105, Speculative] Alignment as joint belief updating whose disagreement move (reframe vs reject) sets convergence.
 
+## Ingestion — 2026-12-22 (approved via [C2A2-review-decision] 2026-12-21)
+
+- PROP-2026-12-21-002 (`2026-12-21_friston_really-dark-room-cult-of-one.md`) -> PRS-107 (abstract only)
+
+**Held, not minted:** CANDIDATE-02 (interoceptive mechanism in vulnerable users): speculative, abstract only, sensitive subject. Per the card's reviewer note, mechanism level only and no case details.
+
+**Open:**
+- [PRS-107, Medium] If other minds are what keeps a free-energy minimiser out of the dark room, how much corrective friction is enough, and can it be measured? (CROSS-205)
+- Put to this program by Fields PRS-15: is the Markov blanket an objective partition or a pragmatic posit? (CROSS-202)

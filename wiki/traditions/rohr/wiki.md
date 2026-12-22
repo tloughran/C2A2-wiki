@@ -289,3 +289,15 @@ Ingested 2 triplet(s): PRS-122, PRS-123. See prs_triplets.md. Confidence labels 
 - [PRS-130, Medium] Non-coercive, possibly corporate, consent to union ("God never comes uninvited"). The metaphysics of a corporate yes is not worked out; routed to Stump (CROSS-193).
 - [PRS-132, Speculative] Inclusive vs exclusive Savior. Tension with Wright's history-as-event reading (CROSS-194).
 
+## Ingestion — 2026-12-22 (approved via [C2A2-review-decision] 2026-12-21)
+
+- PROP-2026-12-20-001 (`2026-12-20_rohr_stories-work-in-the-unconscious-myth-true-because-it-works.md`) -> PRS-133, PRS-134 (CANDIDATE-3, deep-time orientation, held as speculative)
+- PROP-2026-12-20-002 (`2026-12-20_rohr_2027-theme-forgiving-reality.md`) -> **0 triplets minted.** Institutional theme page, not Rohr's own text; tracking record only.
+
+**2027 CAC theme (tracking):** "Forgiving Reality", following 2026's "Good News for a Fractured World". Acceptance as the start of transformation, explicitly without excusing harm. The page's one Rohr quote is unsourced; do not cite it as his until the source is found.
+
+**Open:**
+- [PRS-133, Medium] Truth by function vs truth by event: standing disagreement with Wright (CROSS-204).
+- [PRS-134, Medium] Does "open vs watertight" match MacIntyre's test of whether a tradition can work through its own crises? (CROSS-205)
+- Held: can reality itself, not a wrongdoer, be the object of forgiveness?
+- Held: does myth heal by re-scaling a small self within deep time?

@@ -30481,3 +30481,62 @@ Weekly: 1 new re-trigger (MONITOR-730). Every other MONITOR item due on or befor
 Weekly: no new re-trigger filed. Every MONITOR item due on or before 2026-12-20 already has an unconsumed 15d block: MONITOR-730 (12-13 block above, cycle 1, no SEARCHED/DISPOSITIONED tag; empirical lane) and cohorts 10-11..11-29. Not duplicated; cycles held; weekly cohort next check -> 2026-12-27. No new MONITOR items (max MONITOR-730). Monthly cycle not due (next 2027-01-03). See monitor_queue.md run log.
 
 *2026-12-21 (cloud-lit-2026-12-21): null run, queue empty for new intake. No 14a/14b registration since 2026-12-01T04:45Z (assumptions.md/presumptions.md unchanged; max ASSUMPTION-2169, PRESUMPTION-1267; changelog 2026-12-21_changes.md is a 14a run-status note, nothing registered). queue_scan.py output identical to 12-06..12-20: 163 bare literature-lane items (2026-07: 120, 2026-08: 6, 2026-10: 11, 2026-11: 26), all backlog or 15d cohorts, untouched per standing scope; the 12-20 15d weekly cycle filed no new re-trigger. ASSUMPTION-2109 searched-not-dispositioned is the known parser artifact (dispositioned 11-14, DISPOSITION-1141). Lock not taken; no searches, no result files, no 15c dispositions, no backup. Prompt WIKI path ".../Wiki" resolved to mounted ".../wiki".*
+
+[QUEUED] [IN-HOUSE] [ASSUMPTION] ASSUMPTION-2172
+  Statement: [stated, Claude; accepted by Tom] The Formal page may be published daily (04:50) by script with no person or model in the loop, because the job publishes only what Tom has already pushed, holds when links data is older than the theory files, and refuses a failed build, an unparseable script, or a drop of more than 10% in propositions. Tom: "yes to 2".
+  Claim to test: Seed known semantic faults (wrong pair, wrong triplet, shifted source line) in a throwaway copy; record which the publish gates catch.
+  PROVENANCE: Origin: 14a | Chain: [14a] | Original item: ASSUMPTION-2172 | Item type: ASSUMPTION (stated) | Current status: UNTESTED
+
+[QUEUED] [IN-HOUSE] [ASSUMPTION] ASSUMPTION-2173
+  Statement: [stated, Claude] Matching rule for proposition-to-triplet links: "I entered a triplet only if it states the proposition's claim, or directly contests or limits it." Result: 24 of 57 rows matched, 33 left empty, 25 of those Tom's own propositions. Claude also said: "You haven't reviewed my matching, and pushing makes it public." Tom: "Yes, commit and push".
+  Claim to test: Have a second rater, blind to the first matching, apply the stated rule to the 57 rows; report agreement.
+  PROVENANCE: Origin: 14a | Chain: [14a] | Original item: ASSUMPTION-2173 | Item type: ASSUMPTION (stated) | Current status: UNTESTED
+
+[QUEUED] [SEARCHED-15a: 2026-12-22] [SEARCHED-15b: 2026-12-22] [DISPOSITIONED-15c: 2026-12-22] [ASSUMPTION] ASSUMPTION-2174
+  Statement: [stated, Claude; wording approved by Tom] Levin's theory file cannot express a goal-content disorder: "Saying 'wrong goal' needs a notion of the right goal, and Levin's file has none. It also has no time, which rewritable set points need." Hence a Limitation comment and no axiom; the real build waits for "time in Levin", "since it would be built twice otherwise". Tom: "yes to comment as worded".
+  Claim to test: Literature: does attributing error or malfunction to a goal-directed system require an independent standard of the correct goal (teleosemantics, biological malfunction, normativity of set points), or do accounts exist that need neither that standard nor time?
+  Result (2026-12-22): 15a PARTIALLY-SUPPORTED (Moderate); 15b PARTIALLY-CHALLENGED (Moderate); DISPOSITION-1160 -> MONITOR-731 (Medium)
+  PROVENANCE: Origin: 14a | Chain: [14a -> 15a, 15b -> 15c] | Original item: ASSUMPTION-2174 | Item type: ASSUMPTION (stated) | Current status: MONITORING
+
+[QUEUED] [IN-HOUSE] [ASSUMPTION] ASSUMPTION-2175
+  Statement: [stated, Claude] Division of authorship in the six Loughran proposals (PROP-2026-12-21-003 to -008, 14 triplets): "The quotations are yours; the framing is mine." Safeguards relied on: quotations exact-matched to the theory record (21 reported; not re-verified by 14a), a drafting note on each card, and "nothing enters the Narrative Connectome until you approve it". LF1 (003) quotes nothing because Tom's 12-14 wording was not found.
+  Claim to test: At review, log how many of the 14 Problem/Resource framings Tom changes, against how many quotations he changes.
+  PROVENANCE: Origin: 14a | Chain: [14a] | Original item: ASSUMPTION-2175 | Item type: ASSUMPTION (stated) | Current status: UNTESTED
+
+[QUEUED] [SEARCHED-15a: 2026-12-22] [SEARCHED-15b: 2026-12-22] [DISPOSITIONED-15c: 2026-12-22] [PRESUMPTION] PRESUMPTION-1268
+  Statement: [inferred] More lines on the Formal Map are taken to mean a more complete integration of the traditions. A missing line reads as work not yet done, not as a finding that two traditions do not meet. Is a sparse ring a deficit, or could it be the right answer?
+  Claim to test: Literature: how viewers read absent links and network density in knowledge maps (missing versus true-negative edges); evidence on completeness inferences from sparse graphs.
+  Result (2026-12-22): 15a PARTIALLY-SUPPORTED (Moderate); 15b CHALLENGED (Moderate); DISPOSITION-1161 -> REVISE-551 (Medium)
+  PROVENANCE: Origin: 14b | Chain: [14b -> 15a, 15b -> 15c] | Original item: PRESUMPTION-1268 | Item type: PRESUMPTION (unstated — surfaced by inference) | Current status: REVISION-FLAGGED
+
+[QUEUED] [SEARCHED-15a: 2026-12-22] [SEARCHED-15b: 2026-12-22] [DISPOSITIONED-15c: 2026-12-22] [PRESUMPTION] PRESUMPTION-1269
+  Statement: [inferred] Triplets drafted to fill empty Formal rows are presumed to give those rows a source. The propositions and the new triplets both derive from the same December rulings, so once linked they would restate one origin twice. Does a filled row then still mean what the page header says, first principles "tied to the PRS triplets they compress"?
+  Claim to test: Literature: double-counting and circular support when evidence and hypothesis share a source (evidence-independence work, circular reporting, citation circularity); how evidence maps mark derived support.
+  Result (2026-12-22): 15a PARTIALLY-SUPPORTED (Weak); 15b CHALLENGED (Strong); DISPOSITION-1162 -> REVISE-552 (High)
+  PROVENANCE: Origin: 14b | Chain: [14b -> 15a, 15b -> 15c] | Original item: PRESUMPTION-1269 | Item type: PRESUMPTION (unstated — surfaced by inference) | Current status: REVISION-FLAGGED
+
+[QUEUED] [SEARCHED-15a: 2026-12-22] [SEARCHED-15b: 2026-12-22] [DISPOSITIONED-15c: 2026-12-22] [PRESUMPTION] PRESUMPTION-1270
+  Statement: [inferred] One rater, Claude, is presumed adequate for deciding which triplets state or contest a proposition. The same assistant line wrote the links-map rows and the matching rule. Correction after publication ("tell me which. It's a one-line fix") is presumed to be an equal substitute for a second reading.
+  Claim to test: Literature: reliability of single-annotator and LLM-annotator claim matching or entailment judgments; intra-model consistency versus agreement with independent human raters.
+  Result (2026-12-22): 15a PARTIALLY-SUPPORTED (Weak-to-Moderate); 15b CHALLENGED (Moderate-to-Strong); DISPOSITION-1163 -> REVISE-553 (Medium)
+  PROVENANCE: Origin: 14b | Chain: [14b -> 15a, 15b -> 15c] | Original item: PRESUMPTION-1270 | Item type: PRESUMPTION (unstated — surfaced by inference) | Current status: REVISION-FLAGGED
+
+[QUEUED] [SEARCHED-15a: 2026-12-22] [SEARCHED-15b: 2026-12-22] [DISPOSITIONED-15c: 2026-12-22] [PRESUMPTION] PRESUMPTION-1271
+  Statement: [inferred] Passing form checks (builds, parses, proposition count within 10%) is presumed to mean the page is right. Would these gates notice a page that is complete and wrong?
+  Claim to test: Literature: detection of semantic versus syntactic or volume faults by automated data-validation gates; automation complacency when checks are green.
+  Result (2026-12-22): 15a PARTIALLY-SUPPORTED (Weak-to-Moderate); 15b CHALLENGED (Strong); DISPOSITION-1164 -> REVISE-554 (High)
+  PROVENANCE: Origin: 14b | Chain: [14b -> 15a, 15b -> 15c] | Original item: PRESUMPTION-1271 | Item type: PRESUMPTION (unstated — surfaced by inference) | Current status: REVISION-FLAGGED
+
+[QUEUED] [IN-HOUSE] [PRESUMPTION] PRESUMPTION-1272
+  Statement: [inferred] Publication is presumed to be cheap and reversible, so it is the default and review comes after. Is "pending" still a gate on publication when pending drafts go public by themselves at about 05:45?
+  Claim to test: In-house: list what the daily commit publishes from inbox/proposals/pending before a decision, and how often a published draft was later changed or denied.
+  PROVENANCE: Origin: 14b | Chain: [14b] | Original item: PRESUMPTION-1272 | Item type: PRESUMPTION (unstated — surfaced by inference) | Current status: UNTESTED
+
+[QUEUED] [IN-HOUSE] [PRESUMPTION] PRESUMPTION-1273
+  Statement: [inferred] A limitation written as a comment in a theory header is presumed to reach the people who read the axiom. Do Formal-tab readers of LV6 see it?
+  Claim to test: In-house: on the live Formal tab, check whether a reader of LV6 can learn the Limitation from what is displayed (page data: LV6 entry omits it but lists PRS-184 as qualifying).
+  PROVENANCE: Origin: 14b | Chain: [14b] | Original item: PRESUMPTION-1273 | Item type: PRESUMPTION (unstated — surfaced by inference) | Current status: UNTESTED
+
+*2026-12-21 (14a/14b cloud pass): 10 items queued: 5 literature-lane (ASSUMPTION-2174; PRESUMPTION-1268, -1269, -1270, -1271), 5 [IN-HOUSE] (ASSUMPTION-2172, -2173, -2175; PRESUMPTION-1272, -1273). Not queued: ASSUMPTION-2170 and -2171 (checked in session). lit_pipeline.lock last line RELEASED 2026-12-01; not held at append.*
+
+*2026-12-22 (cloud-lit-2026-12-22): 5 literature-lane items from the 12-21 14a/14b pass processed. ASSUMPTION-2174 and PRESUMPTION-1268, -1269, -1270, -1271 searched 15a/15b (preliminary: 12 web searches, 9 pages fetched). DISPOSITION-1160 -> MONITOR-731 (Medium); -1161 -> REVISE-551 (Medium); -1162 -> REVISE-552 (High); -1163 -> REVISE-553 (Medium); -1164 -> REVISE-554 (High). No PREMISE minted. SYSTEMIC-RISK 2026-12-22 (Formal page's progress signals cannot register errors of meaning). NOT done (fail loud): the 5 [IN-HOUSE] items; 163 bare literature-lane backlog / 15d re-trigger items and the 78 [RE-CHECK by 15d: 2026-12-06] premise blocks, untouched per standing scope, so "all queued items searched" is met for new intake only. Tool note: queue_scan.py does not parse headers of the form "[QUEUED] [TYPE] ID" (used by 14a/14b since at least 11-30), so its counts omit new intake; a direct grep for that form finds 0 left unsearched. Script not changed. Backups *.md.bak.20261222-pre-15pipeline (validated_premises.md unchanged, its backup is redundant). Lock taken and released this run. Budget: over the 4k/30k guideline. Prompt WIKI path ".../Wiki" resolved to mounted ".../wiki".*

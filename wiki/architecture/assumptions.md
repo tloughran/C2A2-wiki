@@ -40924,3 +40924,107 @@ ASSUMPTION-2169:
     Current status: UNTESTED
 
 *2026-11-30 14a (local pass): ASSUMPTION-2167-2169 (3), all second-hand (no primary transcript reachable). Queued [IN-HOUSE]: 2167, 2169. 2168 not queued (covered by PRESUMPTION-1265 in-house item). No decisions (Tom skipped the interop questions; Claude's send-first advice is not a decision). Max ASSUMPTION-2169.*
+
+ASSUMPTION-2170:
+  Date identified: 2026-12-21
+  Statement: [stated, Claude; accepted by Tom] The Formal tab's GitHub links returned 404 because the C2A2-Formal repository was private. Making it public is the recommended fix: "No code change, and every link works at once, with exact line numbers", noting that it also publishes the rest of the repo, HANDOFF.md included. Tom: "I'll do 1...brb", then "now public".
+  Context: Choice among: make public / keep private and mirror theory files / keep private and drop links
+  Type: architectural
+  Related decisions: DECISION-086; PRESUMPTION-1272
+  Testability: testable empirically (in-house): signed-out link check (reported 200 for 29 theory names, 28 commits)
+  Status: UNTESTED
+  Provenance:
+    Origin: 14a
+    Chain: [14a]
+    Original item: ASSUMPTION-2170
+    Item type: ASSUMPTION (stated)
+    Transform at each step:
+      14a: Extracted from claude.ai session "C2A2 Formal GitHub links" (chat/88d61c77), read 2026-12-21 ~23:35 EST in Claude in Chrome (PRIMARY transcript; collapsed tool steps not read)
+    Current status: UNTESTED
+
+ASSUMPTION-2171:
+  Date identified: 2026-12-21
+  Statement: [stated, Claude] On the Map, "the gap is mostly in the data the page is fed, not in the drawing": lines are drawn only from the hand-written links map. Prompted by Tom: "it looks like only about half of the interconnections are made." Supported pairs were first given as 18, corrected the same day to 16 (12 drawn before, 16 after). "16 thinkers allow 120 pairs, so even a complete map today would be a sparse ring."
+  Context: Diagnosis of the Formal landing page
+  Type: empirical
+  Related decisions: PRESUMPTION-1268; ASSUMPTION-2169 and OPEN-308 (roster: this session counts 16)
+  Testability: testable empirically (in-house): recount pairs from joint theory files
+  Status: UNTESTED
+  Provenance:
+    Origin: 14a
+    Chain: [14a]
+    Original item: ASSUMPTION-2171
+    Item type: ASSUMPTION (stated)
+    Transform at each step:
+      14a: Extracted from claude.ai session "C2A2 Formal GitHub links" (chat/88d61c77), read 2026-12-21 ~23:35 EST in Claude in Chrome (PRIMARY transcript; collapsed tool steps not read)
+    Current status: UNTESTED
+
+ASSUMPTION-2172:
+  Date identified: 2026-12-21
+  Statement: [stated, Claude; accepted by Tom] The Formal page may be published daily (04:50) by script with no person or model in the loop, because the job publishes only what Tom has already pushed, holds when links data is older than the theory files, and refuses a failed build, an unparseable script, or a drop of more than 10% in propositions. Tom: "yes to 2".
+  Context: Keep-current job and its CLAUDE.md carve-out
+  Type: architectural
+  Related decisions: DECISION-087; PRESUMPTION-1271
+  Testability: testable empirically (in-house): seed semantic faults and see which gates fire
+  Status: UNTESTED
+  Provenance:
+    Origin: 14a
+    Chain: [14a]
+    Original item: ASSUMPTION-2172
+    Item type: ASSUMPTION (stated)
+    Transform at each step:
+      14a: Extracted from claude.ai session "C2A2 Formal GitHub links" (chat/88d61c77), read 2026-12-21 ~23:35 EST in Claude in Chrome (PRIMARY transcript; collapsed tool steps not read)
+    Current status: UNTESTED
+
+ASSUMPTION-2173:
+  Date identified: 2026-12-21
+  Statement: [stated, Claude] Matching rule for proposition-to-triplet links: "I entered a triplet only if it states the proposition's claim, or directly contests or limits it." Result: 24 of 57 rows matched, 33 left empty, 25 of those Tom's own propositions. Claude also said: "You haven't reviewed my matching, and pushing makes it public." Tom: "Yes, commit and push".
+  Context: PRS matching for the 57 new links-map rows
+  Type: methodological
+  Related decisions: PRESUMPTION-1269; PRESUMPTION-1270
+  Testability: testable empirically (in-house): blind second matching of the 57 rows
+  Status: UNTESTED
+  Provenance:
+    Origin: 14a
+    Chain: [14a]
+    Original item: ASSUMPTION-2173
+    Item type: ASSUMPTION (stated)
+    Transform at each step:
+      14a: Extracted from claude.ai session "Formal-site handoff and matching" (chat/a805bbbc), read 2026-12-21 ~23:35 EST in Claude in Chrome (PRIMARY transcript; collapsed tool steps not read)
+    Current status: UNTESTED
+
+ASSUMPTION-2174:
+  Date identified: 2026-12-21
+  Statement: [stated, Claude; wording approved by Tom] Levin's theory file cannot express a goal-content disorder: "Saying 'wrong goal' needs a notion of the right goal, and Levin's file has none. It also has no time, which rewritable set points need." Hence a Limitation comment and no axiom; the real build waits for "time in Levin", "since it would be built twice otherwise". Tom: "yes to comment as worded".
+  Context: Levin LV6 against PRS-184
+  Type: epistemic
+  Related decisions: DECISION-088; PRESUMPTION-1273
+  Testability: testable via literature
+  Status: UNTESTED
+  Provenance:
+    Origin: 14a
+    Chain: [14a]
+    Original item: ASSUMPTION-2174
+    Item type: ASSUMPTION (stated)
+    Transform at each step:
+      14a: Extracted from claude.ai session "Resume C2A2 formal handoff" (chat/cc790d18), read 2026-12-21 ~23:35 EST in Claude in Chrome (PRIMARY transcript; collapsed tool steps not read)
+    Current status: UNTESTED
+
+ASSUMPTION-2175:
+  Date identified: 2026-12-21
+  Statement: [stated, Claude] Division of authorship in the six Loughran proposals (PROP-2026-12-21-003 to -008, 14 triplets): "The quotations are yours; the framing is mine." Safeguards relied on: quotations exact-matched to the theory record (21 reported; not re-verified by 14a), a drafting note on each card, and "nothing enters the Narrative Connectome until you approve it". LF1 (003) quotes nothing because Tom's 12-14 wording was not found.
+  Context: Drafting on Tom's "Sure: do 1."
+  Type: methodological
+  Related decisions: PRESUMPTION-1269; PRESUMPTION-1272; OPEN-312
+  Testability: testable empirically (in-house): share of Problem/Resource framings Tom edits at review
+  Status: UNTESTED
+  Provenance:
+    Origin: 14a
+    Chain: [14a]
+    Original item: ASSUMPTION-2175
+    Item type: ASSUMPTION (stated)
+    Transform at each step:
+      14a: Extracted from claude.ai session "Formal-site handoff and matching" (chat/a805bbbc), read 2026-12-21 ~23:35 EST in Claude in Chrome (PRIMARY transcript; collapsed tool steps not read)
+    Current status: UNTESTED
+
+*2026-12-21 14a (cloud pass): ASSUMPTION-2170 to -2175 (6), all from primary claude.ai transcripts. Tom's December positions in the six pending Loughran cards were not registered here: they are tradition content under review. Max ASSUMPTION-2175.*
