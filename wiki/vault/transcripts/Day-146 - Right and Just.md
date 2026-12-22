@@ -16,7 +16,7 @@ fetch_path: chrome-mcp via tactiq.io
 synthesis: "[[Day-146 - Right and Just - Contemporary]]"
 fidelity_checked: true
 tags: [summa, day/146, pars/2, q/56-57]
-last_qc_at: "2026-12-13T20:17:28"
+last_qc_at: "2026-12-21T00:17:35"
 last_qc_outcome: "pass"
 ---
 

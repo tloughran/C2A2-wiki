@@ -16,7 +16,7 @@ fetch_path: youtube-transcript-api (bash sandbox)
 synthesis: "[[Day-200 - Paradise Lost - Contemporary]]"
 fidelity_checked: true
 tags: [summa, day/200, pars/II, q/164, q/165]
-last_qc_at: "2026-12-14T16:18:05"
+last_qc_at: "2026-12-21T12:17:47"
 last_qc_outcome: "pass"
 ---
 

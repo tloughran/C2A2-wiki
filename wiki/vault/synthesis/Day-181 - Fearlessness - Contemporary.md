@@ -18,7 +18,7 @@ karpathy_wiki_sources:
   - "Wright canonical: the fear of the Lord as accurate orientation to the One who holds life and death (Surprised by Hope). NOTE: declination re-tested 2026-09-02 against traditions/wright/prs_triplets.md at 59 entries (was 41) — no triplet treats the fear of the Lord, awe, or reverence. Cited canonically and the gap stated."
 evidence_strength_summary: "Precision-weighting of threat and the approach/avoidance balance are formal/empirical (Friston, Fredrickson, affective neuroscience); the claim that one *ought* to fear God and the loss of higher goods rests on a theological premise (Wright, Rohr) the formalism cannot supply."
 tags: [synthesis, day/181, theme/threat-calibration, theme/fearlessness, q/126, q/127]
-last_qc_at: "2026-12-15T12:17:21"
+last_qc_at: "2026-12-21T18:17:28"
 last_qc_outcome: "rewrote"
 ---
 
@@ -26,7 +26,7 @@ last_qc_outcome: "rewrote"
 
 ## Frame
 
-Having taken fortitude to its lower collapse yesterday (timidity, too much fear), Aquinas now treats the two vices on the opposite side. Q.126 asks whether *fearlessness* (*intrepiditas*) is a sin, and answers that it is — when it is a defect of fear: the failure to fear what one ought, whether real bodily danger, or the loss of higher goods, or God. His scriptural emblem is the unjust judge of Luke 18 "who neither feared God nor regarded man." Q.127 treats *foolhardiness* or audacity (*audacia*), the excess of daring: rushing into danger beyond what reason warrants. Fortitude sits as the calibrated mean between three failures now fully mapped — too much fear (timidity), too little fear (fearlessness), and too much daring (foolhardiness).
+Having taken fortitude to its lower collapse yesterday (timidity, too much fear), Aquinas now treats the two vices on the opposite side. Q.126 asks whether *fearlessness* (*intimiditas*) is a sin, and answers that it is — when it is a defect of fear: the failure to fear what one ought, whether real bodily danger, or the loss of higher goods, or God. His scriptural emblem is the unjust judge of Luke 18 "who neither feared God nor regarded man." Q.127 treats *foolhardiness* or audacity (*audacia*), the excess of daring: rushing into danger beyond what reason warrants. Fortitude sits as the calibrated mean between three failures now fully mapped — too much fear (timidity), too little fear (fearlessness), and too much daring (foolhardiness).
 
 Under mind / conscious-realist monism the contemporary version is precise. If fear is the agent's weighting of a threat signal, and fortitude is holding a good against a rightly-weighted threat, then fearlessness is the threat term set *too low* — danger that is real goes untracked — and foolhardiness is the approach term set *too high* — the agent advances on a gradient it has not actually measured. Both are mis-calibrations of the very parameter timidity set too high.
 

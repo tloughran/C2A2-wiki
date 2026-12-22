@@ -5,7 +5,7 @@ url: https://www.youtube.com/watch?v=iG18lMCYv-w
 title: Magnificence
 summa_ref: "Secunda Secundae, Q.134-135"
 duration_seconds: 510
-word_count: 1376
+word_count: 1377
 raw_asr_word_count: 1370
 length_tier: short
 segment_count: 208
@@ -16,13 +16,13 @@ fetch_path: youtube-transcript-api (bash sandbox)
 synthesis: "[[Day-184 - Magnificence - Contemporary]]"
 fidelity_checked: true
 tags: [summa, day/184, pars/II-II, q/134-135]
-last_qc_at: "2026-11-22T12:18:49"
-last_qc_outcome: "pass"
+last_qc_at: "2026-12-21T20:19:25"
+last_qc_outcome: "rewrote"
 ---
 
 # Day 184 — Magnificence
 
-> Typo cleanup (QC sweep 2026-06-12): Ambria Press → Ave Maria Press; sumatan → Summa 10 (the discount code, as rendered on other days); magnanmity → magnanimity (2×); "equality modifying the rassable appetite" → "a quality modifying the irascible appetite" (ASR mishearing); irassable → irascible (3×). Verified against raw ASR refetched 2026-06-12.
+> Typo cleanup (QC sweep 2026-06-12): Ambria Press → Ave Maria Press; sumatan → Summa 10 (the discount code, as rendered on other days); magnanmity → magnanimity (2×); "equality modifying the rassable appetite" → "a quality modifying the irascible appetite" (ASR mishearing); irassable → irascible (3×). Verified against raw ASR refetched 2026-06-12. QC sweep 2026-12-21: Amria Press → Ave Maria Press (once, missed by the 2026-06-12 pass, which logged the token as "Ambria").
 
 Day 184 covers magnificence — the virtue of doing great works that involve great expenditure, fittingly — and its opposed defect, meanness or stinginess (parvificence). NB: the locus is Q.134-135, as the frontmatter records. Habash misspeaks the numbers as "questions 132 and 133" in this episode (preserved verbatim below); he acknowledges the inverted broadcast order in the *following* episode (Day 185), where he notes that Q.132-133 should have come first.
 
@@ -36,7 +36,7 @@ Summa a day will seek to summarize St. Thomas's responses, discovering the brill
 
 We're covering today questions 132 and 133 of the Secunda Secundae that is of magnificence and of meanness like stinginess. The translation that I
 
-[00:41] always use in these podcasts is the one generously provided to me by Amria Press. The five volume set translated by the fathers of the English Dominican
+[00:41] always use in these podcasts is the one generously provided to me by Ave Maria Press. The five volume set translated by the fathers of the English Dominican
 
 province which you can now get at a discounted price from Ave Maria Press's site by typing in the code Summa 10. And so here we go. Article one, whether
 

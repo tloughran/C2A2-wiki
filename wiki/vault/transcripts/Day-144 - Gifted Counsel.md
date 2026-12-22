@@ -16,7 +16,7 @@ fetch_path: bash youtube-transcript-api (direct)
 synthesis: "[[Day-144 - Gifted Counsel - Contemporary]]"
 fidelity_checked: true
 tags: [summa, day/144, pars/2, q/52-53]
-last_qc_at: "2026-12-13T20:17:28"
+last_qc_at: "2026-12-21T00:17:34"
 last_qc_outcome: "pass"
 ---
 

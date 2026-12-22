@@ -3,10 +3,10 @@ day: 157
 title: Usury (Contemporary)
 pairs_with: "[[Day-157 - Usury]]"
 length_target_words: 2200
-length_actual_words: 1892
-length_ratio_to_target: 0.86
+length_actual_words: 2023
+length_ratio_to_target: 0.92
 length_tier: medium
-length_note: "0.77x medium-tier target — complete, not truncated: both questions covered, the productive-vs-extractive discrimination fully developed; short-and-substantive per length policy. Recounted 2026-09-17 (prose after the top frontmatter, auto-linked Related-records footer excluded): 1785 pre-edit against the stored 1703, 1831 after the Carroll and Hoffman badges were dissolved to one grade per record; 0.83 of target."
+length_note: "0.77x medium-tier target — complete, not truncated: both questions covered, the productive-vs-extractive discrimination fully developed; short-and-substantive per length policy. Recounted 2026-09-17 (prose after the top frontmatter, auto-linked Related-records footer excluded): 1785 pre-edit against the stored 1703, 1831 after the Carroll and Hoffman badges were dissolved to one grade per record; 0.83 of target. Recounted 2026-12-21 (same boundary, screen_length_arithmetic): 2023/0.92 — the stored 1892/0.86 predated the 2026-12-14 edits; the file is now inside the ±10% band, so the 0.77x and 0.83 figures above are historical and no shortfall needs justifying."
 karpathy_wiki_sources:
   - "traditions/carroll/prs_triplets.md (PRS-01 poetic naturalism's legitimate levels of description — productive capital as a real higher-level pattern distinct from money-as-pure-measure; PRS-28 moral facts real at the agent-and-wellbeing level, applied to extractive vs productive transactions)"
   - "traditions/hoffman/prs_triplets.md (PRS-03 interface theory — the gap between the medieval frame (money as pure measure) and the contemporary frame (money as participant in productive capital))"
@@ -17,7 +17,7 @@ evidence_strength_summary: "Carroll emergent realism on productive capital — f
 mind_first_reframe: "Aquinas's argument is internally tight: money in the medieval economy was treated as a pure measure (a *moneta* whose worth is its face value and whose use is its expenditure), so charging for the *use* of money was charging for something that didn't exist beyond the money itself — \"selling the same thing twice.\" The contemporary frame inherits the *test* (does the charge answer to a real underlying value?) and updates the answer: modern money participates in *productive capital* (the capacity to be deployed in enterprises that generate real goods), in *risk-bearing* (the lender forgoes alternative deployment and accepts default risk), and in *time-value* (the lender forgoes use over the loan period). Productive interest answers to these real underlying values. *Extractive* usury — rent-seeking on nothing, predatory lending to those whose need makes them price-takers (the Q.77 logic) — remains exactly the wrong Aquinas named, and the central claim sharpens it: it is the cheating-of-the-poor pattern the prophets condemn."
 central_theme_thread: "Usury is the economic case where careful discrimination is the moral act. The medieval bright line condemns charging-for-money-as-such; the contemporary frame agrees on the principle (the charge must answer to real underlying value) and updates the application (some charges do answer, some don't). The central claim names the criterion: an extractive charge is the local-optimum-globally-defective move that exploits the asymmetry of need — the lender absolutizing their privileged position against the borrower who has no alternative. A productive charge is the apparatus working: real risk is shared, real time-value is paid for, the polity's distributed capital allocation tracks something real. The discrimination matters: the prophets target the first kind ferociously; the second kind is what enables the polity's coordination across time."
 tags: [synthesis, day/157, theme/usury-the-discrimination-between-productive-and-extractive]
-last_qc_at: "2026-12-14T04:17:23"
+last_qc_at: "2026-12-21T06:18:05"
 last_qc_outcome: "rewrote"
 ---
 

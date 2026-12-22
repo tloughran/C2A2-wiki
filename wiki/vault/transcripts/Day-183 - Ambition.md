@@ -16,13 +16,13 @@ fetch_path: youtube-transcript-api (bash sandbox)
 synthesis: "[[Day-183 - Ambition - Contemporary]]"
 fidelity_checked: true
 tags: [summa, day/183, pars/II-II, q/130-131]
-last_qc_at: "2026-11-22T12:18:50"
-last_qc_outcome: "pass"
+last_qc_at: "2026-12-21T20:19:24"
+last_qc_outcome: "rewrote"
 ---
 
 # Day 183 — Ambition
 
-> Typo cleanup (QC sweep 2026-06-12): magnanmity → magnanimity (6×); weather presumption → whether presumption; sum 10 → Summa 10; honor deres → honor derives (within the Aquinas quote, ST II-II Q.131 a.1; Dominican-fathers wording "derives"); some feet beyond → some feat beyond (ASR homophone). Verified against raw ASR refetched 2026-06-12.
+> Typo cleanup (QC sweep 2026-06-12): magnanmity → magnanimity (6×); weather presumption → whether presumption; sum 10 → Summa 10; honor deres → honor derives (within the Aquinas quote, ST II-II Q.131 a.1; Dominican-fathers wording "derives"); some feet beyond → some feat beyond (ASR homophone). Verified against raw ASR refetched 2026-06-12. QC sweep 2026-12-21, within the Q.130 a.2 ad 1 quotation: condemns → contemns; "confidence and the divine mercy" → "confidence in the divine mercy"; rever → revere. Checked against raw ASR refetched 2026-12-21 and the Dominican-fathers text at New Advent.
 
 Day 183 treats two vices of disordered self-regard opposed to magnanimity: presumption (attempting beyond one's power) and ambition (the inordinate desire for honor).
 
@@ -58,9 +58,9 @@ which comes through an inordinate confidence in the divine mercy. Not that God's
 
 [02:25] justice and presumption of one's salvation disparages God's justice. As Aquinas says, presumption that is accounted a sin against the Holy Ghost
 
-is that by which one condemns the divine justice through inordinate confidence and the divine mercy. This kind of presumption implies contempt of
+is that by which one contemns the divine justice through inordinate confidence in the divine mercy. This kind of presumption implies contempt of
 
-something divine is opposed to charity or rather to the gift of fear whereby we rever God. Nevertheless, in so far as this contempt exceeds the proportion of
+something divine is opposed to charity or rather to the gift of fear whereby we revere God. Nevertheless, in so far as this contempt exceeds the proportion of
 
 [02:56] one's own ability, it can also be opposed to magnanimity. Now on to question 131 of ambition. Article one. Whether ambition is a sin. The
 

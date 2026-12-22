@@ -5,7 +5,7 @@ url: https://www.youtube.com/watch?v=SndUwSMVBVs
 title: Magnanimity
 summa_ref: "Secunda Secundae, Q.128-129"
 duration_seconds: 760
-word_count: 1941
+word_count: 1940
 raw_asr_word_count: 1933
 length_tier: short
 segment_count: 298
@@ -16,13 +16,13 @@ fetch_path: youtube-transcript-api (bash sandbox)
 synthesis: "[[Day-182 - Magnanimity - Contemporary]]"
 fidelity_checked: true
 tags: [summa, day/182, pars/II-II, q/128-129]
-last_qc_at: "2026-11-22T12:18:49"
-last_qc_outcome: "pass"
+last_qc_at: "2026-12-21T20:19:24"
+last_qc_outcome: "rewrote"
 ---
 
 # Day 182 — Magnanimity
 
-> Typo cleanup (QC sweep 2026-08-15): Austin Havish → Austin Habash (2×, episode intro and sign-off); Sumanir podcast → Summa podcast (2×); Aquinus, a suma theologia → Aquinas's Summa Theologiae (the ASR mishears the possessive as the article "a"); Suma → Summa; suma 10 → Summa 10 (the discount code, as rendered on other days); sukunda sukund day / secunda secund → Secunda Secundae (2×); questions 128 129 → questions 128-129 (2×); a Maria press → Ave Maria Press (2×); magnan-mity (ASR drops the third "i") → magnanimity (15×; the ASR spells the word both ways within the same episode); irassable → irascible; great sold → great-souled (ASR homophone); annexed there too → annexed thereto (ASR homophone; the Dominican-fathers phrase). All fixes are 1:1 token substitutions verified against the raw ASR refetched 2026-08-15; no content change. The restorations in the intro and the first four magnanimity instances had been applied silently by an earlier pass with no audit trail; they are logged here retrospectively.
+> Typo cleanup (QC sweep 2026-08-15): Austin Havish → Austin Habash (2×, episode intro and sign-off); Sumanir podcast → Summa podcast (2×); Aquinus, a suma theologia → Aquinas's Summa Theologiae (the ASR mishears the possessive as the article "a"); Suma → Summa; suma 10 → Summa 10 (the discount code, as rendered on other days); sukunda sukund day / secunda secund → Secunda Secundae (2×); questions 128 129 → questions 128-129 (2×); a Maria press → Ave Maria Press (2×); magnan-mity (ASR drops the third "i") → magnanimity (15×; the ASR spells the word both ways within the same episode); irassable → irascible; great sold → great-souled (ASR homophone); annexed there too → annexed thereto (ASR homophone; the Dominican-fathers phrase). All fixes are 1:1 token substitutions verified against the raw ASR refetched 2026-08-15; no content change. The restorations in the intro and the first four magnanimity instances had been applied silently by an earlier pass with no audit trail; they are logged here retrospectively. QC sweep 2026-12-21: Magnanmity → Magnanimity (once, in the Q.129 a.3 quotation); "think a little of himself" → "think little of himself" (Q.129 a.3 ad 4; the ASR's extra "a" reversed the sense; one word dropped); eternal goods → external goods (Q.129 a.8); unverirtuous → unvirtuous; Magnatus → magnanimous; "at its end" → "as its end" and conduced → conduce (Q.129 a.8). Checked against raw ASR refetched 2026-12-21 and the Dominican-fathers text at New Advent.
 
 *Day 182 covers the parts (annexed virtues) of fortitude and then magnanimity — the virtue of the great-souled person who stretches toward great things worthy of great honor, in accordance with reason.*
 
@@ -108,9 +108,9 @@ of such requires a virtue to integrate us in those passions pertaining to them. 
 
 the man in accord with reason in pursuit of the good of honor, especially that of great honors. And such is not itself even opposed to humility either. for
 
-[06:53] they work in tandem. As Aquinas teaches, and I'll quote him here just for how important that lesson is. He says, "Magnanmity makes a man deem himself
+[06:53] they work in tandem. As Aquinas teaches, and I'll quote him here just for how important that lesson is. He says, "Magnanimity makes a man deem himself
 
-worthy of great things in consideration of the gifts he holds from God. On the other hand, humility makes a man think a little of himself in consideration of
+worthy of great things in consideration of the gifts he holds from God. On the other hand, humility makes a man think little of himself in consideration of
 
 his own deficiency. and magnanimity makes him despise others in so far as they fall away from God's gifts. Since he does not think so much of others as to
 
@@ -156,15 +156,15 @@ question in this article and is answered by St. Thomas in the following words. A
 
 belongs indirectly to fortitude in so far as it makes use of daring. So, security belongs indirectly to magnanimity in so far as it banishes
 
-[11:02] despair. Article 8 in our last article, whether goods of fortune conduce to magnanimity. And although the magnanimous man despises eternal goods,
+[11:02] despair. Article 8 in our last article, whether goods of fortune conduce to magnanimity. And although the magnanimous man despises external goods,
 
-as St. Thomas says in that such a man would never do something unverirtuous for their sake. The Magnatus man definitely does recognize the utility of
+as St. Thomas says in that such a man would never do something unvirtuous for their sake. The magnanimous man definitely does recognize the utility of
 
 such in accomplishing great things and the resulting attainment of great honors. And I think it's good to quote St. Thomas Al lengthier in this argument
 
 that although virtue is sufficient of itself a man can be magnanimous without external goods they are greatly helpful in acquiring great honor. As he says
 
-[11:43] magnanimity regards two things honor as its matter and the accomplishment of something great at its end. Now goods of fortune conduced to both these things.
+[11:43] magnanimity regards two things honor as its matter and the accomplishment of something great as its end. Now goods of fortune conduce to both these things.
 
 The multitude who hold goods of fortune and high esteem. The result is that they show greater honor to those who possess goods of fortune. Likewise, goods of
 

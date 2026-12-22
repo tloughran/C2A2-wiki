@@ -16,7 +16,7 @@ length_tier: short
 fidelity_checked: true
 synthesis: "[[Day-155 - Tale-Bearing and Derision - Contemporary]]"
 tags: [summa, day/155, pars/2, q/74]
-last_qc_at: "2026-12-14T04:17:23"
+last_qc_at: "2026-12-21T04:18:54"
 last_qc_outcome: "pass"
 ---
 

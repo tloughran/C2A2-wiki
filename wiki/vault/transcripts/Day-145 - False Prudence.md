@@ -16,7 +16,7 @@ fetch_path: bash youtube-transcript-api (direct)
 synthesis: "[[Day-145 - False Prudence - Contemporary]]"
 fidelity_checked: true
 tags: [summa, day/145, pars/2, q/54-55]
-last_qc_at: "2026-12-13T20:17:28"
+last_qc_at: "2026-12-21T00:17:35"
 last_qc_outcome: "pass"
 ---
 

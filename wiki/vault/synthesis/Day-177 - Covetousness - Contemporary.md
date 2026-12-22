@@ -3,10 +3,10 @@ day: 177
 title: Covetousness (Contemporary)
 pairs_with: "[[Day-177 - Covetousness]]"
 length_target_words: 1500
-length_actual_words: 1833
-length_ratio_to_target: 1.222
+length_actual_words: 1846
+length_ratio_to_target: 1.231
 length_tier: short
-length_note: "RECOUNTED 2026-09-10 (layout-aware, body only: top frontmatter and the Related-records footer excluded, regex [A-Za-z']+). The pre-edit body measured 1621, EXACTLY the stored figure — no understatement in this file. The +108 is apparatus: Confidence grades added to the three ungraded Bridges bullets (Levin PRS-02/PRS-11 both High, Friston PRS-16/PRS-14 both High, Carroll PRS-01 High), the stale present-tense '41-entry Wright register' corrected to name both tested counts, and the PRS-22 disclosure sharpened to note that the entry's own Resource line lists possession among its named pivots. No claim was added, removed or reweighted. 1729 = 1.153 of the 1500 short-tier target, outside +/-10pct and inside +/-25pct. Tier verified correct: paired transcript word_count 1687, short. UPDATED 2026-09-17 (same boundary, plus bare horizontal-rule separator lines dropped): pre-edit body recounted to 1729, EXACTLY the stored figure. The +24 this pass is the Wright declination re-tested at 66 entries and re-dated, in sources and Bridges; nothing else changed. 1753 = 1.169, inside +/-25pct. UPDATED 2026-11-29 (reviewer, same boundary): pre-edit body 1753 vs stored 1753; +80 from re-dating stale present-tense register counts after re-testing declinations against current registers. 1833 = 1.222."
+length_note: "RECOUNTED 2026-09-10 (layout-aware, body only: top frontmatter and the Related-records footer excluded, regex [A-Za-z']+). The pre-edit body measured 1621, EXACTLY the stored figure — no understatement in this file. The +108 is apparatus: Confidence grades added to the three ungraded Bridges bullets (Levin PRS-02/PRS-11 both High, Friston PRS-16/PRS-14 both High, Carroll PRS-01 High), the stale present-tense '41-entry Wright register' corrected to name both tested counts, and the PRS-22 disclosure sharpened to note that the entry's own Resource line lists possession among its named pivots. No claim was added, removed or reweighted. 1729 = 1.153 of the 1500 short-tier target, outside +/-10pct and inside +/-25pct. Tier verified correct: paired transcript word_count 1687, short. UPDATED 2026-09-17 (same boundary, plus bare horizontal-rule separator lines dropped): pre-edit body recounted to 1729, EXACTLY the stored figure. The +24 this pass is the Wright declination re-tested at 66 entries and re-dated, in sources and Bridges; nothing else changed. 1753 = 1.169, inside +/-25pct. UPDATED 2026-11-29 (reviewer, same boundary): pre-edit body 1753 vs stored 1753; +80 from re-dating stale present-tense register counts after re-testing declinations against current registers. 1833 = 1.222. UPDATED 2026-12-21 (reviewer, same boundary): 1833 to 1846 words, ratio 1.231; the change is a correction to an article gloss or evidence grade, not added argument."
 mind_first_reframe: "Under mind-monism, covetousness is the pathological contraction of the self to the boundary of its own holdings — a defection from the cooperative whole driven by a resource-estimate detached from real need — with prodigality as the opposite mis-calibration."
 central_theme_thread: "Covetousness is what happens when a perspective-limited agent mistakes scarce resources for the goal and answers its limitation by contracting rather than trusting the larger whole: fear and trembling curdled into a clenched fist."
 karpathy_wiki_sources:
@@ -18,8 +18,8 @@ karpathy_wiki_sources:
   - "Wright canonical: 'love of money the root of all evils' (1 Tim 6:10; Col 3:5), treasure in heaven (Matt 6:19-21) — declined anchor, tested 2026-08-24 at 41 entries, re-tested 2026-09-02 at 59, and re-tested 2026-09-17 at 66 (PRS-60 to PRS-66 added 2026-09-10, zero hits) on money/wealth/possession/treasure/mammon/riches/generosity/economic/property plus covetousness/avarice/greed, nothing on topic; re-tested 2026-11-29 at 98: PRS-85, Speculative, names money among idolized self-made systems, adjacent only, anchor stands"
 evidence_strength_summary: "Defection-from-the-whole is empirical-analogical (Levin); over-provisioning is formal (Friston); value-not-in-accumulation is formal (Carroll); covetousness-as-idolatry is theological (Wright, Rohr)."
 tags: [synthesis, day/177, theme/defection, theme/resource-estimate, q/118, q/119]
-last_qc_at: "2026-12-15T12:17:20"
-last_qc_outcome: "pass"
+last_qc_at: "2026-12-21T18:17:27"
+last_qc_outcome: "rewrote"
 ---
 
 # Day 177 — Covetousness (Contemporary)
@@ -69,7 +69,7 @@ The synthesis holds that conscious agents are individuated by the limits of thei
 
 ## Where this leaves us
 
-Tomorrow's Q.120–121 lifts the gaze from goods to law and reverence: equity (the higher justice that corrects the letter by the intent) and piety (duty owed to parents and country). The bridge shifts toward McGilchrist's hemispheres — the letter-bound left and the context-holding right — and toward Levin's nested selves again, since piety is reverence for the larger agent one is part of. Open thread: whether the "defection" frame can be stated without importing more moral weight than Levin's biology licenses.
+Tomorrow's Q.120–121 lifts the gaze from goods to law and reverence: equity (the higher justice that corrects the letter by the intent) and piety (at Q.121 the gift of the Holy Ghost; the virtue of duty owed to parents and country was Q.101). The bridge shifts toward McGilchrist's hemispheres — the letter-bound left and the context-holding right — and toward Levin's nested selves again, since piety is reverence for the larger agent one is part of. Open thread: whether the "defection" frame can be stated without importing more moral weight than Levin's biology licenses.
 
 ---
 **Related tradition records** (auto-linked 2026-06-11): [[traditions/levin/prs_triplets|Levin PRS]] · [[traditions/carroll/prs_triplets|Carroll PRS]]

@@ -15,14 +15,14 @@ fetched_at: 2026-06-02
 fetch_path: youtube-transcript-api via bash sandbox
 synthesis: "[[Day-187 - Softness - Contemporary]]"
 fidelity_checked: true
-last_qc_at: "2026-11-03T12:17:45"
-last_qc_outcome: "pass"
+last_qc_at: "2026-12-21T20:19:26"
+last_qc_outcome: "rewrote"
 tags: [summa, day/187, pars/II, q/138]
 ---
 
 # Day 187 — Softness
 
-> Typo cleanup (QC sweep 2026-06-12): effeminite → effeminate (within the Aquinas/Aristotle quotation, ST II-II Q.138 a.1; matches the Dominican-fathers translation). Verified against raw ASR refetched 2026-06-12.
+> Typo cleanup (QC sweep 2026-06-12): effeminite → effeminate (within the Aquinas/Aristotle quotation, ST II-II Q.138 a.1; matches the Dominican-fathers translation). Verified against raw ASR refetched 2026-06-12. QC sweep 2026-12-21: "the mind and the endurance" → "the mind in the endurance" (ASR homophone within the Q.139 a.1 quotation). Checked against raw ASR refetched 2026-12-21 and the Dominican-fathers text.
 
 *Aquinas treats the vices opposed to perseverance — softness/effeminacy and pertinacity (Q.138) — and then the gift of fortitude (Q.139). Softness yields to even gentle pressure; pertinacity clings stubbornly from vainglory. The gift of fortitude is the Spirit-given confidence that natural courage cannot supply.*
 
@@ -84,7 +84,7 @@ supernatural virtue of faith and loves by the supernatural virtue of charity, it
 
 [04:46] order to be moved by the Holy Spirit to endure pain and impending death for Christ's sake and to do so boldly. And this is what the gift of fortitude is.
 
-St. Thomas says here, "Fortitude as a virtue perfects the mind and the endurance of all perils whatever but it does not go so far as to give confidence
+St. Thomas says here, "Fortitude as a virtue perfects the mind in the endurance of all perils whatever but it does not go so far as to give confidence
 
 of overcoming all dangers. This belongs to the fortitude that is a gift of the Holy Ghost." Article two in our last article whether the fourth beatitude
 
