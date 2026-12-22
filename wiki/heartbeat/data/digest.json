@@ -1,190 +1,196 @@
 {
   "seed": false,
-  "generated": "2026-12-21",
-  "generated_at": "2026-12-21T19:58:59Z",
+  "generated": "2026-12-22",
+  "generated_at": "2026-12-22T17:45:33Z",
   "window": "weekly",
   "metrics": {
     "sources_reached": 19,
-    "items_checked": 205,
-    "high_relevance": 1,
+    "items_checked": 198,
+    "high_relevance": 0,
     "primary_themes": "Governance Policy + Capability Jump"
   },
   "signals": [
     {
-      "title": "Compiling Natural Language Governance into Executable Enforcement Systems for AI Agents",
-      "source": "arXiv cs.AI",
-      "url": "https://arxiv.org/abs/2612.29911",
-      "relevance": 2,
-      "tags": [
-        "capability_jump",
-        "governance_policy"
-      ],
-      "summary": "AI agentic autonomy must remain within organizational, safety, privacy, and operational constraints while in production. As policy decisions may depend on various surfaces of the agent environment, e.g., tool arguments, user attributes, session state, and semantic signals derived from agent inputs or outputs, natural-language instructions or direct policy-to-code translation alone are inadequate for reliable governance enforcement.",
-      "implication": "Reassess role boundaries and human override for community deployments. Update constitutional clauses and compliance mappings for community operators. High relevance to C2A2 operations; include in next leadership brief.",
-      "published_at": "Mon, 21 Dec 2026 00:00:00 -0500",
-      "first_seen_at": "2026-12-21T19:58:54.198575+00:00",
-      "long_summary": "AI agent autonomy needs to align with organizational, safety, privacy, and operational constraints during production. The enforcement of policies governing AI behavior is complex, as these decisions can vary based on different aspects of the agent's environment, such as the user's characteristics, session details, and contextual signals from inputs or outputs. Consequently, using only natural-language instructions or direct translations of policies into code is insufficient for ensuring reliable governance. This discussion is significant for a community keeping up with AI, as it highlights the complexities involved in managing AI governance effectively.",
-      "summary_provenance": {
-        "model": "openai/gpt-4o-mini",
-        "generated": "2026-12-21",
-        "kind": "machine-generated"
-      }
-    },
-    {
-      "title": "Nervous lenders are reportedly closing the door on five-year loans for OpenAI",
+      "title": "Your Meta Muse AI agent can now talk directly to your friends' agents to sort out plans",
       "source": "The Decoder",
-      "url": "https://the-decoder.com/nervous-lenders-are-reportedly-closing-the-door-on-five-year-loans-for-openai/",
-      "relevance": 1,
-      "tags": [],
-      "summary": "Lenders want OpenAI to take three-year loans instead of five-year ones and to pay off its debt in full by the time its leases expire. Without a credit rating from a major agency, OpenAI remains shut out of the bond market.",
-      "implication": "Track for context; no immediate governance action required.",
-      "published_at": "Sun, 20 Dec 2026 16:03:37 +0000",
-      "first_seen_at": "2026-12-21T19:58:55.223979+00:00",
-      "long_summary": "Lenders are reportedly apprehensive about extending five-year loans to OpenAI, preferring instead to offer three-year loans. They require that OpenAI pay off its debt entirely by the time its leases come to an end. The absence of a credit rating from a significant agency keeps OpenAI from accessing the bond market, further complicating its funding options. This situation highlights the increasing scrutiny financial institutions are placing on tech companies in AI development, which may impact how these organizations secure funding in the future. Understanding these trends is essential for the community to stay informed about the financial landscape surrounding AI advancements.",
-      "summary_provenance": {
-        "model": "openai/gpt-4o-mini",
-        "generated": "2026-12-21",
-        "kind": "machine-generated"
-      }
-    },
-    {
-      "title": "VQ-LLMTS: Vector Quantization-based Large Language Models for Time Series Forecasting and Understanding",
-      "source": "arXiv cs.CL",
-      "url": "https://arxiv.org/abs/2612.30433",
-      "relevance": 1,
-      "tags": [],
-      "summary": "Integrating continuous time series with a discrete language-model vocabulary requires a representation that supports both numerical patterns and textual context. We propose VQ-LLMTS, which learns hierarchical temporal codes through residual vector quantization and adds them to an LLM's input and output vocabulary.",
-      "implication": "Track for context; no immediate governance action required.",
-      "published_at": "Mon, 21 Dec 2026 00:00:00 -0500",
-      "first_seen_at": "2026-12-21T19:58:54.535293+00:00",
-      "long_summary": "VQ-LLMTS is a proposed model designed to merge numerical patterns from continuous time series with the textual context managed by large language models (LLMs). It achieves this by learning hierarchical temporal codes using residual vector quantization, which are then incorporated into the model’s input and output vocabulary. This integration allows for more effective understanding and forecasting of time series data within the framework of LLMs. For a community engaged in AI, understanding such developments is crucial as they illustrate advanced methods for enhancing the capabilities of models in processing diverse types of data.",
-      "summary_provenance": {
-        "model": "openai/gpt-4o-mini",
-        "generated": "2026-12-21",
-        "kind": "machine-generated"
-      }
-    },
-    {
-      "title": "DiffAR: Intra-Block Autoregressive Decoding for Efficient Diffusion Language Models",
-      "source": "arXiv cs.CL",
-      "url": "https://arxiv.org/abs/2612.30417",
-      "relevance": 1,
-      "tags": [],
-      "summary": "Masked diffusion language models parallelize generation across positions, yet they trail autoregressive (AR) models at equal training compute and degrade when each step emits multiple tokens. Both costs stem from known properties: masked-diffusion training averages the AR loss over all decoding orders, and parallel emission errs by at least its conditional multi-information.",
-      "implication": "Track for context; no immediate governance action required.",
-      "published_at": "Mon, 21 Dec 2026 00:00:00 -0500",
-      "first_seen_at": "2026-12-21T19:58:54.529402+00:00",
-      "long_summary": "DiffAR proposes a new approach to improve efficiency in diffusion language models by utilizing intra-block autoregressive decoding. While masked diffusion language models allow for parallel generation across different positions, they perform worse than traditional autoregressive models under the same training compute and face challenges when generating multiple tokens at once. This decline in performance arises from inherent characteristics of masked diffusion training, which distributes the autoregressive loss across all decoding orders, leading to potential errors associated with conditional multi-information when emissions occur simultaneously. Understanding these dynamics is crucial for developing more efficient language models. This matters for the community as it highlights ongoing challenges and innovations in AI that could enhance the capabilities and efficiency of language processing applications.",
-      "summary_provenance": {
-        "model": "openai/gpt-4o-mini",
-        "generated": "2026-12-21",
-        "kind": "machine-generated"
-      }
-    },
-    {
-      "title": "Ask Less, Ask Right: Evaluating Multi-Turn History Taking in Single- and Multi-Specialty Clinical LLM Agents",
-      "source": "arXiv cs.CL",
-      "url": "https://arxiv.org/abs/2612.30413",
+      "url": "https://the-decoder.com/your-meta-muse-ai-agent-can-now-talk-directly-to-your-friends-agents-to-sort-out-plans/",
       "relevance": 1,
       "tags": [
         "capability_jump",
         "governance_policy"
       ],
-      "summary": "LLM doctors are increasingly popular due to their accessibility, speed and low cost. However, most benchmarks evaluating them are exam-style MCQs - where the full case history is available ab initio and 4 options are provided.",
+      "summary": "Meta's new Muse Network connects its Muse AI agent with other users' agents for tasks like coordinating schedules and planning trips. A second model checks every outgoing message for information the agent doesn't have permission to share.",
       "implication": "Reassess role boundaries and human override for community deployments. Update constitutional clauses and compliance mappings for community operators.",
-      "published_at": "Mon, 21 Dec 2026 00:00:00 -0500",
-      "first_seen_at": "2026-12-21T19:58:54.526597+00:00",
-      "long_summary": "LLM doctors are becoming increasingly favored due to their accessibility, speed, and low cost. However, current benchmarking methods primarily rely on exam-style multiple-choice questions (MCQs) that present the full case history from the start and offer four options for answers. This approach may not effectively assess the capabilities of these AI systems in real-world clinical scenarios where information is gathered over multiple interactions. Evaluating the multi-turn history-taking abilities of single- and multi-specialty clinical LLM agents could lead to better understanding of their effectiveness in practical settings. This is significant for a community keeping up with AI developments, as it highlights the need for more rigorous and relevant evaluation methods for AI in healthcare.",
+      "published_at": "Tue, 22 Dec 2026 08:25:09 +0000",
+      "first_seen_at": "2026-12-22T17:45:21.744895+00:00",
+      "long_summary": "Meta has introduced the Muse Network, enabling its Muse AI agent to communicate directly with the agents of other users. This feature is intended to facilitate tasks such as coordinating schedules and planning trips. Additionally, a secondary model has been implemented to oversee all outgoing messages, ensuring that any information shared does not breach privacy permissions. This development highlights the growing interconnectedness of AI agents and underscores the importance of governance policies in maintaining user privacy. Understanding these advancements is crucial for the community as they adapt to the evolving landscape of AI interactions.",
       "summary_provenance": {
         "model": "openai/gpt-4o-mini",
-        "generated": "2026-12-21",
+        "generated": "2026-12-22",
         "kind": "machine-generated"
       }
     },
     {
-      "title": "Learning from What Users Do Not Say: Self-Evolving Assistants by Internalizing Latent Thoughts",
-      "source": "arXiv cs.CL",
-      "url": "https://arxiv.org/abs/2612.30186",
+      "title": "What Formal and Natural-Language Representations of Mathematics Share: A Lean-Verified Analysis through the Lens of the Platonic Representation Hypothesis",
+      "source": "arXiv cs.LG",
+      "url": "https://arxiv.org/abs/2612.31683",
+      "relevance": 1,
+      "tags": [],
+      "summary": "If two theorems have similar representations in Lean, do their English descriptions also have similar representations? This study examines how far this agreement depends on the names of mathematical constants and on the logical structure of the statements.",
+      "implication": "Track for context; no immediate governance action required.",
+      "published_at": "Tue, 22 Dec 2026 00:00:00 -0500",
+      "first_seen_at": "2026-12-22T17:45:20.676618+00:00",
+      "long_summary": "This study investigates the correlation between formal representations of theorems in Lean, a proof verification system, and their natural-language English descriptions. It specifically looks at whether similarities in the representations of theorems in Lean are paralleled in their English descriptions. The analysis focuses on two key aspects: the influence of names of mathematical constants and the logical structure of the statements on this agreement. This exploration into the relationship between formal mathematics and its natural language counterparts is essential as it sheds light on how different representations can affect understanding and communication within the mathematical community, highlighting the importance of clear and precise language in AI and mathematical discourse.",
+      "summary_provenance": {
+        "model": "openai/gpt-4o-mini",
+        "generated": "2026-12-22",
+        "kind": "machine-generated"
+      }
+    },
+    {
+      "title": "Planning with Value-Aware Learned Goals for Hierarchical Reinforcement Learning",
+      "source": "arXiv cs.LG",
+      "url": "https://arxiv.org/abs/2612.31641",
+      "relevance": 1,
+      "tags": [
+        "capability_jump",
+        "governance_policy"
+      ],
+      "summary": "Hierarchical reinforcement learning (HRL) decomposes long-horizon decision making across temporal scales, with a high-level policy periodically specifying goals and a low-level controller realizing them through primitive actions. Departing from the conventional use of learned goal-conditioned policies for low-level control, we introduce Value-Aware Latent-Space Planning (VALP), a novel low-level policy-free framework that combines reinforcement learning for strategic decision making with world model-based planning for closed-loop control.",
+      "implication": "Reassess role boundaries and human override for community deployments. Update constitutional clauses and compliance mappings for community operators.",
+      "published_at": "Tue, 22 Dec 2026 00:00:00 -0500",
+      "first_seen_at": "2026-12-22T17:45:20.662659+00:00",
+      "long_summary": "Hierarchical reinforcement learning (HRL) involves breaking down complex decision-making tasks into manageable segments, where a higher-level policy defines goals and a lower-level controller executes actions to achieve them. A new approach, Value-Aware Latent-Space Planning (VALP), is introduced as an alternative to traditional methods that rely on learned goal-conditioned policies for low-level control. VALP presents a framework that is policy-free at the low level, integrating reinforcement learning with world model-based planning to facilitate closed-loop control in strategic decision making. This innovation in HRL could enhance how AI systems plan and execute tasks over extended periods, making it relevant for community discussions on AI's evolving capabilities and governance.",
+      "summary_provenance": {
+        "model": "openai/gpt-4o-mini",
+        "generated": "2026-12-22",
+        "kind": "machine-generated"
+      }
+    },
+    {
+      "title": "Two-Matrix Transformation: Post-Training Quantization for Dual-Valued Networks",
+      "source": "arXiv cs.LG",
+      "url": "https://arxiv.org/abs/2612.31600",
       "relevance": 1,
       "tags": [
         "governance_policy"
       ],
-      "summary": "Large language models (LLMs) are increasingly used as interactive assistants, yet their ability to understand users remains limited by partial observability: user utterances often reveal only incomplete information about the underlying intents, preferences, and concerns. In this paper, we study whether such latent user information can serve as privileged supervision during training and be internalized into the assistant for real-world interactions.",
+      "summary": "Post-training quantization is widely used to compress large neural networks, and rotation-based methods such as QuaRot, SpinQuant, and FlatQuant are effective for real-valued transformer models. Dual-valued (hypercomplex) networks use dual-number arithmetic for parameter efficiency, but they raise two PTQ questions that are absent in real-valued models: how to define a FlatQuant-style transformation in dual algebra, and how to quantize the coupled real and dual branches.",
       "implication": "Update constitutional clauses and compliance mappings for community operators.",
-      "published_at": "Mon, 21 Dec 2026 00:00:00 -0500",
-      "first_seen_at": "2026-12-21T19:58:54.508742+00:00",
-      "long_summary": "Large language models (LLMs) are commonly employed as interactive assistants, but they face challenges in comprehending user needs due to partial observability, where user utterances often convey limited information about their true intents and preferences. This paper explores the concept of utilizing latent user information as a form of privileged supervision during the training of LLMs. The aim is to determine if this internalized understanding can enhance the assistant's performance during real-world interactions, potentially leading to more effective and responsive AI-driven communication. Understanding these dynamics is crucial for a community focused on AI development, as it highlights the importance of improving AI's interpretive capabilities to create more intelligent and user-centric systems.",
+      "published_at": "Tue, 22 Dec 2026 00:00:00 -0500",
+      "first_seen_at": "2026-12-22T17:45:20.660376+00:00",
+      "long_summary": "Post-training quantization (PTQ) is an important technique for compressing large neural networks, with various methods like QuaRot and FlatQuant effectively applied to real-valued transformer models. However, for dual-valued (hypercomplex) networks that utilize dual-number arithmetic for enhanced parameter efficiency, there are two unique challenges that arise in PTQ that do not occur with real-valued models. Specifically, these challenges involve defining a FlatQuant-style transformation within dual algebra and determining how to quantize the interconnected real and dual branches of the network. This exploration is critical for advancing the efficiency and performance of neural networks in artificial intelligence, which is essential for the community to stay ahead in integrating advanced methodologies.",
       "summary_provenance": {
         "model": "openai/gpt-4o-mini",
-        "generated": "2026-12-21",
+        "generated": "2026-12-22",
         "kind": "machine-generated"
       }
     },
     {
-      "title": "Why Does Rewriting Pretraining Data Improve Generalization?",
-      "source": "arXiv cs.CL",
-      "url": "https://arxiv.org/abs/2612.30115",
-      "relevance": 1,
-      "tags": [],
-      "summary": "Language models are increasingly pretrained on synthetic rewrites of human text, which can improve downstream generalization. This gain is puzzling, as rewriting models often benefit substantially larger learners even on capabilities they do not themselves possess.",
-      "implication": "Track for context; no immediate governance action required.",
-      "published_at": "Mon, 21 Dec 2026 00:00:00 -0500",
-      "first_seen_at": "2026-12-21T19:58:54.497649+00:00",
-      "long_summary": "Language models are increasingly being pretrained on synthetic rewrites of human text, which has been shown to improve generalization in downstream tasks. This phenomenon is intriguing because rewriting models tend to provide significant advantages to much larger learner models, even for tasks that the rewriting models do not have the capability to perform themselves. Understanding this dynamic raises important questions about the underlying mechanisms at play and how they might enhance the application and effectiveness of language models. For a community staying informed about AI, such insights are crucial as they highlight innovative approaches that could shape future developments and applications in natural language processing.",
-      "summary_provenance": {
-        "model": "openai/gpt-4o-mini",
-        "generated": "2026-12-21",
-        "kind": "machine-generated"
-      }
-    },
-    {
-      "title": "How Well Can LLMs Translate Emergency Warnings? An Evaluation of Translation Quality Using Human Error Annotations",
-      "source": "arXiv cs.CL",
-      "url": "https://arxiv.org/abs/2612.30044",
-      "relevance": 1,
-      "tags": [],
-      "summary": "LLMs' capabilities for emergency warning translation and their evaluation remain understudied. We annotate translations of CrisiText dataset samples using MQM, identify common error categories, and meta-evaluate LLM-based metrics.",
-      "implication": "Track for context; no immediate governance action required.",
-      "published_at": "Mon, 21 Dec 2026 00:00:00 -0500",
-      "first_seen_at": "2026-12-21T19:58:54.491832+00:00",
-      "long_summary": "The study evaluates the translation quality of large language models (LLMs) for emergency warnings, an area that has not been thoroughly investigated. It involves annotating translations from the CrisiText dataset using the Multidimensional Quality Metrics (MQM) framework to identify prevalent error categories in translations. Additionally, the study includes a meta-evaluation of the metrics used to assess LLM performance in this context. This analysis is crucial for understanding how effectively LLMs can convey urgent information during emergencies, which is vital for ensuring public safety and effective communication in critical situations. Staying informed about these developments can help the community discern the reliability of AI in interpreting essential alerts and warnings.",
-      "summary_provenance": {
-        "model": "openai/gpt-4o-mini",
-        "generated": "2026-12-21",
-        "kind": "machine-generated"
-      }
-    },
-    {
-      "title": "Semi-Implicit Belief Approximation with Learned Transport and Reweighting for POMDPs",
+      "title": "The Causal Geometry of Intelligence",
       "source": "arXiv cs.LG",
-      "url": "https://arxiv.org/abs/2612.29701",
+      "url": "https://arxiv.org/abs/2612.31566",
       "relevance": 1,
-      "tags": [],
-      "summary": "Belief estimation in POMDPs requires approximating the posterior over latent states given a history of actions and observations. In many domains, however, the observations carry no information about the state for many consecutive timesteps, and the belief's errors accumulate.",
-      "implication": "Track for context; no immediate governance action required.",
-      "published_at": "Mon, 21 Dec 2026 00:00:00 -0500",
-      "first_seen_at": "2026-12-21T19:58:54.380132+00:00",
-      "long_summary": "The paper discusses belief estimation in Partially Observable Markov Decision Processes (POMDPs), highlighting the challenge of approximating the posterior distribution over latent states based on a history of actions and observations. The issue arises particularly in scenarios where consecutive observations provide little to no information about the current state, leading to the accumulation of errors in the belief estimation. This underscores the importance of developing more effective methods for belief approximation in practical applications of POMDPs, where accurate state estimation is crucial. Understanding these estimation challenges and advancements matters for a community keeping up with AI as it aids in improving decision-making processes in uncertain environments.",
+      "tags": [
+        "governance_policy"
+      ],
+      "summary": "Intelligence is a remarkable physical phenomenon: one part of the universe can acquire a representation of another and use it to anticipate and influence events beyond its immediate experience. We derive fundamental laws governing the nature, capabilities and evolution of intelligence from the causal structure of reality and the physical means available to it.",
+      "implication": "Update constitutional clauses and compliance mappings for community operators.",
+      "published_at": "Tue, 22 Dec 2026 00:00:00 -0500",
+      "first_seen_at": "2026-12-22T17:45:20.651485+00:00",
+      "long_summary": "The paper discusses intelligence as a unique physical phenomenon that allows an entity to understand and influence events outside its direct experience. It aims to establish fundamental laws related to the nature, abilities, and progression of intelligence, derived from the causal structures inherent in reality and the physical means at its disposal. This exploration into the mechanics of intelligence can deepen our understanding of how entities interact with and shape their environments. This matters for a community keeping up with AI, as understanding the foundational principles of intelligence can inform the governance and development of AI technologies.",
       "summary_provenance": {
         "model": "openai/gpt-4o-mini",
-        "generated": "2026-12-21",
+        "generated": "2026-12-22",
         "kind": "machine-generated"
       }
     },
     {
-      "title": "ActivationSMC: Sequential Monte Carlo for Optimizing Activation Steering",
+      "title": "A Frequentist Analysis of Convergence and Regret in Local Bayesian Optimization",
       "source": "arXiv cs.LG",
-      "url": "https://arxiv.org/abs/2612.29686",
+      "url": "https://arxiv.org/abs/2612.31563",
       "relevance": 1,
       "tags": [],
-      "summary": "Activation steering controls pretrained language models and beyond at inference by modifying internal activations, but its effectiveness hinges on jointly deciding where and how strongly to intervene. This creates a hard optimization over a mixed discrete-continuous space with coupled layer choices and often non-differentiable rewards, poorly handled by fixed grids or greedy decoupled search.",
+      "summary": "Local Bayesian optimization aims to improve an existing design with few noisy function evaluations. Gradient-information Bayesian optimization (GIBO) uses Bayesian experimental design to estimate the gradient at each of its iterates.",
       "implication": "Track for context; no immediate governance action required.",
-      "published_at": "Mon, 21 Dec 2026 00:00:00 -0500",
-      "first_seen_at": "2026-12-21T19:58:54.376819+00:00",
-      "long_summary": "Activation steering is a technique used to control pretrained language models during inference by altering internal activations. The key challenge lies in optimizing the intervention—specifically, determining the locations and strength of these adjustments. This task presents a complex optimization problem involving a mixed discrete-continuous space and interrelated layer selections, alongside often non-differentiable rewards. Traditional methods, such as fixed grids or greedy decoupled searches, struggle to effectively address these difficulties. This research aims to enhance the optimization of activation steering, which is significant for improving the performance and flexibility of language models in various applications, thus benefiting a community that seeks to stay updated on AI advancements.",
+      "published_at": "Tue, 22 Dec 2026 00:00:00 -0500",
+      "first_seen_at": "2026-12-22T17:45:20.648760+00:00",
+      "long_summary": "Local Bayesian optimization focuses on enhancing a design through limited evaluations of a noisy function. Gradient-information Bayesian optimization (GIBO) specifically employs Bayesian experimental design to estimate the gradient at each iteration. This method allows for more informed decisions during the optimization process, ultimately aiming to achieve better performance with fewer resource-intensive evaluations. Understanding these approaches is essential for those in the community, as they represent key advancements in optimizing complex systems effectively using artificial intelligence techniques.",
       "summary_provenance": {
         "model": "openai/gpt-4o-mini",
-        "generated": "2026-12-21",
+        "generated": "2026-12-22",
+        "kind": "machine-generated"
+      }
+    },
+    {
+      "title": "NG-LoRA: Closed-Form Natural-Gradient Low-Rank Adaptation for Large Language Models",
+      "source": "arXiv cs.LG",
+      "url": "https://arxiv.org/abs/2612.31559",
+      "relevance": 1,
+      "tags": [],
+      "summary": "Low-rank adaptation (LoRA) and its variants have become the dominant paradigm for parameter-efficient fine-tuning (PEFT) of large language models. Existing data-aware initialization methods typically rely on a single signal--the pretrained weights, activation covariance, or gradient--when choosing the starting point for adapter optimization.",
+      "implication": "Track for context; no immediate governance action required.",
+      "published_at": "Tue, 22 Dec 2026 00:00:00 -0500",
+      "first_seen_at": "2026-12-22T17:45:20.644644+00:00",
+      "long_summary": "NG-LoRA introduces a closed-form approach to Natural-Gradient Low-Rank Adaptation (LoRA) for large language models, emphasizing parameter-efficient fine-tuning (PEFT). The study highlights that current data-aware initialization methods often depend on a singular signal, such as pretrained weights or activation covariance, when determining the starting point for optimizing adapters. This indicates a possible gap in existing methodologies that could be addressed for more effective utilization in fine-tuning models. Understanding these advancements is crucial for the community to stay abreast of efficient techniques that enhance the performance and adaptability of large language models.",
+      "summary_provenance": {
+        "model": "openai/gpt-4o-mini",
+        "generated": "2026-12-22",
+        "kind": "machine-generated"
+      }
+    },
+    {
+      "title": "What to Protect, and How: A Unified View of Subspace Protection in Parameter-Efficient Adaptation of Language Models",
+      "source": "arXiv cs.LG",
+      "url": "https://arxiv.org/abs/2612.31557",
+      "relevance": 1,
+      "tags": [
+        "governance_policy"
+      ],
+      "summary": "Three research communities fight the same problem with the same tool. Continual-learning methods keep a language model from forgetting earlier tasks by constraining its updates to directions that earlier tasks do not use.",
+      "implication": "Update constitutional clauses and compliance mappings for community operators.",
+      "published_at": "Tue, 22 Dec 2026 00:00:00 -0500",
+      "first_seen_at": "2026-12-22T17:45:20.642667+00:00",
+      "long_summary": "Three research communities are addressing the challenge of how to manage the continual learning of language models using similar strategies. They employ methods that help prevent these models from forgetting previously learned tasks by restricting updates to areas of the model's parameter space that do not interfere with the knowledge acquired from earlier tasks. This approach is referred to as subspace protection, providing a unified view on the issue at hand. Understanding how to effectively implement these continual-learning methods is important for the development and governance of AI, as it ensures that these models remain versatile while retaining valuable learned information. This matters for a community keeping up with AI as it highlights the ongoing collaboration across fields to improve AI functionality and reliability.",
+      "summary_provenance": {
+        "model": "openai/gpt-4o-mini",
+        "generated": "2026-12-22",
+        "kind": "machine-generated"
+      }
+    },
+    {
+      "title": "Text-Guided Protein Region Retrieval and Grounding via Residue-Level Matching",
+      "source": "arXiv cs.LG",
+      "url": "https://arxiv.org/abs/2612.31546",
+      "relevance": 1,
+      "tags": [],
+      "summary": "Searching proteins by functional description raises two questions: which proteins carry the function, and where it resides. Such functions often map to a small recurring domain or motif, yet existing text-protein retrieval models score whole proteins without linking text to residues.",
+      "implication": "Track for context; no immediate governance action required.",
+      "published_at": "Tue, 22 Dec 2026 00:00:00 -0500",
+      "first_seen_at": "2026-12-22T17:45:20.640441+00:00",
+      "long_summary": "This research addresses the challenge of retrieving proteins based on functional descriptions, focusing on identifying which proteins possess certain functions and pinpointing where these functions are located within the proteins. The study highlights that many functions correspond to specific recurring domains or motifs in proteins. However, current text-protein retrieval models tend to evaluate and score entire proteins without making connections between the textual descriptions and individual amino acid residues. This distinction is crucial for enhancing the precision of protein retrieval methods, fostering a deeper understanding of protein functionalities. Understanding these developments in protein retrieval is vital for a community engaged in AI, as it reflects the advancing integration of AI in biological research, potentially accelerating discoveries in biotechnology and medicine.",
+      "summary_provenance": {
+        "model": "openai/gpt-4o-mini",
+        "generated": "2026-12-22",
+        "kind": "machine-generated"
+      }
+    },
+    {
+      "title": "Reinforcement Learning for AI Agents with Frozen LLMs",
+      "source": "arXiv cs.AI",
+      "url": "https://arxiv.org/abs/2612.31743",
+      "relevance": 1,
+      "tags": [
+        "capability_jump"
+      ],
+      "summary": "The growing use of large language model (LLM) based agents in practical applications has created a need for optimization methods that improve performance without expensive finetuning or access to model weights. Although reinforcement learning from human feedback (RLHF) has been effective for preference alignment, it typically requires substantial compute, high cost, and internal weight access, making it difficult to apply when models are accessed through closed-source APIs or under resource constraints.",
+      "implication": "Reassess role boundaries and human override for community deployments.",
+      "published_at": "Tue, 22 Dec 2026 00:00:00 -0500",
+      "first_seen_at": "2026-12-22T17:45:20.467407+00:00",
+      "long_summary": "The increasing adoption of large language model (LLM) agents in real-world applications highlights the necessity for optimization techniques that enhance performance without necessitating costly finetuning or access to model weights. While reinforcement learning from human feedback (RLHF) has proven effective in aligning preferences, it often entails significant computational requirements, high expenses, and the need for access to internal model weights. This poses challenges for implementation, particularly when models are utilized through closed-source APIs or when resources are constrained. \n\nUnderstanding these developments is crucial for the community to navigate the complexities surrounding AI applications and the potential limitations posed by closed-source models.",
+      "summary_provenance": {
+        "model": "openai/gpt-4o-mini",
+        "generated": "2026-12-22",
         "kind": "machine-generated"
       }
     }
