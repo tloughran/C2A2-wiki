@@ -16,8 +16,8 @@ fetch_path: youtube-transcript-api (bash sandbox)
 synthesis: "[[Day-225 - Honoring the Saints - Contemporary]]"
 fidelity_checked: true
 tags: [summa, day/225, pars/III, q/25 q/26]
-last_qc_at: "2026-11-23T16:17:29"
-last_qc_outcome: "pass"
+last_qc_at: "2026-12-22T08:21:01"
+last_qc_outcome: "rewrote"
 ---
 
 # Day 225 — Honoring the Saints
@@ -25,7 +25,7 @@ last_qc_outcome: "pass"
 > Episode: <https://www.youtube.com/watch?v=DkoFzPiJ2rQ>
 > Day 225 of 308 — *Summa in a Year* (Think Catholic / Austin Habash)
 > Summa reference: *Tertia Pars (III), Q.25-26*
-> Typo cleanup (ASR fixes): Suma → Summa; Habish → Habash; Aquinus → Aquinas; damisine → Damascene; hypothatic → hypostatic; Tertia pars → Tertia Pars; let and be anathema → let him be anathema (Constantinople II formula); unccreated → uncreated; following council → following counsel; elatria → latria (×2); the latter because → latria because; his question → this question; honor to the saints → show honor to the saints (Aquinas III Q.25 a.6 quote); since he's had contact → since it's had contact; is Christ's mediator → is Christ mediator (Augustine quote, III Q.26 a.2); dullia/hyperdullia/hyperdoulia → dulia/hyperdulia; plus punctuation, capitalization, and paragraphing throughout. Note: the a.3 spoken announcement repeats "Christ's humanity" though the article treated is the image of Christ — header reflects the content; prose kept as spoken.
+> Typo cleanup (ASR fixes): Suma → Summa; Habish → Habash; Aquinus → Aquinas; damisine → Damascene; hypothatic → hypostatic; Tertia pars → Tertia Pars; let and be anathema → let him be anathema (Constantinople II formula); unccreated → uncreated; following council → following counsel; elatria → latria (×2); the latter because → latria because; his question → this question; honor to the saints → show honor to the saints (Aquinas III Q.25 a.6 quote); since he's had contact → since it's had contact; is Christ's mediator → is Christ mediator (Augustine quote, III Q.26 a.2); dullia/hyperdullia/hyperdoulia → dulia/hyperdulia; QC 2026-12-22, checked against refetched ASR: closing quotation mark restored at the end of the III Q.25 a.6 quote; plus punctuation, capitalization, and paragraphing throughout. Note: the a.3 spoken announcement repeats "Christ's humanity" though the article treated is the image of Christ — header reflects the content; prose kept as spoken.
 
 Context: Day 225 covers III Q.25 (the adoration of Christ — one adoration of the one person across two natures; latria vs. dulia; the honoring of images, the cross, the Blessed Virgin with hyperdulia, and the relics of the saints) and III Q.26 (Christ as the one Mediator of God and man, mediating in respect of his humanity).
 
@@ -139,7 +139,7 @@ Article five, whether the mother of God should be worshiped with the adoration
 
 [06:27] their temples and organs of the Holy Ghost dwelling and operating in them and are destined to be likened to the body of Christ by the glory of the
 
-[06:36] resurrection. Hence, God himself fittingly honors such relics by working miracles at their presence, which is a great apologetic not only for the
+[06:36] resurrection. Hence, God himself fittingly honors such relics by working miracles at their presence," which is a great apologetic not only for the
 
 [06:46] veneration of the saints but also of their relics. We move then on to question 26 of Christ is called the mediator of God and man.
 

@@ -3,7 +3,7 @@ day: 246
 title: Baptism & Salvation (Contemporary)
 pairs_with: "[[Day-246 - Baptism & Salvation]]"
 length_target_words: 2200
-length_actual_words: 1145
+length_actual_words: 1368
 length_tier: medium
 karpathy_wiki_sources:
   - "traditions/hoffman/prs_triplets.md (PRS-03 perception fitness-tracking / Interface Theory — interface rules vs. underlying reality; PRS-04 observer-dependent spacetime)"
@@ -12,24 +12,24 @@ karpathy_wiki_sources:
   - "traditions/wright/prs_triplets.md (PRS-34 justification as declaration of covenant membership, badge practices individuating not constituting; PRS-13 salvation as inclusion in the covenanted people)"
   - "traditions/rohr/prs_triplets.md (PRS-21 Universal-Christ-in-creation — creation as the first incarnation; PRS-26 election as role-conferral whose telos is its own universalization)"
 evidence_strength_summary: "Interface-rules vs. underlying-freedom formal (Hoffman); resource-bounded moral computation formal (Friston); necessity-of-baptism and its exceptions theological (Wright/Rohr); central-theme claim strongly aligned."
-length_ratio_to_target: 0.520
-length_note: "Concise by design — a single-focus III Q.68-69 (necessity of baptism and its exceptions) article in complete PRS form; brevity reflects the narrow article, not dropped substance. Tier/target calibration pending reviewer escalation (see QC log 2026-06-16). Reviewer 2026-12-02: stored 1117 reproduced exactly pre-edit; +28 to 1145 (0.520) is the Friston PRS-04 Bridges badge now reporting the record's Medium/Implicit grade, citation apparatus only."
+length_ratio_to_target: 0.622
+length_note: "Concise by design — a single-focus III Q.68 (necessity of baptism and its exceptions; Q.69 belongs to Day 247) article in complete PRS form; brevity reflects the narrow article, not dropped substance. Tier/target calibration pending reviewer escalation (see QC log 2026-06-16). Reviewer 2026-12-02: stored 1117 reproduced exactly pre-edit; +28 to 1145 (0.520) is the Friston PRS-04 Bridges badge now reporting the record's Medium/Implicit grade, citation apparatus only. REVIEWER 2026-12-22: the stored 1145 reproduced exactly pre-edit; +223 words correct the locus and an attribution (Q.68 does not treat invincible ignorance; II-II Q.10 a.1 is the nearest text) and say where Q.68 a.2 and a.9 are stricter and wider. New total 1368, ratio 0.622."
 mind_first_reframe: "Necessity-of-baptism is reframed as interface-rules vs. underlying reality: the ordinary rule binds limited agents at the interface, while the underlying freedom of grace can reach the genuinely-disposed where the rule's resources are unavailable."
 central_theme_thread: "Salvation is the perspective-limited agent's inclusion in loving unity computed with the resources it perceives; the exceptions to baptism's necessity are where grace meets the agent whose resources cannot reach the rite."
 tags: [synthesis, day/246, theme/necessity-and-the-limited-perspective]
-last_qc_at: "2026-12-17T02:16:47"
-last_qc_outcome: "pass"
+last_qc_at: "2026-12-22T14:19:46"
+last_qc_outcome: "rewrote"
 ---
 
 # Day 246 — Baptism & Salvation (Contemporary Parallel)
 
 ## Frame
 
-Aquinas (III Q.68-69) treats the necessity of baptism for salvation and its effects, including the hard cases — infants, the unevangelized, the invincibly ignorant. The articles carrying the weight are Q.68 a.2 (whether a man can be saved without baptism), a.7-8 (whether intention and faith are required in the one baptized), and a.9-12 (children, children of unbelievers, children in the womb, and those without the use of reason). The medieval tension: baptism is genuinely necessary as the ordinary means, yet God is not *bound* by the means he institutes. The contemporary version under mind / conscious-realist monism: how can a rule of the *interface* (the ordinary, instituted means by which limited agents access grace) be really binding on those agents while not binding what *underlies* the interface?
+Aquinas (III Q.68) treats the necessity of baptism for salvation, including the hard cases — infants, the convert who dies before the rite, those without the use of reason. The articles carrying the weight are Q.68 a.2 (whether a man can be saved without baptism), a.7-8 (whether intention and faith are required in the one baptized), and a.9-12 (children, children of unbelievers, children in the womb, and those without the use of reason). The medieval tension: baptism is genuinely necessary as the ordinary means, yet God is not *bound* by the means he institutes. The contemporary version under mind / conscious-realist monism: how can a rule of the *interface* (the ordinary, instituted means by which limited agents access grace) be really binding on those agents while not binding what *underlies* the interface?
 
 ## Problem
 
-The shared inquiry-problem: **how can a means be necessary "by interface" — really obligatory for the agents who perceive it — without being a constraint on the deeper reality that the interface presents?** Aquinas needs both that baptism is the appointed door and that the appointing God can save apart from it. And he needs the agent's *culpability* to track what the agent could perceive (invincible ignorance excuses).
+The shared inquiry-problem: **how can a means be necessary "by interface" — really obligatory for the agents who perceive it — without being a constraint on the deeper reality that the interface presents?** Aquinas needs both that baptism is the appointed door and that the appointing God can save apart from it. This commentary adds a companion question that Q.68 does not raise: whether an agent's *culpability* tracks what the agent could perceive. The nearest text in Aquinas is II-II Q.10 a.1, where those who "have heard nothing about the faith" are not guilty of a sin of unbelief.
 
 ## Resource
 
@@ -41,9 +41,11 @@ PRS-02 (identity within monism) in Tom's PRS-form record of Kastrup's program ke
 
 ## Solution (proposed, speculative)
 
-The contemporary-parallel response: **baptism is necessary as the rule of the interface — really binding on agents to whom it is given — while the reality the interface presents (God) is free to include those the interface never reached; and an agent's culpability tracks the moral computation its resources actually permitted.** This *shares* with Aquinas both the real necessity of the ordinary means and God's freedom beyond it, and it *preserves* the excusing force of invincible ignorance. It *reframes* "necessity of means" in interface terms and "ignorance excuses" in resource-bounded-inference terms. It *marks honestly* that the interface/underlying distinction is philosophical, not established physics; that the Friston account describes the *form* of bounded moral computation, not its content; and that the saving exceptions are a theological claim (Wright/Rohr), not an inference from the science.
+The contemporary-parallel response: **baptism is necessary as the rule of the interface — really binding on agents to whom it is given — while the reality the interface presents (God) is free to include those the interface never reached; and an agent's culpability tracks the moral computation its resources actually permitted.** This *shares* with Aquinas both the real necessity of the ordinary means and God's freedom beyond it, and it *extends* the point of II-II Q.10 a.1, that never having heard is not itself a sin. It *reframes* "necessity of means" in interface terms and "ignorance excuses" in resource-bounded-inference terms. It *marks honestly* that the interface/underlying distinction is philosophical, not established physics; that the Friston account describes the *form* of bounded moral computation, not its content; and that the saving exceptions are a theological claim (Wright/Rohr), not an inference from the science.
 
 A guardrail (flagged from Day 245): this does not license universalism-by-fiat. The interface rule is real; the exceptions still require an orienting disposition, which Wright's covenant framing supplies and which Friston's account locates in the agent's actual (not hypothetical) computation toward the good.
+
+Aquinas is stricter than this Solution in one place and wider in another. *Stricter:* God's "power is not tied to visible sacraments," but the case he has in view is a person who wants baptism and dies before receiving it (Q.68 a.2). Where baptism is wanting "both in reality and in desire," he says such people cannot obtain salvation. Those who never heard are not guilty of unbelief, yet he does not say they are saved; if they are lost, it is for other sins (II-II Q.10 a.1). Letting mercy reach an agent the rite never touched therefore goes beyond him. That step is this commentary's, resting on Rohr, and it *supersedes* his limit rather than reading it out of the text. *Wider:* infants compute nothing. They are saved in baptism "not by their own act, but by the act of the Church" (Q.68 a.9 ad 1). An account that ties inclusion to the agent's own orientation has no room for them unless it also lets one agent's faith carry another's, and that is still owed.
 
 ## The central-theme thread
 

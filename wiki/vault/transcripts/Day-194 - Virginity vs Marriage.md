@@ -16,13 +16,14 @@ fetch_path: youtube-transcript-api via bash sandbox
 synthesis: "[[Day-194 - Virginity vs Marriage - Contemporary]]"
 fidelity_checked: true
 tags: [summa, day/194, pars/II, q/152]
-last_qc_at: "2026-11-23T06:18:05"
-last_qc_outcome: "pass"
+last_qc_at: "2026-12-22T00:21:00"
+last_qc_outcome: "rewrote"
 ---
 
 # Day 194 — Virginity vs. Marriage
 
 > Typo cleanup (QC sweep 2026-06-12): suma → Summa (episode intro). Verified against raw ASR refetched 2026-06-12.
+> Typo cleanup (QC sweep 2026-12-22): century → sentry; listenit → licit (both as the refetched captions now read). Captions refetched 2026-12-22.
 
 *Aquinas treats virginity (Q.152) — its nature, lawfulness, and excellence relative to marriage — and lust (Q.153), the disordering of the generative appetite away from reason.*
 
@@ -56,7 +57,7 @@ God commanded man in Genesis to be fruitful and multiply, it seems that virginit
 
 [02:16] some commands are incumbent upon all. Like in the military, all are commanded to fight manfully. However, some commands are not incumbent upon all or
 
-apply to all. Like in the army, one is commanded to be a century, another a horseman, another a foot soldier. Therefore, although all men are
+apply to all. Like in the army, one is commanded to be a sentry, another a horseman, another a foot soldier. Therefore, although all men are
 
 commanded to eat and drink as is requisite for nature, God does not command all towards procreation for the sake of the continuence of the human
 
@@ -90,7 +91,7 @@ no distinct virtue at all. Yet Aquinas tells us that just as liberality moderate
 
 So to hear chastity keeps a man from inordinate venereal pleasures. Yet virginity, the virtue of virginity is the strength to abstain even from the
 
-ordinate listenit venereal pleasures for the sake of the kingdom of heaven. As Jesus Christ advised, "Not all men can receive this saying, but only those
+ordinate licit venereal pleasures for the sake of the kingdom of heaven. As Jesus Christ advised, "Not all men can receive this saying, but only those
 
 [05:22] to whom it is given. For there are eunuchs who have made themselves or act like eunuchs for the sake of the kingdom of heaven. He who is able to receive this,
 

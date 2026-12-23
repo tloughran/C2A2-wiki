@@ -16,11 +16,13 @@ fetch_path: youtube-transcript-api (bash sandbox)
 synthesis: "[[Day-197 - Is Anger Sinful - Contemporary]]"
 fidelity_checked: true
 tags: [summa, day/197, pars/II, q/158, q/159]
-last_qc_at: "2026-11-23T08:25:28"
-last_qc_outcome: "pass"
+last_qc_at: "2026-12-22T00:20:59"
+last_qc_outcome: "rewrote"
 ---
 
 # Day 197 — Is Anger Sinful?
+
+> Typo cleanup (QC sweep 2026-12-22): ranker → rancor (twice); accepting → excepting; "whereas he has caused to be sins for unreasonable patience" → "whereas he has cause to be, sins. For unreasonable patience" (Q.158 a.8 quotation, checked against the English Dominican translation at New Advent). Captions refetched 2026-12-22.
 
 Q.158 treats anger directly — when it is lawful, when sinful, its species, and its status as a capital vice; Q.159 treats cruelty, the vice opposed to clemency.
 
@@ -36,7 +38,7 @@ We're covering today questions 158 and 159 of the Secunda Secundae that is of an
 
 at a discounted price from Ave Maria Press's site by typing in the code Summa 10 and so here we go article one whether it is lawful to be angry by way of
 
-review the passions are neither good nor evil in themselves generally speaking accepting things like envy so that's sorrow at another's good that's an evil
+review the passions are neither good nor evil in themselves generally speaking excepting things like envy so that's sorrow at another's good that's an evil
 
 sadness in itself however most of the time passions are good or evil depending on their conformity or illconformity with right reason. For example, if a man
 
@@ -88,7 +90,7 @@ against God or his church, his sacraments. Therefore, anger is not the most grie
 
 which can increase the passion of anger which could be through what's called here being quick-tempered or brooding over an injury received what is called
 
-ill will or brooding over the punishment one wishes to deal out which is called ranker. However, in this article, the question we are asking is about the
+ill will or brooding over the punishment one wishes to deal out which is called rancor. However, in this article, the question we are asking is about the
 
 kinds of anger in so far as they are sinful. And in each of these causes, there can be a divergence from reason by becoming quickly incensed over a trifle
 
@@ -96,7 +98,7 @@ kinds of anger in so far as they are sinful. And in each of these causes, there 
 
 beyond what is necessary and to the detriment of one's other actions. In this way, being quick-tempered would denote anger to an undue degree and from
 
-an undue cause perhaps, while ill will and ranker would denote an undue duration of that anger. Article six, whether anger should be reckoned among
+an undue cause perhaps, while ill will and rancor would denote an undue duration of that anger. Article six, whether anger should be reckoned among
 
 the capital vices. Capital vices are vices which lead to other vices by way of the desiraability of their end. The goal of anger being vengeance, a kind of
 
@@ -128,7 +130,7 @@ lack of anger may be sinful because either he does not perceive such a thing hap
 
 [08:10] denote cowardice. Therefore, if an incorrect judgment or lack of virtue leads to a lack of the passion of anger, then such lack will be sinful. In a
 
-sentence from this article, he who is not angry, whereas he has caused to be sins for unreasonable patience is the hotbed of many vices. It fosters
+sentence from this article, he who is not angry, whereas he has cause to be, sins. For unreasonable patience is the hotbed of many vices. It fosters
 
 negligence and incites not only the wicked but even the good to do wrong. Moving then on to question 159 on cruelty. Article one, whether cruelty is
 

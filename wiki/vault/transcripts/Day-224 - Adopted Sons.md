@@ -16,8 +16,8 @@ fetch_path: youtube-transcript-api (bash sandbox)
 synthesis: "[[Day-224 - Adopted Sons - Contemporary]]"
 fidelity_checked: true
 tags: [summa, day/224, pars/III, q/23 q/24]
-last_qc_at: "2026-11-23T16:17:29"
-last_qc_outcome: "pass"
+last_qc_at: "2026-12-22T08:21:01"
+last_qc_outcome: "rewrote"
 ---
 
 # Day 224 — Adopted Sons
@@ -25,7 +25,7 @@ last_qc_outcome: "pass"
 > Episode: <https://www.youtube.com/watch?v=FRbIqoof5Ts>
 > Day 224 of 308 — *Summa in a Year* (Think Catholic / Austin Habash)
 > Summa reference: *Tertia Pars (III), Q.23-24*
-> Typo cleanup (ASR fixes): Suma → Summa; Habish → Habash; Aquinus → Aquinas; tersia pars → Tertia Pars; self-defusive → self-diffusive; odd extra → ad extra; God affects / adopt or affect → God effects / adopt or effect; Romans 8:1 17 → Romans 8:17; So to grace → So too grace; plus punctuation, capitalization, and paragraphing throughout. Q.23 a.2 (whole-Trinity adoption) is treated in the flow without an article announcement — left unheadered per Day-230 precedent, not a skip.
+> Typo cleanup (ASR fixes): Suma → Summa; Habish → Habash; Aquinus → Aquinas; tersia pars → Tertia Pars; self-defusive → self-diffusive; odd extra → ad extra; God affects / adopt or affect → God effects / adopt or effect; Romans 8:1 17 → Romans 8:17; So to grace → So too grace; QC 2026-12-22, checked against refetched ASR: for eternity → from eternity (Aquinas III Q.24 a.1 quote); plus punctuation, capitalization, and paragraphing throughout. Q.23 a.2 (whole-Trinity adoption) is treated in the flow without an article announcement — left unheadered per Day-230 precedent, not a skip.
 
 Context: Day 224 covers III Q.23 (adoption as befitting to God — grace as divinization, adopted sons as heirs, why it is proper to the rational nature, and why Christ is the *natural* not adopted Son) and III Q.24 (the predestination of Christ — attributed to his human nature, the exemplar and cause of our predestination).
 
@@ -107,7 +107,7 @@ Article four, whether Christ
 
 [04:55] Article one, whether it is befitting that Christ should be predestined. Just over 200 episodes ago, we covered what predestination was, how it works out for
 
-[05:04] us. But by way of review here, St. Thomas writes, "Predestination in its proper sense is a certain divine pre-ordination for eternity of those
+[05:04] us. But by way of review here, St. Thomas writes, "Predestination in its proper sense is a certain divine pre-ordination from eternity of those
 
 [05:14] things which are to be done in time by the grace of God." In brief, we could say that it is the plan of God for those who are to attain salvation, which is
 

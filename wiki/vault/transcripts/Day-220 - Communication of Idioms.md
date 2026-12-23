@@ -16,14 +16,15 @@ fetch_path: youtube-transcript-api (bash sandbox)
 synthesis: "[[Day-220 - Communication of Idioms - Contemporary]]"
 fidelity_checked: true
 tags: [summa, day/220, pars/III, q/15 q/16]
-last_qc_at: "2026-11-23T14:18:21"
-last_qc_outcome: "pass"
+last_qc_at: "2026-12-22T08:21:03"
+last_qc_outcome: "rewrote"
 ---
 
 # Day 220 — Communication of Idioms
 
 > Episode: <https://www.youtube.com/watch?v=LzWzZZdPXuE>
 > Summa reference: *Tertia Pars (III), Q.15-16*
+> Typo cleanup (QC 2026-12-22, checked against refetched ASR): foams of sin → fomes of sin (×4); knowledge is equality or → knowledge is a quality or; passable → passible (×3); irassible → irascible; concupisence → concupiscence; supposetum → suppositum; apostasis → hypostasis; heresy of Aras → heresy of Arius; a hypothesis or person → a hypostasis or person; one hypothesis or person → one hypostasis or person; hypothatic → hypostatic; the second spoken "Article six" [13:34] is III Q.16 a.7; kept as spoken.
 
 Context: Day 220 covers III Q.15 (the defects of soul assumed by Christ — whether there was sin, the 'fomes' of sin, ignorance, sensible pain, sorrow, fear, wonder, and anger in Christ) and III Q.16 (those things which are applicable to Christ in His being and becoming — the 'communication of idioms,' i.e. which predicates true of one nature may be said of the one person, and the paradox that Christ was at once a 'wayfarer' and a 'comprehensor'). Austin Habash moves through some 22 articles, defining a wayfarer as one tending toward beatitude and a comprehensor as one already possessing it — and Christ, beholding the divine essence from conception yet still subject to earthly evils, is truly both at once.
 

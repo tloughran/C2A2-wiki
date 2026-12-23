@@ -16,13 +16,14 @@ fetch_path: youtube-transcript-api via bash sandbox
 synthesis: "[[Day-191 - Fasting - Contemporary]]"
 fidelity_checked: true
 tags: [summa, day/191, pars/II, q/146]
-last_qc_at: "2026-11-15T04:18:24"
-last_qc_outcome: "pass"
+last_qc_at: "2026-12-22T00:21:00"
+last_qc_outcome: "rewrote"
 ---
 
 # Day 191 — Fasting
 
 > Typo cleanup (QC sweep 2026-06-12): suma → Summa (episode intro). Verified against raw ASR refetched 2026-06-12.
+> Typo cleanup (QC sweep 2026-12-22): "precisely ly because it is equality in" → "precisely because it is a quality in"; "senate baptism" → "sin at baptism". Captions refetched 2026-12-22.
 
 *Aquinas treats abstinence (Q.146) and its chief act, fasting (Q.147): the measured restraint of food and drink ordered by reason, undertaken for the bridling of concupiscence, the freeing of the mind for contemplation, and satisfaction for sin.*
 
@@ -40,7 +41,7 @@ now get at a discounted price from Ave Maria Press's site by typing in the code 
 
 abstinencia here we can be translate abstinence or moderation which reveals what this habit is about it is about not indulging in food or drink but following
 
-[01:12] the command of reason in these matters and this is a virtue precisely ly because it is equality in the concupiscible passions inclining them
+[01:12] the command of reason in these matters and this is a virtue precisely because it is a quality in the concupiscible passions inclining them
 
 habitually to the rule of reason. St. Thomas then describing how abstinence is then related to that rule of reason tells us St. Peter says that we ought to
 
@@ -120,7 +121,7 @@ a dispensation in such cases. Article five, whether the times for the churches f
 
 [07:15] of the mind of God. Those are Aquinas's words within this article. And thus the church fittingly ascribes the Lenten fast and abstinence from meat in
 
-preparation for men and women to be loosed from senate baptism at the Easter vigil and for all of us to celebrate the holy triduum. Fasts or abstinence are
+preparation for men and women to be loosed from sin at baptism at the Easter vigil and for all of us to celebrate the holy triduum. Fasts or abstinence are
 
 also given according to the councils of one's conference of bishops every single Friday in remembrance of our lord's passion. In these examples of fasting
 

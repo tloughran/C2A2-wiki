@@ -3,10 +3,10 @@ day: 255
 title: Penance as a Virtue (Contemporary)
 pairs_with: "[[Day-255 - Penance as a Virtue]]"
 length_target_words: 2200
-length_actual_words: 1026
+length_actual_words: 1197
 length_tier: medium
-length_ratio_to_target: 0.466
-length_note: "Runs ~54% under the medium tier (1020 vs 2200; the stored 975 UNDERSTATED the body, which recounted to 994 before this run's edits, and the +26 since is the Friston PRS-04 register-standing marking added as citation apparatus): held to the PRS argument for a single question (III Q.85) rather than padded — central response, difference-from-Aquinas, evidence strength, and verified bridges all present per the tiered+flexible length policy; tier-fit for compact episodes is part of the calibration question already pending Tom. Reviewer 2026-11-24: +6 words are Frame article anchors only (Q(a)), taken from articles Habash names in the paired transcript; new total 1026, ratio 0.466."
+length_ratio_to_target: 0.544
+length_note: "Runs ~54% under the medium tier (1020 vs 2200; the stored 975 UNDERSTATED the body, which recounted to 994 before this run's edits, and the +26 since is the Friston PRS-04 register-standing marking added as citation apparatus): held to the PRS argument for a single question (III Q.85) rather than padded — central response, difference-from-Aquinas, evidence strength, and verified bridges all present per the tiered+flexible length policy; tier-fit for compact episodes is part of the calibration question already pending Tom. Reviewer 2026-11-24: +6 words are Frame article anchors only (Q(a)), taken from articles Habash names in the paired transcript; new total 1026, ratio 0.466. QC 2026-12-22 (16:1x): the pre-edit body counted 1026 (stored 1026); +171 words corrects the Frame (the habit of penance is infused, Q.85 a.5) and names the superseded origin, seat and justice object (a.3-5). New total 1197, ratio 0.544."
 karpathy_wiki_sources:
   - "traditions/mcgilchrist/prs_triplets.md (PRS-05 attention as ontological act; PRS-06 embodied/tacit habituation)"
   - "traditions/levin/prs_triplets.md (PRS-03 stabilized target attractor)"
@@ -17,15 +17,15 @@ evidence_strength_summary: "Virtue-as-stable-attractor / deepened-prior is forma
 mind_first_reframe: "The virtue of penance is a habituated mode of attention (McGilchrist) and a deepened generative prior — a stabilized attractor (Friston, Levin) — that reconfigures the agent's default engagement toward detecting and repairing deviation from the good."
 central_theme_thread: "Through habit a limited perspective becomes the kind of agent for which return to the whole is connatural, widening its attractor toward loving unity so that fewer perturbations dislodge it."
 tags: [synthesis, day/255, theme/habit-as-stabilized-attractor]
-last_qc_at: "2026-12-17T06:16:53"
-last_qc_outcome: "pass"
+last_qc_at: "2026-12-22T16:19:43"
+last_qc_outcome: "rewrote"
 ---
 
 # Day 255 — Penance as a Virtue (Contemporary Parallel)
 
 ## Frame
 
-Aquinas (III Q.85) considers penance not as a discrete sacramental act but as a *virtue* (a.1) — a stable, acquired-and-infused disposition (a special virtue, a.2, and a species of justice, a.3) inclining the agent to detest and repair sin as an enduring habit. The act of penance flows from this habit; the habit is what makes the act reliable, prompt, and connatural rather than occasional and strained. The contemporary version under mind / conscious-realist monism: what is a stable disposition, such that a one-time corrective act can deepen into a settled tendency that reshapes how the agent perceives and engages the world?
+Aquinas (III Q.85) considers penance not as a discrete sacramental act but as a *virtue* (a.1) — a stable disposition, infused by God and not built up by practice (a.5), a special virtue (a.2) and a species of justice (a.3), inclining the agent to detest and repair sin as an enduring habit. The act of penance flows from this habit; the habit is what makes the act reliable, prompt, and connatural rather than occasional and strained. The contemporary version under mind / conscious-realist monism: what is a stable disposition, such that a one-time corrective act can deepen into a settled tendency that reshapes how the agent perceives and engages the world?
 
 ## Problem
 
@@ -42,6 +42,8 @@ Rohr (PRS-05, sustained contemplative transformation) keeps the depth-reading: t
 ## Solution (proposed, speculative)
 
 The contemporary-parallel response: **the virtue of penance is a habituated mode of attention and a deepened prior — a stabilized attractor — by which the agent's default engagement is reconfigured toward detecting and repairing deviation from the good.** This *shares* with Aquinas the act/habit distinction and the claim that the habit makes the act connatural. It *reframes* "habit" as retrained attention constituting a world (McGilchrist), as a sculpted generative prior (Friston), and as a deepened attractor basin (Levin). It *partly firms up* one premise: that habituated attention reshapes the agent's actual mode of world-engagement has neuro-cognitive grounding, more than a folk claim about practice — though the register entries carrying it (McGilchrist PRS-05, PRS-06) are both implicit reconstructions at medium confidence, so the empirical weight sits in the attentional literature McGilchrist interprets rather than in the wiki entries themselves. It *marks* clearly that the attractor- and prior-readings are *formal analogies*, not measured results in this domain; that infused virtue (grace deepening the disposition beyond the agent's own training) is theological and not captured by a learning account; and that the analogy explains the *stability* of the disposition, not its *sanctity*.
+
+What survives is that penance is a virtue with an act of its own, and not only a feeling (a.1, a.2). Two parts of the answer are replaced here, and should be called *superseded*. The first is where the habit comes from. The model above builds it by repetition. For Aquinas the habit of penance "is infused by God immediately without our operating as principal agents," though we dispose ourselves to it by certain acts (a.5). The second is its seat and its object. He places it in the will, since penance "belongs not to the apprehensive but to the appetitive power" (a.4 ad 3), and he makes it a part of justice, because an offense calls for "some kind of compensation" and not only for stopping (a.3). Retrained attention can explain noticing a fault and turning back from it. It does not yet explain owing anything to the one who was offended, and that debt is why Aquinas counts penance under justice at all.
 
 ## The central-theme thread
 

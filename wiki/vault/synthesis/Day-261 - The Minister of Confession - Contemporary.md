@@ -3,10 +3,10 @@ day: 261
 title: The Minister of Confession (Contemporary)
 pairs_with: "[[Day-261 - The Minister of Confession]]"
 length_target_words: 1500
-length_actual_words: 1148
+length_actual_words: 1344
 length_tier: short
-length_ratio_to_target: 0.765
-length_note: "Compact by design: Suppl. Q.7–8 (nature of confession + its minister) develops the single disclosure-into-a-shared-field-and-delegated-authority motif rather than mirroring articles; substance complete per the five-question review. RECOUNTED 2026-09-08 with no prose moved: the recorded 831 understated the body by 307 words against a body-only count (YAML block excluded, no auto-link footer present), so the true pre-edit figure is 1138 and the ratio is 0.759, not 0.554; this run's McGilchrist PRS-06 badge correction added 12 words of citation apparatus, giving the recorded 1150 / 0.767. The 831 figure is close to a body-minus-Bridges count (850), which is the likeliest source of the error. At 0.759 this day sits materially ABOVE the 247–265 Supplement under-length band it was filed under, so the band claim is withdrawn here rather than left self-certifying from the bad count; it remains under tier and is noted, not escalated. Edit 2026-12-02 (reviewer): -2, criterion-M soften of a role phrase in the Wright bullet, new total 1148 / 0.765."
+length_ratio_to_target: 0.896
+length_note: "Compact by design: Suppl. Q.7–8 (nature of confession + its minister) develops the single disclosure-into-a-shared-field-and-delegated-authority motif rather than mirroring articles; substance complete per the five-question review. RECOUNTED 2026-09-08 with no prose moved: the recorded 831 understated the body by 307 words against a body-only count (YAML block excluded, no auto-link footer present), so the true pre-edit figure is 1138 and the ratio is 0.759, not 0.554; this run's McGilchrist PRS-06 badge correction added 12 words of citation apparatus, giving the recorded 1150 / 0.767. The 831 figure is close to a body-minus-Bridges count (850), which is the likeliest source of the error. At 0.759 this day sits materially ABOVE the 247–265 Supplement under-length band it was filed under, so the band claim is withdrawn here rather than left self-certifying from the bad count; it remains under tier and is noted, not escalated. Edit 2026-12-02 (reviewer): -2, criterion-M soften of a role phrase in the Wright bullet, new total 1148 / 0.765. REVIEWER 2026-12-22 (18:1x): the stored 1148 reproduced exactly pre-edit; +196 words on the superseded reason for voicing the sin (Q.8 a.1 ad 2) and the layman case (Q.8 a.2). New total 1344, ratio 0.896."
 karpathy_wiki_sources:
   - "traditions/friston/prs_triplets.md (PRS-06 multi-agent coherence via mutual modeling — carries both halves: the confessional dyad as a coupled pair whose shared model makes the error jointly correctable, and the minister as nested agent. Confidence: Medium, Label 'Implicit'. No Friston entry is written on disclosure-as-externalization; the two-agent reading is this synthesis's extension)"
   - "traditions/mcgilchrist/prs_triplets.md (PRS-06 disclosure within a relational/embodied context)"
@@ -16,15 +16,15 @@ evidence_strength_summary: "Both the disclosure half and the minister half rest 
 mind_first_reframe: "Confession is reframed as externalizing a hidden deviation into a shared field where it becomes jointly correctable (Friston), within a relationship that enables truthfulness (McGilchrist), and the minister as a nested agent through whom a larger authority looses it (Friston PRS-06)."
 central_theme_thread: "The motif is the move from private limitation to shared correction: a perspective-limited agent harbors a deviation it cannot fully see or repair alone and voices it to one who perceives more — the project's claim that limited perspectives need guidance from those who perceive more of the whole, enacted in miniature."
 tags: [synthesis, day/261, theme/disclosure-into-a-shared-field]
-last_qc_at: "2026-12-17T08:17:48"
-last_qc_outcome: "pass"
+last_qc_at: "2026-12-22T18:21:38"
+last_qc_outcome: "rewrote"
 ---
 
 # Day 261 — The Minister of Confession (Contemporary Parallel)
 
 ## Frame
 
-Aquinas (Suppl. Q.7–8) treats the *nature* of confession and its *minister*. In Q.7 a.1 — whether Augustine fittingly defines confession — the definition stands: confession "lays bare the hidden disease by the hope of pardon." Q.8 then turns to the minister, and the penitent voices the sin to the priest, who knows and absolves it by the power of the keys. Confession is an act of virtue, and its minister acts not on his own authority but on Christ's delegated power. The contemporary version under mind / conscious-realist monism: what does *disclosure* do for a perspective-limited agent's repair, and what is it for one agent to absolve by an authority that is not its own?
+Aquinas (Suppl. Q.7–8) treats the *nature* of confession and its *minister*. In Q.7 a.1 — whether Augustine fittingly defines confession — the definition stands: confession "lays bare the hidden disease by the hope of pardon." Q.8 a.1 then turns to the minister, and the penitent voices the sin to the priest, who knows and absolves it by the power of the keys. Confession is an act of virtue, and its minister acts not on his own authority but on Christ's delegated power. The contemporary version under mind / conscious-realist monism: what does *disclosure* do for a perspective-limited agent's repair, and what is it for one agent to absolve by an authority that is not its own?
 
 ## Problem
 
@@ -43,6 +43,10 @@ Rohr (PRS-05) reads confession as the surfacing of the false self so that it can
 ## Solution (proposed, speculative)
 
 The contemporary-parallel response: **confession is the externalizing of a hidden deviation into a shared field where it becomes correctable, and the minister looses it as a nested agent through whom a larger authority acts.** This *shares* with Aquinas the definition of confession as laying bare the hidden for pardon, and the delegated (keys) structure of the minister. It *reframes* disclosure as making prediction-error model-available and jointly representable (Friston), within a relational context that enables truthfulness (McGilchrist), and the minister as multi-scale nested agency (Friston PRS-06). It *firms up* the premise that externalized, shared representation aids correction — a structural feature of joint inference, not a bare claim. It *marks* that the *absolving authority* and what absolution effects are theological; that "shared field" must not reduce the sacrament to mere catharsis; and that the resource explains the *function* of disclosure and delegation, not the *forgiveness* conferred.
+
+What survives is the definition (Q.7 a.1) and the priest as minister of a grace that "descends from the Head to the members" (Q.8 a.1). The reason for voicing the sin is replaced, and is *superseded* here. For Aquinas, sorrow that has not yet been voiced is not stuck: "contrition, together with the purpose of confessing and the desire of absolution, suffices to deliver them from everlasting death" (a.1 ad 2). Confession goes to a priest because grace in this sacrament comes through its minister, not because a private error cannot be represented or corrected. The shared-field reading says what voicing does for the agent. It does not say why the hearer must be a priest.
+
+Q.8 a.2 shows the gap. In necessity a layman may hear the confession. He cannot absolve, but "this defect is supplied by the High Priest" (ad 1). The penitent is forgiven by God, yet "is not yet reconciled to the Church" and must confess again to a priest (ad 3). The disclosure is the same in both cases. What differs is the authority, so the nested-agency half of this account has to carry that difference, and the shared field cannot.
 
 ## The central-theme thread
 

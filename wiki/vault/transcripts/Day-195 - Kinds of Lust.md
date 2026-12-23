@@ -16,13 +16,14 @@ fetch_path: youtube-transcript-api via bash sandbox
 synthesis: "[[Day-195 - Kinds of Lust - Contemporary]]"
 fidelity_checked: true
 tags: [summa, day/195, pars/II, q/154]
-last_qc_at: "2026-11-23T06:18:06"
-last_qc_outcome: "pass"
+last_qc_at: "2026-12-22T00:20:59"
+last_qc_outcome: "rewrote"
 ---
 
 # Day 195 — Kinds of Lust
 
 > Typo cleanup (QC sweep 2026-06-12): the suma → the Summa (at [13:44]). NB: Habash says "is day 194" in the episode intro although this is Day 195 — present in the raw ASR, preserved as spoken, not corrected. Verified against raw ASR refetched 2026-06-12.
+> Typo cleanup (QC sweep 2026-12-22): in the Q.155 a.1 quotation, "to what is the reason stands firm" → "to wit, as the reason stands firm", "lest to be led" → "lest it be led", Contenance → Continence; in the Q.143 quotation, countenance → continence and "in moderate concupiscences" → "immoderate concupiscences" (the caption reversed the sense); article 12 "a natural vice" → "unnatural vice" (reversed sense); undo means → undue means; elicit → illicit (twice). Quotation checked against the English Dominican translation at New Advent. Captions refetched 2026-12-22.
 
 *Aquinas treats the species or "kinds" of lust (Q.154) — fornication, adultery, and the rest, graded by their offense against reason and against others — and continence (Q.155), the firmness of will against vehement desire.*
 
@@ -88,7 +89,7 @@ those which are directly against God and sins that are injurous to the life of o
 
 chapter 5, whoever shall look on a woman to lust after her hath already committed adultery with her in his heart. So if a man just by a look can be guilty of
 
-something as grievous as adultery, then so too by a touch or a kiss, and that on account of his intention. If a man consents to lustful acts, elicit
+something as grievous as adultery, then so too by a touch or a kiss, and that on account of his intention. If a man consents to lustful acts, illicit
 
 [05:01] venereal pleasures in his heart through the occasion of touches or looks or kisses, he will sin mortally. Article five, whether nocturnal pollution is a
 
@@ -138,7 +139,7 @@ determinate species of lust. Article 10, whether sacrilege can be a species of l
 
 adulterer than a thief. As well as the man who steals a chalice from a church is not only a thief but also a sacrileger. So too if one has vowed to
 
-God their virginity or celibacy, elicit venereal pleasure. For them this will not be just an act of lust but a specific kind of lust which is
+God their virginity or celibacy, illicit venereal pleasure. For them this will not be just an act of lust but a specific kind of lust which is
 
 [08:59] sacrilege. Article 11. Whether unnatural vice is a species of lust. Unnatural vice is lustful action that is not only contrary to the rule of right reason
 
@@ -148,11 +149,11 @@ which is called beastiality or when two men or two women engage in a sexual act 
 
 [09:29] is called uncleanliness or effeminacy and then there's a fourth kind of lust which St. Thomas says is in not observing the natural manner of copulation
 
-either as to undo means or as to other monstrous and beastial manners of copulation which I'm honestly not going to take the time to try and figure out what
+either as to undue means or as to other monstrous and beastial manners of copulation which I'm honestly not going to take the time to try and figure out what
 
 he means by that. that all of these acts by being subhuman as acts of rebellion against the kind of thing that we are a human being male and female are thereby
 
-[09:59] unique in their departure from nature and thus a unique kind of lust article 12 whether a natural vice is the greatest sin among the species of lust
+[09:59] unique in their departure from nature and thus a unique kind of lust article 12 whether unnatural vice is the greatest sin among the species of lust
 
 the more fundamental an error is the more grievous it will be all other things being equal like mistakes in the speculative sphere so such as denying
 
@@ -178,7 +179,7 @@ that whereby a man resists evil desires which in him are vehement. Contenance is
 
 protect the will. However, if the man had the virtue of temperance, he would not have to endure such vehement, unruly passion to begin with. As Aquinas
 
-concludes, "Contenance has something of the nature of a virtue in so far to what is the reason stands firm in opposition to the passions, lest to be led astray
+concludes, "Continence has something of the nature of a virtue in so far, to wit, as the reason stands firm in opposition to the passions, lest it be led astray
 
 by them. Yet it does not attain to the perfect nature of a moral virtue by which even the sensitive appetite is subject to reason, so that vehement
 
@@ -208,7 +209,7 @@ faculty it modifies is different and that faculty is the will. As Aquinas said w
 
 temperance moderates and restrains, there is the movement of the will when stirred by the impulse of passion. And this movement is restrained by
 
-[14:20] countenance. The effect of which is that although a man suffer in moderate concupiscences, his will does not succumb to them. And now article four, our last
+[14:20] continence. The effect of which is that although a man suffer immoderate concupiscences, his will does not succumb to them. And now article four, our last
 
 article, whether continence is better than temperance. Temperance is better than continence because the temperant man not only does not succumb to
 

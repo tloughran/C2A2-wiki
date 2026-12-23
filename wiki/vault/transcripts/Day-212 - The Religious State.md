@@ -16,14 +16,15 @@ fetch_path: youtube-transcript-api (bash sandbox)
 synthesis: "[[Day-212 - The Religious State - Contemporary]]"
 fidelity_checked: true
 tags: [summa, day/212, pars/II, q/186 q/189]
-last_qc_at: "2026-11-23T12:18:15"
-last_qc_outcome: "pass"
+last_qc_at: "2026-12-22T04:20:55"
+last_qc_outcome: "rewrote"
 ---
 
 # Day 212 — The Religious State
 
 > Episode: <https://www.youtube.com/watch?v=1g87OQQcjkM>
 > Summa reference: *Secunda Secundae (II-II), Q.186, 189*
+> Typo cleanup (QC sweep 2026-12-22): oneself holy → oneself wholly; described → prescribed (Q.186 a.2 quotation); "of fores said" → aforesaid; "in continent" → in continence; decretles → decretals; grieviously, grievious → grievously, grievous. Captions refetched 2026-12-22.
 
 Context: Day 212 covers II-II Q.186 (those things in which the religious state properly consists — the three vows of poverty, perpetual continence, and obedience, and how they make of a life a 'total burnt offering') and Q.189 (entrance into religious life — who may enter, vowing to enter, obligations of such a vow, children, deference to parents, parish priests, passing between orders, inducing others, and whether to deliberate long before entering). Austin Habash opens by noting he 'skipped' Q.186 the prior day and corrects the numbering; he calls Q.189 'question 187' mid-episode but the content is Q.189. He also mislabels Q.189's final article as 'Article 12' on air; it is actually Article 10 (Q.189 has ten articles) — the Article-10 header reflects the real number, prose is left as spoken. Twenty articles, summarized rapidly.
 
@@ -53,7 +54,7 @@ Article one, whether the religious state is perfect. Why do we call those who ha
 
 [01:38] and the will, since they make of him a kind of burnt offering, holding nothing back, we call these men and women especially religious because of the completeness of their self offering to
 
-[01:52] God. St. Thomas says here, to offer something to the worship of God is necessary for salvation, but to offer oneself holy and one's possessions to the worship of God belongs to
+[01:52] God. St. Thomas says here, to offer something to the worship of God is necessary for salvation, but to offer oneself wholly and one's possessions to the worship of God belongs to
 
 [02:03] perfection. 
 
@@ -65,7 +66,7 @@ Article two, whether every religious is bound to keep all the councils. As far a
 
 [02:28] these may vary from one religious order to the other. And so St. Thomas says, "He is not bound to observe all the practices whereby perfection may be attained, but only those which are
 
-[02:40] definitively described to him by the rule which he has professed." 
+[02:40] definitively prescribed to him by the rule which he has professed." 
 
 **Article 3 — Whether poverty is required for religious perfection**
 
@@ -123,7 +124,7 @@ Article 7. And whether it is
 
 [06:31] as well, as well as the sacrifice to God of man's external goods. In the vow of perfect continence, the lust of the flesh is greatly removed. The peace of not having to tend to domestic affairs
 
-[06:43] as well as in continent sacrificing the greatest of physical pleasures for God. In the vow of obedience, the pride of life is checked. The peace of not having to decide for oneself, just being told
+[06:43] as well as in continence sacrificing the greatest of physical pleasures for God. In the vow of obedience, the pride of life is checked. The peace of not having to decide for oneself, just being told
 
 [06:55] what to do, as well as by this vow, one makes of himself a slave for righteousness sake for God by offering up his own will. So again from the perspective of removing obstacles as
 
@@ -147,7 +148,7 @@ Article nine. Whether a
 
 [08:07] malice and contempt for the rule, which I had promised to observe as a religious, as a Carthusian, then it would have been mortally sinful. As St. Thomas puts it, the vow of profession
 
-[08:17] regards chiefly the three things of fores said, namely poverty, continence, and obedience, while all others are directed to these. Consequently, the transgression of these three involves a
+[08:17] regards chiefly the three things aforesaid, namely poverty, continence, and obedience, while all others are directed to these. Consequently, the transgression of these three involves a
 
 [08:28] mortal sin, while the transgression of the others does not involve a mortal sin, except either by reason of contempt of the rule, since this is directly contrary to the profession, whereby man
 
@@ -157,13 +158,13 @@ Article nine. Whether a
 
 **Article 10 — Whether a religious sins more grievously than a secular by the same kind of sin**
 
-Article 10. whether a religious sins more grieviously than a secular by the same kind of sin. If a man is under vows a rule and a superior and sin out of contempt for what he ought to do, then
+Article 10. whether a religious sins more grievously than a secular by the same kind of sin. If a man is under vows a rule and a superior and sin out of contempt for what he ought to do, then
 
 [09:02] this is worse than if the same act was done by a secular priest or layman because the religious is supposed to be more perfect virtuously speaking and therefore it's also more scandalous when
 
 [09:13] he or she falls. It's also a sign of greater ingratitude to God who has gratuitously drawn him or her into the religious state. Lastly, if it be against a solemn
 
-[09:24] vow to God, then the sin will also be worse because of that vow itself. Yet if his sin be slight out of weakness or ignorance, it will be less grievious than the same done by a secular because
+[09:24] vow to God, then the sin will also be worse because of that vow itself. Yet if his sin be slight out of weakness or ignorance, it will be less grievous than the same done by a secular because
 
 [09:37] his vows, his rule, and his community help him make satisfaction for it by good works and quickly be rehabilitated into his previous state. As St. Thomas says, his sin's light is absorbed, as it
 
@@ -239,7 +240,7 @@ Article six, whether one ought to be withdrawn from entering religion through de
 
 Article 7, whether parish priests may
 
-[13:45] lawfully enter religion. According to the decretles, St. Thomas tells us which would have been used as a reference for ecclesiastical law and judgments. It is written, "If a man while governing the
+[13:45] lawfully enter religion. According to the decretals, St. Thomas tells us which would have been used as a reference for ecclesiastical law and judgments. It is written, "If a man while governing the
 
 [13:56] people in his church under the bishop and leading a secular life is inspired by the Holy Spirit to desire to work out his salvation in a monastery or under some canonical rule, even though his
 

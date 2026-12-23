@@ -3,7 +3,7 @@ day: 243
 title: Passion & Sacrament (Contemporary)
 pairs_with: "[[Day-243 - Passion & Sacrament]]"
 length_target_words: 1500
-length_actual_words: 959
+length_actual_words: 1190
 length_tier: short
 karpathy_wiki_sources:
   - "traditions/levin/prs_triplets.md (PRS-01 morphogenetic control; PRS-08 cells as cognitive agents in morphospace)"
@@ -12,13 +12,13 @@ karpathy_wiki_sources:
   - "traditions/rohr/prs_triplets.md (PRS-21 Universal-Christ-in-creation, creation as the first incarnation; PRS-04 incarnational theology, the spiritual always embodied)"
   - "traditions/wright/prs_triplets.md (PRS-33 hope warranted by a past event rather than a trend line)"
 evidence_strength_summary: "Instrumental causality from the Passion theological/metaphysical; information-carried-by-form an empirical-analogy (Levin); interface necessity of sensible signs formal (Hoffman); central-theme speculative."
-length_ratio_to_target: 0.639
-length_note: "Recounted 2026-08-31: stored 645 understated the pre-repair body by roughly 130 words; true post-repair count 904, ratio 0.603, still outside the -25% floor. Tier verified CORRECT (paired transcript cleans to 1879 words, under the 2000 short/medium line). Repair was badge-only: Friston PRS-07 and Hoffman PRS-03 are both Confidence High and were badged as though provisional, while Wright PRS-33 was badged 'high within method' on a Medium record — the one over-badge found in this queue, against five under-badges. Replaced note was a template shared with Days 241-242 and 244-246. STALENESS REPAIRED 2026-09-18: the note above asserted 904 / 0.603 while the fields already read 955 / 0.637, because the 2026-09-15 Rohr PRS-21 repoint added roughly 51 words of bracketed apparatus to the Bridges section and updated the count fields without amending this note. Recounted this run at exactly 955, ratio 0.637, reproducing the stored fields to the word (boundary: top frontmatter stripped, bare horizontal-rule separator lines dropped, regex letters-and-apostrophe). No new argument added this run. Same pattern repaired on Days 241 and 244 in the same sweep — it is a property of the 09-15 repoint pass, not of this file. Tier remains verified CORRECT and the file stays below the -25% floor by design: Q.60-62 is treated in complete PRS form and the gap to 1350 would have to be closed by recapitulation. RECOUNT 2026-11-23 (reviewer): +4 words of Summa article anchors added to the Frame paragraph (criterion a), verified against the paired transcript's article headers; stored 955 reproduced exactly before the edit, now 959, ratio 0.639. No argument added."
+length_ratio_to_target: 0.793
+length_note: "Recounted 2026-08-31: stored 645 understated the pre-repair body by roughly 130 words; true post-repair count 904, ratio 0.603, still outside the -25% floor. Tier verified CORRECT (paired transcript cleans to 1879 words, under the 2000 short/medium line). Repair was badge-only: Friston PRS-07 and Hoffman PRS-03 are both Confidence High and were badged as though provisional, while Wright PRS-33 was badged 'high within method' on a Medium record — the one over-badge found in this queue, against five under-badges. Replaced note was a template shared with Days 241-242 and 244-246. STALENESS REPAIRED 2026-09-18: the note above asserted 904 / 0.603 while the fields already read 955 / 0.637, because the 2026-09-15 Rohr PRS-21 repoint added roughly 51 words of bracketed apparatus to the Bridges section and updated the count fields without amending this note. Recounted this run at exactly 955, ratio 0.637, reproducing the stored fields to the word (boundary: top frontmatter stripped, bare horizontal-rule separator lines dropped, regex letters-and-apostrophe). No new argument added this run. Same pattern repaired on Days 241 and 244 in the same sweep — it is a property of the 09-15 repoint pass, not of this file. Tier remains verified CORRECT and the file stays below the -25% floor by design: Q.60-62 is treated in complete PRS form and the gap to 1350 would have to be closed by recapitulation. RECOUNT 2026-11-23 (reviewer): +4 words of Summa article anchors added to the Frame paragraph (criterion a), verified against the paired transcript's article headers; stored 955 reproduced exactly before the edit, now 959, ratio 0.639. No argument added. REVIEWER 2026-12-22: the stored 959 reproduced exactly pre-edit; +231 words name the superseded instrument mechanism (Q.62 a.1, a.5) and give Aquinas's own three reasons for sensible signs (Q.61 a.1). New total 1190, ratio 0.793."
 mind_first_reframe: "The Passion's efficacy reaches the present as form-borne causation — a determinate saving pattern propagated through sensible instruments that limited agents can engage because the interface is their only access."
 central_theme_thread: "Sacraments meet perspective-limited agents at the limit of their perception, giving a sensible foothold for the resource-bounded computation toward loving unity."
 tags: [synthesis, day/243, theme/causality-across-time]
-last_qc_at: "2026-12-17T02:16:46"
-last_qc_outcome: "pass"
+last_qc_at: "2026-12-22T14:19:46"
+last_qc_outcome: "rewrote"
 ---
 
 # Day 243 — Passion & Sacrament (Contemporary Parallel)
@@ -42,6 +42,10 @@ Rohr supplies the theological ontology: if the Universal Christ is already the p
 ## Solution (proposed, speculative)
 
 The contemporary-parallel response: **the Passion's efficacy reaches the present as form-borne causation — a determinate saving pattern propagated through sensible instruments that limited agents can engage because the interface is the only access they have.** This *shares* with Aquinas the instrumental realism (the sign truly transmits, does not merely remind). It *reframes* instrumentality as information/form-propagation rather than Aristotelian moved-mover mechanics. It *marks* the limit: Levin's form-causation is empirical in biology, and its transfer to a singular salvific event is analogical, not demonstrative; the claim that the Passion *is* such a form is theological, carried by Wright's account of the Passion as once-for-all historical event and Rohr's Universal Christ.
+
+One replacement has to be named. For Aquinas an instrument "works not by the power of its form, but only by the motion whereby it is moved by the principal agent" (Q.62 a.1). Only God causes grace by the power of a form; Christ's humanity is his united instrument, like a hand, and the sacrament a separate one, like a stick (a.5). Reading the channel as form carried forward sets that mechanism aside, so on this point the medieval account is *superseded*, not restated. What survives is the conclusion: the sacraments cause grace and do not only signify it (a.1), and their power comes from the Passion (a.5). There is a cost. A stored pattern can act with no present agent, while Aquinas's instrument does nothing unless God is moving it now, and the form-borne reading does not yet say where that present agency comes in.
+
+Aquinas also has his own reasons for sensible signs (Q.61 a.1): human nature is led "by things corporeal and sensible to things spiritual and intelligible"; sin tied our affections to bodily things, so the remedy should reach us there; and bodily exercise in the sacraments keeps people from superstitious practices. The interface reading keeps the first and says nothing about the other two. It is also stronger than he is. He calls sensible means "suitable" to us (ad 2), not the only access we have.
 
 ## The central-theme thread
 

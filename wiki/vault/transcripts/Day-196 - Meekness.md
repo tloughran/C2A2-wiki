@@ -16,11 +16,13 @@ fetch_path: youtube-transcript-api (bash sandbox)
 synthesis: "[[Day-196 - Meekness - Contemporary]]"
 fidelity_checked: true
 tags: [summa, day/196, pars/II, q/156, q/157]
-last_qc_at: "2026-11-23T08:25:27"
-last_qc_outcome: "pass"
+last_qc_at: "2026-12-22T00:20:59"
+last_qc_outcome: "rewrote"
 ---
 
 # Day 196 — Meekness
+
+> Typo cleanup (QC sweep 2026-12-22): uneasable → unappeasable (2 Timothy 3); aforesetaid → aforesaid; bear their fangs → bare their fangs. Captions refetched 2026-12-22.
 
 Aquinas continues through the virtues annexed to temperance. Q.156 treats incontinence (the soul's failure to resist passion by reason); Q.157 treats clemency and meekness, the virtues that restrain anger and the severity of punishment.
 
@@ -56,7 +58,7 @@ incontinence it is clear that such pertains to the soul instead of the body. Art
 
 letter to Timothy. For people will be lovers of self, lovers of money, proud, arrogant, abusive, disobedient to their parents, ungrateful, unholy, heartless,
 
-[02:36] uneasable, slanderous, without self-control. Without self-control is our layman's term for incontinence. And it is a sin
+[02:36] unappeasable, slanderous, without self-control. Without self-control is our layman's term for incontinence. And it is a sin
 
 because to act incontinently by definition entails acting against the rule of reason in this case under the sway of passion specifically. Article
 
@@ -76,7 +78,7 @@ the will is inclined to sin through a passion. Hence it follows that the intempe
 
 gives way to pleasure through desire is worse. And that makes sense first of all because anger is kind of an intellectual thing. Not strictly speaking because we
 
-see even dogs growl and bear their fangs in anger even on their part. There is required a pseudo act of judgment in order to get angry. Not like our
+see even dogs growl and bare their fangs in anger even on their part. There is required a pseudo act of judgment in order to get angry. Not like our
 
 judgments informed by the intellect. But for them their anger comes from an external sense coupled with the kind of knowing which is internal what we call
 
@@ -116,7 +118,7 @@ that clemency and meekness are virtues. But allowing Aquinas to teach us here, h
 
 Clemency in mitigating punishment is guided by reason and meekness likewise moderates anger according to right reason. Wherefore it is manifest that
 
-[07:30] both clemency and meekness are virtues. Article three. Whether the aforesetaid virtues are parts of temperance. Yes, they are annexed parts of temperance.
+[07:30] both clemency and meekness are virtues. Article three. Whether the aforesaid virtues are parts of temperance. Yes, they are annexed parts of temperance.
 
 They fall short of the greatness of temperance which augments the most unruly vehement of desires which are those pleasures related to touch. Yet
 

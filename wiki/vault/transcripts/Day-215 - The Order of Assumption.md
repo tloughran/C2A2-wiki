@@ -16,14 +16,15 @@ fetch_path: youtube-transcript-api (bash sandbox)
 synthesis: "[[Day-215 - The Order of Assumption - Contemporary]]"
 fidelity_checked: true
 tags: [summa, day/215, pars/III, q/5 q/6]
-last_qc_at: "2026-11-23T12:18:15"
-last_qc_outcome: "pass"
+last_qc_at: "2026-12-22T04:20:56"
+last_qc_outcome: "rewrote"
 ---
 
 # Day 215 — The Order of Assumption
 
 > Episode: <https://www.youtube.com/watch?v=vIGOdhW99RA>
 > Summa reference: *Tertia Pars (III), Q.5-6*
+> Typo cleanup (QC sweep 2026-12-22): seraraphim → seraphim; acrue → accrue. Captions refetched 2026-12-22.
 
 Context: Day 215 covers III Q.5 (the parts of human nature which were assumed — whether the Son assumed a true body, a carnal/earthly body, a soul, and a human mind/intellect) and III Q.6 (the order of assumption — whether the flesh was assumed through the medium of the soul, the soul through the medium of the spirit/intellect, whether soul was assumed before flesh, flesh before soul, the whole through the medium of the parts, and human nature through the medium of grace). Austin Habash stresses that the 'order' in question is one of dignity and causality, not of time — every part is assumed at the one instant of conception.
 
@@ -63,7 +64,7 @@ Context: Day 215 covers III Q.5 (the parts of human nature which were assumed �
 
 [03:19] medium of the soul. The order we are discussing here is not a temporal order like the order in which one eats breakfast and then lunch and then dinner, but an order of dignity like the
 
-[03:30] seraraphim are of a higher order than archangels. as well as an order of causality such as when I push the stone my nervous system stands in between my will initiating that motion and the
+[03:30] seraphim are of a higher order than archangels. as well as an order of causality such as when I push the stone my nervous system stands in between my will initiating that motion and the
 
 [03:42] stone receiving the motion although this is all happening at the exact same time with this perspective on order in mind we can say the assumption of man's flesh came through the medium of the soul in
 
@@ -107,7 +108,7 @@ Context: Day 215 covers III Q.5 (the parts of human nature which were assumed �
 
 [07:56] something supernatural yet if what we mean by grace is actual or habitual grace which we spoke about in this podcast a while ago which are supernatural movements or qualities in
 
-[08:08] the man. Since the man must first exist before any additional quality can acrue to him then from this understanding of grace we must admit that the human nature was not assumed through the
+[08:08] the man. Since the man must first exist before any additional quality can accrue to him then from this understanding of grace we must admit that the human nature was not assumed through the
 
 [08:23] medium of grace. As St. Thomas says the grace of union is the personal being that is given gratis from above to the human nature in the person of the Word and is the term of the assumption.
 

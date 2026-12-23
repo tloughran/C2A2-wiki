@@ -16,14 +16,15 @@ fetch_path: youtube-transcript-api via bash sandbox
 synthesis: "[[Day-192 - Gluttony and Sobriety - Contemporary]]"
 fidelity_checked: true
 tags: [summa, day/192, pars/II, q/148]
-last_qc_at: "2026-11-15T04:18:24"
-last_qc_outcome: "pass"
+last_qc_at: "2026-12-22T00:21:00"
+last_qc_outcome: "rewrote"
 ---
 
 # Day 192 — Gluttony & Sobriety
 
 > Typo cleanup (QC sweep 2026-06-12): suma → Summa (episode intro). Verified against raw ASR refetched 2026-06-12.
 > Typo cleanup (QC sweep 2026-07-08): hell → health and raisth → raiseth (within the Sirach 31 quote Habash reads, restored per Douay-Rheims "Sober drinking is health to soul and body... Wine drunken with excess raiseth quarrels"); Sobriby → Sobriety and sobbriety → sobriety (within the Aquinas quotes, Q.149 a.1 and a.2); foresalls → forestalls and immodderate → immoderate (within the Gregory quote, Q.148 a.4); unsemly → unseemly; overeing → overeating; pole → pull (of the pleasures of the table, a.5). All verified against raw ASR refetched 2026-07-08.
+> Typo cleanup (QC sweep 2026-12-22): "a moderate use of wine is a notable obstacle" → "immoderate use" (Q.149 a.4 quotation; the caption reversed the sense); "in proportionate" → "improportionate". Captions refetched 2026-12-22.
 
 *Aquinas treats gluttony (Q.148), the inordinate desire for food that displaces reason, and sobriety (Q.149), the special virtue moderating drink — that which most readily clouds the mind.*
 
@@ -45,7 +46,7 @@ A gluttonous appetite is sinful in so far as it is at variance with reason to th
 
 therefore gluttony as the disordered desire for food and drink is sinful. Article two whether gluttony is a mortal sin. If the vice of gluttony turns a man
 
-[01:32] towards a means when it comes to food and drink which is merely in proportionate to his end, for example, like a man who has the virtue of
+[01:32] towards a means when it comes to food and drink which is merely improportionate to his end, for example, like a man who has the virtue of
 
 charity, in some instance, eating more than he realized he should have, but was overcome by passion in that moment. His actions weren't necessarily aimed
 
@@ -131,7 +132,7 @@ goes into the mouth defiles a man, but what comes out of the mouth, this defiles
 
 in our last article, whether sobriety is more requisite in persons of greater standing, which Aquinas also answers very briefly, so allowing him the last
 
-word in our episode. He teaches sobriety is more requisite in certain persons as being more necessary for the operations proper to them. Now a moderate use of
+word in our episode. He teaches sobriety is more requisite in certain persons as being more necessary for the operations proper to them. Now immoderate use of
 
 [08:29] wine is a notable obstacle to the use of reason. Wherefore sobriety especially prescribed in whom reason should be vigorous in instructing others to
 

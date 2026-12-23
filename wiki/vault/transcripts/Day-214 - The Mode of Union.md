@@ -16,14 +16,15 @@ fetch_path: youtube-transcript-api (bash sandbox)
 synthesis: "[[Day-214 - The Mode of Union - Contemporary]]"
 fidelity_checked: true
 tags: [summa, day/214, pars/III, q/3 q/4]
-last_qc_at: "2026-11-23T12:18:15"
-last_qc_outcome: "pass"
+last_qc_at: "2026-12-22T04:20:56"
+last_qc_outcome: "rewrote"
 ---
 
 # Day 214 — The Mode of Union
 
 > Episode: <https://www.youtube.com/watch?v=hec9wYzAqC0>
 > Summa reference: *Tertia Pars (III), Q.3-4*
+> Typo cleanup (QC sweep 2026-12-22): St. Palmus → St. Thomas; supposum → suppositum; one in the same → one and the same. Captions refetched 2026-12-22.
 
 Context: Day 214 covers III Q.3 (the mode of union on the part of the Person assuming — whether it befits a divine Person to assume, whether the divine nature assumes, whether the nature abstracted from personality can assume, whether one Person can assume without the others, whether each Person could have assumed, whether several Persons could assume one nature, whether one Person could assume two natures, and the fittingness that the Son rather than the Father or Spirit should assume) and III Q.4 (the mode of union on the part of the human nature — its assumability, whether a person was assumed, whether 'a man' was assumed, abstraction from individuals, assumption in all individuals, and assumption of the stock of Adam). Austin Habash leans on Garrigou-Lagrange throughout for the harder articles.
 
@@ -39,7 +40,7 @@ Context: Day 214 covers III Q.3 (the mode of union on the part of the Person ass
 
 [00:49] set translated by the fathers of the English Dominican province, which you can now get at a discounted price from Ave Maria Press's site by typing in the code Summa 10. And so here we go. Article one,
 
-[01:02] whether it is befitting for a divine person to assume. To assume is to take something to oneself. St. Palmus writes here and it is fitting both from the perspective of the act of assumption
+[01:02] whether it is befitting for a divine person to assume. To assume is to take something to oneself. St. Thomas writes here and it is fitting both from the perspective of the act of assumption
 
 [01:13] since in intellectual substances we say it is the person who acts not the nature as well as from the perspective of the term or end of the assumption since it is the second person of the Trinity
 
@@ -73,7 +74,7 @@ Context: Day 214 covers III Q.3 (the mode of union on the part of the Person ass
 
 [04:20] from this article whatever the son can do so can the father and the holy ghost otherwise the power of the three persons would not be one but the son was able to become incarnate. Therefore the father
 
-[04:31] and the holy ghost were able to become incarnate. Article six, whether several divine persons can assume one in the same individual nature. Because in the one divine essence, we have three
+[04:31] and the holy ghost were able to become incarnate. Article six, whether several divine persons can assume one and the same individual nature. Because in the one divine essence, we have three
 
 [04:44] persons in which the divine essence is communicated in such a way that the one God is also three persons. The three persons could communicate themselves to one human nature so that the one human
 
@@ -139,7 +140,7 @@ Context: Day 214 covers III Q.3 (the mode of union on the part of the Person ass
 
 [11:31] lessen the dignity of the one sole incarnate Word of God who is to be the firstborn of many other adopted sons of God by grace. Thirdly, St. Thomas says because it is fitting that as one divine
 
-[11:47] supposum is incarnate. So that's the second person of the Trinity. So he should assume one human nature on both sides unity might be found. Article six in our last article, whether it was
+[11:47] suppositum is incarnate. So that's the second person of the Trinity. So he should assume one human nature on both sides unity might be found. Article six in our last article, whether it was
 
 [12:00] fitting for the Son of God to assume human nature of the stock of Adam. And it was fitting that God not form a human nature out of nothing and assume it, but be born of our fallen race, born of
 

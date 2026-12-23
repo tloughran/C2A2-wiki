@@ -5,7 +5,7 @@ url: https://www.youtube.com/watch?v=FRx1LCEdHoA
 title: Christ's Ancestry
 summa_ref: Tertia Pars (III), Q.31-32
 duration_seconds: 779
-word_count: 2405
+word_count: 2402
 raw_asr_word_count: 2251
 length_tier: medium
 segment_count: 328
@@ -16,8 +16,8 @@ fetch_path: youtube-transcript-api (bash sandbox)
 synthesis: "[[Day-228 - Christ's Ancestry - Contemporary]]"
 fidelity_checked: true
 tags: [summa, day/228, pars/III, q/31 q/32]
-last_qc_at: "2026-11-15T16:19:34"
-last_qc_outcome: "pass"
+last_qc_at: "2026-12-22T08:21:02"
+last_qc_outcome: "rewrote"
 ---
 
 # Day 228 — Christ's Ancestry
@@ -25,7 +25,7 @@ last_qc_outcome: "pass"
 > Episode: <https://www.youtube.com/watch?v=FRx1LCEdHoA>
 > Day 228 of 308 — *Summa in a Year* (Think Catholic / Austin Habash)
 > Summa reference: *Tertia Pars (III), Q.31-32*
-> Typo cleanup (ASR fixes): habish → Habash; sumanir → Summa; aquinus → Aquinas; suma theologia → Summa Theologiae; suma → Summa; tertiaporus → Tertia pars; a → Ave; expedated → expiated; equid → equal; arisatilian → Aristotelian; plus punctuation, capitalization, and paragraphing throughout.
+> Typo cleanup (ASR fixes): habish → Habash; sumanir → Summa; aquinus → Aquinas; suma theologia → Summa Theologiae; suma → Summa; tertiaporus → Tertia pars; a → Ave; expedated → expiated; equid → equal; arisatilian → Aristotelian; QC 2026-12-22, checked against refetched ASR: act of principle → active principle; enobble → ennoble; Hel's → Heli's; sunship → sonship; affected → effected (×3); names sake → namesake; So to → So too; and whose mother → in whose mother, And as much as → Inasmuch as (Aquinas III Q.31 a.3 quote); plus punctuation, capitalization, and paragraphing throughout.
 
 Context: Day 228 covers III Q.31 (the matter from which the Savior's body was conceived — from Adam's race and David's line, the reconciliation of the genealogies, conceived of a woman's purest matter) and III Q.32 (the active principle in Christ's conception — attributed to the Holy Spirit; Mary supplied the matter, not an active seminal power).
 
@@ -39,7 +39,7 @@ Context: Day 228 covers III Q.31 (the matter from which the Savior's body was co
 
 [00:31] So let's get started. We're covering today questions 31 and 32 of the Tertia pars that is of the matter from which the savior's body was conceived
 
-[00:39] and of the act of principle in Christ's conception. The translation I always use in these podcasts is the one generously provided to me by Ave Maria Press, a five
+[00:39] and of the active principle in Christ's conception. The translation I always use in these podcasts is the one generously provided to me by Ave Maria Press, a five
 
 [00:48] volume set translated by the fathers of the English Dominican province, which you can now get at a discounted price from Ave Maria Press's site by typing in
 
@@ -85,7 +85,7 @@ Article 3, whether Christ's genealogy is
 
 [03:03] is depicted to have differing fathers according to the different accounts. To explain this, Aquinas says that Heli after dying's wife was then taken by his
 
-[03:14] brother according to Levitical law, which would make Jacob Hel's brother, the natural father of Joseph. while at the same time according to the law a
+[03:14] brother according to Levitical law, which would make Jacob Heli's brother, the natural father of Joseph. while at the same time according to the law a
 
 [03:24] descendant of Heli making it true both that Heli and Jacob were Joseph's father just in different ways next as to why the genealogies appear in different
 
@@ -101,19 +101,19 @@ Article 3, whether Christ's genealogy is
 
 [04:19] according to Augustine, Matthew proposed to delineate the royal personality of Christ, Luke the priestly personality. So that in Matthew's genealogy is
 
-[04:27] signified the assumption of our sins by our Lord Jesus Christ. And as much as by his carnal origin, he assumed the likeness of sinful flesh. But in Luke's
+[04:27] signified the assumption of our sins by our Lord Jesus Christ. Inasmuch as by his carnal origin, he assumed the likeness of sinful flesh. But in Luke's
 
-[04:37] genealogy, the washing away of our sins is signified, which is affected by Christ's sacrifice. For which reason Matthew traces the generation downwards,
+[04:37] genealogy, the washing away of our sins is signified, which is effected by Christ's sacrifice. For which reason Matthew traces the generation downwards,
 
-[04:46] Luke upwards. For the same reason too, Matthew descends from David through Solomon and whose mother David sinned while Luke ascends to David through
+[04:46] Luke upwards. For the same reason too, Matthew descends from David through Solomon in whose mother David sinned while Luke ascends to David through
 
-[04:56] Nathan through whose names sake the prophet God expiated his sin.
+[04:56] Nathan through whose namesake the prophet God expiated his sin.
 
 **Article 4 — Whether the matter of Christ's body would have been taken from a woman**
 
 Article four. Whether the matter of Christ's body would have been taken from a woman.
 
-[05:05] This was fitting to enobble the female sex since Christ is male and in him masculinity is glorified. Yet by taking flesh from a woman, he elevates the
+[05:05] This was fitting to ennoble the female sex since Christ is male and in him masculinity is glorified. Yet by taking flesh from a woman, he elevates the
 
 [05:15] feminine as well. As St. Paul said in regard to this equal dignity between man and woman, he wrote, "For as woman was made from man, so man is now born of
 
@@ -131,7 +131,7 @@ Article four. Whether the matter of Christ's body would have been taken from a w
 
 Article five, whether the flesh of Christ was conceived of the virgin's purest blood.
 
-[06:13] And this seems to be an Aristotelian biologicalbased question and answer. And so I'm not sure how much of this would be relevant to us today. So simply
+[06:13] And this seems to be an Aristotelian biological-based question and answer. And so I'm not sure how much of this would be relevant to us today. So simply
 
 [06:21] quoting Aquinas in his response to this article, he writes, "His body was conceived similarly to the matter which other women supply for the conception of
 
@@ -189,7 +189,7 @@ Article one, whether the accomplishment of Christ's conception should be attribu
 
 [09:10] informing of the matter in the blessed virgin's womb by the soul of Christ which did not pre-exist the conception but came to be with the conception. How
 
-[09:19] was this affected? And although it was affected by the trinity since all effects stem from the entire godhead since the only real distinction in God
+[09:19] was this effected? And although it was effected by the trinity since all effects stem from the entire godhead since the only real distinction in God
 
 [09:28] is the relation of the persons. We attribute the conception to the Holy Spirit still in particular which is not false to do since of course the Holy
 
@@ -209,7 +209,7 @@ Article two whether it should be said that
 
 [10:25] Christ was conceived of the holy ghost and this can be said for just as I can be said to be of my father both in the sense that I am of the same nature as my
 
-[10:36] father I'm human as well as caused by my father. So to Christ is both of the Holy Spirit being personally consubstantial with the Holy Spirit as well as
+[10:36] father I'm human as well as caused by my father. So too Christ is both of the Holy Spirit being personally consubstantial with the Holy Spirit as well as
 
 [10:48] according to Christ humanity caused by the Holy Spirit. In that we attribute the incarnation to the work of the Holy Spirit and for the reasons that we have
 
@@ -225,7 +225,7 @@ Article three, whether the Holy Ghost should be called Christ's father in respec
 
 [11:24] Christ should not be called the son of the holy spirit nor the son of the trinity, but the son of God is acceptable or son of the father only as
 
-[11:35] Aquinas puts it. Now Christ is the son of God in the perfect sense of sunship. Wherefore, although in his human nature he was created and justified, he ought
+[11:35] Aquinas puts it. Now Christ is the son of God in the perfect sense of sonship. Wherefore, although in his human nature he was created and justified, he ought
 
 [11:43] not to be called the son of God, either in respect of his being created, or of his being justified, but only in respect of his eternal generation by reason of
 

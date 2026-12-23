@@ -16,14 +16,15 @@ fetch_path: youtube-transcript-api (bash sandbox)
 synthesis: "[[Day-219 - Christ's Passible Body - Contemporary]]"
 fidelity_checked: true
 tags: [summa, day/219, pars/III, q/13 q/14]
-last_qc_at: "2026-11-23T14:18:20"
-last_qc_outcome: "pass"
+last_qc_at: "2026-12-22T08:21:03"
+last_qc_outcome: "rewrote"
 ---
 
 # Day 219 — Christ's Passible Body
 
 > Episode: <https://www.youtube.com/watch?v=RErVApXorzg>
 > Summa reference: *Tertia Pars (III), Q.13-14*
+> Typo cleanup (QC 2026-12-22, checked against refetched ASR): demands fallen nature → man's fallen nature; some third defects → some certain defects.
 
 Context: Day 219 covers III Q.13 (the power of Christ's soul — whether His created soul had omnipotence, omnipotence over the transmutation of creatures, and over His own body) and III Q.14 (the defects of body assumed by the Son of God — whether He ought to have assumed a body subject to suffering and death, whether He contracted these defects of necessity or assumed them freely, and whether He was subject to all bodily defects). Austin Habash insists omnipotence belongs only to the divine nature: Christ's created finite human soul, 'similar to our own,' is not omnipotent — and the bodily defects were assumed freely, for our salvation, not contracted by necessity.
 
@@ -111,7 +112,7 @@ Context: Day 219 covers III Q.13 (the power of Christ's soul — whether His cre
 
 [06:40] defects common to man as a race through which he might instruct us prove to us that he is man and make satisfaction on our behalf in regard to those defects
 
-[06:50] which Christ assumed Aquinas says there are some third defects to be found amongst all men in common by reason of the sin of our first parent as death
+[06:50] which Christ assumed Aquinas says there are some certain defects to be found amongst all men in common by reason of the sin of our first parent as death
 
 [07:02] hunger thirst and the like all of these defects Christ assumed. And that brings us to the close of another episode. We have just finished covering questions 13
 

@@ -16,14 +16,15 @@ fetch_path: youtube-transcript-api (bash sandbox)
 synthesis: "[[Day-211 - Better Religious Orders - Contemporary]]"
 fidelity_checked: true
 tags: [summa, day/211, pars/II, q/187 q/188]
-last_qc_at: "2026-11-23T12:18:14"
-last_qc_outcome: "pass"
+last_qc_at: "2026-12-22T04:20:55"
+last_qc_outcome: "rewrote"
 ---
 
 # Day 211 — Better Religious Orders
 
 > Episode: <https://www.youtube.com/watch?v=PCp54DXC_tE>
 > Summa reference: *Secunda Secundae (II-II), Q.187-188*
+> Typo cleanup (QC sweep 2026-12-22): pont if → pontiff; lurggical → liturgical; bishop s → bishop's; aforet → aforesaid (Q.188 a.8 quotation, checked against the English Dominican translation at New Advent). Captions refetched 2026-12-22.
 
 Context: Day 211 covers II-II Q.187 (things competent to religious — teaching and preaching, secular business, manual labor, living on alms, begging, coarse clothing) and Q.188 (the different kinds of religious life — whether there is one order, orders for active works, soldiering, preaching, study, the comparative excellence of contemplative vs active orders, possessing things in common, and community vs solitary life). Austin Habash announces the questions as '186 and 187' but the content is Q.187-188; he corrects the numbering at the start of Day 212. He closes with the Aristotle line that one who lives apart from society is 'either a beast or a god,' applied to the solitary life.
 
@@ -45,7 +46,7 @@ Context: Day 211 covers II-II Q.187 (things competent to religious — teaching 
 
 Article one. Whether it
 
-[01:01] is lawful for religious to teach, preach and the like. If the religious is a priest or has according to his order rights granted by the supreme pont if the ordinary permission to preach and
+[01:01] is lawful for religious to teach, preach and the like. If the religious is a priest or has according to his order rights granted by the supreme pontiff, the ordinary permission to preach and
 
 [01:12] teach along with the permission of whatever other required spiritual authority there might be then it is lawful. And Aquinas as a religious himself will go even farther to say that
 
@@ -117,7 +118,7 @@ article one whether there is only one religious order beginning with a
 
 [04:56] charity to grow in the love of God and neighbor by action. Action which by God's grace as stemming from charity can then merit an increase of charity. Therefore, because of these various
 
-[05:08] specific ways in which we can serve God and neighbor, we have various religious orders. The Dominicans love God and neighbor through preaching and teaching. the Carthusians through lurggical
+[05:08] specific ways in which we can serve God and neighbor, we have various religious orders. The Dominicans love God and neighbor through preaching and teaching. the Carthusians through liturgical
 
 [05:17] service and purity of heart. 
 
@@ -171,7 +172,7 @@ Article six. Whether a religious order that is devoted to the contemplative
 
 [08:03] makes here based on the perfection of the episcopal state that the life Jesus Christ carried out and the life of the apostles was one of teaching and preaching and thus since these men are
 
-[08:15] our exemplars of perfection it is reasonable that we would consider the life most similar to theirs and the bishop s to be the most excellent. Lastly, both the contemplative life and
+[08:15] our exemplars of perfection it is reasonable that we would consider the life most similar to theirs and the bishop's to be the most excellent. Lastly, both the contemplative life and
 
 [08:27] the active life, if we're talking about preaching, teaching, hearing, confessions, are more excellent than those active orders directed towards feeding the hungry or ransoming the
 
@@ -205,7 +206,7 @@ Article 8 in our last article whether the religious life of those who live in co
 
 [10:29] those who lead a solitary life. And to begin with the end of St. Thomas's response he says most eloquently accordingly just as that which is already perfect surpasses that which is
 
-[10:42] being schooled in perfection so the life of solitaries if duly practiced surpasses the community life. But if it be undertaken without the aforet practice it is fraught with very great
+[10:42] being schooled in perfection so the life of solitaries if duly practiced surpasses the community life. But if it be undertaken without the aforesaid practice it is fraught with very great
 
 [10:53] danger unless the grace of God supply that which others acquire by practice as in the case of blessed Anthony and blessed Benedict. So having lived the solitary life myself as a Carthusian, I
 

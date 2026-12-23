@@ -5,7 +5,7 @@ url: https://www.youtube.com/watch?v=DbW1VSmvx6c
 title: Christ's Prayer and Priesthood
 summa_ref: Tertia Pars (III), Q.21-22
 duration_seconds: 741
-word_count: 2217
+word_count: 2218
 raw_asr_word_count: 2108
 length_tier: medium
 segment_count: 308
@@ -16,8 +16,8 @@ fetch_path: youtube-transcript-api (bash sandbox)
 synthesis: "[[Day-223 - Christ's Prayer and Priesthood - Contemporary]]"
 fidelity_checked: true
 tags: [summa, day/223, pars/III, q/21 q/22]
-last_qc_at: "2026-11-23T16:17:29"
-last_qc_outcome: "pass"
+last_qc_at: "2026-12-22T08:21:01"
+last_qc_outcome: "rewrote"
 ---
 
 # Day 223 — Christ's Prayer and Priesthood
@@ -25,7 +25,7 @@ last_qc_outcome: "pass"
 > Episode: <https://www.youtube.com/watch?v=DbW1VSmvx6c>
 > Day 223 of 308 — *Summa in a Year* (Think Catholic / Austin Habash)
 > Summa reference: *Tertia Pars (III), Q.21-22*
-> Typo cleanup (ASR fixes): Suma → Summa; Habish → Habash; Aquinus → Aquinas; tersia pars → Tertia Pars; Mechqueisedc → Melchizedek; satur and the Latin / Dan's satchair → sacerdos in the Latin / sacra dans (Aquinas III Q.22 a.1 etymology); God w → God willed; persevere a man → preserve a man; thou did send me → thou didst send me (John 11:42); hegoat → he-goat; so to is Christ priesthood than Abrahams → so too is Christ's priesthood than Abraham's; plus punctuation, capitalization, and paragraphing throughout.
+> Typo cleanup (ASR fixes): Suma → Summa; Habish → Habash; Aquinus → Aquinas; tersia pars → Tertia Pars; Mechqueisedc → Melchizedek; satur and the Latin / Dan's satchair → sacerdos in the Latin / sacra dans (Aquinas III Q.22 a.1 etymology); God w → God willed; persevere a man → preserve a man; thou did send me → thou didst send me (John 11:42); hegoat → he-goat; so to is Christ priesthood than Abrahams → so too is Christ's priesthood than Abraham's; QC 2026-12-22, checked against refetched ASR: part from him → pass from him; wishes to be righteous → wishes man to be righteous (Augustine as quoted in III Q.21 a.2); plus punctuation, capitalization, and paragraphing throughout.
 
 Context: Day 223 covers III Q.21 (Christ's prayer — its fittingness, whether he prayed from sensuality, whether he prayed for himself, whether his prayer was always heard) and III Q.22 (the priesthood of Christ — priest and victim, expiation of sin, the eternity of his priesthood, the order of Melchizedek).
 
@@ -79,7 +79,7 @@ Article two, whether it pertains to Christ to pray according to
 
 [02:52] Augustine put it, Christ acting as a man shows the proper will of a man when he says, "Let this chalice pass from me." For this was the human will, desiring
 
-[03:03] something proper to itself, and so to say, private. But because he wishes to be righteous and to be directed to God, he adds, "Nevertheless, not as I will,
+[03:03] something proper to itself, and so to say, private. But because he wishes man to be righteous and to be directed to God, he adds, "Nevertheless, not as I will,
 
 [03:13] but as thou wilt, as if to say, see thyself in me, for thou canst desire something proper to thee, even though God wishes something else." So he taught
 
@@ -105,7 +105,7 @@ Article
 
 Article four. whether Christ's prayer was always heard. When Christ prayed so as to demonstrate his true human passions or
 
-[04:33] the natural tendency and desire of the human body, such as in his prayer that the chalice of suffering part from him, these prayers were always under the
+[04:33] the natural tendency and desire of the human body, such as in his prayer that the chalice of suffering pass from him, these prayers were always under the
 
 [04:41] condition not as I will, meaning not as his sensitive passions might be directed, but as thou wilt, meaning as God wills. And since Christ had in his
 

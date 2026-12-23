@@ -3,9 +3,9 @@ day: 272
 title: Extreme Unction (Contemporary)
 pairs_with: "[[Day-272 - Extreme Unction]]"
 length_target_words: 2200
-length_actual_words: 1686
-length_ratio_to_target: 0.766
-length_note: "Recounted 2026-09-18 on a stated boundary: every word between the metadata block and the auto-link line (title, all sections including Bridges and the closing paragraph), bare horizontal-rule separator lines dropped, regex letters-and-apostrophes; this count is 1686 words, ratio 0.766 against the 2200 target, inside the plus or minus 25 percent band. The change since the stored figure is reviewer apparatus (grade disclosures, anchoring notes), not argument. Under medium-tier target — the threshold-sacrament questions (Q.29–30) are short in Habash's treatment; the contemporary engagement on form-bearing matter is complete, not padded."
+length_actual_words: 1863
+length_ratio_to_target: 0.847
+length_note: "Recounted 2026-09-18 on a stated boundary: every word between the metadata block and the auto-link line (title, all sections including Bridges and the closing paragraph), bare horizontal-rule separator lines dropped, regex letters-and-apostrophes; this count is 1686 words, ratio 0.766 against the 2200 target, inside the plus or minus 25 percent band. The change since the stored figure is reviewer apparatus (grade disclosures, anchoring notes), not argument. Under medium-tier target — the threshold-sacrament questions (Q.29–30) are short in Habash's treatment; the contemporary engagement on form-bearing matter is complete, not padded. QC 2026-12-22: recount 1686 pre-edit; 177 words added to label the superseded mechanism of the anointing (Q.30 a.2), distinguish the sacrament's own matter and form, and correct a stale CROSS-008 credit: 1863, ratio 0.847."
 length_tier: medium
 karpathy_wiki_sources:
   - "traditions/levin/prs_triplets.md (PRS-01 bioelectric anatomical target states / morphogenetic memory; PRS-07 bioelectric reprogramming as therapeutic paradigm; PRS-08 cells as cognitive agents in anatomical morphospace)"
@@ -17,8 +17,8 @@ evidence_strength_summary: "Form-bearing matter and target-state restoration are
 mind_first_reframe: "Extreme Unction is a material sign acting on form-bearing matter at the body's limit — anointing read against Levin's bioelectric target-states, where matter is continually re-pointed toward the form it is meant to hold, and oriented (Wright) toward the bodily future of new creation."
 central_theme_thread: "At the threshold of death the agent's perceptual resources are most depleted; the sacrament supplies guidance and re-orientation from the whole precisely where the limited perspective can do least for itself."
 tags: [synthesis, day/272, theme/form-bearing-matter-at-the-limit]
-last_qc_at: "2026-12-17T10:17:15"
-last_qc_outcome: "pass"
+last_qc_at: "2026-12-22T20:19:22"
+last_qc_outcome: "rewrote"
 ---
 
 # Day 272 — Extreme Unction (Contemporary)
@@ -45,9 +45,11 @@ And Wright supplies the eschatological vector. Extreme Unction is the threshold 
 
 ## Solution (proposed, speculative)
 
-The contemporary-parallel reading: **Extreme Unction is a material sign acting on form-bearing matter at the body's limit.** What it *shares* with Aquinas is the entire hylomorphic structure — matter is ordered toward form, and acting on the matter can re-orient the whole. Indeed the monist reading *strengthens* Aquinas here, because Levin's bioelectric target-states give empirical content to the medieval intuition that a body is held in a shape by an information-bearing principle, not merely by its molecules.
+The contemporary-parallel reading: **Extreme Unction is a material sign acting on form-bearing matter at the body's limit.** What it *shares* with Aquinas is the hylomorphic picture of the body, matter ordered toward form. On that picture the monist reading supports him, because Levin's bioelectric target-states give empirical content to the medieval intuition that a body is held in a shape by an information-bearing principle, not merely by its molecules.
 
-Where it *reframes*: Aquinas treats the sacrament's bodily effect as conditional and secondary to its spiritual effect. The monist reading lets us see a continuous natural substrate for the bodily side — the body's own re-pointing toward its target form — while marking clearly that the sacrament claims something the substrate does not: a re-orientation of the *whole person*, body-and-soul, toward a final good that exceeds biological homeostasis. Where the evidence is *firm*: target-state restoration is empirically demonstrated (Levin PRS-01/07) and formally modeled (Friston PRS-03). Where it is *metaphysical*: the hylomorphic reading of *matter as such* (CROSS-008) is a philosophical interpretation of that data, contested but coherent. Where it is *theological*: that the anointing heals the "remnants of sin," strengthens the soul, and orients the dying toward resurrection (Wright) are claims of faith.
+Where it *reframes*: Aquinas treats the sacrament's bodily effect as conditional and secondary to its spiritual effect. The monist reading lets us see a continuous natural substrate for the bodily side — the body's own re-pointing toward its target form — while marking clearly that the sacrament claims something the substrate does not: a re-orientation of the *whole person*, body-and-soul, toward a final good that exceeds biological homeostasis. Where the evidence is *firm*: target-state restoration is empirically demonstrated (Levin PRS-01/07) and formally modeled (Friston PRS-03). Where it is *metaphysical*: the hylomorphic reading of *matter as such* is this commentary's philosophical interpretation of that data, not a result CROSS-008 supplies, contested but coherent. Where it is *theological*: that the anointing heals the "remnants of sin," strengthens the soul, and orients the dying toward resurrection (Wright) are claims of faith.
+
+On how the anointing works, the reframe *supersedes* Aquinas. He takes up the question directly in Q.30 a.2. Washing in baptism cleans the body by a natural property of water, but Extreme Unction heals the body "not by a natural property of the matter, but by the Divine power which works reasonably." The healing is therefore given only when the spiritual healing requires it. A body that is already seeking its form may be the kind of thing that can be healed. It is not, for him, the reason this sign heals. His matter and form are also different ones. In the sacrament the matter is the oil and the form is the prayer (Q.29 a.4, a.7-8), not the patient's body and soul. What survives is the order of the effects: the first is the cure of the weakness sin leaves behind, with guilt also removed if any is found (Q.30 a.1), and bodily health follows only in its service. That ordering toward the end is his as well, since the sacrament "prepares man for glory immediately" (Q.29 a.1 ad 2).
 
 The honest seam runs exactly at the body's limit. Levin's resource explains restoration *toward* a target state when the system can still be re-pointed; it says nothing about a body that has reached the end of its capacity to hold any form at all. This is precisely where the sacrament makes its boldest claim — that at the limit where the natural re-pointing fails, the person is re-oriented toward a form that lies beyond death. The science illuminates the slope; the theology speaks to the cliff.
 

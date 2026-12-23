@@ -16,14 +16,15 @@ fetch_path: youtube-transcript-api (bash sandbox)
 synthesis: "[[Day-213 - Volume 4 - Contemporary]]"
 fidelity_checked: true
 tags: [summa, day/213, pars/III, q/1 q/2]
-last_qc_at: "2026-11-23T12:18:15"
-last_qc_outcome: "pass"
+last_qc_at: "2026-12-22T04:20:55"
+last_qc_outcome: "rewrote"
 ---
 
 # Day 213 — Volume 4
 
 > Episode: <https://www.youtube.com/watch?v=4RZoxk1nScE>
 > Summa reference: *Tertia Pars (III), Q.1-2*
+> Typo cleanup (QC sweep 2026-12-22): "the further of faith" → "the fervor of faith" (Q.1 a.5) and "their morals lacks" → "their morals lax" (Q.1 a.6), both checked against the English Dominican translation at New Advent; hypothesis → hypostasis (Q.2 a.3). Captions refetched 2026-12-22.
 
 Context: Day 213 opens the Tertia Pars (Volume 4 of the five-volume set) and the treatise on the Incarnation. It covers III Q.1 (the fitness of the Incarnation — whether it was fitting, necessary, conditioned on sin, ordered to actual vs original sin, the timing 'in the fullness of time,' and why not deferred to the end) and III Q.2 (the mode of union of the Word Incarnate — that the union is in the Person, not the nature; that there are two natures and one hypostasis; the rejection of mixture, accident, and form-matter accounts; union as created relation; union vs assumption; the greatest of unions; and whether union came by grace or merit). Austin Habash uses extended physical analogies — gravity, fire, chemical combination — to frame the self-diffusion of the good and the modes of union.
 
@@ -95,7 +96,7 @@ Context: Day 213 opens the Tertia Pars (Volume 4 of the five-volume set) and the
 
 [06:18] the natural law with the freedom of his will in order that he might know his natural strength. And when he failed in it, he received the law. Whereupon by the fault not of the law, but of his
 
-[06:28] nature, the disease gained strength, so that having recognized his infirmity, he might cry out for a physician and beseech the aid of grace. Yet lest the further of faith should cool by the
+[06:28] nature, the disease gained strength, so that having recognized his infirmity, he might cry out for a physician and beseech the aid of grace. Yet lest the fervor of faith should cool by the
 
 [06:39] length of time, for the charity of many will grow cold at the end of the world, as it is written in Luke chapter 18. But yet the Son of Man when he cometh shall he find, think you faith on earth. And
 
@@ -107,7 +108,7 @@ Context: Day 213 opens the Tertia Pars (Volume 4 of the five-volume set) and the
 
 [07:21] might be displayed in being able to save not only those present to Christ in the flesh, but those before and after. And lastly, along the lines we've already mentioned about time, as Aquinas says,
 
-[07:32] when by the feebleness of the human race, men's knowledge of God began to grow dim and their morals lacks, God was pleased to choose Abraham as a standard of the restored knowledge of God and of
+[07:32] when by the feebleness of the human race, men's knowledge of God began to grow dim and their morals lax, God was pleased to choose Abraham as a standard of the restored knowledge of God and of
 
 [07:43] holy living. And later on, when reverence grew weaker, he gave the law to Moses in writing. And because the Gentiles despised it, would not take it upon themselves. and they who received
 
@@ -165,7 +166,7 @@ Context: Day 213 opens the Tertia Pars (Volume 4 of the five-volume set) and the
 
 [13:12] but like the Trinity the incarnation is supremely rational defensible and to some point explainable although at a certain point beyond our ability to grasp fully article Three, whether the
 
-[13:25] union of the Word incarnate took place in the suppositum or hypostasis. Hypothesis signifies a particular substance. St. Thomas says here like an individual man, not just humanity in
+[13:25] union of the Word incarnate took place in the suppositum or hypostasis. Hypostasis signifies a particular substance. St. Thomas says here like an individual man, not just humanity in
 
 [13:38] general. Aquinas continues, yet as it is in union with something more complete, it is not said to be a hypostasis. In other words, although Christ is a individual human, since an individual
 

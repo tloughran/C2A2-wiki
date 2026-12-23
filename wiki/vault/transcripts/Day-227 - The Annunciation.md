@@ -5,7 +5,7 @@ url: https://www.youtube.com/watch?v=dHUOfi1pSfc
 title: The Annunciation
 summa_ref: Tertia Pars (III), Q.29-30
 duration_seconds: 511
-word_count: 1518
+word_count: 1524
 raw_asr_word_count: 1437
 length_tier: short
 segment_count: 209
@@ -16,8 +16,8 @@ fetch_path: youtube-transcript-api (bash sandbox)
 synthesis: "[[Day-227 - The Annunciation - Contemporary]]"
 fidelity_checked: true
 tags: [summa, day/227, pars/III, q/29 q/30]
-last_qc_at: "2026-11-23T16:17:29"
-last_qc_outcome: "pass"
+last_qc_at: "2026-12-22T08:21:02"
+last_qc_outcome: "rewrote"
 ---
 
 # Day 227 — The Annunciation
@@ -25,7 +25,7 @@ last_qc_outcome: "pass"
 > Episode: <https://www.youtube.com/watch?v=dHUOfi1pSfc>
 > Day 227 of 308 — *Summa in a Year* (Think Catholic / Austin Habash)
 > Summa reference: *Tertia Pars (III), Q.29-30*
-> Typo cleanup (ASR fixes): tersia pars → Tertia Pars; habish → Habash; sumanir → Summa; aquinus's suma theologia → Aquinas's Summa Theologiae; suma → Summa; tersia → Tertia; enunciation → Annunciation; mave → Ave; a → Ave; can fade → conveyed; tertiapars → Tertia pars; plus punctuation, capitalization, and paragraphing throughout.
+> Typo cleanup (ASR fixes): tersia pars → Tertia Pars; habish → Habash; sumanir → Summa; aquinus's suma theologia → Aquinas's Summa Theologiae; suma → Summa; tersia → Tertia; enunciation → Annunciation; mave → Ave; a → Ave; can fade → conveyed; tertiapars → Tertia pars; QC 2026-12-22, checked against refetched ASR: handmade → handmaid (Luke 1:38); house of the conception → hows of the conception; Christ's inner body → Christ in her body; a parent adultery → apparent adultery; plus punctuation, capitalization, and paragraphing throughout.
 
 Context: Day 227 covers III Q.29 (the espousals of the Mother of God — why Christ should be born of an espoused virgin, and the true marriage of Mary and Joseph) and III Q.30 (the Annunciation — why it was announced, why by an angel, why bodily, and the fitting order of Gabriel's words).
 
@@ -67,7 +67,7 @@ Context: Day 227 covers III Q.29 (the espousals of the Mother of God — why Chr
 
 [02:27] conceiving of a child with her husband if that was in fact what had happened. Also to keep from bad example to other women if Mary had been persecuted for a
 
-[02:36] parent adultery or fornication. Others may actually commit fornication or adultery and seek to excuse their persecution on account of similar
+[02:36] apparent adultery or fornication. Others may actually commit fornication or adultery and seek to excuse their persecution on account of similar
 
 [02:46] persecution Mary faced. also so that Mary might be an image of the church which is both bride and virgin. Augustine says lastly was fitting that
 
@@ -91,7 +91,7 @@ Article two whether there was a true marriage between Mary and
 
 ### Q.30 — The Annunciation of the Blessed Virgin
 
-**Article 1 — Whether it was necessary to announce to the blessed virgin that which was**
+**Article 1 — Whether it was necessary to announce to the blessed virgin that which was to be done in her**
 
 Article one. whether it was necessary to
 
@@ -133,7 +133,7 @@ Article three. whether the angel of the Annunciation should have appeared
 
 [06:23] to the virgin in a bodily vision. Yes. And not only for the sake of certainty in Mary receiving the message, since we believe messages apprehended with the
 
-[06:32] external senses more than what might seem to us just to be our own imaginings. And since Mary was to conceive of Christ's inner body, it was
+[06:32] external senses more than what might seem to us just to be our own imaginings. And since Mary was to conceive of Christ in her body, it was
 
 [06:41] fitting that a bodily figure convey the message. Also, since the incarnation itself would entail the invisible God being made visible, so too an invisible
 
@@ -147,7 +147,7 @@ Article four in our last article. Whether the Annunciation took place in becomin
 
 [07:10] expression and the news that was to follow with full of grace. Then the announcement of the conception in a general way, the Lord is with thee. The
 
-[07:20] end result of such a conception was then related. Blessed art thou amongst women. Then getting into the details or the house of the conception, the angel
+[07:20] end result of such a conception was then related. Blessed art thou amongst women. Then getting into the details or the hows of the conception, the angel
 
 [07:30] continued, "You will receive in your womb and bear a son, and you shall call his name Jesus. He will be great, and he will be called the son of the most high,
 
@@ -155,7 +155,7 @@ Article four in our last article. Whether the Annunciation took place in becomin
 
 [07:48] said, "Behold, your kinswoman Elizabeth in her old age has also conceived a son, and this is the sixth month with her who was called barren. For with God nothing
 
-[07:59] will be impossible." And so Mary responded, "Behold, I am the handmade of the Lord. Let it be to me according to your word." And the angel departed from
+[07:59] will be impossible." And so Mary responded, "Behold, I am the handmaid of the Lord. Let it be to me according to your word." And the angel departed from
 
 [08:08] her. And with that, we conclude this episode. But we have just finished covering questions 29 and 30 of the Tertia pars that is of the espousals of
 

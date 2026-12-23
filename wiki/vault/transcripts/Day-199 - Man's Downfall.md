@@ -16,11 +16,13 @@ fetch_path: youtube-transcript-api (bash sandbox)
 synthesis: "[[Day-199 - Man's Downfall - Contemporary]]"
 fidelity_checked: true
 tags: [summa, day/199, pars/II, q/162, q/163]
-last_qc_at: "2026-11-23T08:25:28"
-last_qc_outcome: "pass"
+last_qc_at: "2026-12-22T00:20:59"
+last_qc_outcome: "rewrote"
 ---
 
 # Day 199 — Man's Downfall
+
+> Typo cleanup (QC sweep 2026-12-22): Article A → Article 8; "for with delivers" → "forthwith delivers" (Gregory, Q.162 a.8) and "should have of himself foreknow" → "should of himself foreknow" (Q.163 a.2), both checked against the English Dominican translation at New Advent; one setting → one sitting. Captions refetched 2026-12-22.
 
 *Editor's locator, not Habash's words: Q.162 treats pride — its nature, species, gravity, and primacy among sins; Q.163 treats the first sin of man, arguing it was pride. Marked as apparatus by QC sweep 2026-09-19: the sentence had stood as plain body prose and measures 0.11 four-gram coverage against a live ASR refetch, so a reader could take it for the episode's own opening. Its content is sound and derivable from the episode; nothing of Habash's has been altered.*
 
@@ -126,7 +128,7 @@ and consequently pride is of its genus a mortal sin. Article 6, whether pride is
 
 material, so to speak, is turning towards a changeable created good. Yet, it is also essentially formally turning away from the eternal good. And it is in
 
-[08:12] this aspect, primarily, that sin is sin is sinful. For example, if a man eats a box of donuts in one setting, the sin of gluttony requires both his willful
+[08:12] this aspect, primarily, that sin is sin is sinful. For example, if a man eats a box of donuts in one sitting, the sin of gluttony requires both his willful
 
 turning towards the pleasure of the donuts and at the same time turning away from the rule of reason which has come down to him from the first truth, the
 
@@ -144,7 +146,7 @@ it, consists again of two things, turning towards the mutable good and away from
 
 which makes it sinful is the turning away from God part, and because this is what pride consists in, the willful contempt of God in pursuit of some
 
-mutable good which will then add in the sinner's mind to their own personal excellence, then it is true that pride must be the first sin of all. Article A,
+mutable good which will then add in the sinner's mind to their own personal excellence, then it is true that pride must be the first sin of all. Article 8,
 
 [09:48] whether pride should be reckoned a capital vice. Pride is not reckoned a capital vice because it can be the cause of all the vices. All sin implies a
 
@@ -154,7 +156,7 @@ pride. And again this pride can take the form of vain glory or sloth or wrath or
 
 of the capital vices. In a word from St. Gregory the Great quoted within this article, "Pride, the queen of vices, when it has vanquished and captured the
 
-[10:26] heart, for with delivers it into the hands of its lieutenants, the seven principal vices, that they may despoil it and produce vices of all kinds." We
+[10:26] heart, forthwith delivers it into the hands of its lieutenants, the seven principal vices, that they may despoil it and produce vices of all kinds." We
 
 move then on to question 163 of the first man's sin. Article 1, whether pride was the first man's first sin. Adam's first sin could not have been
 
@@ -190,7 +192,7 @@ likeness by participating in grace. So, what then did man seek precisely in bein
 
 [13:19] Thomas speak here. He writes, "The first man sinned chiefly by coveting God's likeness as regards knowledge of good and evil according to the serpent's
 
-instigation, namely that by his own natural power he might decide what was good and what was evil for him to do. Or again, that he should have of himself
+instigation, namely that by his own natural power he might decide what was good and what was evil for him to do. Or again, that he should of himself
 
 foreknow what good and what evil would befall him. Secondarily, he sinned by coveting God's likeness as regards his own power of operation, namely that by
 

@@ -16,14 +16,15 @@ fetch_path: youtube-transcript-api (bash sandbox)
 synthesis: "[[Day-217 - Christ's Knowledge - Contemporary]]"
 fidelity_checked: true
 tags: [summa, day/217, pars/III, q/9 q/10]
-last_qc_at: "2026-11-23T14:18:20"
-last_qc_outcome: "pass"
+last_qc_at: "2026-12-22T08:21:03"
+last_qc_outcome: "rewrote"
 ---
 
 # Day 217 — Christ's Knowledge
 
 > Episode: <https://www.youtube.com/watch?v=Gq7Samlh5DQ>
 > Summa reference: *Tertia Pars (III), Q.9-10*
+> Typo cleanup (QC 2026-12-22, checked against refetched ASR): beatotivific → beatific; unccreated → uncreated; knows nothing in vain → does nothing in vain (the ASR reads *does*; the render had changed it).
 
 Context: Day 217 covers III Q.9 (Christ's knowledge in general — whether He had a knowledge besides the divine, and the threefold human knowledge: the beatific, the infused, and the acquired) and III Q.10 (the beatific knowledge of Christ's soul — whether His created soul comprehended the Word, knew all things in the Word, and knew the infinite). Austin Habash stresses the Aristotelian point that a human intellect 'utterly devoid of knowledge' would be in vain, and the decisive distinction between *beholding* the divine essence and *comprehending* it.
 
@@ -45,7 +46,7 @@ Context: Day 217 covers III Q.9 (Christ's knowledge in general — whether He ha
 
 [01:08] paraphrasing, we could say existing things have and ought to carry out their characteristic actions. So if Christ had a human intellect utterly devoid of
 
-[01:18] knowledge, then he would have had an intellect to no purpose. However, God knows nothing in vain. Moreover, in this scenario, he would also have been less
+[01:18] knowledge, then he would have had an intellect to no purpose. However, God does nothing in vain. Moreover, in this scenario, he would also have been less
 
 [01:27] perfect than other men who do have knowledge in their intellects. Thus, it was fitting that along with his divine unccreated knowledge in the mind of God,
 

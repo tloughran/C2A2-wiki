@@ -16,14 +16,15 @@ fetch_path: youtube-transcript-api (bash sandbox)
 synthesis: "[[Day-216 - Christ as Head - Contemporary]]"
 fidelity_checked: true
 tags: [summa, day/216, pars/III, q/7 q/8]
-last_qc_at: "2026-11-23T12:18:15"
-last_qc_outcome: "pass"
+last_qc_at: "2026-12-22T04:20:56"
+last_qc_outcome: "rewrote"
 ---
 
 # Day 216 — Christ as Head
 
 > Episode: <https://www.youtube.com/watch?v=VqpKbaiQwQ8>
 > Summa reference: *Tertia Pars (III), Q.7-8*
+> Typo cleanup (QC sweep 2026-12-22): "to me. Bet Maria Press" → "to me by Ave Maria Press"; hypothatic → hypostatic (3 times); suppososetum → suppositum; hypothesis → hypostasis (a.13); predition → perdition; "rendered ed" → rendered; workketh → worketh; "Aversion from God is the nature of an end" → "has the nature of an end" (Q.8 a.7 quotation, checked against the English Dominican translation at New Advent). In the Notes, the article numbers for headship over men and angels corrected from a.5-7 to a.3-4. Captions refetched 2026-12-22.
 
 Context: Day 216 covers III Q.7 (the grace of Christ as an individual man — His habitual grace, the virtues, the gifts, the gratuitous graces or charisms, and whether His grace was infinite and could increase) and III Q.8 (the grace of Christ as He is the Head of the Church — whether Christ is the Head of all men and angels, the grace of headship, and whether the devil is a head of the wicked). Austin Habash moves quickly through some 21 articles, stressing that the fullness of grace in Christ overflows from Him as Head to the members of His body.
 
@@ -39,7 +40,7 @@ Context: Day 216 covers III Q.7 (the grace of Christ as an individual man — Hi
 
 [00:32] We're covering today questions 7 and 8 of the Tertia pars that is of the grace of Christ as an individual man and of the grace of Christ as he is the head of
 
-[00:41] the church. The translation that I always use in these podcasts is the one generously provided to me. Bet Maria Press, a five volume set translated by
+[00:41] the church. The translation that I always use in these podcasts is the one generously provided to me by Ave Maria Press, a five volume set translated by
 
 [00:50] the fathers of the English Dominican province, which you can now get at a discounted price from Ave Maria Press's site by typing in the code Summa 10. And
 
@@ -65,7 +66,7 @@ Article two, whether in Christ
 
 Article three, whether in Christ there was faith. No, because
 
-[01:43] faith is about those things which are unseen. However, because of the hypothatic union from the moment of Christ's conception, his intellect
+[01:43] faith is about those things which are unseen. However, because of the hypostatic union from the moment of Christ's conception, his intellect
 
 [01:50] beheld his divine essence. Therefore, vision removed the possibility of faith. 
 
@@ -175,13 +176,13 @@ Article
 
 [06:55] and since it is the son assuming the human nature in Christ Jesus just as in the economy of salvation the mission of the spirit follows the mission of the
 
-[07:05] son grace ought to follow after the hypothatic union in Christ. Then also because grace comes from God then just as light comes from the sun then grace
+[07:05] son grace ought to follow after the hypostatic union in Christ. Then also because grace comes from God then just as light comes from the sun then grace
 
-[07:16] should follow after an order if not later in time the hypothatic union. Then lastly St. Thomas says the reason of this union can be taken from the end of
+[07:16] should follow after an order if not later in time the hypostatic union. Then lastly St. Thomas says the reason of this union can be taken from the end of
 
-[07:26] grace since it is ordained to acting rightly and action belongs to the suppososetum and the individual. Hence action and in consequence grace
+[07:26] grace since it is ordained to acting rightly and action belongs to the suppositum and the individual. Hence action and in consequence grace
 
-[07:36] ordaining there to presuppose the hypothesis which operates. 
+[07:36] ordaining there to presuppose the hypostasis which operates. 
 
 ### Q.8 — The Grace of Christ, as He Is the Head of the Church
 
@@ -207,7 +208,7 @@ article two whether Christ is
 
 [08:32] the head of men as to their bodies or only as to their souls Christ affects our souls directly with grace and since the soul is the form of the body grace
 
-[08:41] overflowing affects the body and most especially in the next life when after the resurrection by God's grace our bodies will be rendered ed in a
+[08:41] overflowing affects the body and most especially in the next life when after the resurrection by God's grace our bodies will be rendered in a
 
 [08:50] glorified state. 
 
@@ -263,11 +264,11 @@ Article 7 whether the devil is the head of all the wicked just
 
 [11:20] church with the body following. So too, the devil is the head of all the wicked as the initial highest angel to fall out of grace and thereby with his example
 
-[11:30] and instigation to lead others into predition. Because of this, the devil can be truly called the governor and head of the wicked. And within this
+[11:30] and instigation to lead others into perdition. Because of this, the devil can be truly called the governor and head of the wicked. And within this
 
-[11:40] article, we also receive an insightful take as to why a man or angel might choose to fall away from God. Aquinas writes here, "Aversion from God is the
+[11:40] article, we also receive an insightful take as to why a man or angel might choose to fall away from God. Aquinas writes here, "Aversion from God has the
 
-[11:49] nature of an end in as much as it is sought. For under the appearance of liberty, according to Jeremiah 2 20, for long ago you broke your yoke and burst
+[11:49] nature of an end in as much as it is sought for under the appearance of liberty, according to Jeremiah 2 20, for long ago you broke your yoke and burst
 
 [12:01] your bonds, and you said, "I will not serve." Hence, in as much as some are brought to this end by sinning, they fall under the rule and government of
 
@@ -283,7 +284,7 @@ Article eight in our last article. Whether antichrist may be called the head of 
 
 [12:40] the fullness of the Godhead, so in antichrist, the fullness of all wickedness. And in this way, all the wicked who have gone before are signs of
 
-[12:49] the antichrist according to second Thessalonians. For the mystery of iniquity already workketh. And that is all for another episode. But we have
+[12:49] the antichrist according to second Thessalonians. For the mystery of iniquity already worketh. And that is all for another episode. But we have
 
 [12:58] just finished covering questions 7 and 8 of the Tertia pars that is of the grace of Christ as an individual man and of the grace of Christ as he is the head of
 
@@ -294,5 +295,5 @@ Article eight in our last article. Whether antichrist may be called the head of 
 - Q.7 a.1: Christ's soul has habitual grace — the created grace by which His humanity is sanctified — distinct from the grace of union itself; the finite humanity is graced, not absorbed.
 - Q.7 a.9-12: whether Christ's grace was infinite and whether it could increase — the grace is the greatest possible for a creature yet remains a *creature's* grace; pertinent to perspective-limitation even at the summit.
 - Q.8 a.1: Christ is the Head of the Church — capital grace flows from Him to the members as from a head to a body; the central image of a whole whose fullness is communicated to its parts.
-- Q.8 a.5-7: Christ is Head of all men (in varying degrees) and even of the angels; the cosmic scope of headship — Rohr's Universal Christ register.
+- Q.8 a.3-4: Christ is Head of all men (in varying degrees) and even of the angels; the cosmic scope of headship — Rohr's Universal Christ register.
 - Flag-worthy: 'capital grace' (gratia capitis) as the influx of a head into its members = a direct image of the loving-unity-of-perspectives telos and of Markov-blanket / positivity-resonance scale-bridging.

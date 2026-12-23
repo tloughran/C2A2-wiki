@@ -16,8 +16,8 @@ fetch_path: youtube-transcript-api (bash sandbox)
 synthesis: "[[Day-221 - Christ's Wills - Contemporary]]"
 fidelity_checked: true
 tags: [summa, day/221, pars/III, q/17 q/18]
-last_qc_at: "2026-11-23T14:18:21"
-last_qc_outcome: "pass"
+last_qc_at: "2026-12-22T08:21:03"
+last_qc_outcome: "rewrote"
 ---
 
 # Day 221 — Christ's Wills
@@ -26,6 +26,7 @@ last_qc_outcome: "pass"
 > Day 221 of 308 — *Summa in a Year* (Think Catholic / Austin Habash)
 > Summa reference: *Tertia Pars (III), Q.17-18*
 > Typo cleanup (ASR fixes): Suma → Summa; Habish → Habash; Aquinus → Aquinas; a Maria Press → Ave Maria Press; tersia pars → Tertia Pars (×2); contribal wills → contrariety of wills; contribs → contrariety (×2); always w the same → always willed the same; Not as I wilt → not as I will (Matt 26:39); Q.18 a.6 Aquinas quote restored: "no contrariety" + missing clause "unless the sensitive appetite" (ASR dropout; canonical-source character-check deferred, web unreachable this session); plus punctuation, capitalization, and paragraphing throughout.
+> Typo cleanup (QC 2026-12-22, checked against refetched ASR): very hypothesis or → very hypostasis or; one hypothesis or person → one hypostasis or person.
 
 Context: Day 221 covers III Q.17 (Christ's unity of being — whether Christ is one, and whether there is only one being in Christ) and III Q.18 (Christ's unity of will — the two wills, the will of sensuality vs. the will of reason, free will in Christ, and the conformity of Christ's human will to the divine).
 

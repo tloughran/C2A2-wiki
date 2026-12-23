@@ -16,7 +16,7 @@ fetch_path: chrome-mcp via tactiq.io
 synthesis: "[[Day-203 - Prophetic Certainty - Contemporary]]"
 fidelity_checked: true
 tags: [summa, day/203, pars/II, q/170, q/171]
-last_qc_at: "2026-11-23T08:25:28"
+last_qc_at: "2026-12-22T00:21:00"
 last_qc_outcome: "pass"
 ---
 

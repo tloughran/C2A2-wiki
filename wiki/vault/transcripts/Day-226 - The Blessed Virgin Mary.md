@@ -5,7 +5,7 @@ url: https://www.youtube.com/watch?v=ldTGCt8uXI4
 title: The Blessed Virgin Mary
 summa_ref: Tertia Pars (III), Q.27-28
 duration_seconds: 906
-word_count: 2787
+word_count: 2788
 raw_asr_word_count: 2655
 length_tier: medium
 segment_count: 390
@@ -16,8 +16,8 @@ fetch_path: youtube-transcript-api (bash sandbox)
 synthesis: "[[Day-226 - The Blessed Virgin Mary - Contemporary]]"
 fidelity_checked: true
 tags: [summa, day/226, pars/III, q/27 q/28]
-last_qc_at: "2026-11-23T16:17:29"
-last_qc_outcome: "pass"
+last_qc_at: "2026-12-22T08:21:02"
+last_qc_outcome: "rewrote"
 ---
 
 # Day 226 — The Blessed Virgin Mary
@@ -25,7 +25,7 @@ last_qc_outcome: "pass"
 > Episode: <https://www.youtube.com/watch?v=ldTGCt8uXI4>
 > Day 226 of 308 — *Summa in a Year* (Think Catholic / Austin Habash)
 > Summa reference: *Tertia Pars (III), Q.27-28*
-> Typo cleanup (ASR fixes): Suma → Summa; Habish → Habash; Aquinus → Aquinas; Septuagent → Septuagint; tersia pars → Tertia Pars; But he was not freed → But she was not freed (Aquinas III Q.27 a.1 quote); foams → fomes; redowns → redounds; so two those → so too those; received within him → received within her him (Aquinas III Q.27 a.5 quote); mediatrics → mediatrix; by therefores the sanctification which was to be affected → to foreshadow the sanctification which was to be effected (Aquinas III Q.27 a.6 quote; canonical character-check deferred, web unreachable this session); Emanuel → Immanuel (Isa 7:14 ESV); scriptual → scriptural; i.e e → i.e.; affects her motherhood → effects her motherhood (Ephesus sermon quote, III Q.28 a.2); Pope Benedict I 16th → Pope Benedict XVI; St. And Thomas → And St. Thomas; plus punctuation, capitalization, and paragraphing throughout.
+> Typo cleanup (ASR fixes): Suma → Summa; Habish → Habash; Aquinus → Aquinas; Septuagent → Septuagint; tersia pars → Tertia Pars; But he was not freed → But she was not freed (Aquinas III Q.27 a.1 quote); foams → fomes; redowns → redounds; so two those → so too those; received within him → received within her him (Aquinas III Q.27 a.5 quote); mediatrics → mediatrix; by therefores the sanctification which was to be affected → by their foreshadowing the sanctification which was to be effected (Aquinas III Q.27 a.6 quote; checked against the canonical text 2026-12-22); Emanuel → Immanuel (Isa 7:14 ESV); scriptual → scriptural; i.e e → i.e.; affects her motherhood → effects her motherhood (Ephesus sermon quote, III Q.28 a.2); Pope Benedict I 16th → Pope Benedict XVI; St. And Thomas → And St. Thomas; plus punctuation, capitalization, and paragraphing throughout.
 
 Context: Day 226 covers III Q.27 (the sanctification of the Blessed Virgin — sanctified before birth, fullness of grace, preservation from actual sin) and III Q.28 (her virginity — virgin in conceiving, in giving birth, and ever-virgin). Habash flags where Aquinas's position (Mary contracted then was cleansed of original sin; concupiscence remained) was later superseded by the defined dogma of the Immaculate Conception (Ineffabilis Deus, 1854).
 
@@ -175,7 +175,7 @@ Article six, whether after Christ it was proper to the blessed virgin to be sanc
 
 [08:53] covenant foreshadowed Mary's womb. We could say in his words, "Although it is not possible to assign a reason for God's judgments, for instance, why he
 
-[09:01] bestows such a grace on one and not on another, yet there seems to be a certain fittingness in both of these being sanctified in the womb to foreshadow the
+[09:01] bestows such a grace on one and not on another, yet there seems to be a certain fittingness in both of these being sanctified in the womb, by their foreshadowing the
 
 [09:11] sanctification which was to be effected through Christ." First, as to his passion, according to Hebrews chapter 13, Jesus, that he might sanctify the
 
