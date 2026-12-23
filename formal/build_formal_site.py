@@ -12,7 +12,7 @@ C2A2_FORMAL_OUT=<path> writes the page there instead (scripts/publish_formal.sh)
 Exits 1, writing nothing, if a proposition cites a PRS id the links json does
 not hold, or if the page's proposition count differs from the links json.
 """
-import datetime, glob, html, itertools, json, os, re, subprocess, sys
+import datetime, glob, hashlib, html, itertools, json, os, re, subprocess, sys
 
 HERE = os.path.dirname(os.path.abspath(__file__))
 FORMAL = os.environ.get('C2A2_FORMAL', os.path.expanduser('~/C2A2-Formal'))
@@ -276,6 +276,21 @@ ledger = read('RULINGS_LEDGER.md')
 ledger_when = datetime.datetime.fromtimestamp(
     os.path.getmtime(os.path.join(FORMAL, 'RULINGS_LEDGER.md'))).strftime('%Y-%m-%d %H:%M')
 
+# ---- the entailment cylinder: a separate, hand-built page the Cylinder view loads -----
+# `v` stamps its address so a browser never shows a stale copy; `behind` lets the view say
+# how many theory-side files have changed since it was built. No file, no view.
+cyl = None
+cyl_path = os.path.join(HERE, '..', 'wiki', 'formal_cylinder.html')
+if os.path.exists(cyl_path):
+    with open(cyl_path, encoding='utf-8') as f:
+        cyl_page = f.read()
+    cyl_sha = re.search(r'"sha":"([0-9a-f]{40})"', cyl_page).group(1)
+    known = git('cat-file', '-t', cyl_sha).strip() == 'commit'
+    changed = git('diff', '--name-only', cyl_sha, 'HEAD', '--', ':(glob)*.thy', 'ROOT', 'RULINGS_LEDGER.md',
+                  'prs-formal-links/prs_formal_links.json').split()
+    cyl = {'v': hashlib.sha1(cyl_page.encode()).hexdigest()[:10], 'head': cyl_sha[:7],
+           'date': re.search(r'"date":"([\d-]+)"', cyl_page).group(1), 'behind': len(changed) if known else None}
+
 # ---- fail loud -------------------------------------------------------------
 n_json = sum(len(v) for v in links['sections'].values())
 n_page = sum(len(t['props']) for t in thinkers) + len(bridges)
@@ -288,7 +303,7 @@ data = {'built': datetime.datetime.now().strftime('%Y-%m-%d %H:%M'), 'formalRepo
         'head': git('rev-parse', '--short', 'HEAD').strip(), 'ahead': ahead, 'clean': clean,
         'thinkers': thinkers, 'theories': [theories[n] for n in root_names], 'bridges': bridges,
         'pairs': list(pairs.values()), 'trip': used, 'commits': commits,
-        'ledger': md(ledger), 'ledgerWhen': ledger_when, 'unlocated': unlocated, 'absent': absent}
+        'ledger': md(ledger), 'ledgerWhen': ledger_when, 'unlocated': unlocated, 'absent': absent, 'cyl': cyl}
 with open(os.path.join(HERE, 'template.html'), encoding='utf-8') as f:
     tpl = f.read()
 if tpl.count('/*DATA*/null') != 1:

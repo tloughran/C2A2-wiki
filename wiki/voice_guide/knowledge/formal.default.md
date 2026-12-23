@@ -33,16 +33,20 @@ architecture rather than a data count:
   contradict each other.
 - **Check** -- something shown NOT to follow, by a model the model finder produced.
 
-## The six views
+## The seven views
 1. **Map** -- the thinkers on a ring. A line joins two thinkers where the theory files hold a
    bridge, a named assumption, a result or a collision between them. A thinker with no line
    has a theory of their own and has not yet been joined to anyone.
-2. **Thinkers and PRS** -- one thinker's propositions, each beside the triplets it compresses,
+2. **Cylinder** -- the same statements in 3D: axioms at the top, each theorem below everything its
+   proof cites, wrapped in the triplets behind them. It is built by hand, less often than the other
+   views, and says so on the page when the theory files have moved on. Some of its plain-word lines
+   are Claude's own and are marked as not reviewed.
+3. **Thinkers and PRS** -- one thinker's propositions, each beside the triplets it compresses,
    with the Isabelle source and a link to the theory file.
-3. **Coverage** -- per thinker, how much of the triplet record has a formal counterpart.
-4. **Theories** -- the theory files and which import which.
-5. **History** -- the commits to the theory repository.
-6. **Open rulings** -- the ledger of choices still waiting on Tom.
+4. **Coverage** -- per thinker, how much of the triplet record has a formal counterpart.
+5. **Theories** -- the theory files and which import which.
+6. **History** -- the commits to the theory repository.
+7. **Open rulings** -- the ledger of choices still waiting on Tom.
 
 ## Affordances (what the user can do here)
 - **Pick a view** from the page's own header.
