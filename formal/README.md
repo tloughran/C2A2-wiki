@@ -26,7 +26,13 @@ change: it carries each proposition's line number.
 - `_shots/`: headless-Chrome screenshots from the 2026-12-18 check (gitignored).
 
 Every view is a link: `#v=map&a=levin&b=carroll`, `#v=thinker&t=stump&p=ST8`,
-`#v=theories&f=C2A2_Integration_Wolfram`, `#v=coverage`, `#v=history`, `#v=rulings`.
+`#v=theories&f=C2A2_Integration_Wolfram`, `#v=coverage`, `#v=history`, `#v=rulings`, `#v=cylinder`.
+
+The Cylinder view loads a second page, `wiki/formal_cylinder.html` (about 2 MB, only
+when that view is opened). `publish_formal.sh` does NOT rebuild it: it carries plain-word
+lines and layers written by hand. The generator stamps its address with a content hash
+and counts the theory-side files changed since it was built, and the view says so when
+the count is not zero. Without the file there is no Cylinder view.
 
 A row of the links map is drawn on the Map between the thinkers its plain-words
 line names; a dated attribution such as "(Tom, 2026-12-14)" does not count as

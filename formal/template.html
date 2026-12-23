@@ -60,6 +60,12 @@ code{font:12px ui-monospace,Menlo,monospace;background:#1c1c28;padding:0 3px;bor
 #ledger th{background:var(--pn)}#ledger h2{margin-top:6px}#ledger h3{scroll-margin-top:100px}
 .toc a{display:block;font-size:12px;padding:2px 0;cursor:pointer}
 ul{padding-left:20px;margin:6px 0}
+body.full{height:100vh;height:100dvh;display:flex;flex-direction:column;overflow:hidden}
+body.full #stat,body.full #note,body.full .docs{display:none}body.full header{position:static;padding-top:10px}
+body.full main{flex:1;min-height:0;padding:0;display:flex;flex-direction:column}
+.cyb{padding:5px 20px;font-size:12px;color:var(--mu)}.cyb b{color:var(--tx);font-weight:600}
+main iframe{flex:1;min-height:0;width:100%;border:0;display:block}
+@media(max-width:700px){body.full h1{display:none}body.full header{padding:4px 8px 0}body.full nav{margin:0;flex-wrap:nowrap;overflow-x:auto}body.full nav a{flex:none}.cyb{padding:5px 12px}}
 </style>
 </head>
 <body>
@@ -79,7 +85,7 @@ const slug=s=>String(s).replace(/[^A-Za-z0-9]+/g,'_');
 const trunc=(s,n)=>{s=String(s||'');return s.length>n?s.slice(0,n-1)+'\u2026':s;};
 const T=Object.fromEntries(D.thinkers.map(t=>[t.key,t]));
 const TH=Object.fromEntries(D.theories.map(t=>[t.name,t]));
-const VIEWS=[['map','Map'],['thinker','Thinkers and PRS'],['coverage','Coverage'],['theories','Theories'],['history','History'],['rulings','Open rulings']];
+const VIEWS=[['map','Map'],...(D.cyl?[['cylinder','Cylinder']]:[]),['thinker','Thinkers and PRS'],['coverage','Coverage'],['theories','Theories'],['history','History'],['rulings','Open rulings']];
 const st=()=>{const h=new URLSearchParams(location.hash.slice(1)),o={};h.forEach((v,k)=>o[k]=v);o.v=o.v||'map';return o;};
 const href=o=>'#'+new URLSearchParams(o).toString();
 const ext=' target="_blank" rel="noopener"';
@@ -97,7 +103,7 @@ function chip(r,q){
 function card(p,link){
   link=Object.assign({},link,{p:slug(p.id)});
   return '<div class="card k-'+p.kind+'" id="p-'+slug(p.id)+'"><div class="ch"><a class="pid" href="'+href(link)+'" title="Link to this proposition">'+esc(p.id)+'</a><span class="kind">'+p.kind+'</span>'
-   +(p.file?'<a href="'+gh(p.file,p.line)+'"'+ext+' title="Open the theory file on GitHub (private repository)">'+esc(p.file)+':'+p.line+'</a>'
+   +(p.file?'<a href="'+gh(p.file,p.line)+'"'+ext+' title="Open the theory file on GitHub (public repository)">'+esc(p.file)+':'+p.line+'</a>'
    +'<a href="'+href({v:'theories',f:p.file.replace('.thy','')})+'">in the theory graph</a>':'<span class="none">not located in a theory file by the links generator</span>')+'</div>'
    +'<div class="plain">'+esc(p.plain)+'</div>'
    +(p.code?'<details><summary>Isabelle source</summary><pre>'+esc(p.code)+'</pre></details>':'')
@@ -211,11 +217,19 @@ function vRulings(){
   return '<div class="two" style="grid-template-columns:230px minmax(0,1fr)"><div class="stick toc" id="toc"></div><div id="ledger"><p class="mu sm">The open-rulings ledger as it stood on disk at '+esc(D.ledgerWhen)+'. Nothing here is ruled until Tom rules on it.</p>'+D.ledger+'</div></div>';
 }
 
+function vCylinder(){
+  if(!D.cyl)return vMap({});
+  const c=D.cyl,u='formal_cylinder.html?v='+c.v;
+  return '<div class="cyb">'+(c.behind===0?'Up to date with the theories.':'<b>'+(c.behind==null?'Built from a theory commit this page cannot find':c.behind+(c.behind===1?' source file has':' source files have')+' changed since this was built')+'.</b> The other views are newer.')
+    +' Built from theory commit <code>'+esc(c.head)+'</code>, '+esc(c.date)+'. <a href="'+u+'"'+ext+'>Open it full screen</a></div><iframe src="'+u+'" title="Entailment cylinder: axioms at the top, theorems below, wrapped in the triplets behind them"></iframe>';
+}
+
 let lastV=null;
 function render(){
   const s=st();
   $('#nav').innerHTML=VIEWS.map(v=>'<a href="'+href({v:v[0]})+'" class="'+(s.v===v[0]?'on':'')+'">'+v[1]+'</a>').join('');
-  const f={map:vMap,thinker:vThinker,coverage:vCoverage,theories:vTheories,history:vHistory,rulings:vRulings}[s.v]||vMap;
+  document.body.classList.toggle('full',s.v==='cylinder'&&!!D.cyl);
+  const f={map:vMap,cylinder:vCylinder,thinker:vThinker,coverage:vCoverage,theories:vTheories,history:vHistory,rulings:vRulings}[s.v]||vMap;
   $('#main').innerHTML=f(s);
   if(s.v==='rulings'){let i=0;$('#toc').innerHTML=[].map.call(document.querySelectorAll('#ledger h3'),x=>{x.id='r'+(i++);return '<a data-go="'+x.id+'">'+esc(x.textContent)+'</a>';}).join('');}
   const el=s.p&&document.getElementById('p-'+s.p);
