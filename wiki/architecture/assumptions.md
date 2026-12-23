@@ -41028,3 +41028,124 @@ ASSUMPTION-2175:
     Current status: UNTESTED
 
 *2026-12-21 14a (cloud pass): ASSUMPTION-2170 to -2175 (6), all from primary claude.ai transcripts. Tom's December positions in the six pending Loughran cards were not registered here: they are tradition content under review. Max ASSUMPTION-2175.*
+
+ASSUMPTION-2176:
+  Date identified: 2026-12-22
+  Statement: [stated, session brief] The Rohr-Wright bridge "adds no axiom: RW1-RW7 are definitions", so its 11 theorems (T1-T11) rest only on the Rohr and Wright theory files already built. "Z3 agrees with every result below, but Isabelle has not run it yet." Session result: "all 11 theorems prove, and all 10 Nitpick calls come out as their expect says."
+  Context: First pilot bridge (RULINGS_LEDGER section 0). The brief was posted as a user turn but speaks of Tom in the third person ("The rulings are Tom's"), so who drafted it is not established
+  Type: epistemic
+  Related decisions: PRESUMPTION-1274; OPEN-315
+  Testability: framework commitment on the definitions; the proofs were run in session
+  Status: UNTESTED
+  Provenance:
+    Origin: 14a
+    Chain: [14a]
+    Original item: ASSUMPTION-2176
+    Item type: ASSUMPTION (stated)
+    Transform at each step:
+      14a: Extracted from claude.ai Code session "Rohr-Wright pilot bridge verification" (code/session_017aNtf3), read 2026-12-22 ~23:35 EST in Claude in Chrome (PRIMARY transcript; collapsed tool steps not read)
+    Current status: UNTESTED
+
+ASSUMPTION-2177:
+  Date identified: 2026-12-22
+  Statement: [stated, session brief and Claude] A bridge is tested by breaking it: each of eight one-change copies must fail exactly the results listed beforehand, and a control build with those results skipped must pass, "so nothing else fails". Reported: all eight as predicted. Stated limits: in the two g copies Rohr's and Wright's own dependent theorems had to be removed, and the 34-theory joint load had its Nitpick calls stripped, so it "tests names and proofs only".
+  Context: Verification method for the pilot bridge
+  Type: methodological
+  Related decisions: ASSUMPTION-2176; PRESUMPTION-1274
+  Testability: testable via literature
+  Status: UNTESTED
+  Provenance:
+    Origin: 14a
+    Chain: [14a]
+    Original item: ASSUMPTION-2177
+    Item type: ASSUMPTION (stated)
+    Transform at each step:
+      14a: Extracted from claude.ai Code session "Rohr-Wright pilot bridge verification" (code/session_017aNtf3), read 2026-12-22 ~23:35 EST in Claude in Chrome (PRIMARY transcript; collapsed tool steps not read)
+    Current status: UNTESTED
+
+ASSUMPTION-2178:
+  Date identified: 2026-12-22
+  Statement: [stated, Claude] The two failed full builds of C2A2_Formal on 12-22 reflect an overloaded machine, not a fault in the theories: "Every error was a Nitpick check returning 'unknown' or 'potential', a different set each time, in files that built clean on 12-21 ... so I read it as Nitpick being starved." Marked by the session as "not confirmed today".
+  Context: Load about 45 with 37 of 37.9 GB swap used, partly from the session's own parallel builds
+  Type: empirical
+  Related decisions: PRESUMPTION-1275; OPEN-316
+  Testability: testable empirically (in-house)
+  Status: UNTESTED
+  Provenance:
+    Origin: 14a
+    Chain: [14a]
+    Original item: ASSUMPTION-2178
+    Item type: ASSUMPTION (stated)
+    Transform at each step:
+      14a: Extracted from claude.ai Code session "Rohr-Wright pilot bridge verification" (code/session_017aNtf3), read 2026-12-22 ~23:35 EST in Claude in Chrome (PRIMARY transcript; collapsed tool steps not read)
+    Current status: UNTESTED
+
+ASSUMPTION-2179:
+  Date identified: 2026-12-22
+  Statement: [stated, Claude] On the draft map of the 14 Loughran candidate triplets: 69 of 86 Loughran rows have no triplet, 39 of those gain one if all 14 are minted, and "the rest stay empty on purpose, mostly technical lemmas". Also: "The matching is my reading, so please check it."
+  Context: formal-site-mapping-draft.md, waiting on triplet numbers from the 12-23 ingest
+  Type: methodological
+  Related decisions: ASSUMPTION-2173; PRESUMPTION-1269; PRESUMPTION-1270; OPEN-312
+  Testability: testable empirically (in-house)
+  Status: UNTESTED
+  Provenance:
+    Origin: 14a
+    Chain: [14a]
+    Original item: ASSUMPTION-2179
+    Item type: ASSUMPTION (stated)
+    Transform at each step:
+      14a: Extracted from claude.ai session "Formal site handoff resume" (chat/1c9f4463), read 2026-12-22 ~23:35 EST in Claude in Chrome (PRIMARY transcript; collapsed tool steps not read)
+    Current status: UNTESTED
+
+ASSUMPTION-2180:
+  Date identified: 2026-12-22
+  Statement: [stated, Claude] Conscious Realist Monism should count as "Loughran" on the Map, "with all eight shown as hypotheses, since you ruled on 14 December not to assert any of them yet". The eight are "labelled as yours, not any thinker's". They should be listed under his name rather than with the bridges, "where the page would draw false lines among Fields, Friston and Levin".
+  Context: Recommendation put to Tom; no reply in the session. It bears on OPEN-311
+  Type: architectural
+  Related decisions: OPEN-311; PRESUMPTION-1276
+  Testability: framework commitment (not testable)
+  Status: UNTESTED
+  Provenance:
+    Origin: 14a
+    Chain: [14a]
+    Original item: ASSUMPTION-2180
+    Item type: ASSUMPTION (stated)
+    Transform at each step:
+      14a: Extracted from claude.ai session "Formal site handoff resume" (chat/1c9f4463), read 2026-12-22 ~23:35 EST in Claude in Chrome (PRIMARY transcript; collapsed tool steps not read)
+    Current status: UNTESTED
+
+ASSUMPTION-2181:
+  Date identified: 2026-12-22
+  Statement: [stated, Claude; recorded as pipeline lessons 34 and 35] A public draft drops the words "for private distribution", and the listen-back check "can be skipped when no clip has changed". For v0.3 the v0.2 listen-back report was copied, on evidence that no clip file was newer and segments, merges and length matched.
+  Context: Chat walk film 5, "A Seed Bank for Ideas"
+  Type: methodological
+  Related decisions: DECISION-089; PRESUMPTION-1277
+  Testability: testable empirically (in-house)
+  Status: UNTESTED
+  Provenance:
+    Origin: 14a
+    Chain: [14a]
+    Original item: ASSUMPTION-2181
+    Item type: ASSUMPTION (stated)
+    Transform at each step:
+      14a: Extracted from claude.ai Code session "Chat walk film v0.3 draft" (code/session_017aNtf7Cuqf), read 2026-12-22 ~23:35 EST in Claude in Chrome (PRIMARY transcript; collapsed tool steps not read)
+    Current status: UNTESTED
+
+ASSUMPTION-2182:
+  Date identified: 2026-12-22
+  Statement: [stated, Claude; late pick-up from 12-21] Tom rules through the decision email, not the evening sync: "seven days of syncs have produced no rulings, but every decision email got an answer within a day." Claude proposed carding three standing rulings, then declined: "Non-source cards could be minted as triplets by the orchestrator."
+  Context: Walk chat, not read by the 12-21 pass
+  Type: empirical
+  Related decisions: OPEN-299; DECISION-090
+  Testability: testable empirically (in-house)
+  Status: UNTESTED
+  Provenance:
+    Origin: 14a
+    Chain: [14a]
+    Original item: ASSUMPTION-2182
+    Item type: ASSUMPTION (stated)
+    Transform at each step:
+      14a: Extracted from claude.ai session "Morning greeting to Claude" (chat/8fa55581), messages dated 2026-12-21, read 2026-12-22 ~23:35 EST in Claude in Chrome (PRIMARY transcript; collapsed tool steps not read)
+    Current status: UNTESTED
+
+*2026-12-22 14a (cloud pass): ASSUMPTION-2176 to -2182 (7), from primary claude.ai transcripts; 2182 is a late pick-up from 12-21. Max ASSUMPTION-2182.*

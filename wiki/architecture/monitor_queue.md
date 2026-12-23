@@ -26308,3 +26308,31 @@ MONITOR-731:
   Related: DECISION-088; PRESUMPTION-1273; PRS-184
   PROVENANCE: Origin: 14a | Chain: [14a -> 15a, 15b -> 15c] | Original item: ASSUMPTION-2174 | Item type: ASSUMPTION (stated) | Transform at this step: Net evaluation and disposition | Current status: MONITORING
   Results: wiki/architecture/lit_search_results/for/ASSUMPTION-2174_for.md ; wiki/architecture/lit_search_results/against/ASSUMPTION-2174_against.md
+
+
+MONITOR-732:
+  Date: 2026-12-23
+  Source item: ASSUMPTION-2177 (DISPOSITION-1165)
+  Item type: ASSUMPTION (stated)
+  Priority: Medium
+  Disposition basis: 15a PARTIALLY-SUPPORTED (Moderate, preliminary); 15b PARTIALLY-CHALLENGED (Moderate, preliminary). The method is sound and has direct precedent in proof assistants. The challenge limits what eight author-chosen copies can show; it does not refute the method.
+  What would change the disposition: (-> INCORPORATE, narrowed to "targeted breaking shows that the changed clauses are load-bearing") a mechanical mutant set is run and survivors are explained; (-> REVISE) idle clauses are found, or the result is cited as evidence that the bridge is complete or faithful.
+  Owed check: In-house: about 20 mechanical mutants of RW1-RW7 in a scratch copy; list survivors.
+  Monitoring cadence: Weekly (default); first check due 2026-12-30
+  Related: ASSUMPTION-2176; PRESUMPTION-1274 / REVISE-555; OPEN-315
+  PROVENANCE: Origin: 14a | Chain: [14a -> 15a, 15b -> 15c] | Original item: ASSUMPTION-2177 | Item type: ASSUMPTION (stated) | Transform at this step: Net evaluation and disposition | Current status: MONITORING
+  Results: wiki/architecture/lit_search_results/for/ASSUMPTION-2177_for.md ; wiki/architecture/lit_search_results/against/ASSUMPTION-2177_against.md
+
+
+MONITOR-733:
+  Date: 2026-12-23
+  Source item: PRESUMPTION-1277 (DISPOSITION-1169)
+  Item type: PRESUMPTION (unstated - surfaced by inference)
+  Priority: Medium
+  Disposition basis: 15a PARTIALLY-SUPPORTED (Weak-to-Moderate, preliminary); 15b CHALLENGED (Moderate, preliminary). A short yes is fine for a listed proposal and weak for unlisted leftovers. The challenge comes from cookie banners and command prompts, which are frequent, low-attention settings unlike a few typed replies a day.
+  What would change the disposition: (-> INCORPORATE, narrowed to "a short go-ahead settles the items listed in the proposal it answers") the ten-case check finds agreement; (-> REVISE) any item turns out to be recorded as approved that Tom had not considered.
+  Owed check: In-house: the ten-go-ahead check above; and see whether the three narrator lines and the T095 date in film v0.3 were settled.
+  Monitoring cadence: Weekly (default); first check due 2026-12-30
+  Related: DECISION-089; DECISION-090; ASSUMPTION-2181; PREMISE-073
+  PROVENANCE: Origin: 14b | Chain: [14b -> 15a, 15b -> 15c] | Original item: PRESUMPTION-1277 | Item type: PRESUMPTION (unstated - surfaced by inference) | Transform at this step: Net evaluation and disposition | Current status: MONITORING
+  Results: wiki/architecture/lit_search_results/for/PRESUMPTION-1277_for.md ; wiki/architecture/lit_search_results/against/PRESUMPTION-1277_against.md

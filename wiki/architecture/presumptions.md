@@ -27660,3 +27660,105 @@ PRESUMPTION-1273:
     Current status: UNTESTED
 
 *2026-12-21 14b (cloud pass): PRESUMPTION-1268 to -1273 (6). Checked against 14a 2170-2175. Max PRESUMPTION-1273.*
+
+PRESUMPTION-1274:
+  Date surfaced: 2026-12-22
+  Statement: [inferred] A bridge whose theorems prove, and whose broken copies break on cue, is presumed to say something true about Rohr and Wright. The checks test the draft against itself and the two theory files. What would show that RW1-RW7 misread either thinker?
+  Evidence it was operative: The report opens "The Rohr-Wright bridge checks out". Its evidence is proofs, countermodel searches and predicted failures; no step compares a definition with a text by Rohr or Wright. The brief supplied both the definitions and the expected failures. Counter-evidence: three scope rulings (RO3, WR4, WRH1) are kept open for Tom, and the session never claims fidelity to the sources.
+  Why it was unstated: too foundational to notice
+  Type: epistemic
+  Related decisions: ASSUMPTION-2176; ASSUMPTION-2177; OPEN-315; extends PRESUMPTION-1271 (form checks as proxy for meaning)
+  Testability: testable via literature
+  Risk if wrong: High: "verified" would travel to the Map as if it covered the reading as well as the logic.
+  Confidence: high
+  Status: UNTESTED
+  Provenance:
+    Origin: 14b
+    Chain: [14b]
+    Original item: PRESUMPTION-1274
+    Item type: PRESUMPTION (unstated — surfaced by inference)
+    Transform at each step:
+      14b: Inferred from claude.ai Code session "Rohr-Wright pilot bridge verification" (code/session_017aNtf3), read 2026-12-22 ~23:35 EST in Claude in Chrome (PRIMARY transcript; collapsed tool steps not read)
+    Current status: UNTESTED
+
+PRESUMPTION-1275:
+  Date surfaced: 2026-12-22
+  Statement: [inferred] When a check passes, the result is taken to be about the theory; when it returns "unknown", the result is taken to be about the machine. Is a verdict that depends on load a stable property of the theory in either direction?
+  Evidence it was operative: Three times in the session "unknown" was read as overload (the full builds, one g copy, the f control). The f control was rerun and settled; the full build was not. The reading was argued (different checks each time, unchanged files) and labelled unconfirmed. By contrast, the blast hang on T8 and T9 was tested and found real, so load was not the default excuse for everything.
+  Why it was unstated: obvious to participants
+  Type: methodological
+  Related decisions: ASSUMPTION-2178; OPEN-316
+  Testability: testable via literature
+  Risk if wrong: Medium: a real regression could be waved through as starvation, and the 04:50 publish job depends on builds from the same machine.
+  Confidence: medium
+  Status: UNTESTED
+  Provenance:
+    Origin: 14b
+    Chain: [14b]
+    Original item: PRESUMPTION-1275
+    Item type: PRESUMPTION (unstated — surfaced by inference)
+    Transform at each step:
+      14b: Inferred from claude.ai Code session "Rohr-Wright pilot bridge verification" (code/session_017aNtf3), read 2026-12-22 ~23:35 EST in Claude in Chrome (PRIMARY transcript; collapsed tool steps not read)
+    Current status: UNTESTED
+
+PRESUMPTION-1276:
+  Date surfaced: 2026-12-22
+  Statement: [inferred] The person who designs the network, rules on its axioms and approves its cards is presumed able to appear on the Map as one thinker among the rest. Does "Loughran" on the Map mean the same kind of thing as "Friston"?
+  Evidence it was operative: The question put to Tom was only whether the eight CRM hypotheses go under his name. Nobody asked whether a line from Friston to Loughran, ruled on by Loughran, carries the same weight as a line between two thinkers who had no hand in it. Rows under his name are the largest group mentioned (86).
+  Why it was unstated: culturally embedded (authorship is open and acknowledged)
+  Type: normative
+  Related decisions: ASSUMPTION-2180; OPEN-311; PRESUMPTION-1269; extends the living-participant presumptions in this register (Loughran marginalia card)
+  Testability: testable via literature
+  Risk if wrong: Medium: an outside reader may take designer-made connections for independent convergence.
+  Confidence: medium
+  Status: UNTESTED
+  Provenance:
+    Origin: 14b
+    Chain: [14b]
+    Original item: PRESUMPTION-1276
+    Item type: PRESUMPTION (unstated — surfaced by inference)
+    Transform at each step:
+      14b: Inferred from claude.ai session "Formal site handoff resume" (chat/1c9f4463), read 2026-12-22 ~23:35 EST in Claude in Chrome (PRIMARY transcript; collapsed tool steps not read)
+    Current status: UNTESTED
+
+PRESUMPTION-1277:
+  Date surfaced: 2026-12-22
+  Statement: [inferred] A short go-ahead is presumed to cover every item that was open when it was given. When Tom says "good to go" or "per your rec.s", which of the open items has he settled?
+  Evidence it was operative: Film: "It's good to go, as a public draft" started the v0.3 build while the closing report still lists three narrator lines not "explicitly approved", a possible date error at T095, and "Working title." on the card. Walk chat (12-21): "Carry on, per your rec.s" answered five recommendations; Claude carried out one, and judged for itself which others were covered. In both cases the leftovers were reported, not hidden.
+  Why it was unstated: culturally embedded
+  Type: normative
+  Related decisions: DECISION-089; DECISION-090; ASSUMPTION-2181
+  Testability: testable via literature
+  Risk if wrong: Medium: items may be recorded as approved that Tom never considered, or stay open because he believes they are closed.
+  Confidence: medium
+  Status: UNTESTED
+  Provenance:
+    Origin: 14b
+    Chain: [14b]
+    Original item: PRESUMPTION-1277
+    Item type: PRESUMPTION (unstated — surfaced by inference)
+    Transform at each step:
+      14b: Inferred from claude.ai Code session "Chat walk film v0.3 draft" (code/session_017aNtf7Cuqf) and claude.ai session "Morning greeting to Claude" (chat/8fa55581), messages dated 2026-12-21, read 2026-12-22 ~23:35 EST in Claude in Chrome (PRIMARY transcript; collapsed tool steps not read)
+    Current status: UNTESTED
+
+PRESUMPTION-1278:
+  Date surfaced: 2026-12-22
+  Statement: [inferred] Two copies of a scheduled task are presumed interchangeable if both fire. "Safe to pause" was defined as "the cloud copy is on and has fired within the last week". Does a firing show that the copy could do the work?
+  Evidence it was operative: The list of 24 was drawn up on firing alone. OPEN-299 (11-10) had already recorded that tools are split between the copies and that disabling local copies "would remove the only working 14a/14b copy". 24 + 3 = 27, and only three tasks were exempted, so the local copy of this task appears to be on the safe list [inferred; the full list was not read]. Counter-evidence: the cloud lit pipeline did real work on 12-22, and this cloud pass has now read sessions through Chrome two nights running.
+  Why it was unstated: oversight
+  Type: structural
+  Related decisions: OPEN-299; ASSUMPTION-2182; OPEN-317
+  Testability: testable empirically (in-house)
+  Risk if wrong: High: pausing on this rule could silence tasks whose cloud copy fires and does nothing.
+  Confidence: high
+  Status: UNTESTED
+  Provenance:
+    Origin: 14b
+    Chain: [14b]
+    Original item: PRESUMPTION-1278
+    Item type: PRESUMPTION (unstated — surfaced by inference)
+    Transform at each step:
+      14b: Inferred from claude.ai session "Morning greeting to Claude" (chat/8fa55581), messages dated 2026-12-21, read 2026-12-22 ~23:35 EST in Claude in Chrome (PRIMARY transcript; collapsed tool steps not read)
+    Current status: UNTESTED
+
+*2026-12-22 14b (cloud pass): PRESUMPTION-1274 to -1278 (5). Checked against 14a 2176-2182 and by keyword against the register. Max PRESUMPTION-1278.*

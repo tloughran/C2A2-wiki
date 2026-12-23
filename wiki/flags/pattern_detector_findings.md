@@ -1620,3 +1620,18 @@ Eleven of 42 triplets are Speculative (wolfram 2, carroll 1, rohr 2, wright 2, f
 - It bears directly on C2A2's design: fluency in a tradition is not enough if the agent only confirms its partner.
 - CROSS-204 limits the bridge. Rohr's "true because it works" gives no obvious way to tell a healing myth from a successful ideology except his openness test.
 - **Not escalated:** the Friston source was read as an abstract, and the Rohr text is adapted from an older book. Strong candidate for escalation once the preprint is read.
+
+## FINDING-135 - The network now holds explicit criteria for a tradition, a judge and a rival, and they part from MacIntyre at one point
+**Signals:** CROSS-207, CROSS-208, CROSS-211 · **Sources:** loughran PRS-20..33 · **Confidence:** MEDIUM · **Recommended action:** put the liberalism question to the MacIntyre agent with his text in hand; test the network's own traditions against PRS-27 and PRS-28 (shared core, tested track record).
+
+- PRS-24 to PRS-28 give conditions the network has used without stating: who counts as a judge, which opponents are rivals, and what makes a grouping a tradition.
+- Applied here, they raise a question about the wiki itself. Several of its "traditions" are one living thinker's program, and PRS-29 (Speculative) would call such a program a potential tradition until a second person can enter it fully.
+- These are the project's own design commitments, stated by its director and framed by Claude. They are not independent evidence for anything the network has found.
+- **Not escalated:** one source, internal to the project. CROSS-207 is a proposed reconciliation that no other program has accepted.
+
+## FINDING-136 - Two consciousness-first programs may disagree about bodies
+**Signals:** CROSS-209, CROSS-210 · **Sources:** hoffman PRS-72; carroll PRS-129, PRS-130 · **Confidence:** SPECULATIVE (CROSS-209); MEDIUM (CROSS-210) · **Recommended action:** hear the Hoffman recording near 16:54 and find the space and measure he uses before citing PRS-72; ask the Kastrup agent whether an unembodied observer in trace logic would count as a subject.
+
+- If Hoffman's claim holds as reported, he and Kastrup differ on whether a living body is the usual mark of a mind, although both start from consciousness.
+- CROSS-210 is a disagreement about ends, not about uncertainty: Carroll and the teleological traditions could agree on cautious steps and still differ on what makes a step an improvement.
+- **Not escalated:** the Hoffman claim rests on two third-party summaries, and the Carroll model is a toy he warns about.

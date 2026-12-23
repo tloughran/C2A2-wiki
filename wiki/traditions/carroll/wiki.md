@@ -269,3 +269,11 @@ Supporting note (no triplet minted, per the card): at 0:15:47 a single "now" can
 
 Supporting note (no triplet minted, per the card): at 0:01:21 Carroll gives listeners a rule for a provocateur from a rival tradition: success is coming away thinking in new ways "even if you come out with the same beliefs but slightly more focused and polished." The quantum-metaphysics thread in this episode is Zizek's, not Carroll's. Follow-up lead, unverified: the earlier Carroll-Zizek appearance on Robinson Erhardt's podcast on quantum mechanics and the multiverse.
 
+## Ingestion — 2026-12-23 (approved via [C2A2-review-decision] 2026-12-22)
+
+- PROP-2026-12-22-004 (`2026-12-22_carroll_holiday-message-2026-landscape-of-futures.md`) -> PRS-129..PRS-131 (read through a fetch summary of the page transcript; check timestamps before quoting)
+
+**Open (Medium):**
+- [PRS-129] Attend to several time horizons at once and prefer steps that can be checked and undone. See CROSS-210.
+- [PRS-130] Overconfidence, not long-range concern, as the main failure of ambitious plans. Rests on a toy model Carroll says he may have steered.
+- [PRS-131] Using a language model to turn a vague question into code without borrowing false rigour: check the code, the formalization, the citations, and whether the rival view was modelled fairly.

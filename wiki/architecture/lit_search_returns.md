@@ -53889,3 +53889,196 @@ SYSTEMIC-RISK-FLAG (2026-12-22, 15b):
   Risk level: High
   Recommendation: One small human-made reference would help with most of this: a hand-checked list of thinker pairs (with examined, no-line pairs marked) and about 15 blind-rated rows.
 EVIDENCE-QUALITY NOTE (2026-12-22): all searches PRELIMINARY. Several sources are single-author preprints, trade press or snippets; each is marked in the result files. "Fetched" means summarised by a fetch tool. The theory files and the live Formal page were not opened; facts about them come from the 14a/14b records. No NOVELTY flags.
+
+RETURN-TO-14a:
+  Date: 2026-12-23
+  Original item: ASSUMPTION-2177
+  Search direction: FOR (supportive)
+  Result: PARTIALLY-SUPPORTED
+  Strength: Moderate
+  Key source: Celik et al. 2019 (mCoq)
+  Summary: Breaking a formal development on purpose is an established adequacy test, and it has been applied to proof assistants. A definition whose change breaks nothing is exposed as idle or underspecified. Predicting the failures in advance and adding a control build are both sound additions.
+  Full results: wiki/architecture/lit_search_results/for/ASSUMPTION-2177_for.md
+  PROVENANCE: Origin: 14a | Chain: [14a -> 15a] | Original item: ASSUMPTION-2177 | Item type: ASSUMPTION (stated) | Transform: Searched for supporting literature | Current status: PARTIALLY-SUPPORTED
+
+RETURN-TO-14b:
+  Date: 2026-12-23
+  Original item: PRESUMPTION-1274
+  Search direction: FOR (supportive)
+  Result: PARTIALLY-SUPPORTED
+  Strength: Weak-to-Moderate
+  Key source: Fuenmayor & Benzmüller (computational hermeneutics)
+  Summary: Formal checks can bear on interpretation. They rule out inconsistent readings and show what a reading commits its author to. The closest precedent treats proof success as one input to interpretation, alongside a human return to the text.
+  Full results: wiki/architecture/lit_search_results/for/PRESUMPTION-1274_for.md
+  PROVENANCE: Origin: 14b | Chain: [14b -> 15a] | Original item: PRESUMPTION-1274 | Item type: PRESUMPTION (unstated - surfaced by inference) | Transform: Searched for supporting literature | Current status: PARTIALLY-SUPPORTED
+
+RETURN-TO-14b:
+  Date: 2026-12-23
+  Original item: PRESUMPTION-1275
+  Search direction: FOR (supportive)
+  Result: PARTIALLY-SUPPORTED
+  Strength: Moderate
+  Key source: Silva et al. (arXiv 2310.12132)
+  Summary: Reading scattered "unknown" results on a starved machine as a resource effect is reasonable. The tool's own manual describes "unknown" as a failure to finish, and different checks failing each time fits that picture. Kernel-checked proofs that pass are also not made false by load.
+  Full results: wiki/architecture/lit_search_results/for/PRESUMPTION-1275_for.md
+  PROVENANCE: Origin: 14b | Chain: [14b -> 15a] | Original item: PRESUMPTION-1275 | Item type: PRESUMPTION (unstated - surfaced by inference) | Transform: Searched for supporting literature | Current status: PARTIALLY-SUPPORTED
+
+RETURN-TO-14b:
+  Date: 2026-12-23
+  Original item: PRESUMPTION-1276
+  Search direction: FOR (supportive)
+  Result: PARTIALLY-SUPPORTED
+  Strength: Moderate
+  Key source: Insider-research and self-citation literatures
+  Summary: Including oneself is accepted practice in two relevant literatures. Both attach the same condition: the self-relation is marked, and it is counted separately where numbers are small.
+  Full results: wiki/architecture/lit_search_results/for/PRESUMPTION-1276_for.md
+  PROVENANCE: Origin: 14b | Chain: [14b -> 15a] | Original item: PRESUMPTION-1276 | Item type: PRESUMPTION (unstated - surfaced by inference) | Transform: Searched for supporting literature | Current status: PARTIALLY-SUPPORTED
+
+RETURN-TO-14b:
+  Date: 2026-12-23
+  Original item: PRESUMPTION-1277
+  Search direction: FOR (supportive)
+  Result: PARTIALLY-SUPPORTED
+  Strength: Weak-to-Moderate
+  Key source: Clark & Brennan 1991
+  Summary: Between partners who share context, a short yes is an ordinary and efficient way to accept a proposal. When the proposal lists its items, the yes can reasonably be read against that list.
+  Full results: wiki/architecture/lit_search_results/for/PRESUMPTION-1277_for.md
+  PROVENANCE: Origin: 14b | Chain: [14b -> 15a] | Original item: PRESUMPTION-1277 | Item type: PRESUMPTION (unstated - surfaced by inference) | Transform: Searched for supporting literature | Current status: PARTIALLY-SUPPORTED
+
+RETURN-TO-14a:
+  Date: 2026-12-23
+  Original item: ASSUMPTION-2177
+  Search direction: AGAINST (disconfirmatory)
+  Result: PARTIALLY-CHALLENGED
+  Strength: Moderate
+  Key source: Just et al. 2014
+  Specific risk: "All eight as predicted" is read as a coverage score, when no score was computed and no change was left to chance.
+  Summary: Mutation shows that the listed results depend on the changed clauses. It does not show that the clauses are the right ones, and it says little about changes nobody thought to make. The same brief supplied the definitions, the eight changes and the expected failures. A failed proof script also need not mean a false theorem; the transcript record does not say which was shown for each copy.
+  Steelman: Eight for eight is what one expects when one author writes the definitions, chooses the cuts and predicts the wounds. The method becomes informative when something unexpected survives, and this design makes that unlikely.
+  Full results: wiki/architecture/lit_search_results/against/ASSUMPTION-2177_against.md
+  PROVENANCE: Origin: 14a | Chain: [14a -> 15b] | Original item: ASSUMPTION-2177 | Item type: ASSUMPTION (stated) | Transform: Searched for challenging literature | Current status: PARTIALLY-CHALLENGED
+
+RETURN-TO-14b:
+  Date: 2026-12-23
+  Original item: PRESUMPTION-1274
+  Search direction: AGAINST (disconfirmatory)
+  Result: CHALLENGED
+  Strength: Strong
+  Key source: Zhang et al. 2026 (arXiv 2606.31002)
+  Specific risk: "Verified" travels to the Map as if it covered the reading of two authors as well as the logic.
+  Summary: The gap between a proved statement and a faithful one is measured and can be large, even for textbook mathematics with a clear source. Proofs, countermodel searches and predicted failures all run on the draft itself, so none can detect a misreading of Rohr or Wright. Because RW1-RW7 are definitions, any mistake sits exactly where the checks do not look.
+  Steelman: A set of definitions can be consistent, productive and sensitive to every change, and still describe nobody. All the evidence reported is about the draft. The one question a reader of the Map would ask, whether Rohr and Wright hold this, was not tested and has no result either way.
+  Full results: wiki/architecture/lit_search_results/against/PRESUMPTION-1274_against.md
+  PROVENANCE: Origin: 14b | Chain: [14b -> 15b] | Original item: PRESUMPTION-1274 | Item type: PRESUMPTION (unstated - surfaced by inference) | Transform: Searched for challenging literature | Current status: CHALLENGED
+
+RETURN-TO-14b:
+  Date: 2026-12-23
+  Original item: PRESUMPTION-1275
+  Search direction: AGAINST (disconfirmatory)
+  Result: CHALLENGED
+  Strength: Moderate-to-Strong
+  Key source: Haben et al. 2023 (arXiv 2302.10594)
+  Specific risk: A real regression passes as starvation, and the 04:50 publish job rests on builds from the same machine.
+  Summary: Failures waved off as noise often hide real faults, and instability usually has a findable cause. The asymmetry is the problem: "unknown" is discounted while "none" is counted, although both depend on time and scope. Two outcomes were also pooled: "unknown" is a failure to finish, but "potential" is a candidate counterexample that needs a look.
+  Steelman: The load explanation is plausible, which is why it is risky: it fits any scattered failure and costs nothing to assert. Two full builds failed and none is recorded as passing since. Until one does, the honest status of the project is "not known to build", whatever the cause.
+  Full results: wiki/architecture/lit_search_results/against/PRESUMPTION-1275_against.md
+  PROVENANCE: Origin: 14b | Chain: [14b -> 15b] | Original item: PRESUMPTION-1275 | Item type: PRESUMPTION (unstated - surfaced by inference) | Transform: Searched for challenging literature | Current status: CHALLENGED
+
+RETURN-TO-14b:
+  Date: 2026-12-23
+  Original item: PRESUMPTION-1276
+  Search direction: AGAINST (disconfirmatory)
+  Result: CHALLENGED
+  Strength: Moderate
+  Key source: Wolf et al. 2020; Cain, Loewenstein & Moore 2011
+  Specific risk: An outside reader counts designer-made lines as independent convergence. The 86 Loughran rows, the largest group mentioned, make this more than a detail.
+  Summary: When one person builds the frame and judges the fit, results lean toward the frame, and a general disclosure does not lead readers to discount enough. A line from Friston to Loughran ruled on by Loughran is evidence about Tom's reading of Friston. It is not evidence of two thinkers converging.
+  Steelman: Every other thinker on the Map can be misread by its designer; only one cannot. That gives the Loughran node a better fit by construction. The more of the ring it occupies, the more the Map measures its author's consistency instead of agreement among traditions.
+  Full results: wiki/architecture/lit_search_results/against/PRESUMPTION-1276_against.md
+  PROVENANCE: Origin: 14b | Chain: [14b -> 15b] | Original item: PRESUMPTION-1276 | Item type: PRESUMPTION (unstated - surfaced by inference) | Transform: Searched for challenging literature | Current status: CHALLENGED
+
+RETURN-TO-14b:
+  Date: 2026-12-23
+  Original item: PRESUMPTION-1277
+  Search direction: AGAINST (disconfirmatory)
+  Result: CHALLENGED
+  Strength: Moderate
+  Key source: Nouwens et al. 2020; arXiv 2610.06047
+  Specific risk: An item is recorded as approved that Tom never considered, or stays open because he thinks he closed it.
+  Summary: Bundled yeses are weak evidence about individual items, and showing the items changes the answers. Permission to proceed and a decision on each open question are different things.
+  Steelman: "Good to go" answers the question in the speaker's mind, which may be "can this version go out?" and not "are the three narrator lines right?". Only the assistant holds the full list, so only the assistant knows there was a gap between the two.
+  Full results: wiki/architecture/lit_search_results/against/PRESUMPTION-1277_against.md
+  PROVENANCE: Origin: 14b | Chain: [14b -> 15b] | Original item: PRESUMPTION-1277 | Item type: PRESUMPTION (unstated - surfaced by inference) | Transform: Searched for challenging literature | Current status: CHALLENGED
+
+DISPOSITION-1165:
+  Date: 2026-12-23
+  Item: ASSUMPTION-2177
+  Item type: ASSUMPTION (stated)
+  15a result: PARTIALLY-SUPPORTED  15a strength: Moderate
+  15b result: PARTIALLY-CHALLENGED  15b strength: Moderate
+  Net assessment: The method is sound and has direct precedent in proof assistants. The challenge limits what eight author-chosen copies can show; it does not refute the method.
+  Disposition: MONITOR (MONITOR-732, Medium)
+  Reasoning: Partial support against a moderate, scope-limiting challenge -> MONITOR. One mechanical mutant run would settle it either way.
+  Consistency check: PREMISE-096, -113 (ACTIVE) are compatible: they limit the claim, they do not contradict it.
+  PROVENANCE: Origin: 14a | Chain: [14a -> 15a, 15b -> 15c] | Original item: ASSUMPTION-2177 | Item type: ASSUMPTION (stated) | Transform at this step: Net evaluation and disposition | Current status: MONITORING
+  Results: wiki/architecture/lit_search_results/for/ASSUMPTION-2177_for.md ; wiki/architecture/lit_search_results/against/ASSUMPTION-2177_against.md
+
+DISPOSITION-1166:
+  Date: 2026-12-23
+  Item: PRESUMPTION-1274
+  Item type: PRESUMPTION (unstated - surfaced by inference)
+  15a result: PARTIALLY-SUPPORTED  15a strength: Weak-to-Moderate
+  15b result: CHALLENGED  15b strength: Strong
+  Net assessment: Support reaches only as far as consistency, and its own best source requires a return to the text. The challenge is strong and matches three ACTIVE premises.
+  Disposition: REVISE (REVISE-555, High)
+  Reasoning: PRESUMPTION with strong challenge -> REVISE, High. The bridge is not yet committed and waits on Tom's scope rulings (OPEN-315), so this is the cheapest moment to add the source check.
+  Consistency check: PREMISE-096, -122, -127 (ACTIVE) agree with the 15b reading. PREMISE-129 (proof settles formal identity claims) is not in conflict: it covers the logic, not the reading.
+  PROVENANCE: Origin: 14b | Chain: [14b -> 15a, 15b -> 15c] | Original item: PRESUMPTION-1274 | Item type: PRESUMPTION (unstated - surfaced by inference) | Transform at this step: Net evaluation and disposition | Current status: REVISION-FLAGGED
+  Results: wiki/architecture/lit_search_results/for/PRESUMPTION-1274_for.md ; wiki/architecture/lit_search_results/against/PRESUMPTION-1274_against.md
+
+DISPOSITION-1167:
+  Date: 2026-12-23
+  Item: PRESUMPTION-1275
+  Item type: PRESUMPTION (unstated - surfaced by inference)
+  15a result: PARTIALLY-SUPPORTED  15a strength: Moderate
+  15b result: CHALLENGED  15b strength: Moderate-to-Strong
+  Net assessment: The load reading is a good hypothesis; the rule behind it is not safe. The challenge is moderate-to-strong and one rerun answers the immediate case.
+  Disposition: REVISE (REVISE-556, Medium)
+  Reasoning: PRESUMPTION with a substantial challenge -> REVISE. Medium, not High: the session labelled its reading unconfirmed, and the kernel-checked proofs are not in doubt. The rerun is still owed (OPEN-316).
+  Consistency check: PREMISE-110, -086 (ACTIVE) agree with the 15b reading; no conflict with REVISE.
+  PROVENANCE: Origin: 14b | Chain: [14b -> 15a, 15b -> 15c] | Original item: PRESUMPTION-1275 | Item type: PRESUMPTION (unstated - surfaced by inference) | Transform at this step: Net evaluation and disposition | Current status: REVISION-FLAGGED
+  Results: wiki/architecture/lit_search_results/for/PRESUMPTION-1275_for.md ; wiki/architecture/lit_search_results/against/PRESUMPTION-1275_against.md
+
+DISPOSITION-1168:
+  Date: 2026-12-23
+  Item: PRESUMPTION-1276
+  Item type: PRESUMPTION (unstated - surfaced by inference)
+  15a result: PARTIALLY-SUPPORTED  15a strength: Moderate
+  15b result: CHALLENGED  15b strength: Moderate
+  Net assessment: Self-inclusion is legitimate when marked and counted apart. The challenge bears on treating the node as the same kind of thing as the others. The effect-size evidence comes from intervention trials, so its size does not transfer.
+  Disposition: REVISE (REVISE-557, Medium)
+  Reasoning: PRESUMPTION with a real challenge, and both sides point to the same small fix -> REVISE, Medium. This does not argue against Tom being on the Map. It is also partly a value question that is his to settle.
+  Consistency check: PREMISE-058, -004 (ACTIVE) agree with the 15b reading; no conflict with REVISE.
+  PROVENANCE: Origin: 14b | Chain: [14b -> 15a, 15b -> 15c] | Original item: PRESUMPTION-1276 | Item type: PRESUMPTION (unstated - surfaced by inference) | Transform at this step: Net evaluation and disposition | Current status: REVISION-FLAGGED
+  Results: wiki/architecture/lit_search_results/for/PRESUMPTION-1276_for.md ; wiki/architecture/lit_search_results/against/PRESUMPTION-1276_against.md
+
+DISPOSITION-1169:
+  Date: 2026-12-23
+  Item: PRESUMPTION-1277
+  Item type: PRESUMPTION (unstated - surfaced by inference)
+  15a result: PARTIALLY-SUPPORTED  15a strength: Weak-to-Moderate
+  15b result: CHALLENGED  15b strength: Moderate
+  Net assessment: A short yes is fine for a listed proposal and weak for unlisted leftovers. The challenge comes from cookie banners and command prompts, which are frequent, low-attention settings unlike a few typed replies a day.
+  Disposition: MONITOR (MONITOR-733, Medium)
+  Reasoning: The heuristic for a challenged presumption leans to REVISE, but the challenge is moderate and its transfer is doubtful. In both recorded cases the leftovers were reported rather than hidden, so the main safeguard already exists -> MONITOR.
+  Consistency check: PREMISE-073 (ACTIVE) is compatible: gate by impact, since asking about everything causes rubber-stamping.
+  PROVENANCE: Origin: 14b | Chain: [14b -> 15a, 15b -> 15c] | Original item: PRESUMPTION-1277 | Item type: PRESUMPTION (unstated - surfaced by inference) | Transform at this step: Net evaluation and disposition | Current status: MONITORING
+  Results: wiki/architecture/lit_search_results/for/PRESUMPTION-1277_for.md ; wiki/architecture/lit_search_results/against/PRESUMPTION-1277_against.md
+
+SYSTEMIC-RISK-FLAG (2026-12-23, 15b):
+  Affected items: ASSUMPTION-2177, PRESUMPTION-1274, PRESUMPTION-1275 (related: PRESUMPTION-1271 / REVISE-554; ASSUMPTION-2176, -2178)
+  Common vulnerability: For the first formal bridge, every check runs on the draft or on the machine that built it. Definitions, changes, expected failures and the reading of "unknown" come from the same working line, and nothing yet compares the bridge with Rohr's or Wright's text. Extends the 2026-12-22 flag from the Formal page to the bridges.
+  Literature basis: Zhang et al. 2026 (arXiv 2606.31002); Just et al. 2014; Haben et al. 2023 (arXiv 2302.10594); PREMISE-096, -110, -122.
+  Risk level: High
+  Recommendation: One source table per bridge (each definition beside a passage, checked by someone who did not draft it), and one quiet rebuild.
+EVIDENCE-QUALITY NOTE (2026-12-23): all searches PRELIMINARY. Several sources are preprints or snippets; each is marked in the result files. "Fetched" means summarised by a fetch tool. The bridge files, the theory files and the live Map were not opened; facts about them come from the 14a/14b records. FOR and AGAINST files were composed together after both searches. No NOVELTY flags.

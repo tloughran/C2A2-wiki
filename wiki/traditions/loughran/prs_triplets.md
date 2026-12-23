@@ -187,3 +187,129 @@ PRS-19:
   Source: RC Sandbox (TL Sandbox worksheet), cells r480c4-c8, section I.1, dated 2020-12-28; PROP-2026-10-13-003 (PRS-SE-05)
   Confidence: Medium (Tom's own words, verbatim; the Solution names no mechanism)
   Evidence: Founding diagnosis of the RC project; no duplicate found.
+
+PRS-20:
+  Problem: If biological and cognitive forms come free from deep principles, the histories that produce them (evolution, learning, a tradition's formation of its members) look idle; if the histories do the work, the forms are not free.
+  Resource: The distinction between an all-at-once standpoint, which belongs to no person at no time, and the standpoint of an observer travelling through at a time.
+  Solution: The free lunch is observer-relative. From the all-at-once standpoint every form is free lunch; for some observer travelling through it, some form is agentic work instead.
+  Date Added: 2026-12-23
+  Source: C2A2 Formal: the observer-relative free lunch (LF1) (dialogue-record, 2026-12-14); PROP-2026-12-21-003 (CANDIDATE-01)
+  Confidence: Medium (Tom's position as recorded by Claude; his own wording of 2026-12-14 was not found, so nothing in this card is a quotation of him)
+  Evidence: Loughran.thy, section H3, and Fields_Anthropic_FEP.thy, H3. Model-checked: consistent with Loughran's axioms and not forced by them. Overlap: none in the Loughran file; it answers Friston PRS-98 and Levin PRS-171.
+
+PRS-21:
+  Problem: "Better" is relative to a perceiver, so "better for us" seems either to report present taste or to claim a verdict nobody is yet placed to give.
+  Resource: Dual maturity (mature membership in two traditions at once) as the informed standpoint, and time that branches toward several open futures.
+  Solution: "Better for us" is a wager about a named group: that wherever its members become fully informed, those who are mature in both traditions would prefer this one. One later dually mature member who prefers the other side refutes it.
+  Date Added: 2026-12-23
+  Source: C2A2 Formal: the wager, full exchange, and the outcomes of a meeting (dialogue-record, 2026-12-18); PROP-2026-12-21-004 (CANDIDATE-01)
+  Confidence: High (as a statement of Tom's ruled position)
+  Evidence: Tom's rulings of 2026-12-09, recorded in Loughran.thy (better_us, wager_test). Overlap: PRS-06 seeks a probability of conversion; this states what the conversion would be evidence for.
+
+PRS-22:
+  Problem: Traditions meet with partial information, and no one can certify that the exchange between them was sufficient.
+  Resource: The informed-desire account, applied to one question at a time.
+  Solution: Full exchange on a question is "sufficient exchange so that no further exchange would change the outcome of the exchange". It "can never be known, but a candidate exchange can be put forward and thought to be full, thus far known".
+  Date Added: 2026-12-23
+  Source: C2A2 Formal: the wager, full exchange, and the outcomes of a meeting (dialogue-record, 2026-12-18); PROP-2026-12-21-004 (CANDIDATE-02)
+  Confidence: High (as a statement of Tom's position)
+  Evidence: Tom, 2026-12-18 14:44. Shown in the theory: a full exchange that has a verdict is the same thing as an informed group with a true wager. Overlap: none found.
+
+PRS-23:
+  Problem: Step 17 of the 40-step algorithm sorts a meeting of traditions into exactly one of five outcomes, but the people who test it may come out differently.
+  Resource: The five outcome types (intractable, conversion, complementary, transformative, incomplete), assigned tester by tester.
+  Solution: "These outcomes may be mutually exclusive for any individual, but not across multiple evidentiary testers": a meeting has a profile of outcomes, and a mixed one is a complex result, not a failed one.
+  Date Added: 2026-12-23
+  Source: C2A2 Formal: the wager, full exchange, and the outcomes of a meeting (dialogue-record, 2026-12-18); PROP-2026-12-21-004 (CANDIDATE-03)
+  Confidence: Medium (ruled in substance 2026-12-18; three questions about the bins are deferred)
+  Evidence: Tom, 2026-12-18 15:57. Overlap: refines PRS-07.
+
+PRS-24:
+  Problem: A person can have great competence in a tradition and still not be a sound judge of it.
+  Resource: Augustine before the garden: near to the Christian tradition, but with a divided heart.
+  Solution: Wholeheartedness is a mark of maturity. A divided person, and so a fearful one, is not yet a mature member of any tradition and is neither counted in its judgment nor able to block it.
+  Date Added: 2026-12-23
+  Source: C2A2 Formal: whose judgment is evidence (dialogue-record, 2026-12-17); PROP-2026-12-21-005 (CANDIDATE-01)
+  Confidence: High (as a statement of Tom's ruled position)
+  Evidence: Tom's rulings of 2026-12-10, recorded in Loughran.thy (LO7, LO8). Wholeheartedness is a mark of maturity, not the whole of it. Overlap: none found.
+
+PRS-25:
+  Problem: If evidence about a tradition needed all its adherents to agree, one novice's dissent would erase it; if anyone's agreement counted, it would be worth little.
+  Resource: The distinction between mature members and the rest of a tradition's adherents.
+  Solution: "Only MM agreement is evidentiary, and thus belongs in an evidentiary record. Such a record is not a complete description." (MM: mature member.)
+  Date Added: 2026-12-23
+  Source: C2A2 Formal: whose judgment is evidence (dialogue-record, 2026-12-17); PROP-2026-12-21-005 (CANDIDATE-02)
+  Confidence: High (Tom's own words)
+  Evidence: Tom, 2026-12-17 14:22. Overlap: sharpens the mature member agreement step of PRS-07.
+
+PRS-26:
+  Problem: Not every opponent of a tradition tells it anything about the world.
+  Resource: The possibility of meeting: someone who is a mature member of both.
+  Solution: "Every rival in the relevant, potentially evidentiary sense, can be met; otherwise, they are not possibly evidentiary." There can be enemies who are not rivals, "and they could destroy a tradition, but not by presenting a rival to it".
+  Date Added: 2026-12-23
+  Source: C2A2 Formal: whose judgment is evidence (dialogue-record, 2026-12-17); PROP-2026-12-21-005 (CANDIDATE-03)
+  Confidence: High (Tom's own words)
+  Evidence: Tom, 2026-12-17 16:23 and 16:37. Overlap: PRS-14 says recognizing incommensurability takes someone inside both; this makes that a condition of rivalry.
+
+PRS-27:
+  Problem: Some groupings have the name, adherents and institutions of a tradition while dividing the people in them.
+  Resource: Aristotle's "mere heap", and two senses of adherent: those who accept what the tradition seems to accept, and those who accept what its mature members actually accept.
+  Solution: A tradition has unity, which is "agreement on core (= MM-shared) principles, and relationships capable of sustaining collaboration based on those core principles". Without it there is a heap, though "a genuine tradition can exist inside a heap".
+  Date Added: 2026-12-23
+  Source: C2A2 Formal: heaps, unity and track records (dialogue-record, 2026-12-17); PROP-2026-12-21-006 (CANDIDATE-01)
+  Confidence: High (as a statement of Tom's ruled position)
+  Evidence: Tom, 2026-12-16 19:45 to 20:22 and 2026-12-17 15:54. His case is liberalism: not a tradition in the full sense, but called one insofar as it acts like one. Overlap: none found.
+
+PRS-28:
+  Problem: Requiring a tradition to be stable forever is too strong, and counting anything old as a tradition is too weak.
+  Resource: A track record: a stretch of the actual past in which the mature members agreed and the agreement was tested at least once.
+  Solution: Being a tradition is a matter of degree. Surviving challenge must "have a clock, and not a precise one", and "some measure of survival is always present in any claim to tradition". "A team that's old but never had a game...not obviously a team."
+  Date Added: 2026-12-23
+  Source: C2A2 Formal: heaps, unity and track records (dialogue-record, 2026-12-17); PROP-2026-12-21-006 (CANDIDATE-02)
+  Confidence: High (Tom's own words)
+  Evidence: Tom, 2026-12-16 20:31, agreed 21:02. Whether a tradition is right, all things considered, is a separate, forward-looking wager. Overlap: none found.
+
+PRS-29:
+  Problem: One brilliant person can have a way of thought and practice that nobody else has ever entered.
+  Resource: The second entrant as the first evidence that the way is repeatable.
+  Solution: "A single individual founds a tradition only when a 2nd person is shown to be able to enter it fully." Before that there is a potential tradition with a leading adherent; "the 2nd person in is a cofounder".
+  Date Added: 2026-12-23
+  Source: C2A2 Formal: founding, the dead, and the health of a tradition (dialogue-record, 2026-12-19); PROP-2026-12-21-007 (CANDIDATE-01)
+  Confidence: Speculative (Tom put it as "Seem right?"; it is kept as a hypothesis, and whether to assert it is deferred)
+  Evidence: Tom, 2026-12-18 16:32. Overlap: none found.
+
+PRS-30:
+  Problem: A tradition's greatest members are often dead, and it can be kept going by people who engage only them.
+  Resource: The ends of the dead, which can be known after their death and taken up; and the difference between one-way and mutual collaboration.
+  Solution: "One-way collab is enough to sustain, but not enough for health, which is being such as to be able to propagate itself through time." Health also needs living mature members who take up one another's ends.
+  Date Added: 2026-12-23
+  Source: C2A2 Formal: founding, the dead, and the health of a tradition (dialogue-record, 2026-12-19); PROP-2026-12-21-007 (CANDIDATE-02)
+  Confidence: High (Tom's own words for the first part; the second was ruled 2026-12-19)
+  Evidence: Tom, 2026-12-18 15:12 and 15:20; ruled 2026-12-19. Apprentices are left out for now, which PRS-13 (masters direct others) presses against.
+
+PRS-31:
+  Problem: If someone speaks for a dead mature member, it is unclear what could show the interpretation wrong.
+  Resource: A second interpreter whom the first accepts as mature in the same tradition.
+  Solution: Speaking for the dead is falsifiable: the second interpreter "is accepted by the first interpreter of that dead person as mature in his/her tradition, and then disagrees about how the dead person would rule". Accepting someone as mature is itself fallible.
+  Date Added: 2026-12-23
+  Source: C2A2 Formal: founding, the dead, and the health of a tradition (dialogue-record, 2026-12-19); PROP-2026-12-21-007 (CANDIDATE-03)
+  Confidence: Medium (Tom put it as a question; the theory tests only rejection of what is already agreed, not a ruling on a new question)
+  Evidence: Tom, 2026-12-18 15:20. Overlap: none found.
+
+PRS-32:
+  Problem: Objectivity seems to need either a view from nowhere or nothing more than agreement.
+  Resource: Communities of observers, with the pair as the smallest, and stability judged relative to an observer's processing rate.
+  Solution: "You can experience privately, but you can't 'perceive' privately." A shared perception need not be true in the fullest sense, since "they all saw the mirage" makes sense. What holds all things considered must also stand up in dialogue with rival traditions.
+  Date Added: 2026-12-23
+  Source: C2A2 Formal: shared perception, and respect without agreement (dialogue-record, 2026-12-18); PROP-2026-12-21-008 (CANDIDATE-01)
+  Confidence: Medium (the first level is ruled; the shape of the second is Claude's build, not yet confirmed)
+  Evidence: Tom, 2026-12-16 17:05, 17:33 and 18:36. Overlap: none found.
+
+PRS-33:
+  Problem: Unity between persons or traditions seems to require agreement, which honest rivals cannot promise.
+  Resource: Respect as a willingness to work together on a question.
+  Solution: To be united "must not entail agree about everything; just capable of respecting one another's position on everything. To respect entails being willing to collaborate on considering (not necessarily on acting.)"
+  Date Added: 2026-12-23
+  Source: C2A2 Formal: shared perception, and respect without agreement (dialogue-record, 2026-12-18); PROP-2026-12-21-008 (CANDIDATE-02)
+  Confidence: High (Tom's own words)
+  Evidence: Tom, 2026-12-18 14:19. Overlap: gives content to the civility PRS-02 asks for.

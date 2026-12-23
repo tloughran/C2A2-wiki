@@ -4279,3 +4279,45 @@ OPEN-314:
     Transform at each step:
       14a: Raised from this run's own source check (changelog/2026-12-21_changes.md)
     Current status: OPEN
+
+OPEN-315:
+  Raised: 2026-12-22 by 14a (left open for Tom by the session)
+  Question: What are the rulings on RO3 scope, WR4 scope and WRH1 for the Rohr-Wright bridge? The bridge proves as drafted, is uncommitted, and is not in ROOT.
+  Needs: Tom
+  Status: OPEN
+  Provenance:
+    Origin: 14a
+    Chain: [14a]
+    Original item: OPEN-315
+    Item type: OPEN QUESTION
+    Transform at each step:
+      14a: Raised from claude.ai Code session "Rohr-Wright pilot bridge verification" (code/session_017aNtf3), read 2026-12-22 ~23:35 EST in Claude in Chrome (PRIMARY transcript; collapsed tool steps not read)
+    Current status: OPEN
+
+OPEN-316:
+  Raised: 2026-12-22 by 14a
+  Question: Does the full C2A2_Formal build still pass? It failed twice on 12-22 with only "unknown" or "potential" Nitpick results, and was not rerun on a quiet machine.
+  Needs: Tom
+  Status: OPEN
+  Provenance:
+    Origin: 14a
+    Chain: [14a]
+    Original item: OPEN-316
+    Item type: OPEN QUESTION
+    Transform at each step:
+      14a: Raised from claude.ai Code session "Rohr-Wright pilot bridge verification" (code/session_017aNtf3), read 2026-12-22 ~23:35 EST in Claude in Chrome (PRIMARY transcript; collapsed tool steps not read)
+    Current status: OPEN
+
+OPEN-317:
+  Raised: 2026-12-22 by 14b (PRESUMPTION-1278; follows OPEN-299)
+  Question: Before any of the 24 "safe" local copies is paused, should each pair be compared on what it produced rather than on whether it fired? This matters most for this task, whose session_info tool exists only in the local copy.
+  Needs: Tom
+  Status: OPEN
+  Provenance:
+    Origin: 14b
+    Chain: [14b]
+    Original item: OPEN-317
+    Item type: OPEN QUESTION
+    Transform at each step:
+      14b: Raised from claude.ai session "Morning greeting to Claude" (chat/8fa55581), messages dated 2026-12-21, read 2026-12-22 ~23:35 EST in Claude in Chrome (PRIMARY transcript; collapsed tool steps not read)
+    Current status: OPEN

@@ -30540,3 +30540,60 @@ Weekly: no new re-trigger filed. Every MONITOR item due on or before 2026-12-20 
 *2026-12-21 (14a/14b cloud pass): 10 items queued: 5 literature-lane (ASSUMPTION-2174; PRESUMPTION-1268, -1269, -1270, -1271), 5 [IN-HOUSE] (ASSUMPTION-2172, -2173, -2175; PRESUMPTION-1272, -1273). Not queued: ASSUMPTION-2170 and -2171 (checked in session). lit_pipeline.lock last line RELEASED 2026-12-01; not held at append.*
 
 *2026-12-22 (cloud-lit-2026-12-22): 5 literature-lane items from the 12-21 14a/14b pass processed. ASSUMPTION-2174 and PRESUMPTION-1268, -1269, -1270, -1271 searched 15a/15b (preliminary: 12 web searches, 9 pages fetched). DISPOSITION-1160 -> MONITOR-731 (Medium); -1161 -> REVISE-551 (Medium); -1162 -> REVISE-552 (High); -1163 -> REVISE-553 (Medium); -1164 -> REVISE-554 (High). No PREMISE minted. SYSTEMIC-RISK 2026-12-22 (Formal page's progress signals cannot register errors of meaning). NOT done (fail loud): the 5 [IN-HOUSE] items; 163 bare literature-lane backlog / 15d re-trigger items and the 78 [RE-CHECK by 15d: 2026-12-06] premise blocks, untouched per standing scope, so "all queued items searched" is met for new intake only. Tool note: queue_scan.py does not parse headers of the form "[QUEUED] [TYPE] ID" (used by 14a/14b since at least 11-30), so its counts omit new intake; a direct grep for that form finds 0 left unsearched. Script not changed. Backups *.md.bak.20261222-pre-15pipeline (validated_premises.md unchanged, its backup is redundant). Lock taken and released this run. Budget: over the 4k/30k guideline. Prompt WIKI path ".../Wiki" resolved to mounted ".../wiki".*
+
+[QUEUED] [SEARCHED-15a: 2026-12-23] [SEARCHED-15b: 2026-12-23] [DISPOSITIONED-15c: 2026-12-23] [ASSUMPTION] ASSUMPTION-2177
+  Statement: [stated, session brief and Claude] A bridge is tested by breaking it: each of eight one-change copies must fail exactly the results listed beforehand, and a control build with those results skipped must pass, "so nothing else fails". Reported: all eight as predicted. Stated limits: in the two g copies Rohr's and Wright's own dependent theorems had to be removed, and the 34-theory joint load had its Nitpick calls stripped, so it "tests names and proofs only".
+  Claim to test: Literature: mutation testing of specifications or proofs as evidence of adequacy; what it misses when the same author picks the mutations and predicts the failures.
+  Result (2026-12-23): 15a PARTIALLY-SUPPORTED (Moderate); 15b PARTIALLY-CHALLENGED (Moderate); DISPOSITION-1165 -> MONITOR-732 (Medium)
+  PROVENANCE: Origin: 14a | Chain: [14a -> 15a, 15b -> 15c] | Original item: ASSUMPTION-2177 | Item type: ASSUMPTION (stated) | Current status: MONITORING
+
+[QUEUED] [IN-HOUSE] [ASSUMPTION] ASSUMPTION-2178
+  Statement: [stated, Claude] The two failed full builds of C2A2_Formal on 12-22 reflect an overloaded machine, not a fault in the theories: "Every error was a Nitpick check returning 'unknown' or 'potential', a different set each time, in files that built clean on 12-21 ... so I read it as Nitpick being starved." Marked by the session as "not confirmed today".
+  Claim to test: Rerun the full C2A2_Formal build with the Mini quiet. A clean build supports the reading; the same check failing twice counts against it.
+  PROVENANCE: Origin: 14a | Chain: [14a] | Original item: ASSUMPTION-2178 | Item type: ASSUMPTION (stated) | Current status: UNTESTED
+
+[QUEUED] [IN-HOUSE] [ASSUMPTION] ASSUMPTION-2179
+  Statement: [stated, Claude] On the draft map of the 14 Loughran candidate triplets: 69 of 86 Loughran rows have no triplet, 39 of those gain one if all 14 are minted, and "the rest stay empty on purpose, mostly technical lemmas". Also: "The matching is my reading, so please check it."
+  Claim to test: Count the rows left empty and sort them blind into "technical lemma" and "substantive claim without a source"; see whether "mostly technical" holds.
+  PROVENANCE: Origin: 14a | Chain: [14a] | Original item: ASSUMPTION-2179 | Item type: ASSUMPTION (stated) | Current status: UNTESTED
+
+[QUEUED] [IN-HOUSE] [ASSUMPTION] ASSUMPTION-2181
+  Statement: [stated, Claude; recorded as pipeline lessons 34 and 35] A public draft drops the words "for private distribution", and the listen-back check "can be skipped when no clip has changed". For v0.3 the v0.2 listen-back report was copied, on evidence that no clip file was newer and segments, merges and length matched.
+  Claim to test: Run listen-back once on the finished v0.3 file and compare it with the copied v0.2 report.
+  PROVENANCE: Origin: 14a | Chain: [14a] | Original item: ASSUMPTION-2181 | Item type: ASSUMPTION (stated) | Current status: UNTESTED
+
+[QUEUED] [IN-HOUSE] [ASSUMPTION] ASSUMPTION-2182
+  Statement: [stated, Claude; late pick-up from 12-21] Tom rules through the decision email, not the evening sync: "seven days of syncs have produced no rulings, but every decision email got an answer within a day." Claude proposed carding three standing rulings, then declined: "Non-source cards could be minted as triplets by the orchestrator."
+  Claim to test: From daily_sync and the decision-email log, count rulings requested and answered per channel since 12-01, with days to answer.
+  PROVENANCE: Origin: 14a | Chain: [14a] | Original item: ASSUMPTION-2182 | Item type: ASSUMPTION (stated) | Current status: UNTESTED
+
+[QUEUED] [SEARCHED-15a: 2026-12-23] [SEARCHED-15b: 2026-12-23] [DISPOSITIONED-15c: 2026-12-23] [PRESUMPTION] PRESUMPTION-1274
+  Statement: [inferred] A bridge whose theorems prove, and whose broken copies break on cue, is presumed to say something true about Rohr and Wright. The checks test the draft against itself and the two theory files. What would show that RW1-RW7 misread either thinker?
+  Claim to test: Literature: the gap between verified proofs and faithful formalization (specification validation, autoformalization fidelity); whether mechanical checks detect misread source claims.
+  Result (2026-12-23): 15a PARTIALLY-SUPPORTED (Weak-to-Moderate); 15b CHALLENGED (Strong); DISPOSITION-1166 -> REVISE-555 (High)
+  PROVENANCE: Origin: 14b | Chain: [14b -> 15a, 15b -> 15c] | Original item: PRESUMPTION-1274 | Item type: PRESUMPTION (unstated — surfaced by inference) | Current status: REVISION-FLAGGED
+
+[QUEUED] [SEARCHED-15a: 2026-12-23] [SEARCHED-15b: 2026-12-23] [DISPOSITIONED-15c: 2026-12-23] [PRESUMPTION] PRESUMPTION-1275
+  Statement: [inferred] When a check passes, the result is taken to be about the theory; when it returns "unknown", the result is taken to be about the machine. Is a verdict that depends on load a stable property of the theory in either direction?
+  Claim to test: Literature: flaky or load-dependent tests in continuous integration and in resource-bounded solvers; how often failures dismissed as flaky hide real faults.
+  Result (2026-12-23): 15a PARTIALLY-SUPPORTED (Moderate); 15b CHALLENGED (Moderate-to-Strong); DISPOSITION-1167 -> REVISE-556 (Medium)
+  PROVENANCE: Origin: 14b | Chain: [14b -> 15a, 15b -> 15c] | Original item: PRESUMPTION-1275 | Item type: PRESUMPTION (unstated — surfaced by inference) | Current status: REVISION-FLAGGED
+
+[QUEUED] [SEARCHED-15a: 2026-12-23] [SEARCHED-15b: 2026-12-23] [DISPOSITIONED-15c: 2026-12-23] [PRESUMPTION] PRESUMPTION-1276
+  Statement: [inferred] The person who designs the network, rules on its axioms and approves its cards is presumed able to appear on the Map as one thinker among the rest. Does "Loughran" on the Map mean the same kind of thing as "Friston"?
+  Claim to test: Literature: researcher-as-participant and designer positionality in knowledge mapping; how self-inclusion affects judgments of convergence, and what disclosure helps.
+  Result (2026-12-23): 15a PARTIALLY-SUPPORTED (Moderate); 15b CHALLENGED (Moderate); DISPOSITION-1168 -> REVISE-557 (Medium)
+  PROVENANCE: Origin: 14b | Chain: [14b -> 15a, 15b -> 15c] | Original item: PRESUMPTION-1276 | Item type: PRESUMPTION (unstated — surfaced by inference) | Current status: REVISION-FLAGGED
+
+[QUEUED] [SEARCHED-15a: 2026-12-23] [SEARCHED-15b: 2026-12-23] [DISPOSITIONED-15c: 2026-12-23] [PRESUMPTION] PRESUMPTION-1277
+  Statement: [inferred] A short go-ahead is presumed to cover every item that was open when it was given. When Tom says "good to go" or "per your rec.s", which of the open items has he settled?
+  Claim to test: Literature: scope of consent in human-AI delegation; whether brief or bundled approvals reflect awareness of the individual items.
+  Result (2026-12-23): 15a PARTIALLY-SUPPORTED (Weak-to-Moderate); 15b CHALLENGED (Moderate); DISPOSITION-1169 -> MONITOR-733 (Medium)
+  PROVENANCE: Origin: 14b | Chain: [14b -> 15a, 15b -> 15c] | Original item: PRESUMPTION-1277 | Item type: PRESUMPTION (unstated — surfaced by inference) | Current status: MONITORING
+
+[QUEUED] [IN-HOUSE] [PRESUMPTION] PRESUMPTION-1278
+  Statement: [inferred] Two copies of a scheduled task are presumed interchangeable if both fire. "Safe to pause" was defined as "the cloud copy is on and has fired within the last week". Does a firing show that the copy could do the work?
+  Claim to test: For each of the 24, compare the last cloud and local outputs (files written, tools reached), not firing times, before pausing either.
+  PROVENANCE: Origin: 14b | Chain: [14b] | Original item: PRESUMPTION-1278 | Item type: PRESUMPTION (unstated — surfaced by inference) | Current status: UNTESTED
+
+*2026-12-22 (14a/14b cloud pass): 10 items queued: 5 literature-lane, 5 [IN-HOUSE]. Not queued: ASSUMPTION-2176 (proofs run in session) and ASSUMPTION-2180 (framework commitment).*

@@ -1960,6 +1960,14 @@
   "processed": false
  },
  {
+  "card": "PROP-2026-12-22-003",
+  "tradition": "hoffman",
+  "source_date": "2026-06-02",
+  "title": "MIT Scientist: \\",
+  "file": "inbox/proposals/approved/2026-12-22_hoffman_american-alchemy-embodiment-measure-zero.md",
+  "processed": false
+ },
+ {
   "card": "PROP-2026-08-18-001",
   "tradition": "hawkins",
   "source_date": "2026-06-03",
@@ -4416,6 +4424,14 @@
   "processed": false
  },
  {
+  "card": "PROP-2026-12-22-002",
+  "tradition": "hawkins",
+  "source_date": "2026-11-12",
+  "title": "How the Brain Understands the World - Implications for AI and robotics",
+  "file": "inbox/proposals/approved/2026-12-22_hawkins_berkeley-how-the-brain-understands-the-world.md",
+  "processed": false
+ },
+ {
   "card": "PROP-2026-11-17-004",
   "tradition": "hawkins",
   "source_date": "2026-11-12",
@@ -4816,11 +4832,51 @@
   "processed": false
  },
  {
+  "card": "PROP-2026-12-21-003",
+  "tradition": "loughran",
+  "source_date": "2026-12-14",
+  "title": "C2A2 Formal: the observer-relative free lunch (LF1)",
+  "file": "inbox/proposals/approved/2026-12-21_loughran_observer-relative-free-lunch.md",
+  "processed": false
+ },
+ {
   "card": "PROP-2026-12-18-001",
   "tradition": "carroll",
   "source_date": "2026-12-14",
   "title": "377 | Slavoj Zizek on Ideology, Fascism, Humanism, and History",
   "file": "inbox/proposals/approved/2026-12-18_carroll_mindscape-377-zizek-ideology-history.md",
+  "processed": false
+ },
+ {
+  "card": "PROP-2026-12-22-001",
+  "tradition": "hawkins",
+  "source_date": "2026-12-16",
+  "title": "2026/10 - Feature Propagation: For Model-Based Policies and Attention",
+  "file": "inbox/proposals/approved/2026-12-22_hawkins_feature-propagation-model-based-policies-attention.md",
+  "processed": false
+ },
+ {
+  "card": "PROP-2026-12-21-005",
+  "tradition": "loughran",
+  "source_date": "2026-12-17",
+  "title": "C2A2 Formal: whose judgment is evidence",
+  "file": "inbox/proposals/approved/2026-12-21_loughran_who-counts-mature-members-rivals.md",
+  "processed": false
+ },
+ {
+  "card": "PROP-2026-12-21-006",
+  "tradition": "loughran",
+  "source_date": "2026-12-17",
+  "title": "C2A2 Formal: heaps, unity and track records",
+  "file": "inbox/proposals/approved/2026-12-21_loughran_what-makes-a-tradition.md",
+  "processed": false
+ },
+ {
+  "card": "PROP-2026-12-21-008",
+  "tradition": "loughran",
+  "source_date": "2026-12-18",
+  "title": "C2A2 Formal: shared perception, and respect without agreement",
+  "file": "inbox/proposals/approved/2026-12-21_loughran_shared-perception-and-respect.md",
   "processed": false
  },
  {
@@ -4832,6 +4888,14 @@
   "processed": false
  },
  {
+  "card": "PROP-2026-12-21-004",
+  "tradition": "loughran",
+  "source_date": "2026-12-18",
+  "title": "C2A2 Formal: the wager, full exchange, and the outcomes of a meeting",
+  "file": "inbox/proposals/approved/2026-12-21_loughran_wager-full-exchange-outcomes.md",
+  "processed": false
+ },
+ {
   "card": "PROP-2026-12-20-001",
   "tradition": "rohr",
   "source_date": "2026-12-18",
@@ -4840,11 +4904,27 @@
   "processed": false
  },
  {
+  "card": "PROP-2026-12-21-007",
+  "tradition": "loughran",
+  "source_date": "2026-12-19",
+  "title": "C2A2 Formal: founding, the dead, and the health of a tradition",
+  "file": "inbox/proposals/approved/2026-12-21_loughran_founding-the-dead-health.md",
+  "processed": false
+ },
+ {
   "card": "PROP-2026-12-20-003",
   "tradition": "wright",
   "source_date": "2026-12-20",
   "title": "Do Angels Still Appear? Why Jesus Shed His Blood and Assisted Dying",
   "file": "inbox/proposals/approved/2026-12-20_wright_ask-ntw-dec20-angels-blood-forgiveness-assisted-dying.md",
+  "processed": false
+ },
+ {
+  "card": "PROP-2026-12-22-004",
+  "tradition": "carroll",
+  "source_date": "2026-12-21",
+  "title": "Holiday Message 2026 | Multitermism and the Landscape of Futures",
+  "file": "inbox/proposals/approved/2026-12-22_carroll_holiday-message-2026-landscape-of-futures.md",
   "processed": false
  }
 ]

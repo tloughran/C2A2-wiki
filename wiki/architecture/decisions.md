@@ -1607,3 +1607,35 @@ DECISION-088:
     Transform at each step:
       14a: Recorded from Tom's replies in claude.ai session "Resume C2A2 formal handoff" (chat/cc790d18), read 2026-12-21 ~23:35 EST in Claude in Chrome (PRIMARY transcript; collapsed tool steps not read). [stated]
     Current status: ADOPTED
+
+
+DECISION-089:
+  Date: 2026-12-22 (attended; primary transcript)
+  Title: Chat walk film 5 to go out as a public draft
+  Decision: Tom, on v0.2: "It's good to go, as a public draft." v0.3 was built with no spoken line, clip, picture or title changed; two cards lost "for private distribution".
+  Status: ADOPTED; built, not uploaded. Link sharing on the two Google Docs and the upload are Tom's steps
+  Related: ASSUMPTION-2181; PRESUMPTION-1277
+  Provenance:
+    Origin: 14a
+    Chain: [14a]
+    Original item: DECISION-089
+    Item type: DECISION
+    Transform at each step:
+      14a: Recorded from Tom's words in claude.ai Code session "Chat walk film v0.3 draft" (code/session_017aNtf7Cuqf), read 2026-12-22 ~23:35 EST in Claude in Chrome (PRIMARY transcript; collapsed tool steps not read)
+    Current status: ADOPTED
+
+
+DECISION-090:
+  Date: 2026-12-21 (attended; primary transcript; registered late, 2026-12-22)
+  Title: Sewing bootstrap task disabled
+  Decision: Tom: "Carry on, per your rec.s", answering a list that included "Disable the sewing bootstrap task". Reason given: "A one-time task with 27 firings is a bug, and disabling is reversible." The cloud copy was the one still firing.
+  Status: ADOPTED, executed (reported by the session; schedule not re-checked by 14a)
+  Related: ASSUMPTION-2182; PRESUMPTION-1277
+  Provenance:
+    Origin: 14a
+    Chain: [14a]
+    Original item: DECISION-090
+    Item type: DECISION
+    Transform at each step:
+      14a: Recorded from Tom's words in claude.ai session "Morning greeting to Claude" (chat/8fa55581), messages dated 2026-12-21, read 2026-12-22 ~23:35 EST in Claude in Chrome (PRIMARY transcript; collapsed tool steps not read)
+    Current status: ADOPTED

@@ -215,3 +215,13 @@ Open question: can the weight pooler be re-described as precision estimation (Fr
 - [PRS-100, Speculative] Tangent-frame to world-frame pose transform for 2D sensor modules; proposed, not prototyped.
 - **Held as open question, not minted (card candidate 2, unresolved in the source):** is the egocentric-to-world orientation transform computed in the cortical learning module or by thalamus between modules (first-order vs higher-order thalamic signals)? Bears on Active Questions 7 and 9 and the standing Friston precision-weighting rivalry (CROSS-095); WATCH.
 
+## Ingestion — 2026-12-23 (approved via [C2A2-review-decision] 2026-12-22)
+
+- PROP-2026-12-22-001 (`2026-12-22_hawkins_feature-propagation-model-based-policies-attention.md`) -> PRS-101 (Speculative; TBP team meeting, Hawkins's participation not shown; chapter titles only)
+- PROP-2026-12-22-002 (`2026-12-22_hawkins_berkeley-how-the-brain-understands-the-world.md`) -> PRS-102, PRS-103 (abstract and Hawkins's own forum posts; talk not watched)
+
+**Open:**
+- [PRS-101, Speculative] Send attention to what the leading hypothesis has not yet explained. Whether it beats the existing policy is not stated.
+- [PRS-102, Medium] Division of labour between sensorimotor AI and transformers, in Hawkins's own words. Bears on Active Question 10; first listening target in the Berkeley talk.
+- [PRS-103, Speculative] A power estimate given without derivation. Not the same quantity as PRS-16, which counts operations.
+- **Held as open questions, not minted (001 candidates 2 and 3, unresolved in the source):** how to bound an attention window and stop it returning, and whether that is the same operation as segmentation; how one module differs from many voting modules here, and how child objects are located in a compositional model.

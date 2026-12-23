@@ -2936,3 +2936,23 @@ Cross/flags: CROSS-202..206; FINDING-133, FINDING-134 (not escalated). Legacy un
 Phase 2: Hawkins (PROP-2026-12-22-001, -002) and Hoffman (-003) carded by Tuesday specialists; 10 traditions searched by orchestrator, 1 proposal (PROP-2026-12-22-004, Carroll 'Holiday Message 2026', 2026-12-21). Pending: 10 (incl. 6 Loughran C2A2 Formal cards of 12-21, not yet decided) -> review/2026-12-22_review.html (opened). Gmail draft r-1054445052501904286. 5.5 parser triplets=1360 vs status-line 1348 (same 12 gap). 5.6 2326 signals / 100 pairs / span to 2026-12-21, stale_days 1. Phase 6: no git.
 
 2026-12-22 duplicate firing (~04:36): the primary 2026-12-22 run was mid-flight (decisions archive 04:35:55) and finished at 04:39:21 (review page 04:38:40, 5.5/5.6 04:38:44, master/PROCESSED_LOG 04:39:21). Quiet window confirmed 04:39:21-04:47+ (no files moved). No pipeline writes: Gmail [C2A2-review-decision] is:unread returned none after the primary applied 1a299c3742ae04da; pending 10; review_log.html address-clean (0 matches); level2 meta 2326 signals / 100 pairs / span to 2026-12-21, stale_days 1. No Phase 2 re-search, no second Gmail draft, no review page reopen, no 5.5/5.6 rerun. Phase 6: no git.
+
+### 2026-12-23 orchestrator run (Wednesday)
+Decision email 1a29f6cc0dc9cfbe ([C2A2-review-decision] 2026-12-22, was UNREAD, now marked read) applied: 10 APPROVE. No card has a `prop_id:` line; all located by the filename-date fallback (unique proposal_id match). Moved to approved/, copied to inbox/; archive review/archive/2026-12-23_decisions.md; email stored in provenance/decision_emails.json (42 emails); review/2026-12-22_review.html and the expired 2026-12-19 page retired to review/_trash.
+Ingested:
+- 2026-12-21_loughran_observer-relative-free-lunch.md / PROP-2026-12-21-003 -> loughran PRS-20 (card asked Tom to correct its wording; approved without a note, minted as written)
+- 2026-12-21_loughran_wager-full-exchange-outcomes.md / PROP-2026-12-21-004 -> loughran PRS-21..PRS-23
+- 2026-12-21_loughran_who-counts-mature-members-rivals.md / PROP-2026-12-21-005 -> loughran PRS-24..PRS-26
+- 2026-12-21_loughran_what-makes-a-tradition.md / PROP-2026-12-21-006 -> loughran PRS-27, PRS-28
+- 2026-12-21_loughran_founding-the-dead-health.md / PROP-2026-12-21-007 -> loughran PRS-29..PRS-31
+- 2026-12-21_loughran_shared-perception-and-respect.md / PROP-2026-12-21-008 -> loughran PRS-32, PRS-33
+- 2026-12-22_hawkins_feature-propagation-model-based-policies-attention.md / PROP-2026-12-22-001 -> hawkins PRS-101 (CANDIDATE-02, -03 held)
+- 2026-12-22_hawkins_berkeley-how-the-brain-understands-the-world.md / PROP-2026-12-22-002 -> hawkins PRS-102, PRS-103
+- 2026-12-22_hoffman_american-alchemy-embodiment-measure-zero.md / PROP-2026-12-22-003 -> hoffman PRS-72 (CANDIDATE-02 held)
+- 2026-12-22_carroll_holiday-message-2026-landscape-of-futures.md / PROP-2026-12-22-004 -> carroll PRS-129..PRS-131
+Total new triplets: 21.
+Cross/flags: CROSS-207..211; FINDING-135, FINDING-136 (not escalated). Legacy unlogged backlog left under standing deferral.
+Phase 2: McGilchrist (PROP-2026-12-23-001, -002) and Kastrup (-003) carded by Wednesday specialists; 10 traditions searched by orchestrator, one query each, 0 proposals (preprints.org 202612.1363 on bioelectric patterns is by N. Dehghani, not Levin). Pending: 6 (incl. 3 Loughran cards of 12-22, 22:00) -> review/2026-12-23_review.html (opened). Gmail draft r-7343791137817076305. 5.5 parser triplets=1381 vs status-line 1369 (same 12 gap). 5.6 2354 signals / 105 pairs / span to 2026-12-22, stale_days 1. Phase 6: no git.
+Level-2 extractor gap (observed, not fixed): prototypes/extract_signals.py reads only `CROSS-NNN:` / `FINDING-NNN:` blocks with a Programs line; the last entries in that format are CROSS-054 and FINDING-079, so CROSS-055..211 and FINDING-080..136, written in later formats, are not extracted. Its extract step reports a span ending 2026-09-01. Card harvesting keeps the overall span current, so the stale-days WARN does not fire.
+
+2026-12-23 duplicate firing (~04:36): the primary 2026-12-23 run claimed review/archive/2026-12-23_decisions.md at 04:37:07; this session's exclusive-create on the same file refused before moving or writing anything. Primary finished 04:38:58; quiet window confirmed 04:38:58-04:40:47. No pipeline writes: 10 approvals verified in approved/ + inbox/, no duplicate PRS ids in loughran/hawkins/hoffman/carroll, review_log.html address-clean. 10 Phase 2 searches had already been sent when the claim refused; they surfaced no new cardable item, matching the primary's 0. No second Gmail draft, no review page reopen, no 5.5/5.6 rerun. Phase 6: no git.

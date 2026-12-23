@@ -1163,4 +1163,31 @@ PRS-128:
   Confidence: Medium
   Evidence: Transcript 1:20:50, 1:39:51, 1:42:26.
 
-*Total PRS triplets: 128*
+PRS-129:
+  Problem: How should agents weigh present goods against a far future whose best states they cannot reliably identify?
+  Resource: A landscape-of-futures model (after fitness and energy landscapes): a lumpy, drifting terrain seen clearly nearby and dimly far away, with one-way traps.
+  Solution: Attend to several horizons at once, discount the far future without setting it to zero, and prefer steps that can be checked and undone.
+  Date Added: 2026-12-23
+  Source: Holiday Message 2026 | Multitermism and the Landscape of Futures (podcast, 2026-12-21); PROP-2026-12-22-004 (CANDIDATE-01)
+  Confidence: Medium (Carroll's stated view; he calls the model a toy)
+  Evidence: Landscape metaphor (0:22:33-0:28:58) and conclusions (0:52:07-0:57:25).
+
+PRS-130:
+  Problem: Why do ambitious long-range plans so often underdeliver even when the goal is sound?
+  Resource: The optimizer's curse: the option that looks best is, on average, overestimated.
+  Solution: Overconfidence, not long-range concern itself, is the main failure. In the toy model calibrated longtermists win and overconfident ones lose, while excessive suspicion of grand goals is also costly.
+  Date Added: 2026-12-23
+  Source: Holiday Message 2026 | Multitermism and the Landscape of Futures (podcast, 2026-12-21); PROP-2026-12-22-004 (CANDIDATE-02)
+  Confidence: Medium (result of a revisable toy simulation that Carroll warns he may have steered toward his own view)
+  Evidence: Simulation discussion (0:36:38-0:50:00); overconfidence as "the real enemy" (0:52:07).
+
+PRS-131:
+  Problem: How can a language model be used to explore a vague question without borrowing false rigour from it?
+  Resource: Carroll's own worked case: a first model that was unfair to the opposing side, then revised.
+  Solution: Use the model to turn a question into code quickly, then check the code, the formalization and the citations, and ask whether the rival view was modelled fairly.
+  Date Added: 2026-12-23
+  Source: Holiday Message 2026 | Multitermism and the Landscape of Futures (podcast, 2026-12-21); PROP-2026-12-22-004 (CANDIDATE-03)
+  Confidence: Medium
+  Evidence: His cautions about LLM-built models (0:28:58-0:40:46).
+
+*Total PRS triplets: 131*

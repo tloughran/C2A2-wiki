@@ -672,5 +672,14 @@ PRS-71:
   Confidence: Speculative (chapter title only)
   Evidence: Chapter "Could trace logic spot cancer cells?" (1:27:04).
 
-*Total PRS triplets: 71*
+PRS-72:
+  Problem: Is embodiment a normal condition of consciousness or a special case?
+  Resource: Recursive trace logic with policies, taken over the space of all possible observer windows.
+  Solution: Claimed: observers that require embodiment have measure zero in that space. Probability zero here does not mean impossible; one summary gives the comparison of picking one exact point on a square.
+  Date Added: 2026-12-23
+  Source: MIT Scientist: 'Your Brain Evolved To Ignore Aliens - They're Everywhere!' (American Alchemy with Jesse Michels) (podcast, 2026-06-02); PROP-2026-12-22-003 (CANDIDATE-01)
+  Confidence: Speculative (spoken claim, secondary sources; no proof or paper located, and the measure used is not specified in what I read)
+  Evidence: Both summaries report it; one places it at 16:54.
+
+*Total PRS triplets: 72*
 *(Note: an earlier run left the running total at 26 while PRS-27 was already present, and PRS-27 sits out of sequence higher in this file alongside a stale "Total PRS triplets: 16" line. Neither existing entry has been renumbered or edited; only the closing total is corrected here.)*

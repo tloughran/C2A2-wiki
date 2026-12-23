@@ -950,7 +950,34 @@ PRS-100:
   Confidence: Speculative (chapter titles and forum description; no transcript; TBP team, not Hawkins himself)
   Evidence: Forum description and chapter titles.
 
-*Total PRS triplets: 100*
+PRS-101:
+  Problem: Monty's existing hypothesis-testing policy picks the next sensor move by comparing and mentally rotating multiple object hypotheses, which is costly and does not tell the system which parts of an object it has already understood ("Limitations of the Existing Hypothesis-Testing Policy").
+  Resource: Feature propagation: predicted features from the leading hypothesis are propagated across the object model to mark already-explained regions and segment parts ("Algorithm: Propagating Predicted Information", "Algorithm: Visualizing Part Segmentation").
+  Solution: Proposed policy: direct attention and movement toward regions the leading hypothesis has not yet explained, exploring parts until they are understood ("Core Proposal: Attend and Explore Parts Until They Are Understood"). Early results reported; the forum does not state whether it beats hypothesis testing.
+  Date Added: 2026-12-23
+  Source: 2026/10 - Feature Propagation: For Model-Based Policies and Attention (talk, 2026-12-16); PROP-2026-12-22-001 (CANDIDATE-01)
+  Confidence: Speculative (chapter titles and forum description; early results only)
+  Evidence: Forum description: "feature propagation uses predicted features from the leading hypothesis to identify already-explained regions and direct attention toward unexplored areas."
+
+PRS-102:
+  Problem: Are sensorimotor AI and deep learning/transformer AI rivals for the same role, or suited to different problems?
+  Resource: Hawkins's side-by-side comparison of the two (Berkeley talk, as he summarizes it on the forum).
+  Solution: A division of labour. Sensorimotor AI is credited with continual and incremental learning, low power, interpretability and learning through movement; transformers with greater present generality on problems people find difficult. He expects each to be used where it fits.
+  Date Added: 2026-12-23
+  Source: How the Brain Understands the World - Implications for AI and robotics (talk, 2026-11-12); PROP-2026-12-22-002 (CANDIDATE-01)
+  Confidence: Medium (Hawkins's own written summary; the argument in the talk has not been checked)
+  Evidence: Forum post, 2026-12-17: "DL/transformer AI will be reserved for problems we find hard."
+
+PRS-103:
+  Problem: How large is the energy cost of batch-trained AI relative to sensorimotor learning?
+  Resource: Hawkins's estimate, given in the same post.
+  Solution: He puts current AI at roughly a thousand to a million times the power. This is an estimate stated without a derivation in the post.
+  Date Added: 2026-12-23
+  Source: How the Brain Understands the World - Implications for AI and robotics (talk, 2026-11-12); PROP-2026-12-22-002 (CANDIDATE-02)
+  Confidence: Speculative
+  Evidence: Forum post, 2026-12-17: "a thousand to a million times the power". Do not merge with the existing triplet on computational savings over transformer pretraining: that counts operations, this is a claim about power.
+
+*Total PRS triplets: 103*
 ## Agentic Calls
 *Added by Sewing Agent on 2026-06-07*
 

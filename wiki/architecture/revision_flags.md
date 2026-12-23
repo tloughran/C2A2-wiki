@@ -16500,3 +16500,33 @@ REVISE-554: [2026-12-22] Source item: PRESUMPTION-1271 (DISPOSITION-1164)
   Status: AWAITING TOM
   PROVENANCE: Origin: 14b | Chain: [14b -> 15a, 15b -> 15c] | Original item: PRESUMPTION-1271 | Item type: PRESUMPTION (unstated - surfaced by inference) | Transform at this step: Net evaluation and disposition | Current status: REVISION-FLAGGED
   Results: wiki/architecture/lit_search_results/for/PRESUMPTION-1271_for.md ; wiki/architecture/lit_search_results/against/PRESUMPTION-1271_against.md
+
+
+REVISE-555: [2026-12-23] Source item: PRESUMPTION-1274 (DISPOSITION-1166)
+  What is at risk: What the first Rohr-Wright line on the Formal Map tells a reader, and the pattern every later bridge will copy.
+  Recommended action (for Tom): Before you rule on RO3, WR4 and WRH1 and the bridge is committed: (1) ask for a one-page table setting each of RW1-RW7 beside a passage from Rohr and a passage from Wright, marked "states", "implies" or "our construction". (2) On the Map, say "proofs check" and "reading reviewed by ..." as two separate things. (3) Make the table a standing step for later bridges.
+  Urgency: High
+  Related: ASSUMPTION-2176; ASSUMPTION-2177; OPEN-315; PRESUMPTION-1271 / REVISE-554; SYSTEMIC-RISK 2026-12-23
+  Status: AWAITING TOM
+  PROVENANCE: Origin: 14b | Chain: [14b -> 15a, 15b -> 15c] | Original item: PRESUMPTION-1274 | Item type: PRESUMPTION (unstated - surfaced by inference) | Transform at this step: Net evaluation and disposition | Current status: REVISION-FLAGGED
+  Results: wiki/architecture/lit_search_results/for/PRESUMPTION-1274_for.md ; wiki/architecture/lit_search_results/against/PRESUMPTION-1274_against.md
+
+
+REVISE-556: [2026-12-23] Source item: PRESUMPTION-1275 (DISPOSITION-1167)
+  What is at risk: Whether C2A2_Formal is known to build, and how the 04:50 publish job treats an "unknown".
+  Recommended action (for Tom): (1) Have the full build rerun once with the Mini quiet (OPEN-316). (2) Adopt a three-way status: passed, failed, not checked; "unknown" counts as not checked. (3) Have each "potential" looked at rather than pooled with "unknown". (4) Confirm that the 04:50 job holds, rather than publishes, on "not checked".
+  Urgency: Medium
+  Related: ASSUMPTION-2178; OPEN-316; PRESUMPTION-1271 / REVISE-554; SYSTEMIC-RISK 2026-12-23
+  Status: AWAITING TOM
+  PROVENANCE: Origin: 14b | Chain: [14b -> 15a, 15b -> 15c] | Original item: PRESUMPTION-1275 | Item type: PRESUMPTION (unstated - surfaced by inference) | Transform at this step: Net evaluation and disposition | Current status: REVISION-FLAGGED
+  Results: wiki/architecture/lit_search_results/for/PRESUMPTION-1275_for.md ; wiki/architecture/lit_search_results/against/PRESUMPTION-1275_against.md
+
+
+REVISE-557: [2026-12-23] Source item: PRESUMPTION-1276 (DISPOSITION-1168)
+  What is at risk: How readers take the Loughran node, and any count of connections or convergences that includes it.
+  Recommended action (for Tom): Decide this with OPEN-311 (whether conscious realist monism goes under your name): (1) give the Loughran node and its lines a distinct style with a short label such as "network author". (2) Report connection counts with and without it. (3) Use the same mark for the same-origin rows in REVISE-552, so there is one convention.
+  Urgency: Medium
+  Related: ASSUMPTION-2180; OPEN-311; PRESUMPTION-1269 / REVISE-552; PREMISE-058
+  Status: AWAITING TOM
+  PROVENANCE: Origin: 14b | Chain: [14b -> 15a, 15b -> 15c] | Original item: PRESUMPTION-1276 | Item type: PRESUMPTION (unstated - surfaced by inference) | Transform at this step: Net evaluation and disposition | Current status: REVISION-FLAGGED
+  Results: wiki/architecture/lit_search_results/for/PRESUMPTION-1276_for.md ; wiki/architecture/lit_search_results/against/PRESUMPTION-1276_against.md

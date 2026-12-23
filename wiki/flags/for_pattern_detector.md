@@ -1088,3 +1088,11 @@ Arkani-Hamed (amplituhedron, positive geometry): direct. Carroll: opposition on 
 ### 2026-12-22 — PROP-2026-12-20-001 (rohr) + PROP-2026-12-21-002 (friston): truth by function; friction as tradition health
 [forwarded by orchestrator; C2A2-core bridge + tension] [EVALUATED: 2026-12-22 -> FINDING-134]
 - **Rohr x Wright x Stump** (CROSS-204); **Friston x Rohr x MacIntyre x McGilchrist** (CROSS-205).
+
+### 2026-12-23 — PROP-2026-12-21-003..008 (loughran): criteria for traditions, judges and rivals; form by standpoint
+[forwarded by orchestrator; C2A2-core tension + bridge signals] [EVALUATED: 2026-12-23 -> FINDING-135]
+- **Loughran x MacIntyre** (CROSS-208); **Loughran x Fields x Friston x Levin** (CROSS-207); **Loughran x Wolfram x Hoffman** (CROSS-211).
+
+### 2026-12-23 — PROP-2026-12-22-003 (hoffman) + PROP-2026-12-22-004 (carroll): embodiment as exception; uncertain futures
+[forwarded by orchestrator; tension signals] [EVALUATED: 2026-12-23 -> FINDING-136]
+- **Hoffman x Kastrup x Levin** (CROSS-209); **Carroll x Loughran x MacIntyre x Stump** (CROSS-210).

@@ -176,6 +176,9 @@ fields,PRS-09,P9 — Answering the triviality objection,2026-12-14,2026-12-14,77
 fields,PRS-10,"P10 — A scale-free, quantum FEP",2026-12-14,2026-12-14,7796b70d,1,wiki/traditions/fields/prs_triplets.md
 fields,PRS-11,P11 — Cognition without a world model,2026-12-14,2026-12-14,7796b70d,1,wiki/traditions/fields/prs_triplets.md
 fields,PRS-12,P12 — Remapping and navigating embedding spaces,2026-12-14,2026-12-14,7796b70d,1,wiki/traditions/fields/prs_triplets.md
+fields,PRS-13,P13 — No operational certificate of separability,2026-12-22,2026-12-22,faf949ff,1,wiki/traditions/fields/prs_triplets.md
+fields,PRS-14,P14 — A finite observer cannot certify its own separateness,2026-12-22,2026-12-22,faf949ff,1,wiki/traditions/fields/prs_triplets.md
+fields,PRS-15,P15 — Classicality as pragmatic stipulation,2026-12-22,2026-12-22,faf949ff,1,wiki/traditions/fields/prs_triplets.md
 fredrickson,PRS-01,"P1 (Text, pp.88–96) — Isolation and disconnection",2026-04-07,2026-04-03,134bdc53,1,wiki/traditions/fredrickson/prs_triplets.md
 fredrickson,PRS-02,"P2 (Text, p.298) — Love reduced to sentiment",2026-04-07,2026-04-03,134bdc53,1,wiki/traditions/fredrickson/prs_triplets.md
 fredrickson,PRS-03,"P3 (Text, pp.89–92) — Scale-bridging in agent coupling",2026-04-07,2026-04-03,134bdc53,1,wiki/traditions/fredrickson/prs_triplets.md
@@ -250,6 +253,7 @@ friston,PRS-103,,2026-12-10,2026-12-10,d1a8d667,1,wiki/traditions/friston/prs_tr
 friston,PRS-104,,2026-12-16,2026-12-16,aeaf9cc7,1,wiki/traditions/friston/prs_triplets.md
 friston,PRS-105,,2026-12-16,2026-12-16,aeaf9cc7,1,wiki/traditions/friston/prs_triplets.md
 friston,PRS-106,,2026-12-16,2026-12-16,aeaf9cc7,1,wiki/traditions/friston/prs_triplets.md
+friston,PRS-107,,2026-12-22,2026-12-22,faf949ff,1,wiki/traditions/friston/prs_triplets.md
 friston,PRS-11,P11 (PROP-2026-04-13-006) — Differential flatness parameterization for scalable active inference control,2026-04-16,2026-04-16,446a5672,1,wiki/traditions/friston/prs_triplets.md
 friston,PRS-12,P12 (PROP-2026-04-13-005) — Predictive coding as viable neuro-mimetic AI paradigm,2026-04-16,2026-04-16,446a5672,1,wiki/traditions/friston/prs_triplets.md
 friston,PRS-13,"P13 (PROP-2026-04-27-009) — The Body Does Not Keep the Score: Trauma, Predictive Coding, and the Restoration",2026-05-11,2026-04-28,a0f86118,1,wiki/traditions/friston/prs_triplets.md
@@ -745,7 +749,10 @@ levin,PRS-184,,2026-12-10,2026-12-10,d1a8d667,1,wiki/traditions/levin/prs_triple
 levin,PRS-185,,2026-12-16,2026-12-16,aeaf9cc7,1,wiki/traditions/levin/prs_triplets.md
 levin,PRS-186,,2026-12-16,2026-12-16,aeaf9cc7,1,wiki/traditions/levin/prs_triplets.md
 levin,PRS-187,,2026-12-16,2026-12-16,aeaf9cc7,1,wiki/traditions/levin/prs_triplets.md
+levin,PRS-188,,2026-12-22,2026-12-22,faf949ff,1,wiki/traditions/levin/prs_triplets.md
+levin,PRS-189,,2026-12-22,2026-12-22,faf949ff,1,wiki/traditions/levin/prs_triplets.md
 levin,PRS-19,"P19 (PROP-2026-04-20-004) — Bioelectrical Interfaces Beyond Excitable Cells: Cancer, Aging, and Gene Express",2026-05-11,2026-04-28,a0f86118,1,wiki/traditions/levin/prs_triplets.md
+levin,PRS-190,,2026-12-22,2026-12-22,faf949ff,1,wiki/traditions/levin/prs_triplets.md
 levin,PRS-20,P20 (PROP-2026-04-20-003) — BraiNCA: brain-inspired neural cellular automata and applications to morphogenes,2026-05-11,2026-04-28,a0f86118,1,wiki/traditions/levin/prs_triplets.md
 levin,PRS-21,P21 (PROP-2026-04-20-002) — Who's the data? Implications of thoughts-are-thinkers continuum for developmenta,2026-05-11,2026-04-28,a0f86118,1,wiki/traditions/levin/prs_triplets.md
 levin,PRS-22,P22 (PROP-2026-04-27-008) — Field-mediated bioelectric basis of morphogenetic prepatterning,2026-05-11,2026-04-28,a0f86118,1,wiki/traditions/levin/prs_triplets.md
@@ -1001,6 +1008,8 @@ rohr,PRS-13,,2026-06-30,2026-03-28,3d77f63e,1,wiki/traditions/rohr/prs_triplets.
 rohr,PRS-130,,2026-12-16,2026-12-16,aeaf9cc7,1,wiki/traditions/rohr/prs_triplets.md
 rohr,PRS-131,,2026-12-16,2026-12-16,aeaf9cc7,1,wiki/traditions/rohr/prs_triplets.md
 rohr,PRS-132,,2026-12-16,2026-12-16,aeaf9cc7,1,wiki/traditions/rohr/prs_triplets.md
+rohr,PRS-133,,2026-12-22,2026-12-22,faf949ff,1,wiki/traditions/rohr/prs_triplets.md
+rohr,PRS-134,,2026-12-22,2026-12-22,faf949ff,1,wiki/traditions/rohr/prs_triplets.md
 rohr,PRS-14,,2026-06-30,2026-03-28,3d77f63e,1,wiki/traditions/rohr/prs_triplets.md
 rohr,PRS-15,,2026-06-30,,3d77f63e,1,wiki/traditions/rohr/prs_triplets.md
 rohr,PRS-16,,2026-06-30,,3d77f63e,1,wiki/traditions/rohr/prs_triplets.md
@@ -1161,6 +1170,8 @@ wolfram,PRS-108,,2026-12-16,2026-12-16,aeaf9cc7,1,wiki/traditions/wolfram/prs_tr
 wolfram,PRS-109,,2026-12-16,2026-12-16,aeaf9cc7,1,wiki/traditions/wolfram/prs_triplets.md
 wolfram,PRS-11,P11 (PROP-2026-04-13-013) — Computation-Augmented Generation for AI systems,2026-04-16,2026-04-16,446a5672,1,wiki/traditions/wolfram/prs_triplets.md
 wolfram,PRS-110,,2026-12-16,2026-12-16,aeaf9cc7,1,wiki/traditions/wolfram/prs_triplets.md
+wolfram,PRS-111,,2026-12-22,2026-12-22,faf949ff,1,wiki/traditions/wolfram/prs_triplets.md
+wolfram,PRS-112,,2026-12-22,2026-12-22,faf949ff,1,wiki/traditions/wolfram/prs_triplets.md
 wolfram,PRS-12,P12 (PROP-2026-04-13-014) — Consciousness as computational persistence,2026-04-16,2026-04-16,446a5672,1,wiki/traditions/wolfram/prs_triplets.md
 wolfram,PRS-13,"P13 (PROP-2026-04-18-002) — Stephen Wolfram & Matt Mullenweg: AI, and What Frontier Labs Are Getting Wrong (",2026-05-11,2026-04-28,a0f86118,1,wiki/traditions/wolfram/prs_triplets.md
 wolfram,PRS-14,P14 (PROP-2026-04-18-001) — Philosophy Discussion with Stephen Wolfram and Luz Christopher Seiberth [Ep. 2],2026-05-11,2026-04-28,a0f86118,1,wiki/traditions/wolfram/prs_triplets.md

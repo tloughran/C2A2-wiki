@@ -238,3 +238,10 @@ First recorded two-way Hoffman-Levin dialogue in the wiki (the April talk, PRS-0
 - [PRS-71, Speculative] Could trace logic tell defecting (cancerous) collectives from cooperative ones? A candidate first biomedical prediction (Q20). Pairs with Levin PRS-186/187 (CROSS-196).
 - Q23 (do Levin's interfaces add while Hoffman's subtract?) is addressed by the chapter "Who's the agent and who's the interface?", but no answer is captured; stays open pending transcript.
 
+## Ingestion — 2026-12-23 (approved via [C2A2-review-decision] 2026-12-22)
+
+- PROP-2026-12-22-003 (`2026-12-22_hoffman_american-alchemy-embodiment-measure-zero.md`) -> PRS-72 (Speculative; backfill, episode of 2026-06-02; two third-party summaries, audio not heard)
+
+**Open:**
+- [PRS-72, Speculative] Embodied observers as a set of measure zero. Which space, and which measure? Bears on Active Question 5. See CROSS-209.
+- **Held, not minted (candidate 2):** a reported tally of what is in hand (time dilation, length contraction, wave functions) and nine open conjectures. It updates PRS-64 and PRS-67 without a proof, so PRS-64 stays Speculative. The wiki's count of eight follows the whitepaper; the ninth is not identified.

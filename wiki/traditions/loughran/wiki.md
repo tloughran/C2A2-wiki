@@ -64,3 +64,29 @@ The document also tracks the evolution of his thinking about AI — from using C
 - `PROP-2026-10-13-003` — RC Sandbox cells r480c4-c8 (Tom's words) → PRS-19
 
 Open/solved question lists were NOT re-adjudicated in this run; see `inbox/PROCESSED_LOG.md` for the standing note on that.
+
+## Ingestion — 2026-12-23 (approved via [C2A2-review-decision] 2026-12-22)
+
+Six C2A2 Formal cards. Quoted words are Tom's; the Problem and Resource framing is Claude's. Tom approved the cards on 2026-12-22 without notes.
+
+- PROP-2026-12-21-003 (`2026-12-21_loughran_observer-relative-free-lunch.md`) -> PRS-20 (no quotation of Tom; the card asked him to correct its wording and none was sent)
+- PROP-2026-12-21-004 (`2026-12-21_loughran_wager-full-exchange-outcomes.md`) -> PRS-21..PRS-23
+- PROP-2026-12-21-005 (`2026-12-21_loughran_who-counts-mature-members-rivals.md`) -> PRS-24..PRS-26
+- PROP-2026-12-21-006 (`2026-12-21_loughran_what-makes-a-tradition.md`) -> PRS-27, PRS-28
+- PROP-2026-12-21-007 (`2026-12-21_loughran_founding-the-dead-health.md`) -> PRS-29..PRS-31
+- PROP-2026-12-21-008 (`2026-12-21_loughran_shared-perception-and-respect.md`) -> PRS-32, PRS-33
+
+**Advanced (High in the cards, as statements of Tom's position):**
+- [PRS-21, PRS-22] "Better for us" as a refutable wager about the dually mature; full exchange can be proposed but never certified.
+- [PRS-24, PRS-25, PRS-26] Whose judgment is evidence: wholehearted mature members, facing rivals who can be met.
+- [PRS-27, PRS-28] What makes a tradition: unity on what mature members share, and a tested track record (a matter of degree). See CROSS-208.
+- [PRS-30] One-way collaboration sustains a tradition but is not enough for its health.
+- [PRS-33] Unity as respect (willingness to consider together), not agreement.
+
+**Open (Medium or Speculative):**
+- [PRS-20, Medium] Is the free lunch observer-relative? See CROSS-207.
+- [PRS-23, Medium] A meeting has a profile of outcomes across testers; three questions about the five bins are deferred. Refines PRS-07.
+- [PRS-29, Speculative] Does a tradition begin only when a second person can enter it fully? Tom has deferred whether to assert it.
+- [PRS-31, Medium] Can a reading of a dead member be shown wrong by a second accepted interpreter?
+- [PRS-32, Medium] Two levels of shared perception; the second is Claude's build, not yet confirmed. See CROSS-211.
+- Do masters who direct apprentices (PRS-13) belong in the account of health (PRS-30)? The card leaves them out for now.
