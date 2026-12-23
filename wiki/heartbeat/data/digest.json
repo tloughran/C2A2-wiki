@@ -1,196 +1,190 @@
 {
   "seed": false,
-  "generated": "2026-12-22",
-  "generated_at": "2026-12-22T17:45:33Z",
+  "generated": "2026-12-23",
+  "generated_at": "2026-12-23T17:39:38Z",
   "window": "weekly",
   "metrics": {
     "sources_reached": 19,
-    "items_checked": 198,
+    "items_checked": 123,
     "high_relevance": 0,
-    "primary_themes": "Governance Policy + Capability Jump"
+    "primary_themes": "Misuse Security + Capability Jump"
   },
   "signals": [
     {
-      "title": "Your Meta Muse AI agent can now talk directly to your friends' agents to sort out plans",
+      "title": "European banks are getting hit with twice as many cyber incidents in 2026, ECB reports",
       "source": "The Decoder",
-      "url": "https://the-decoder.com/your-meta-muse-ai-agent-can-now-talk-directly-to-your-friends-agents-to-sort-out-plans/",
+      "url": "https://the-decoder.com/european-banks-are-getting-hit-with-twice-as-many-cyber-incidents-in-2026-ecb-reports/",
       "relevance": 1,
       "tags": [
-        "capability_jump",
-        "governance_policy"
+        "misuse_security"
       ],
-      "summary": "Meta's new Muse Network connects its Muse AI agent with other users' agents for tasks like coordinating schedules and planning trips. A second model checks every outgoing message for information the agent doesn't have permission to share.",
-      "implication": "Reassess role boundaries and human override for community deployments. Update constitutional clauses and compliance mappings for community operators.",
-      "published_at": "Tue, 22 Dec 2026 08:25:09 +0000",
-      "first_seen_at": "2026-12-22T17:45:21.744895+00:00",
-      "long_summary": "Meta has introduced the Muse Network, enabling its Muse AI agent to communicate directly with the agents of other users. This feature is intended to facilitate tasks such as coordinating schedules and planning trips. Additionally, a secondary model has been implemented to oversee all outgoing messages, ensuring that any information shared does not breach privacy permissions. This development highlights the growing interconnectedness of AI agents and underscores the importance of governance policies in maintaining user privacy. Understanding these advancements is crucial for the community as they adapt to the evolving landscape of AI interactions.",
+      "summary": "ECB banking supervisor Anneli Tuominen wants a dedicated EU agency to tackle systemic cyberattacks, but her proposal has drawn little support so far. Banks reported twice as many cyber incidents in 2026, bringing the total to 90.",
+      "implication": "Prioritize provenance checks and misinformation/abuse response protocols.",
+      "published_at": "Tue, 22 Dec 2026 19:33:21 +0000",
+      "first_seen_at": "2026-12-23T17:39:27.452300+00:00",
+      "long_summary": "ECB banking supervisor Anneli Tuominen has called for the establishment of a dedicated EU agency to address systemic cyberattacks, though her proposal has not gained significant backing. In 2026, banks reported a troubling increase in cyber incidents, which doubled to a total of 90. This rise highlights the escalating cybersecurity challenges faced by financial institutions in Europe. Understanding these dynamics is crucial for our community as it illustrates the growing importance of robust cybersecurity measures in the increasingly digital landscape influenced by AI technologies.",
       "summary_provenance": {
         "model": "openai/gpt-4o-mini",
-        "generated": "2026-12-22",
+        "generated": "2026-12-23",
         "kind": "machine-generated"
       }
     },
     {
-      "title": "What Formal and Natural-Language Representations of Mathematics Share: A Lean-Verified Analysis through the Lens of the Platonic Representation Hypothesis",
-      "source": "arXiv cs.LG",
-      "url": "https://arxiv.org/abs/2612.31683",
+      "title": "How Brex is testing Daybreak to speed up security reviews",
+      "source": "OpenAI Blog",
+      "url": "https://openai.com/business/customer-stories/brex-daybreak-security-reviews",
       "relevance": 1,
       "tags": [],
-      "summary": "If two theorems have similar representations in Lean, do their English descriptions also have similar representations? This study examines how far this agreement depends on the names of mathematical constants and on the logical structure of the statements.",
+      "summary": "Brex is testing Daybreak in application security. Its Head of Trust shares what engineers learned about prioritizing alerts during early reviews.",
       "implication": "Track for context; no immediate governance action required.",
-      "published_at": "Tue, 22 Dec 2026 00:00:00 -0500",
-      "first_seen_at": "2026-12-22T17:45:20.676618+00:00",
-      "long_summary": "This study investigates the correlation between formal representations of theorems in Lean, a proof verification system, and their natural-language English descriptions. It specifically looks at whether similarities in the representations of theorems in Lean are paralleled in their English descriptions. The analysis focuses on two key aspects: the influence of names of mathematical constants and the logical structure of the statements on this agreement. This exploration into the relationship between formal mathematics and its natural language counterparts is essential as it sheds light on how different representations can affect understanding and communication within the mathematical community, highlighting the importance of clear and precise language in AI and mathematical discourse.",
+      "published_at": "Wed, 16 Dec 2026 00:00:00 GMT",
+      "first_seen_at": "2026-12-23T17:39:25.504327+00:00",
+      "long_summary": "Brex is currently testing a tool called Daybreak for application security, focusing on improving the speed of security reviews. The Head of Trust at Brex shared insights gained by engineers regarding the prioritization of alerts during the initial review process. This testing is part of Brex's efforts to streamline security measures effectively. Understanding Brex's approach to integrating tools like Daybreak highlights the importance of prioritization in security reviews, which is crucial for organizations looking to enhance their security protocols rapidly in an evolving technological landscape. This is relevant for our community to comprehend, as it showcases innovative practices in AI applications that can influence and shape security processes.",
       "summary_provenance": {
         "model": "openai/gpt-4o-mini",
-        "generated": "2026-12-22",
+        "generated": "2026-12-23",
         "kind": "machine-generated"
       }
     },
     {
-      "title": "Planning with Value-Aware Learned Goals for Hierarchical Reinforcement Learning",
-      "source": "arXiv cs.LG",
-      "url": "https://arxiv.org/abs/2612.31641",
+      "title": "Global post-election report",
+      "source": "OpenAI Blog",
+      "url": "https://openai.com/index/global-post-election-report",
       "relevance": 1,
       "tags": [
-        "capability_jump",
-        "governance_policy"
+        "misuse_security"
       ],
-      "summary": "Hierarchical reinforcement learning (HRL) decomposes long-horizon decision making across temporal scales, with a high-level policy periodically specifying goals and a low-level controller realizing them through primitive actions. Departing from the conventional use of learned goal-conditioned policies for low-level control, we introduce Value-Aware Latent-Space Planning (VALP), a novel low-level policy-free framework that combines reinforcement learning for strategic decision making with world model-based planning for closed-loop control.",
-      "implication": "Reassess role boundaries and human override for community deployments. Update constitutional clauses and compliance mappings for community operators.",
-      "published_at": "Tue, 22 Dec 2026 00:00:00 -0500",
-      "first_seen_at": "2026-12-22T17:45:20.662659+00:00",
-      "long_summary": "Hierarchical reinforcement learning (HRL) involves breaking down complex decision-making tasks into manageable segments, where a higher-level policy defines goals and a lower-level controller executes actions to achieve them. A new approach, Value-Aware Latent-Space Planning (VALP), is introduced as an alternative to traditional methods that rely on learned goal-conditioned policies for low-level control. VALP presents a framework that is policy-free at the low level, integrating reinforcement learning with world model-based planning to facilitate closed-loop control in strategic decision making. This innovation in HRL could enhance how AI systems plan and execute tasks over extended periods, making it relevant for community discussions on AI's evolving capabilities and governance.",
+      "summary": "OpenAI reviews how ChatGPT helped voters find reliable information in 2026. The report covers efforts to curb AI misuse and protect election systems.",
+      "implication": "Prioritize provenance checks and misinformation/abuse response protocols.",
+      "published_at": "Thu, 17 Dec 2026 17:00:00 GMT",
+      "first_seen_at": "2026-12-23T17:39:25.494314+00:00",
+      "long_summary": "OpenAI's report discusses how ChatGPT assisted voters in finding reliable information during the 2026 elections. It highlights the organization's efforts to prevent AI misuse and ensure the security of election systems. This matters for a community keeping up with AI as it underscores the importance of responsible AI deployment in critical civic processes.",
       "summary_provenance": {
         "model": "openai/gpt-4o-mini",
-        "generated": "2026-12-22",
+        "generated": "2026-12-23",
         "kind": "machine-generated"
       }
     },
     {
-      "title": "Two-Matrix Transformation: Post-Training Quantization for Dual-Valued Networks",
-      "source": "arXiv cs.LG",
-      "url": "https://arxiv.org/abs/2612.31600",
-      "relevance": 1,
-      "tags": [
-        "governance_policy"
-      ],
-      "summary": "Post-training quantization is widely used to compress large neural networks, and rotation-based methods such as QuaRot, SpinQuant, and FlatQuant are effective for real-valued transformer models. Dual-valued (hypercomplex) networks use dual-number arithmetic for parameter efficiency, but they raise two PTQ questions that are absent in real-valued models: how to define a FlatQuant-style transformation in dual algebra, and how to quantize the coupled real and dual branches.",
-      "implication": "Update constitutional clauses and compliance mappings for community operators.",
-      "published_at": "Tue, 22 Dec 2026 00:00:00 -0500",
-      "first_seen_at": "2026-12-22T17:45:20.660376+00:00",
-      "long_summary": "Post-training quantization (PTQ) is an important technique for compressing large neural networks, with various methods like QuaRot and FlatQuant effectively applied to real-valued transformer models. However, for dual-valued (hypercomplex) networks that utilize dual-number arithmetic for enhanced parameter efficiency, there are two unique challenges that arise in PTQ that do not occur with real-valued models. Specifically, these challenges involve defining a FlatQuant-style transformation within dual algebra and determining how to quantize the interconnected real and dual branches of the network. This exploration is critical for advancing the efficiency and performance of neural networks in artificial intelligence, which is essential for the community to stay ahead in integrating advanced methodologies.",
-      "summary_provenance": {
-        "model": "openai/gpt-4o-mini",
-        "generated": "2026-12-22",
-        "kind": "machine-generated"
-      }
-    },
-    {
-      "title": "The Causal Geometry of Intelligence",
-      "source": "arXiv cs.LG",
-      "url": "https://arxiv.org/abs/2612.31566",
-      "relevance": 1,
-      "tags": [
-        "governance_policy"
-      ],
-      "summary": "Intelligence is a remarkable physical phenomenon: one part of the universe can acquire a representation of another and use it to anticipate and influence events beyond its immediate experience. We derive fundamental laws governing the nature, capabilities and evolution of intelligence from the causal structure of reality and the physical means available to it.",
-      "implication": "Update constitutional clauses and compliance mappings for community operators.",
-      "published_at": "Tue, 22 Dec 2026 00:00:00 -0500",
-      "first_seen_at": "2026-12-22T17:45:20.651485+00:00",
-      "long_summary": "The paper discusses intelligence as a unique physical phenomenon that allows an entity to understand and influence events outside its direct experience. It aims to establish fundamental laws related to the nature, abilities, and progression of intelligence, derived from the causal structures inherent in reality and the physical means at its disposal. This exploration into the mechanics of intelligence can deepen our understanding of how entities interact with and shape their environments. This matters for a community keeping up with AI, as understanding the foundational principles of intelligence can inform the governance and development of AI technologies.",
-      "summary_provenance": {
-        "model": "openai/gpt-4o-mini",
-        "generated": "2026-12-22",
-        "kind": "machine-generated"
-      }
-    },
-    {
-      "title": "A Frequentist Analysis of Convergence and Regret in Local Bayesian Optimization",
-      "source": "arXiv cs.LG",
-      "url": "https://arxiv.org/abs/2612.31563",
+      "title": "An update on OpenAI’s approach to safety cases",
+      "source": "OpenAI Blog",
+      "url": "https://openai.com/index/openai-safety-cases-update",
       "relevance": 1,
       "tags": [],
-      "summary": "Local Bayesian optimization aims to improve an existing design with few noisy function evaluations. Gradient-information Bayesian optimization (GIBO) uses Bayesian experimental design to estimate the gradient at each of its iterates.",
+      "summary": "OpenAI uses safety cases to decide when to start or pause a training run. We explain how teams assess alignment, containment, and monitoring.",
       "implication": "Track for context; no immediate governance action required.",
-      "published_at": "Tue, 22 Dec 2026 00:00:00 -0500",
-      "first_seen_at": "2026-12-22T17:45:20.648760+00:00",
-      "long_summary": "Local Bayesian optimization focuses on enhancing a design through limited evaluations of a noisy function. Gradient-information Bayesian optimization (GIBO) specifically employs Bayesian experimental design to estimate the gradient at each iteration. This method allows for more informed decisions during the optimization process, ultimately aiming to achieve better performance with fewer resource-intensive evaluations. Understanding these approaches is essential for those in the community, as they represent key advancements in optimizing complex systems effectively using artificial intelligence techniques.",
+      "published_at": "Tue, 22 Dec 2026 12:00:00 GMT",
+      "first_seen_at": "2026-12-23T17:39:25.464537+00:00",
+      "long_summary": "OpenAI employs safety cases to determine when to initiate or halt a training process. The approach involves assessments by teams that focus on alignment, containment, and monitoring, ensuring that the development of AI systems adheres to safety protocols. This process is crucial for maintaining control and oversight during AI training, reflecting a commitment to responsible AI development practices. Understanding OpenAI's safety case methodology is important for the community as it highlights the significance of structured safety frameworks in the evolving landscape of AI technologies.",
       "summary_provenance": {
         "model": "openai/gpt-4o-mini",
-        "generated": "2026-12-22",
+        "generated": "2026-12-23",
         "kind": "machine-generated"
       }
     },
     {
-      "title": "NG-LoRA: Closed-Form Natural-Gradient Low-Rank Adaptation for Large Language Models",
-      "source": "arXiv cs.LG",
-      "url": "https://arxiv.org/abs/2612.31559",
-      "relevance": 1,
-      "tags": [],
-      "summary": "Low-rank adaptation (LoRA) and its variants have become the dominant paradigm for parameter-efficient fine-tuning (PEFT) of large language models. Existing data-aware initialization methods typically rely on a single signal--the pretrained weights, activation covariance, or gradient--when choosing the starting point for adapter optimization.",
-      "implication": "Track for context; no immediate governance action required.",
-      "published_at": "Tue, 22 Dec 2026 00:00:00 -0500",
-      "first_seen_at": "2026-12-22T17:45:20.644644+00:00",
-      "long_summary": "NG-LoRA introduces a closed-form approach to Natural-Gradient Low-Rank Adaptation (LoRA) for large language models, emphasizing parameter-efficient fine-tuning (PEFT). The study highlights that current data-aware initialization methods often depend on a singular signal, such as pretrained weights or activation covariance, when determining the starting point for optimizing adapters. This indicates a possible gap in existing methodologies that could be addressed for more effective utilization in fine-tuning models. Understanding these advancements is crucial for the community to stay abreast of efficient techniques that enhance the performance and adaptability of large language models.",
-      "summary_provenance": {
-        "model": "openai/gpt-4o-mini",
-        "generated": "2026-12-22",
-        "kind": "machine-generated"
-      }
-    },
-    {
-      "title": "What to Protect, and How: A Unified View of Subspace Protection in Parameter-Efficient Adaptation of Language Models",
-      "source": "arXiv cs.LG",
-      "url": "https://arxiv.org/abs/2612.31557",
-      "relevance": 1,
-      "tags": [
-        "governance_policy"
-      ],
-      "summary": "Three research communities fight the same problem with the same tool. Continual-learning methods keep a language model from forgetting earlier tasks by constraining its updates to directions that earlier tasks do not use.",
-      "implication": "Update constitutional clauses and compliance mappings for community operators.",
-      "published_at": "Tue, 22 Dec 2026 00:00:00 -0500",
-      "first_seen_at": "2026-12-22T17:45:20.642667+00:00",
-      "long_summary": "Three research communities are addressing the challenge of how to manage the continual learning of language models using similar strategies. They employ methods that help prevent these models from forgetting previously learned tasks by restricting updates to areas of the model's parameter space that do not interfere with the knowledge acquired from earlier tasks. This approach is referred to as subspace protection, providing a unified view on the issue at hand. Understanding how to effectively implement these continual-learning methods is important for the development and governance of AI, as it ensures that these models remain versatile while retaining valuable learned information. This matters for a community keeping up with AI as it highlights the ongoing collaboration across fields to improve AI functionality and reliability.",
-      "summary_provenance": {
-        "model": "openai/gpt-4o-mini",
-        "generated": "2026-12-22",
-        "kind": "machine-generated"
-      }
-    },
-    {
-      "title": "Text-Guided Protein Region Retrieval and Grounding via Residue-Level Matching",
-      "source": "arXiv cs.LG",
-      "url": "https://arxiv.org/abs/2612.31546",
-      "relevance": 1,
-      "tags": [],
-      "summary": "Searching proteins by functional description raises two questions: which proteins carry the function, and where it resides. Such functions often map to a small recurring domain or motif, yet existing text-protein retrieval models score whole proteins without linking text to residues.",
-      "implication": "Track for context; no immediate governance action required.",
-      "published_at": "Tue, 22 Dec 2026 00:00:00 -0500",
-      "first_seen_at": "2026-12-22T17:45:20.640441+00:00",
-      "long_summary": "This research addresses the challenge of retrieving proteins based on functional descriptions, focusing on identifying which proteins possess certain functions and pinpointing where these functions are located within the proteins. The study highlights that many functions correspond to specific recurring domains or motifs in proteins. However, current text-protein retrieval models tend to evaluate and score entire proteins without making connections between the textual descriptions and individual amino acid residues. This distinction is crucial for enhancing the precision of protein retrieval methods, fostering a deeper understanding of protein functionalities. Understanding these developments in protein retrieval is vital for a community engaged in AI, as it reflects the advancing integration of AI in biological research, potentially accelerating discoveries in biotechnology and medicine.",
-      "summary_provenance": {
-        "model": "openai/gpt-4o-mini",
-        "generated": "2026-12-22",
-        "kind": "machine-generated"
-      }
-    },
-    {
-      "title": "Reinforcement Learning for AI Agents with Frozen LLMs",
-      "source": "arXiv cs.AI",
-      "url": "https://arxiv.org/abs/2612.31743",
-      "relevance": 1,
+      "title": "Untitled",
+      "source": "Emily M. Bender (Bluesky)",
+      "url": "https://bsky.app/profile/emilymbender.bsky.social/post/3n55pazm2lk2u",
+      "relevance": 0,
       "tags": [
         "capability_jump"
       ],
-      "summary": "The growing use of large language model (LLM) based agents in practical applications has created a need for optimization methods that improve performance without expensive finetuning or access to model weights. Although reinforcement learning from human feedback (RLHF) has been effective for preference alignment, it typically requires substantial compute, high cost, and internal weight access, making it difficult to apply when models are accessed through closed-source APIs or under resource constraints.",
+      "summary": "Got a query from a journo at an extremely non-reputable outlet this evening to comment on the latest nonsense out of OpenAI (\"agents\" organize group wedding, write \"poetry\" and use it to train a \"daughter\"). 🙄🙄🙄 >>",
       "implication": "Reassess role boundaries and human override for community deployments.",
-      "published_at": "Tue, 22 Dec 2026 00:00:00 -0500",
-      "first_seen_at": "2026-12-22T17:45:20.467407+00:00",
-      "long_summary": "The increasing adoption of large language model (LLM) agents in real-world applications highlights the necessity for optimization techniques that enhance performance without necessitating costly finetuning or access to model weights. While reinforcement learning from human feedback (RLHF) has proven effective in aligning preferences, it often entails significant computational requirements, high expenses, and the need for access to internal model weights. This poses challenges for implementation, particularly when models are utilized through closed-source APIs or when resources are constrained. \n\nUnderstanding these developments is crucial for the community to navigate the complexities surrounding AI applications and the potential limitations posed by closed-source models.",
+      "published_at": "21 Dec 2026 04:29 +0000",
+      "first_seen_at": "2026-12-23T17:39:38.189781+00:00",
+      "long_summary": "A journalist from a less credible outlet reached out to Emily M. Bender seeking commentary on recent claims from OpenAI regarding AI \"agents\" participating in activities like organizing weddings and composing poetry, which are then allegedly used to train a \"daughter\" AI system. Bender's response indicates skepticism towards these claims, reflecting her view of them as absurd. This matters for a community keeping up with AI as it highlights the potential misinformation and overzealous narratives that can emerge surrounding AI developments, emphasizing the need for critical evaluation of such claims.",
       "summary_provenance": {
         "model": "openai/gpt-4o-mini",
-        "generated": "2026-12-22",
+        "generated": "2026-12-23",
+        "kind": "machine-generated"
+      }
+    },
+    {
+      "title": "Untitled",
+      "source": "Emily M. Bender (Bluesky)",
+      "url": "https://bsky.app/profile/emilymbender.bsky.social/post/3n54v47bvjc2t",
+      "relevance": 0,
+      "tags": [],
+      "summary": "One thing about doing public scholarship combatting AI hype is that on the one hand, it feels like we have to keep repeating the same message over and over again in the face of the tech companies continually marketing the same bogus ideas as \"the next new thing\". A 🧵, for your entertainment: >>",
+      "implication": "Track for context; no immediate governance action required.",
+      "published_at": "20 Dec 2026 20:41 +0000",
+      "first_seen_at": "2026-12-23T17:39:38.187383+00:00",
+      "long_summary": "Engaging in public scholarship to counteract AI hype can be monotonous, as it often requires reiterating the same critiques against misleading narratives promoted by tech companies. These companies persist in marketing unrealistic promises labeled as \"the next new thing,\" necessitating continuous reminders of the underlying issues. This situation emphasizes the need for vigilance and critical assessment in discussions around AI developments. Keeping informed about these trends is crucial for our community as it fosters a more realistic understanding of AI's capabilities and limitations, enabling informed dialogue and decision-making.",
+      "summary_provenance": {
+        "model": "openai/gpt-4o-mini",
+        "generated": "2026-12-23",
+        "kind": "machine-generated"
+      }
+    },
+    {
+      "title": "Untitled",
+      "source": "Emily M. Bender (Bluesky)",
+      "url": "https://bsky.app/profile/emilymbender.bsky.social/post/3n56tbng2yskx",
+      "relevance": 0,
+      "tags": [],
+      "summary": "Guy who continuously posts bad takes about \"AI\" on bsky and gets dunked on for it now posting \"This site's anti-AI discourse is deeply anti-intellectual, reactionary, and ignorant.\" Did you look in a mirror, dude?",
+      "implication": "Track for context; no immediate governance action required.",
+      "published_at": "21 Dec 2026 15:14 +0000",
+      "first_seen_at": "2026-12-23T17:39:38.185517+00:00",
+      "long_summary": "A user on the social platform Bluesky, known for sharing unpopular opinions on AI, has recently criticized the site's discussions about AI, describing them as anti-intellectual and reactionary. The comment was met with backlash, implying that the user's stance reflects a lack of self-awareness. This interaction highlights the ongoing debate surrounding AI discourse and the division of opinions within online communities. Understanding such dynamics is important for those involved in AI discussions, as it underscores the diverse perspectives and the potential for productive dialogue or conflict in debates about technology.",
+      "summary_provenance": {
+        "model": "openai/gpt-4o-mini",
+        "generated": "2026-12-23",
+        "kind": "machine-generated"
+      }
+    },
+    {
+      "title": "Untitled",
+      "source": "Emily M. Bender (Bluesky)",
+      "url": "https://bsky.app/profile/emilymbender.bsky.social/post/3n56zzbgtys22",
+      "relevance": 0,
+      "tags": [
+        "capability_jump"
+      ],
+      "summary": "Indeed, journalists all around the world are reporting on this breathlessly today, including this article from Germany that quotes my thread ... and say I'm criticizing the OpenAI employee.",
+      "implication": "Reassess role boundaries and human override for community deployments.",
+      "published_at": "21 Dec 2026 17:14 +0000",
+      "first_seen_at": "2026-12-23T17:39:38.183610+00:00",
+      "long_summary": "Journalists globally are reporting on a topic today, including a piece from Germany that references a thread from Emily M. Bender. This article suggests that she is criticizing an OpenAI employee. This development highlights the ongoing dialogue and scrutiny surrounding AI companies and their employees, making it crucial for the community to stay informed about varied perspectives and discussions in AI.",
+      "summary_provenance": {
+        "model": "openai/gpt-4o-mini",
+        "generated": "2026-12-23",
+        "kind": "machine-generated"
+      }
+    },
+    {
+      "title": "Untitled",
+      "source": "Emily M. Bender (Bluesky)",
+      "url": "https://bsky.app/profile/emilymbender.bsky.social/post/3n57bv5omi22h",
+      "relevance": 0,
+      "tags": [],
+      "summary": "Chat, is it a bad thing when your* rep refers to \"regulatory capture conspiracy theorists\" while also following for the regulatory capture bait? (*Not my rep, but she's also a little too welcoming to these stories from what I've seen.)",
+      "implication": "Track for context; no immediate governance action required.",
+      "published_at": "21 Dec 2026 19:35 +0000",
+      "first_seen_at": "2026-12-23T17:39:38.181197+00:00",
+      "long_summary": "The text raises a concern about a representative who refers to \"regulatory capture conspiracy theorists\" while simultaneously engaging with narratives that seem to support those conspiracy theories. The author notes that while the representative does not directly reflect their views, there is apprehension about the increasing acceptance of such theories in political discourse. This prompts a reflection on the implications of political representatives navigating complex regulatory discussions, especially when they may seem to validate fringe perspectives. This matters for a community keeping up with AI as it highlights the importance of critical engagement with how public figures discuss technology regulations, which can greatly influence public perception and policy direction.",
+      "summary_provenance": {
+        "model": "openai/gpt-4o-mini",
+        "generated": "2026-12-23",
+        "kind": "machine-generated"
+      }
+    },
+    {
+      "title": "Untitled",
+      "source": "Emily M. Bender (Bluesky)",
+      "url": "https://bsky.app/profile/emilymbender.bsky.social/post/3n57lgw67vs2z",
+      "relevance": 0,
+      "tags": [],
+      "summary": "Reader, they didn't. [contains quote post or other embedded content]",
+      "implication": "Track for context; no immediate governance action required.",
+      "published_at": "21 Dec 2026 22:26 +0000",
+      "first_seen_at": "2026-12-23T17:39:38.179350+00:00",
+      "long_summary": "The provided source text is very brief and doesn't contain substantive information regarding AI developments or specific topics. As such, it is challenging to extract a focused summary. It appears to reference a response or conclusion related to an unspecified subject but lacks detail or context. For a community keeping up with AI, this highlights the importance of seeking out comprehensive sources to inform an understanding of ongoing developments.",
+      "summary_provenance": {
+        "model": "openai/gpt-4o-mini",
+        "generated": "2026-12-23",
         "kind": "machine-generated"
       }
     }

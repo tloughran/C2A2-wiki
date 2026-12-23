@@ -1,0 +1,193 @@
+{
+  "seed": false,
+  "generated": "2026-12-23",
+  "generated_at": "2026-12-23T17:39:38Z",
+  "window": "weekly",
+  "metrics": {
+    "sources_reached": 19,
+    "items_checked": 123,
+    "high_relevance": 0,
+    "primary_themes": "Misuse Security + Capability Jump"
+  },
+  "signals": [
+    {
+      "title": "European banks are getting hit with twice as many cyber incidents in 2026, ECB reports",
+      "source": "The Decoder",
+      "url": "https://the-decoder.com/european-banks-are-getting-hit-with-twice-as-many-cyber-incidents-in-2026-ecb-reports/",
+      "relevance": 1,
+      "tags": [
+        "misuse_security"
+      ],
+      "summary": "ECB banking supervisor Anneli Tuominen wants a dedicated EU agency to tackle systemic cyberattacks, but her proposal has drawn little support so far. Banks reported twice as many cyber incidents in 2026, bringing the total to 90.",
+      "implication": "Prioritize provenance checks and misinformation/abuse response protocols.",
+      "published_at": "Tue, 22 Dec 2026 19:33:21 +0000",
+      "first_seen_at": "2026-12-23T17:39:27.452300+00:00",
+      "long_summary": "ECB banking supervisor Anneli Tuominen has called for the establishment of a dedicated EU agency to address systemic cyberattacks, though her proposal has not gained significant backing. In 2026, banks reported a troubling increase in cyber incidents, which doubled to a total of 90. This rise highlights the escalating cybersecurity challenges faced by financial institutions in Europe. Understanding these dynamics is crucial for our community as it illustrates the growing importance of robust cybersecurity measures in the increasingly digital landscape influenced by AI technologies.",
+      "summary_provenance": {
+        "model": "openai/gpt-4o-mini",
+        "generated": "2026-12-23",
+        "kind": "machine-generated"
+      }
+    },
+    {
+      "title": "How Brex is testing Daybreak to speed up security reviews",
+      "source": "OpenAI Blog",
+      "url": "https://openai.com/business/customer-stories/brex-daybreak-security-reviews",
+      "relevance": 1,
+      "tags": [],
+      "summary": "Brex is testing Daybreak in application security. Its Head of Trust shares what engineers learned about prioritizing alerts during early reviews.",
+      "implication": "Track for context; no immediate governance action required.",
+      "published_at": "Wed, 16 Dec 2026 00:00:00 GMT",
+      "first_seen_at": "2026-12-23T17:39:25.504327+00:00",
+      "long_summary": "Brex is currently testing a tool called Daybreak for application security, focusing on improving the speed of security reviews. The Head of Trust at Brex shared insights gained by engineers regarding the prioritization of alerts during the initial review process. This testing is part of Brex's efforts to streamline security measures effectively. Understanding Brex's approach to integrating tools like Daybreak highlights the importance of prioritization in security reviews, which is crucial for organizations looking to enhance their security protocols rapidly in an evolving technological landscape. This is relevant for our community to comprehend, as it showcases innovative practices in AI applications that can influence and shape security processes.",
+      "summary_provenance": {
+        "model": "openai/gpt-4o-mini",
+        "generated": "2026-12-23",
+        "kind": "machine-generated"
+      }
+    },
+    {
+      "title": "Global post-election report",
+      "source": "OpenAI Blog",
+      "url": "https://openai.com/index/global-post-election-report",
+      "relevance": 1,
+      "tags": [
+        "misuse_security"
+      ],
+      "summary": "OpenAI reviews how ChatGPT helped voters find reliable information in 2026. The report covers efforts to curb AI misuse and protect election systems.",
+      "implication": "Prioritize provenance checks and misinformation/abuse response protocols.",
+      "published_at": "Thu, 17 Dec 2026 17:00:00 GMT",
+      "first_seen_at": "2026-12-23T17:39:25.494314+00:00",
+      "long_summary": "OpenAI's report discusses how ChatGPT assisted voters in finding reliable information during the 2026 elections. It highlights the organization's efforts to prevent AI misuse and ensure the security of election systems. This matters for a community keeping up with AI as it underscores the importance of responsible AI deployment in critical civic processes.",
+      "summary_provenance": {
+        "model": "openai/gpt-4o-mini",
+        "generated": "2026-12-23",
+        "kind": "machine-generated"
+      }
+    },
+    {
+      "title": "An update on OpenAI’s approach to safety cases",
+      "source": "OpenAI Blog",
+      "url": "https://openai.com/index/openai-safety-cases-update",
+      "relevance": 1,
+      "tags": [],
+      "summary": "OpenAI uses safety cases to decide when to start or pause a training run. We explain how teams assess alignment, containment, and monitoring.",
+      "implication": "Track for context; no immediate governance action required.",
+      "published_at": "Tue, 22 Dec 2026 12:00:00 GMT",
+      "first_seen_at": "2026-12-23T17:39:25.464537+00:00",
+      "long_summary": "OpenAI employs safety cases to determine when to initiate or halt a training process. The approach involves assessments by teams that focus on alignment, containment, and monitoring, ensuring that the development of AI systems adheres to safety protocols. This process is crucial for maintaining control and oversight during AI training, reflecting a commitment to responsible AI development practices. Understanding OpenAI's safety case methodology is important for the community as it highlights the significance of structured safety frameworks in the evolving landscape of AI technologies.",
+      "summary_provenance": {
+        "model": "openai/gpt-4o-mini",
+        "generated": "2026-12-23",
+        "kind": "machine-generated"
+      }
+    },
+    {
+      "title": "Untitled",
+      "source": "Emily M. Bender (Bluesky)",
+      "url": "https://bsky.app/profile/emilymbender.bsky.social/post/3n55pazm2lk2u",
+      "relevance": 0,
+      "tags": [
+        "capability_jump"
+      ],
+      "summary": "Got a query from a journo at an extremely non-reputable outlet this evening to comment on the latest nonsense out of OpenAI (\"agents\" organize group wedding, write \"poetry\" and use it to train a \"daughter\"). 🙄🙄🙄 >>",
+      "implication": "Reassess role boundaries and human override for community deployments.",
+      "published_at": "21 Dec 2026 04:29 +0000",
+      "first_seen_at": "2026-12-23T17:39:38.189781+00:00",
+      "long_summary": "A journalist from a less credible outlet reached out to Emily M. Bender seeking commentary on recent claims from OpenAI regarding AI \"agents\" participating in activities like organizing weddings and composing poetry, which are then allegedly used to train a \"daughter\" AI system. Bender's response indicates skepticism towards these claims, reflecting her view of them as absurd. This matters for a community keeping up with AI as it highlights the potential misinformation and overzealous narratives that can emerge surrounding AI developments, emphasizing the need for critical evaluation of such claims.",
+      "summary_provenance": {
+        "model": "openai/gpt-4o-mini",
+        "generated": "2026-12-23",
+        "kind": "machine-generated"
+      }
+    },
+    {
+      "title": "Untitled",
+      "source": "Emily M. Bender (Bluesky)",
+      "url": "https://bsky.app/profile/emilymbender.bsky.social/post/3n54v47bvjc2t",
+      "relevance": 0,
+      "tags": [],
+      "summary": "One thing about doing public scholarship combatting AI hype is that on the one hand, it feels like we have to keep repeating the same message over and over again in the face of the tech companies continually marketing the same bogus ideas as \"the next new thing\". A 🧵, for your entertainment: >>",
+      "implication": "Track for context; no immediate governance action required.",
+      "published_at": "20 Dec 2026 20:41 +0000",
+      "first_seen_at": "2026-12-23T17:39:38.187383+00:00",
+      "long_summary": "Engaging in public scholarship to counteract AI hype can be monotonous, as it often requires reiterating the same critiques against misleading narratives promoted by tech companies. These companies persist in marketing unrealistic promises labeled as \"the next new thing,\" necessitating continuous reminders of the underlying issues. This situation emphasizes the need for vigilance and critical assessment in discussions around AI developments. Keeping informed about these trends is crucial for our community as it fosters a more realistic understanding of AI's capabilities and limitations, enabling informed dialogue and decision-making.",
+      "summary_provenance": {
+        "model": "openai/gpt-4o-mini",
+        "generated": "2026-12-23",
+        "kind": "machine-generated"
+      }
+    },
+    {
+      "title": "Untitled",
+      "source": "Emily M. Bender (Bluesky)",
+      "url": "https://bsky.app/profile/emilymbender.bsky.social/post/3n56tbng2yskx",
+      "relevance": 0,
+      "tags": [],
+      "summary": "Guy who continuously posts bad takes about \"AI\" on bsky and gets dunked on for it now posting \"This site's anti-AI discourse is deeply anti-intellectual, reactionary, and ignorant.\" Did you look in a mirror, dude?",
+      "implication": "Track for context; no immediate governance action required.",
+      "published_at": "21 Dec 2026 15:14 +0000",
+      "first_seen_at": "2026-12-23T17:39:38.185517+00:00",
+      "long_summary": "A user on the social platform Bluesky, known for sharing unpopular opinions on AI, has recently criticized the site's discussions about AI, describing them as anti-intellectual and reactionary. The comment was met with backlash, implying that the user's stance reflects a lack of self-awareness. This interaction highlights the ongoing debate surrounding AI discourse and the division of opinions within online communities. Understanding such dynamics is important for those involved in AI discussions, as it underscores the diverse perspectives and the potential for productive dialogue or conflict in debates about technology.",
+      "summary_provenance": {
+        "model": "openai/gpt-4o-mini",
+        "generated": "2026-12-23",
+        "kind": "machine-generated"
+      }
+    },
+    {
+      "title": "Untitled",
+      "source": "Emily M. Bender (Bluesky)",
+      "url": "https://bsky.app/profile/emilymbender.bsky.social/post/3n56zzbgtys22",
+      "relevance": 0,
+      "tags": [
+        "capability_jump"
+      ],
+      "summary": "Indeed, journalists all around the world are reporting on this breathlessly today, including this article from Germany that quotes my thread ... and say I'm criticizing the OpenAI employee.",
+      "implication": "Reassess role boundaries and human override for community deployments.",
+      "published_at": "21 Dec 2026 17:14 +0000",
+      "first_seen_at": "2026-12-23T17:39:38.183610+00:00",
+      "long_summary": "Journalists globally are reporting on a topic today, including a piece from Germany that references a thread from Emily M. Bender. This article suggests that she is criticizing an OpenAI employee. This development highlights the ongoing dialogue and scrutiny surrounding AI companies and their employees, making it crucial for the community to stay informed about varied perspectives and discussions in AI.",
+      "summary_provenance": {
+        "model": "openai/gpt-4o-mini",
+        "generated": "2026-12-23",
+        "kind": "machine-generated"
+      }
+    },
+    {
+      "title": "Untitled",
+      "source": "Emily M. Bender (Bluesky)",
+      "url": "https://bsky.app/profile/emilymbender.bsky.social/post/3n57bv5omi22h",
+      "relevance": 0,
+      "tags": [],
+      "summary": "Chat, is it a bad thing when your* rep refers to \"regulatory capture conspiracy theorists\" while also following for the regulatory capture bait? (*Not my rep, but she's also a little too welcoming to these stories from what I've seen.)",
+      "implication": "Track for context; no immediate governance action required.",
+      "published_at": "21 Dec 2026 19:35 +0000",
+      "first_seen_at": "2026-12-23T17:39:38.181197+00:00",
+      "long_summary": "The text raises a concern about a representative who refers to \"regulatory capture conspiracy theorists\" while simultaneously engaging with narratives that seem to support those conspiracy theories. The author notes that while the representative does not directly reflect their views, there is apprehension about the increasing acceptance of such theories in political discourse. This prompts a reflection on the implications of political representatives navigating complex regulatory discussions, especially when they may seem to validate fringe perspectives. This matters for a community keeping up with AI as it highlights the importance of critical engagement with how public figures discuss technology regulations, which can greatly influence public perception and policy direction.",
+      "summary_provenance": {
+        "model": "openai/gpt-4o-mini",
+        "generated": "2026-12-23",
+        "kind": "machine-generated"
+      }
+    },
+    {
+      "title": "Untitled",
+      "source": "Emily M. Bender (Bluesky)",
+      "url": "https://bsky.app/profile/emilymbender.bsky.social/post/3n57lgw67vs2z",
+      "relevance": 0,
+      "tags": [],
+      "summary": "Reader, they didn't. [contains quote post or other embedded content]",
+      "implication": "Track for context; no immediate governance action required.",
+      "published_at": "21 Dec 2026 22:26 +0000",
+      "first_seen_at": "2026-12-23T17:39:38.179350+00:00",
+      "long_summary": "The provided source text is very brief and doesn't contain substantive information regarding AI developments or specific topics. As such, it is challenging to extract a focused summary. It appears to reference a response or conclusion related to an unspecified subject but lacks detail or context. For a community keeping up with AI, this highlights the importance of seeking out comprehensive sources to inform an understanding of ongoing developments.",
+      "summary_provenance": {
+        "model": "openai/gpt-4o-mini",
+        "generated": "2026-12-23",
+        "kind": "machine-generated"
+      }
+    }
+  ],
+  "schema_ver": 1
+}

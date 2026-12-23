@@ -1,7 +1,20 @@
 {
-  "generated": "2026-12-22",
+  "generated": "2026-12-23",
   "count": 61,
   "snapshots": [
+    {
+      "date": "2026-12-23",
+      "time": "17:39 UTC",
+      "sort_key": "20261223173938",
+      "generated_at": "2026-12-23T17:39:38Z",
+      "file": "digest-20261223-173938.json",
+      "window": "weekly",
+      "signals": 10,
+      "items_checked": 123,
+      "sources_reached": 19,
+      "high_relevance": 0,
+      "primary_themes": "Misuse Security + Capability Jump"
+    },
     {
       "date": "2026-12-22",
       "time": "17:45 UTC",
@@ -767,19 +780,6 @@
       "items_checked": 181,
       "sources_reached": 19,
       "high_relevance": 1,
-      "primary_themes": "Capability Jump + Governance Policy"
-    },
-    {
-      "date": "2026-10-22",
-      "time": "15:43 UTC",
-      "sort_key": "20261022154315",
-      "generated_at": "2026-10-22T15:43:15Z",
-      "file": "digest-20261022-154315.json",
-      "window": "weekly",
-      "signals": 10,
-      "items_checked": 226,
-      "sources_reached": 19,
-      "high_relevance": 2,
       "primary_themes": "Capability Jump + Governance Policy"
     },
     {
