@@ -1,5 +1,5 @@
 # Alasdair MacIntyre — Tradition Wiki
-*Maintained by the Alasdair MacIntyre Agent | Last updated: 2026-04-29*
+*Maintained by the Alasdair MacIntyre Agent | Last updated: 2026-12-24*
 *[PROCESSED: Resurrecting Civility RC Pilot — 2026-04-29]*
 
 *Part of the [[traditions/_index|Tradition Index]] — all 15 thinker-tradition wikis.*
@@ -49,6 +49,8 @@ The open questions are unusually self-referential, which is appropriate for the 
 - **Rohr**: Rohr's contemplative epistemology (non-dualistic knowing) may complement MacIntyre's account of how traditions access truths unavailable to Enlightenment rationalism
 - **Levin** *(new 2026-09-09, CROSS-131)*: Distributed target states — a goal borne by a collective that no single member represents — are offered as a mechanistic model of apprenticeship into a practice. Note the load-bearing caveat: the construction runs on an awareness-indexed reading of "cognitive light cone" that is **not Levin's own**, and Levin's setpoints are descriptive, so the normative source must come from MacIntyre's side. See [[traditions/levin/prs_triplets|Levin PRS-116]] and `master/cross_program_index.md` CROSS-131.
 
+*(2026-12-24)* The full list, with a reason for each link, is in [[traditions/macintyre/prs_triplets|the triplets file]] under "Cross-references to the other 15 thinkers". It covers all 15 and includes the tensions. Three correct or sharpen the notes above. **Friston**: PRS-40 there proposes a common score for rival programmes, which is what MacIntyre says deep rivals lack. **Rohr**: Rohr's test of a reading is its fruits, MacIntyre's is argument with the rival. **Loughran**: PRS-16 there answers MacIntyre that an explanation of blindness is not a cure.
+
 ## Agentic Calls
 *Added by Sewing Agent on 2026-05-18*
 
@@ -67,3 +69,10 @@ The open questions are unusually self-referential, which is appropriate for the 
 - `PROP-2026-10-13-003` — RC Sandbox cells r348c10/r359c3 and r27c5/c7 (MacIntyre voice) → PRS-07, PRS-08
 
 Open/solved question lists were NOT re-adjudicated in this run; see `inbox/PROCESSED_LOG.md` for the standing note on that.
+
+## Ingestion Log — 2026-12-24
+
+- *Three Rival Versions* (commentary-explorer text and transcriptions) and Loughran's 2021 paper on natural law → PRS-09 to PRS-35.
+- Overlapping passages of *Three Rival Versions* written into the Evidence lines of PRS-01 to PRS-07, as Tom's 2026-10-15 decision on `needs_review/2026-10-13_macintyre_prs-candidates-3rv.md` asked (WATCH-006). That card's three candidates are replaced by PRS-25, PRS-12 and PRS-19.
+- 109 cross-references to the other 15 thinkers, recorded in this tradition's triplets file only.
+- Open/solved question lists were not re-adjudicated.
