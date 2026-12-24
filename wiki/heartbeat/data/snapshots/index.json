@@ -1,7 +1,20 @@
 {
-  "generated": "2026-12-23",
+  "generated": "2026-12-24",
   "count": 61,
   "snapshots": [
+    {
+      "date": "2026-12-24",
+      "time": "17:28 UTC",
+      "sort_key": "20261224172851",
+      "generated_at": "2026-12-24T17:28:51Z",
+      "file": "digest-20261224-172851.json",
+      "window": "weekly",
+      "signals": 10,
+      "items_checked": 156,
+      "sources_reached": 19,
+      "high_relevance": 1,
+      "primary_themes": "Governance Policy + Capability Jump"
+    },
     {
       "date": "2026-12-23",
       "time": "17:39 UTC",
@@ -768,19 +781,6 @@
       "sources_reached": 19,
       "high_relevance": 0,
       "primary_themes": "Governance Policy + Capability Jump"
-    },
-    {
-      "date": "2026-10-23",
-      "time": "15:30 UTC",
-      "sort_key": "20261023153003",
-      "generated_at": "2026-10-23T15:30:03Z",
-      "file": "digest-20261023-153003.json",
-      "window": "weekly",
-      "signals": 10,
-      "items_checked": 181,
-      "sources_reached": 19,
-      "high_relevance": 1,
-      "primary_themes": "Capability Jump + Governance Policy"
     },
     {
       "date": "2026-06-25",

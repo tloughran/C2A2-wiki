@@ -1,0 +1,189 @@
+{
+  "seed": false,
+  "generated": "2026-12-24",
+  "generated_at": "2026-12-24T17:28:51Z",
+  "window": "weekly",
+  "metrics": {
+    "sources_reached": 19,
+    "items_checked": 156,
+    "high_relevance": 1,
+    "primary_themes": "Governance Policy + Capability Jump"
+  },
+  "signals": [
+    {
+      "title": "AveViM: Multi-View Virtual Logit Matching for Out-of-Distribution Detection in Uranium Ore Concentrate Analysis",
+      "source": "arXiv cs.LG",
+      "url": "https://arxiv.org/abs/2612.38049",
+      "relevance": 2,
+      "tags": [],
+      "summary": "Deep learning classifiers can identify the processing history of uranium ore concentrates from scanning electron microscopy (SEM) images with high accuracy, but in nuclear forensics a confident prediction is only useful if the model can recognize when a sample falls outside its experience, and morphological shifts typical of nuclear materials make this detection especially difficult. We apply Virtual-logit Matching (ViM), which combines class-specific logit information with feature-space deviations from the principal subspace of in-distribution data, to models trained to identify five $\\mathrm{U}_{3}\\mathrm{O}_{8}$ precipitation routes.",
+      "implication": "High relevance to C2A2 operations; include in next leadership brief.",
+      "published_at": "Thu, 24 Dec 2026 00:00:00 -0500",
+      "first_seen_at": "2026-12-24T17:28:49.044259+00:00",
+      "long_summary": "Deep learning classifiers excel at identifying the processing history of uranium ore concentrates from scanning electron microscopy images. However, in the context of nuclear forensics, it is critical for these models to accurately detect samples that fall outside their training experience. This task is challenging due to the morphological shifts typical of nuclear materials. To address this issue, the study introduces Virtual-logit Matching (ViM), which integrates class-specific logit information with feature-space deviations from the principal subspace of in-distribution data. This approach is applied to models trained specifically to recognize five different uranium oxide precipitation routes, enhancing their capability to identify out-of-distribution samples. Understanding these advancements in detection techniques is essential for communities focused on AI, as they illustrate the technological strides necessary for enhancing safety and accuracy in critical fields like nuclear forensics.",
+      "summary_provenance": {
+        "model": "openai/gpt-4o-mini",
+        "generated": "2026-12-24",
+        "kind": "machine-generated"
+      }
+    },
+    {
+      "title": "OpenAI is pushing for a federal agency to oversee the world's most powerful AI",
+      "source": "The Decoder",
+      "url": "https://the-decoder.com/openai-is-pushing-for-a-federal-agency-to-oversee-the-worlds-most-powerful-ai/",
+      "relevance": 1,
+      "tags": [],
+      "summary": "OpenAI CEO Sam Altman is calling for a federal agency to oversee powerful AI systems and require companies to demonstrate that their models are safe. The agency would regulate only the handful of companies whose models could cause catastrophic harm.",
+      "implication": "Track for context; no immediate governance action required.",
+      "published_at": "Thu, 24 Dec 2026 09:55:58 +0000",
+      "first_seen_at": "2026-12-24T17:28:49.697834+00:00",
+      "long_summary": "OpenAI CEO Sam Altman is advocating for the establishment of a federal agency dedicated to overseeing advanced AI systems. This agency would be responsible for ensuring that companies demonstrate the safety of their AI models, focusing specifically on those few entities whose technologies could potentially lead to catastrophic consequences. This effort underscores the growing recognition of the need for regulatory frameworks as AI capabilities expand. Such initiatives are significant for communities engaged in AI, as they highlight the importance of safety and accountability in AI development.",
+      "summary_provenance": {
+        "model": "openai/gpt-4o-mini",
+        "generated": "2026-12-24",
+        "kind": "machine-generated"
+      }
+    },
+    {
+      "title": "Anthropic requires Claude grant applicants to waive claims over similar independent research",
+      "source": "The Decoder",
+      "url": "https://the-decoder.com/anthropic-requires-claude-grant-applicants-to-waive-claims-over-similar-independent-research/",
+      "relevance": 1,
+      "tags": [],
+      "summary": "Anthropic's Exploration Grant Program requires applicants to waive any claim arising from similarities with research the company pursues independently. Nothing in the terms obliges Anthropic to hold back from independent work in any field.",
+      "implication": "Track for context; no immediate governance action required.",
+      "published_at": "Thu, 24 Dec 2026 11:23:16 +0000",
+      "first_seen_at": "2026-12-24T17:28:49.695473+00:00",
+      "long_summary": "Anthropic's Exploration Grant Program mandates that applicants waive any claims related to similarities between their research and that which Anthropic conducts independently. The terms of the program do not require Anthropic to refrain from pursuing independent work in any area. This matters for the community keeping up with AI as it highlights the complexities and potential conflicts between funded research and the proprietary interests of companies in the AI space.",
+      "summary_provenance": {
+        "model": "openai/gpt-4o-mini",
+        "generated": "2026-12-24",
+        "kind": "machine-generated"
+      }
+    },
+    {
+      "title": "Self-Distillation for Multi-Objective Alignment",
+      "source": "arXiv cs.LG",
+      "url": "https://arxiv.org/abs/2612.38087",
+      "relevance": 1,
+      "tags": [],
+      "summary": "Foundation model (FM) alignment is inherently a multi-objective optimization problem that requires balancing competing goals, such as suppressing undesirable behaviors while complying with legitimate requests. Existing solutions typically optimize weighted combinations of objective-specific losses or reconcile conflicting gradients, but often require extensive hyperparameter tuning and may favor certain sub-objectives.",
+      "implication": "Track for context; no immediate governance action required.",
+      "published_at": "Thu, 24 Dec 2026 00:00:00 -0500",
+      "first_seen_at": "2026-12-24T17:28:49.057222+00:00",
+      "long_summary": "Self-distillation for multi-objective alignment addresses the complexities involved in aligning foundation models (FMs) by framing it as a multi-objective optimization challenge. This involves balancing various competing goals, like minimizing undesirable behaviors while ensuring compliance with legitimate requests. Current methods generally approach this by optimizing weighted combinations of specific loss functions or resolving conflicting gradients, which can necessitate significant hyperparameter tuning and may inadvertently prioritize certain objectives over others. The exploration of self-distillation as a technique could offer innovative strategies for more efficient and effective alignment of FMs. Understanding this development is essential for our community as it highlights the complexities of AI alignment strategies and the potential for improvements in managing competing objectives in AI behavior.",
+      "summary_provenance": {
+        "model": "openai/gpt-4o-mini",
+        "generated": "2026-12-24",
+        "kind": "machine-generated"
+      }
+    },
+    {
+      "title": "Understanding Transformer Training Dynamics via Decompilation",
+      "source": "arXiv cs.LG",
+      "url": "https://arxiv.org/abs/2612.38070",
+      "relevance": 1,
+      "tags": [],
+      "summary": "Training data interventions, such as adding new datasets or changing data mixtures, are typically judged by loss curves, which show how quickly a model improves but not what changes inside the model. Comparing circuits across training runs, architectures, and model sizes is difficult because different parts of the models can perform the same computation.",
+      "implication": "Track for context; no immediate governance action required.",
+      "published_at": "Thu, 24 Dec 2026 00:00:00 -0500",
+      "first_seen_at": "2026-12-24T17:28:49.050677+00:00",
+      "long_summary": "Training data interventions, like adding new datasets or altering data mixtures, are usually evaluated using loss curves that indicate how quickly a model improves, but these curves do not reveal internal model changes. Furthermore, comparing different circuits across various training runs, architectures, and model sizes poses a challenge, as multiple components within the models may perform equivalent computations. This highlights a gap in understanding the intricate dynamics of transformer training. For a community focused on AI, grasping these training dynamics is crucial for effectively assessing improvements and refining model performance.",
+      "summary_provenance": {
+        "model": "openai/gpt-4o-mini",
+        "generated": "2026-12-24",
+        "kind": "machine-generated"
+      }
+    },
+    {
+      "title": "Tensor Geometry of Shared Representations: Information, Realizability, and Learning",
+      "source": "arXiv cs.LG",
+      "url": "https://arxiv.org/abs/2612.37997",
+      "relevance": 1,
+      "tags": [
+        "governance_policy"
+      ],
+      "summary": "How much accuracy do tasks lose when they must use the same representation? We measure this cost by comparing the best joint prediction with what each task can achieve on its own.",
+      "implication": "Update constitutional clauses and compliance mappings for community operators.",
+      "published_at": "Thu, 24 Dec 2026 00:00:00 -0500",
+      "first_seen_at": "2026-12-24T17:28:49.040244+00:00",
+      "long_summary": "The study explores the trade-off between accuracy and the use of shared representations in certain tasks by evaluating the accuracy loss that occurs when multiple tasks rely on the same representation. The researchers assess this loss by contrasting the performance of the best joint predictions against the optimal results that each individual task could achieve independently. Understanding this balance is crucial for refining learning models that utilize shared representations, particularly in improving overall task performance in machine learning applications. This exploration holds relevance for a community focused on AI as it sheds light on the intricacies of representation learning and its implications on the efficacy of AI systems.",
+      "summary_provenance": {
+        "model": "openai/gpt-4o-mini",
+        "generated": "2026-12-24",
+        "kind": "machine-generated"
+      }
+    },
+    {
+      "title": "DreamJEPA: Scaling Observation Fidelity from Traffic Maps to Cameras",
+      "source": "arXiv cs.LG",
+      "url": "https://arxiv.org/abs/2612.37926",
+      "relevance": 1,
+      "tags": [
+        "capability_jump"
+      ],
+      "summary": "Learning a sufficient representation is a key ingredient of successful world modelling. Such a representation encodes the information that downstream tasks need and can omit detail that these tasks do not need.",
+      "implication": "Reassess role boundaries and human override for community deployments.",
+      "published_at": "Thu, 24 Dec 2026 00:00:00 -0500",
+      "first_seen_at": "2026-12-24T17:28:49.029579+00:00",
+      "long_summary": "Learning a sufficient representation is essential for effective world modeling, as it encodes necessary information for downstream tasks while excluding extraneous details. This ability facilitates better understanding and interaction with the environment, enhancing the performance of various AI applications. This matters for a community keeping up with AI because understanding representation learning can inform the development of more efficient and effective AI systems.",
+      "summary_provenance": {
+        "model": "openai/gpt-4o-mini",
+        "generated": "2026-12-24",
+        "kind": "machine-generated"
+      }
+    },
+    {
+      "title": "Order or Not: TabPFN in Mixed-Variable Bayesian Optimization for Engineering Design",
+      "source": "arXiv cs.LG",
+      "url": "https://arxiv.org/abs/2612.37870",
+      "relevance": 1,
+      "tags": [],
+      "summary": "Bayesian optimization (BO) uses surrogate models to reduce the number of expensive evaluations in engineering design. These problems combine continuous geometry with ordered catalog levels or unordered material and component choices, but the benefit of pretrained tabular surrogates in these mixed spaces remains unclear.",
+      "implication": "Track for context; no immediate governance action required.",
+      "published_at": "Thu, 24 Dec 2026 00:00:00 -0500",
+      "first_seen_at": "2026-12-24T17:28:49.021241+00:00",
+      "long_summary": "Bayesian optimization (BO) is a method that leverages surrogate models to minimize costly evaluations in engineering design. The challenge arises when dealing with mixed-variable problems that involve both continuous geometry and choices that can be categorized as either ordered, such as catalog levels, or unordered, like materials and components. The effectiveness of pretrained tabular surrogates in these mixed-variable spaces is not clearly understood, prompting further investigation into their benefits. This exploration could enhance the application of BO in complex engineering design scenarios, making it pertinent for the community to stay informed on advancements that may improve efficiency in optimizing such designs.",
+      "summary_provenance": {
+        "model": "openai/gpt-4o-mini",
+        "generated": "2026-12-24",
+        "kind": "machine-generated"
+      }
+    },
+    {
+      "title": "A Tell Is Not a Cartel: When Informative Prices Look Like Algorithmic Collusion",
+      "source": "arXiv cs.LG",
+      "url": "https://arxiv.org/abs/2612.37828",
+      "relevance": 1,
+      "tags": [],
+      "summary": "When one pricing algorithm knows more about demand than its rival, its prices can reveal what it knows. It is tempting to conclude that the algorithms coordinate by signalling: the rival's price becomes informative about demand, and profits fall when the signal is scrambled.",
+      "implication": "Track for context; no immediate governance action required.",
+      "published_at": "Thu, 24 Dec 2026 00:00:00 -0500",
+      "first_seen_at": "2026-12-24T17:28:49.018997+00:00",
+      "long_summary": "When one pricing algorithm possesses greater information about demand than its competitor, it can influence pricing in a way that suggests coordination between the algorithms. This situation can lead observers to mistakenly believe that the pricing decisions are a form of signaling, where the rival's price reflects insights about demand. As a consequence, profits may decline when this information becomes less clear or \"scrambled.\" This analysis sheds light on complex interactions between competing pricing algorithms and their potential implications for market dynamics. Understanding these mechanisms is crucial for communities engaged in AI and economics, as it highlights the sophisticated behaviors that algorithms can exhibit in response to competitive pressures.",
+      "summary_provenance": {
+        "model": "openai/gpt-4o-mini",
+        "generated": "2026-12-24",
+        "kind": "machine-generated"
+      }
+    },
+    {
+      "title": "When Decodable Grid States Fail to Compose",
+      "source": "arXiv cs.LG",
+      "url": "https://arxiv.org/abs/2612.37803",
+      "relevance": 1,
+      "tags": [],
+      "summary": "Can a model compute the right intermediate result and still fail to use it? Models often struggle to combine operations they have learned individually.",
+      "implication": "Track for context; no immediate governance action required.",
+      "published_at": "Thu, 24 Dec 2026 00:00:00 -0500",
+      "first_seen_at": "2026-12-24T17:28:49.016374+00:00",
+      "long_summary": "A recent study discusses the challenges models face in combining operations they have learned individually, even when they can compute the correct intermediate results. This highlights a critical aspect of model performance in AI, emphasizing that the ability to compute correctly does not necessarily correlate with the ability to effectively use those computations in a composite manner. Understanding these limitations is essential for improving AI systems and developing robust models that can seamlessly integrate learned operations. This matters for our community as it underscores the importance of not just teaching AI systems single tasks, but also ensuring they can work together efficiently to solve more complex problems.",
+      "summary_provenance": {
+        "model": "openai/gpt-4o-mini",
+        "generated": "2026-12-24",
+        "kind": "machine-generated"
+      }
+    }
+  ],
+  "schema_ver": 1
+}
