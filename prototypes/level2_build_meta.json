@@ -3,7 +3,7 @@
  "pairs": 105,
  "span_first": "2026-04-03",
  "span_last": "2026-12-22",
- "stale_days": 1,
+ "stale_days": 2,
  "by_source": {
   "card": 2112,
   "finding": 147,

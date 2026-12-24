@@ -77,7 +77,10 @@ carroll,PRS-125,,2026-12-12,2026-12-12,49d0950d,1,wiki/traditions/carroll/prs_tr
 carroll,PRS-126,,2026-12-12,2026-12-12,49d0950d,1,wiki/traditions/carroll/prs_triplets.md
 carroll,PRS-127,,2026-12-19,2026-12-19,2b2837ce,1,wiki/traditions/carroll/prs_triplets.md
 carroll,PRS-128,,2026-12-19,2026-12-19,2b2837ce,1,wiki/traditions/carroll/prs_triplets.md
+carroll,PRS-129,,2026-12-23,2026-12-23,65b13273,1,wiki/traditions/carroll/prs_triplets.md
 carroll,PRS-13,"P13 (PROP-2026-04-17-001) — Mindscape AMA | April 2026 — Wheeler-DeWitt, Timeless Universe, and Boltzmann Br",2026-05-11,2026-04-28,a0f86118,1,wiki/traditions/carroll/prs_triplets.md
+carroll,PRS-130,,2026-12-23,2026-12-23,65b13273,1,wiki/traditions/carroll/prs_triplets.md
+carroll,PRS-131,,2026-12-23,2026-12-23,65b13273,1,wiki/traditions/carroll/prs_triplets.md
 carroll,PRS-14,P14 (PROP-2026-04-27-005) — Heilborn Lecture Series 2026 — Sean Carroll (3 lectures): Explaining the Arrow o,2026-05-11,2026-04-28,a0f86118,1,wiki/traditions/carroll/prs_triplets.md
 carroll,PRS-15,"P15 (PROP-2026-04-27-005, 2nd candidate) — Heilborn Lecture Series 2026 — Sean Carroll (3 lectures): Explaining the Arrow o",2026-05-11,2026-04-28,a0f86118,1,wiki/traditions/carroll/prs_triplets.md
 carroll,PRS-16,,2026-06-07,2026-06-07,49059ee2,1,wiki/traditions/carroll/prs_triplets.md
@@ -354,6 +357,9 @@ hawkins,PRS-08,P8 (PROP-2026-04-08-005) — Sensorimotor learning and data effic
 hawkins,PRS-09,P9 (PROP-2026-04-08-005) — HTM implementation in silicon,2026-04-16,2026-04-08,446a5672,1,wiki/traditions/hawkins/prs_triplets.md
 hawkins,PRS-10,P10 (PROP-2026-04-09-SUPP-001) — C2A2 as a thousand-brains system,2026-04-16,2026-04-09,446a5672,1,wiki/traditions/hawkins/prs_triplets.md
 hawkins,PRS-100,,2026-12-16,2026-12-16,aeaf9cc7,1,wiki/traditions/hawkins/prs_triplets.md
+hawkins,PRS-101,,2026-12-23,2026-12-23,65b13273,1,wiki/traditions/hawkins/prs_triplets.md
+hawkins,PRS-102,,2026-12-23,2026-12-23,65b13273,1,wiki/traditions/hawkins/prs_triplets.md
+hawkins,PRS-103,,2026-12-23,2026-12-23,65b13273,1,wiki/traditions/hawkins/prs_triplets.md
 hawkins,PRS-11,P11 (PROP-2026-04-09-SUPP-001) — PRS triplets as reference frames,2026-04-16,2026-04-09,446a5672,1,wiki/traditions/hawkins/prs_triplets.md
 hawkins,PRS-12,P12 (PROP-2026-04-09-SUPP-001) — Reference frames and Hoffman's interfaces,2026-04-16,2026-04-09,446a5672,1,wiki/traditions/hawkins/prs_triplets.md
 hawkins,PRS-13,P13 (PROP-2026-04-09-SUPP-001) — Sensorimotor learning in C2A2,2026-04-16,2026-04-09,446a5672,1,wiki/traditions/hawkins/prs_triplets.md
@@ -514,6 +520,7 @@ hoffman,PRS-68,,2026-12-10,2026-12-10,d1a8d667,1,wiki/traditions/hoffman/prs_tri
 hoffman,PRS-69,,2026-12-10,2026-12-10,d1a8d667,1,wiki/traditions/hoffman/prs_triplets.md
 hoffman,PRS-70,,2026-12-16,2026-12-16,aeaf9cc7,1,wiki/traditions/hoffman/prs_triplets.md
 hoffman,PRS-71,,2026-12-16,2026-12-16,aeaf9cc7,1,wiki/traditions/hoffman/prs_triplets.md
+hoffman,PRS-72,,2026-12-23,2026-12-23,65b13273,1,wiki/traditions/hoffman/prs_triplets.md
 kastrup,PRS-01,"P1 (Text, p.407) — Hard problem of consciousness",2026-04-07,2026-04-03,134bdc53,1,wiki/traditions/kastrup/prs_triplets.md
 kastrup,PRS-02,"P2 (Text, pp.102–103) — Individual identity within monism",2026-04-07,2026-04-03,134bdc53,1,wiki/traditions/kastrup/prs_triplets.md
 kastrup,PRS-03,"P3 (Text, p.110) — Quantum anomalies under physicalism",2026-04-07,2026-04-03,134bdc53,1,wiki/traditions/kastrup/prs_triplets.md
@@ -852,6 +859,20 @@ loughran,PRS-16,,2026-10-16,2026-10-16,d39f5f14,1,wiki/traditions/loughran/prs_t
 loughran,PRS-17,,2026-10-16,2026-10-16,d39f5f14,1,wiki/traditions/loughran/prs_triplets.md
 loughran,PRS-18,,2026-10-16,2026-10-16,d39f5f14,1,wiki/traditions/loughran/prs_triplets.md
 loughran,PRS-19,,2026-10-16,2026-10-16,d39f5f14,1,wiki/traditions/loughran/prs_triplets.md
+loughran,PRS-20,,2026-12-23,2026-12-23,65b13273,1,wiki/traditions/loughran/prs_triplets.md
+loughran,PRS-21,,2026-12-23,2026-12-23,65b13273,1,wiki/traditions/loughran/prs_triplets.md
+loughran,PRS-22,,2026-12-23,2026-12-23,65b13273,1,wiki/traditions/loughran/prs_triplets.md
+loughran,PRS-23,,2026-12-23,2026-12-23,65b13273,1,wiki/traditions/loughran/prs_triplets.md
+loughran,PRS-24,,2026-12-23,2026-12-23,65b13273,1,wiki/traditions/loughran/prs_triplets.md
+loughran,PRS-25,,2026-12-23,2026-12-23,65b13273,1,wiki/traditions/loughran/prs_triplets.md
+loughran,PRS-26,,2026-12-23,2026-12-23,65b13273,1,wiki/traditions/loughran/prs_triplets.md
+loughran,PRS-27,,2026-12-23,2026-12-23,65b13273,1,wiki/traditions/loughran/prs_triplets.md
+loughran,PRS-28,,2026-12-23,2026-12-23,65b13273,1,wiki/traditions/loughran/prs_triplets.md
+loughran,PRS-29,,2026-12-23,2026-12-23,65b13273,1,wiki/traditions/loughran/prs_triplets.md
+loughran,PRS-30,,2026-12-23,2026-12-23,65b13273,1,wiki/traditions/loughran/prs_triplets.md
+loughran,PRS-31,,2026-12-23,2026-12-23,65b13273,1,wiki/traditions/loughran/prs_triplets.md
+loughran,PRS-32,,2026-12-23,2026-12-23,65b13273,1,wiki/traditions/loughran/prs_triplets.md
+loughran,PRS-33,,2026-12-23,2026-12-23,65b13273,1,wiki/traditions/loughran/prs_triplets.md
 macintyre,PRS-01,P1 — The Enlightenment failure,2026-05-11,2026-04-29,a0f86118,1,wiki/traditions/macintyre/prs_triplets.md
 macintyre,PRS-02,P2 — Incommensurability without relativism,2026-05-11,2026-04-29,a0f86118,1,wiki/traditions/macintyre/prs_triplets.md
 macintyre,PRS-03,P3 — Practice-virtue-institution,2026-05-11,2026-04-29,a0f86118,1,wiki/traditions/macintyre/prs_triplets.md

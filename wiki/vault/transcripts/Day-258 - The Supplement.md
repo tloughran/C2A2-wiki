@@ -3,7 +3,7 @@ day: 258
 video_id: unri7bkszL8
 url: https://www.youtube.com/watch?v=unri7bkszL8
 title: The Supplement
-summa_ref: Supplement, Suppl. Q.1
+summa_ref: Supplement, Suppl. Q.1-2
 duration_seconds: 782
 word_count: 2242
 raw_asr_word_count: 2234
@@ -16,13 +16,13 @@ fetched_at: 2026-06-16
 fetch_path: youtube-transcript-api (bash sandbox)
 synthesis: "[[Day-258 - The Supplement - Contemporary]]"
 tags: [summa, day/258, pars/suppl, q/1]
-last_qc_at: "2026-11-04T12:16:49"
-last_qc_outcome: "pass"
+last_qc_at: "2026-12-23T12:17:49"
+last_qc_outcome: "rewrote"
 ---
 
 # Day 258 — The Supplement
 
-> Aquinas's *Summa Theologiae*, Supplement, Suppl. Q.1. Verbatim ASR captured 2026-06-16; light cleanup of common transcription errors (Summa, Aquinas, Theologiae, Damascene, narrator "Austin Habash"). Episode-intro name garble ("Summa in a Year") normalized. Residual intro garbles fixed at QC 2026-07-09: Sumeir (×2) → Summa in a Year; Theologia → Theologiae.
+> Aquinas's *Summa Theologiae*, Supplement, Suppl. Q.1-2. Verbatim ASR captured 2026-06-16; light cleanup of common transcription errors (Summa, Aquinas, Theologiae, Damascene, narrator "Austin Habash"). Episode-intro name garble ("Summa in a Year") normalized. Residual intro garbles fixed at QC 2026-07-09: Sumeir (×2) → Summa in a Year; Theologia → Theologiae. Quote restored at QC 2026-12-23, Psalm 51:17 (ESV, the translation Habash names): "contrite heart of God" → "contrite heart, O God,".
 
 [00:05] Hello, my name is Austin Habash, the founder of Think Catholic, and you're listening to the Summa in a Year podcast, where we study St. Thomas Aquinas's Summa
 
@@ -56,7 +56,7 @@ the purpose of confessing them and of making satisfaction for them. A very close
 
 represented in scripture as well where the psalmist says as Psalm 51 has translated in the ESV. The sacrifices of God are a broken spirit. A broken and
 
-contrite heart of God you will not despise. So just like sticking in an obstinate way to one's deeds and opinions, we would call a kind of
+contrite heart, O God, you will not despise. So just like sticking in an obstinate way to one's deeds and opinions, we would call a kind of
 
 [02:41] hardening. So to admitting that one's wrong, turning [clears throat] away from that wrong, convicting oneself of being an heir, we call contrition. It's a kind
 

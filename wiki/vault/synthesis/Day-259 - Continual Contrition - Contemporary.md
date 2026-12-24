@@ -3,21 +3,21 @@ day: 259
 title: Continual Contrition (Contemporary)
 pairs_with: "[[Day-259 - Continual Contrition]]"
 length_target_words: 1500
-length_actual_words: 1063
+length_actual_words: 1246
 length_tier: short
-length_ratio_to_target: 0.709
-length_note: "Compact by design: Suppl. Q.3–4 (corrected 2026-11-16 from Q.2–3 against the transcript's article announcements) turns on the single motif of contrition-as-persistent-corrective-signal; the one-to-one parallel is complete without padding. The stored 1007 recounted EXACT on 2026-09-08; the +8 since is citation apparatus only — the Stump register re-count and re-test date in the absence declination. Recount 2026-11-16 (reviewer): stored 1015 reproduced EXACTLY pre-edit under the same boundary; +48 is Frame article anchors only (Q(a)), new total 1063, ratio 0.709."
+length_ratio_to_target: 0.831
+length_note: "Compact by design: Suppl. Q.3–4 (corrected 2026-11-16 from Q.2–3 against the transcript's article announcements) turns on the single motif of contrition-as-persistent-corrective-signal; the one-to-one parallel is complete without padding. The stored 1007 recounted EXACT on 2026-09-08; the +8 since is citation apparatus only — the Stump register re-count and re-test date in the absence declination. Recount 2026-11-16 (reviewer): stored 1015 reproduced EXACTLY pre-edit under the same boundary; +48 is Frame article anchors only (Q(a)), new total 1063, ratio 0.709. RECOUNT 2026-12-23 (reviewer): stored 1063 reproduced exactly pre-edit; now 1246, ratio 0.831. Added: what is superseded and what survives, and register facts brought up to date; central claim unchanged."
 karpathy_wiki_sources:
   - "traditions/friston/prs_triplets.md (PRS-01 the Free Energy Principle, High — where the continuous-correction claim's formal weight sits; PRS-04 the organism as active modeler, (Implicit)/Medium — the goal-directed framing)"
   - "traditions/rohr/prs_triplets.md (PRS-02 order-disorder-reorder, *Falling Upward* — the falling-and-rising rhythm; PRS-05 the wounded pattern redemptively re-read — what happens to the self within it)"
   - "traditions/wright/prs_triplets.md (PRS-13 the working-out of salvation as ongoing participation in the people God is forming; PRS-05 salvation as incorporation into that people rather than relocation of souls)"
-  - "traditions/stump/prs_triplets.md (PRS-29 the moral life as second-personal relationship under cooperative causality, not disposition-acquisition)"
+  - "traditions/stump/prs_triplets.md (PRS-29 the moral life as second-personal relationship under cooperative causality, not disposition-acquisition; PRS-39 and PRS-53 on forgiveness and guilt between human beings, cited as a limit)"
 evidence_strength_summary: "Continual contrition as persistent error signal is formal, and the weight sits on Friston PRS-01 (High) rather than on PRS-04, which the register marks (Implicit)/Medium; the non-dual ongoing falling/rising is theological-contemplative (Rohr PRS-02 High, PRS-05 Medium); the working-out-of-salvation mapping is scriptural (Wright PRS-13, PRS-05, both High)."
 mind_first_reframe: "Continual contrition is reframed as an agent's persistent corrective signal — sustained model revision toward the good (Friston) taking the contemplative shape of ongoing falling-and-rising (Rohr) rather than one-time remorse."
 central_theme_thread: "'Working out salvation in fear and trembling' (Phil 2:12) is continual contrition: the perspective-limited agent, unable to see the whole, keeps a standing corrective orientation toward loving unity, the ongoing sorrow the felt form of a finite agent computing its way under guidance toward a unity it does not yet possess."
 tags: [synthesis, day/259, theme/continual-contrition-as-sustained-revision]
-last_qc_at: "2026-12-02T08:18:12"
-last_qc_outcome: "pass"
+last_qc_at: "2026-12-23T02:19:13"
+last_qc_outcome: "rewrote"
 ---
 
 # Day 259 — Continual Contrition (Contemporary Parallel)
@@ -42,6 +42,8 @@ Wright grounds the *content*: Philippians 2:12 — "work out your own salvation 
 
 The contemporary-parallel response: **continual contrition is the agent's persistent corrective signal — sustained model revision toward the good — taking the contemplative shape of ongoing falling-and-rising rather than one-time remorse.** This *shares* with Aquinas the claim that contrition is a renewed, enduring disposition. It *reframes* "ongoing sorrow" as a persistent prediction-error signal driving sustained revision (Friston) and as the non-dual rhythm of continual transformation (Rohr). It *firms up* the premise that course-keeping is sustained rather than episodic — a structural feature of active-inference agents. It *marks* that the *object* of the sorrow (sin against God) and the agency of grace in sustaining the disposition are theological; and that the formal "persistent signal" must be read through Rohr's gentleness, lest continual contrition collapse into the very scrupulosity the contemplative tradition warns against.
 
+Two parts of Aquinas's answer need placing separately. His reason for a lifelong contrition is *superseded* in this reading. He holds that past sin "retards the course of our life towards God," because the time lost "cannot be recovered" (Q.4 a.1), so the sorrow outlasts the forgiveness. An error signal fades once the error is corrected, and does not explain that by itself. The duration survives: contrition belongs to the whole of this life. His guard against excess survives intact, and it does the work asked of Rohr above. The will's displeasure at sin cannot be excessive, unless it hinders a more urgent duty, but the felt sorrow should be "of moderate duration," lest a person "fall into despair" (Q.4 a.2).
+
 ## The central-theme thread
 
 This day states the project's governing scripture directly. "Working out salvation in fear and trembling" (Phil 2:12) *is* continual contrition: the perspective-limited agent, aware it cannot see the whole, keeps a standing corrective orientation toward loving unity, sustained across a life rather than achieved at a stroke. The continual character is the signature of finitude — a perspective that fully saw the whole would have no further course to correct; the ongoing sorrow is the felt form of a limited agent computing its way, under guidance, toward a unity it does not yet possess.
@@ -53,7 +55,8 @@ This day states the project's governing scripture directly. "Working out salvati
 - **Rohr PRS-02 (order-disorder-reorder; *Falling Upward*)** — *theological / contemplative.* The rhythm of falling-and-rising, and why the reorder can run deeper than what it replaced.
 - **Rohr PRS-05 (the wounded pattern redemptively re-read, not erased)** — *theological / contemplative.* What happens to the self within that rhythm; the non-dual shape that keeps it from scrupulosity.
 - **Wright PRS-13 (Phil 2:12; the working-out of salvation as ongoing participation in the people God is forming) with PRS-05 (salvation as incorporation, not relocation)** — *scriptural, high within method.* The charter of the ongoing posture: a relation kept, which is why the corrective is continual.
-- **Stump PRS-29 (the moral life as second-personal relationship under cooperative causality)** — *theological / philosophical-psychological.* Supplies the check on the persistent-signal reading: a standing corrective signal is a relation being kept, not a disposition being drilled. Searching that register's 37 numbered entries — which run non-contiguously to PRS-40 — for contrition, confession, satisfaction, penance, penitent, repentance, absolution, remission, and venial returns nothing (re-tested 2026-09-08), so PRS-29 is the nearest anchored resource rather than an approximation to a closer one.
+- **Stump PRS-29 (the moral life as second-personal relationship under cooperative causality)** — *theological / philosophical-psychological; Medium.* Supplies the check on the persistent-signal reading: a standing corrective signal is a relation being kept, not a disposition being drilled. The register has no entry on contrition or the sacrament of penance (re-searched 2026-12-23 at 50 records), so applying PRS-29 here is this commentary's step.
+- **PRS-39 and PRS-53 in the Stump-tradition wiki** — *philosophical; PRS-39 Medium, PRS-53 High for its thesis; both known from abstracts only.* A limit on the signal reading, not a support for it. PRS-39 reports that forgiveness alone cannot remove guilt or effect restoration; PRS-53 that in some cases of grave evil repentance and amends do not remove it either. Both concern a human victim and wrongdoer, not contrition before God, so they do not bear directly on Q.3–4.
 
 ## Where this leaves us
 

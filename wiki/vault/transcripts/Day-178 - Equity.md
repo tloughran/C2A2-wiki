@@ -5,8 +5,8 @@ url: https://www.youtube.com/watch?v=BYgXmq0GKBU
 title: Equity
 summa_ref: "Secunda Secundae, Q.120-121"
 duration_seconds: 344
-word_count: 963
-raw_asr_word_count: 963
+word_count: 969
+raw_asr_word_count: 955
 length_tier: short
 segment_count: 139
 caption_kind: asr
@@ -16,17 +16,17 @@ fetched_at: 2026-05-31
 fetch_path: youtube-transcript-api (bash sandbox)
 synthesis: "[[Day-178 - Equity - Contemporary]]"
 tags: [summa, day/178, pars/II-II, q/120-121]
-last_qc_at: "2026-12-15T12:17:20"
-last_qc_outcome: "pass"
+last_qc_at: "2026-12-23T12:18:08"
+last_qc_outcome: "rewrote"
 ---
 
 # Day 178 — Equity
 
 > Austin Habash, *Think Catholic* — Summa Theologiae in a Year, Secunda Secundae, Q.120-121.
 
-[00:05] Hello, my name is Austin Habash, the founder of Think Catholic, and you're listening to the Summa podcast, where we study St. Thomas Aquinas's Summa
+[00:05] Hello, my name is Austin Habash, the founder of Think Catholic, and you're listening to the Summa in a Year podcast, where we study St. Thomas Aquinas's Summa
 
-Theologiae in a way simple and insightful for anyone to understand. The Summa podcast is brought to you by Think Catholic. Taking two questions of the
+Theologiae in a way simple and insightful for anyone to understand. The Summa in a Year podcast is brought to you by Think Catholic. Taking two questions of the
 
 Summa a day will seek to summarize St. Thomas's responses discovering the brilliance of Aquinas and his Catholic faith is day 178. So let's get started
 
@@ -97,6 +97,6 @@ with Think Catholic and I cannot wait to see you tomorrow. [Music]
 ## Notes
 
 - Q.120 treats equity (epikeia): the higher justice that corrects the letter of the law by the legislator's intent when literal application would fail the law's purpose.
-- Q.121 treats piety (pietas): reverence and duty owed to parents and country, a part of justice annexed to the worship of God.
+- Q.121 treats piety (pietas) as a gift of the Holy Ghost (a.1): filial affection toward God as Father, with the beatitude of the meek corresponding to it (a.2). The virtue of piety, owed to parents and country, is Q.101, which Habash recalls here.
 - Equity = right-hemisphere attention to context/intent correcting left-hemisphere literalism (McGilchrist); laws as useful higher-level stories serving an underlying good (Carroll, poetic naturalism).
 - Piety = recognition of the larger nested agent (family, polity) of which one is a part (Levin scale-up of self).

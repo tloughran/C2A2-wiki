@@ -5,7 +5,7 @@ url: https://www.youtube.com/watch?v=RtHuBeK1AoQ
 title: Beauty & Disgrace
 summa_ref: Secunda Secundae, Q.144-145
 duration_seconds: 727
-word_count: 1957
+word_count: 1963
 raw_asr_word_count: 1950
 length_tier: short
 segment_count: 289
@@ -15,20 +15,20 @@ fetched_at: 2026-06-02
 fetch_path: youtube-transcript-api via bash sandbox
 synthesis: "[[Day-190 - Beauty and Disgrace - Contemporary]]"
 fidelity_checked: true
-last_qc_at: "2026-12-01T12:17:41"
-last_qc_outcome: "pass"
+last_qc_at: "2026-12-23T12:17:49"
+last_qc_outcome: "rewrote"
 tags: [summa, day/190, pars/II, q/144]
 ---
 
 # Day 190 — Beauty & Disgrace
 
-> Typo cleanup (QC sweep 2026-06-12): Theologia → Theologiae (episode intro). Verified against raw ASR refetched 2026-06-12.
+> Typo cleanup (QC sweep 2026-06-12): Theologia → Theologiae (episode intro). Verified against raw ASR refetched 2026-06-12. Audit trail completed at QC 2026-12-23 against a fresh ASR refetch: Habish → Habash; Sumanir → Summa in a Year (×2); suma → Summa; Sukunda Sukund day → Secunda Secundae; a Maria Press → Ave Maria Press; Aquinus → Aquinas; Dionius → Dionysius; inmperance → intemperance.
 
 *Aquinas treats the two integral parts of temperance: shamefacedness (Q.144), the fear of disgrace, and onestum (Q.145) — honorableness, decency, the spiritual beauty of a life ordered to reason. Shame is the recoil from the disgraceful; onestum is the love of the beautiful that draws the soul forward.*
 
-[00:05] Hello, my name is Austin Habash, the founder of Think Catholic, and you're listening to the Summa podcast, where we study St. Thomas Aquinas's Summa
+[00:05] Hello, my name is Austin Habash, the founder of Think Catholic, and you're listening to the Summa in a Year podcast, where we study St. Thomas Aquinas's Summa
 
-Theologiae in a way simple and insightful for anyone to understand. The Summa podcast is brought to you by Think Catholic. Taking two questions of the
+Theologiae in a way simple and insightful for anyone to understand. The Summa in a Year podcast is brought to you by Think Catholic. Taking two questions of the
 
 Summa a day will seek to summarize St. Thomas's responses discovering the brilliance of Aquinas and his Catholic faith is day 190. So let's get started.
 

@@ -5,7 +5,7 @@ url: https://www.youtube.com/watch?v=YdO6pqCe0mg
 title: Who Has Faith
 summa_ref: II-II Q.4-5
 duration_seconds: 1021
-word_count: 2812
+word_count: 2814
 raw_asr_word_count: 2795
 length_tier: medium
 segment_count: 393
@@ -16,8 +16,8 @@ fetch_path: youtube-transcript-api via bash sandbox
 synthesis: "[[Day-120 - Who Has Faith - Contemporary]]"
 fidelity_checked: true
 tags: [summa, day/120, pars/2, q/4-5]
-last_qc_at: "2026-11-27T12:17:07"
-last_qc_outcome: "pass"
+last_qc_at: "2026-12-23T12:17:48"
+last_qc_outcome: "rewrote"
 ---
 
 # Day 120 — Who Has Faith
@@ -26,7 +26,7 @@ last_qc_outcome: "pass"
 
 [00:04] hello my name is Austin Habash the founder of Think Catholic and you're listening to the Summa podcast where we study St Thomas aquanis Summa Theologiae
 
-[00:13] in a way simple and insightful for anyone to understand the Summa near podcast is brought to you by think Catholic taking two questions of the
+[00:13] in a way simple and insightful for anyone to understand the Summa in a Year podcast is brought to you by think Catholic taking two questions of the
 
 [00:21] Summa a day will seek to summarize St Thomas' responses discovering the Brilliance of Aquinas and his Catholic faith this day 20 so let's get started
 
