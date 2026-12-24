@@ -56,3 +56,5 @@ Overlaps not proposed: p.116 and pp.124 to 126 (epistemological crisis and asser
 Flag for sewing agent: texts that overlap with existing PRS triplets should be identified and written to the appropriate PRS triplet file; these are connections we do not want to lose.
 
 [TRACKED-16: 2026-10-17] — WATCH-006 (AWAITING-AGENT: sewing agent)
+
+[DONE 2026-12-24] Overlapping passages written to traditions/macintyre/prs_triplets.md (PRS-01 to PRS-07, Evidence lines). The three candidates are replaced there: PRS-MC-01 by PRS-25, PRS-MC-02 by PRS-12, PRS-MC-03 by PRS-19. Do not ingest this card again. Its page numbers are scan pages, 5 higher than the book's.
