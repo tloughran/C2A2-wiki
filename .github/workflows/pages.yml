@@ -19,7 +19,7 @@ jobs:
     runs-on: ubuntu-latest
     environment:
       name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
+      url: ${{ steps.deployment.outputs.page_url || steps.retry.outputs.page_url }}
     steps:
       - name: Checkout
         uses: actions/checkout@v4
@@ -35,4 +35,14 @@ jobs:
           path: .
       - name: Deploy
         id: deployment
+        uses: actions/deploy-pages@v4
+        continue-on-error: true
+      # GitHub sometimes lists the artifact a moment after the upload finishes, and
+      # deploy-pages fails at once with "No artifacts named github-pages were found".
+      - name: Wait before a second try
+        if: steps.deployment.outcome == 'failure'
+        run: sleep 60
+      - name: Deploy (second try)
+        id: retry
+        if: steps.deployment.outcome == 'failure'
         uses: actions/deploy-pages@v4
