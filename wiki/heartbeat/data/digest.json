@@ -1,32 +1,15 @@
 {
   "seed": false,
-  "generated": "2026-12-24",
-  "generated_at": "2026-12-24T17:28:51Z",
+  "generated": "2026-12-25",
+  "generated_at": "2026-12-25T17:25:49Z",
   "window": "weekly",
   "metrics": {
     "sources_reached": 19,
-    "items_checked": 156,
-    "high_relevance": 1,
-    "primary_themes": "Governance Policy + Capability Jump"
+    "items_checked": 174,
+    "high_relevance": 0,
+    "primary_themes": "Capability Jump + Governance Policy"
   },
   "signals": [
-    {
-      "title": "AveViM: Multi-View Virtual Logit Matching for Out-of-Distribution Detection in Uranium Ore Concentrate Analysis",
-      "source": "arXiv cs.LG",
-      "url": "https://arxiv.org/abs/2612.38049",
-      "relevance": 2,
-      "tags": [],
-      "summary": "Deep learning classifiers can identify the processing history of uranium ore concentrates from scanning electron microscopy (SEM) images with high accuracy, but in nuclear forensics a confident prediction is only useful if the model can recognize when a sample falls outside its experience, and morphological shifts typical of nuclear materials make this detection especially difficult. We apply Virtual-logit Matching (ViM), which combines class-specific logit information with feature-space deviations from the principal subspace of in-distribution data, to models trained to identify five $\\mathrm{U}_{3}\\mathrm{O}_{8}$ precipitation routes.",
-      "implication": "High relevance to C2A2 operations; include in next leadership brief.",
-      "published_at": "Thu, 24 Dec 2026 00:00:00 -0500",
-      "first_seen_at": "2026-12-24T17:28:49.044259+00:00",
-      "long_summary": "Deep learning classifiers excel at identifying the processing history of uranium ore concentrates from scanning electron microscopy images. However, in the context of nuclear forensics, it is critical for these models to accurately detect samples that fall outside their training experience. This task is challenging due to the morphological shifts typical of nuclear materials. To address this issue, the study introduces Virtual-logit Matching (ViM), which integrates class-specific logit information with feature-space deviations from the principal subspace of in-distribution data. This approach is applied to models trained specifically to recognize five different uranium oxide precipitation routes, enhancing their capability to identify out-of-distribution samples. Understanding these advancements in detection techniques is essential for communities focused on AI, as they illustrate the technological strides necessary for enhancing safety and accuracy in critical fields like nuclear forensics.",
-      "summary_provenance": {
-        "model": "openai/gpt-4o-mini",
-        "generated": "2026-12-24",
-        "kind": "machine-generated"
-      }
-    },
     {
       "title": "OpenAI is pushing for a federal agency to oversee the world's most powerful AI",
       "source": "The Decoder",
@@ -36,11 +19,11 @@
       "summary": "OpenAI CEO Sam Altman is calling for a federal agency to oversee powerful AI systems and require companies to demonstrate that their models are safe. The agency would regulate only the handful of companies whose models could cause catastrophic harm.",
       "implication": "Track for context; no immediate governance action required.",
       "published_at": "Thu, 24 Dec 2026 09:55:58 +0000",
-      "first_seen_at": "2026-12-24T17:28:49.697834+00:00",
-      "long_summary": "OpenAI CEO Sam Altman is advocating for the establishment of a federal agency dedicated to overseeing advanced AI systems. This agency would be responsible for ensuring that companies demonstrate the safety of their AI models, focusing specifically on those few entities whose technologies could potentially lead to catastrophic consequences. This effort underscores the growing recognition of the need for regulatory frameworks as AI capabilities expand. Such initiatives are significant for communities engaged in AI, as they highlight the importance of safety and accountability in AI development.",
+      "first_seen_at": "2026-12-25T17:25:35.954988+00:00",
+      "long_summary": "OpenAI CEO Sam Altman is advocating for the establishment of a federal agency aimed at overseeing powerful AI systems, asserting that companies should be mandated to prove the safety of their models. This proposed agency would focus on regulating only a select few companies whose AI models possess the potential to cause catastrophic harm. This development is significant for the community, as it highlights ongoing discussions around safety and accountability in AI deployment, critical for informed engagement in the technology.",
       "summary_provenance": {
         "model": "openai/gpt-4o-mini",
-        "generated": "2026-12-24",
+        "generated": "2026-12-25",
         "kind": "machine-generated"
       }
     },
@@ -53,134 +36,165 @@
       "summary": "Anthropic's Exploration Grant Program requires applicants to waive any claim arising from similarities with research the company pursues independently. Nothing in the terms obliges Anthropic to hold back from independent work in any field.",
       "implication": "Track for context; no immediate governance action required.",
       "published_at": "Thu, 24 Dec 2026 11:23:16 +0000",
-      "first_seen_at": "2026-12-24T17:28:49.695473+00:00",
-      "long_summary": "Anthropic's Exploration Grant Program mandates that applicants waive any claims related to similarities between their research and that which Anthropic conducts independently. The terms of the program do not require Anthropic to refrain from pursuing independent work in any area. This matters for the community keeping up with AI as it highlights the complexities and potential conflicts between funded research and the proprietary interests of companies in the AI space.",
+      "first_seen_at": "2026-12-25T17:25:35.951486+00:00",
+      "long_summary": "Anthropic's Exploration Grant Program mandates that applicants waive any claims related to overlapping research that the company conducts on its own. The terms stipulate that Anthropic is under no obligation to restrict its independent work across various fields. This development highlights the complexities of collaboration and ownership in AI research and underscores the importance of understanding the implications of grant agreements for those involved in the AI community. Staying informed about such conditions is essential for navigating partnerships and funding opportunities in AI.",
       "summary_provenance": {
         "model": "openai/gpt-4o-mini",
-        "generated": "2026-12-24",
+        "generated": "2026-12-25",
         "kind": "machine-generated"
       }
     },
     {
-      "title": "Self-Distillation for Multi-Objective Alignment",
-      "source": "arXiv cs.LG",
-      "url": "https://arxiv.org/abs/2612.38087",
-      "relevance": 1,
-      "tags": [],
-      "summary": "Foundation model (FM) alignment is inherently a multi-objective optimization problem that requires balancing competing goals, such as suppressing undesirable behaviors while complying with legitimate requests. Existing solutions typically optimize weighted combinations of objective-specific losses or reconcile conflicting gradients, but often require extensive hyperparameter tuning and may favor certain sub-objectives.",
-      "implication": "Track for context; no immediate governance action required.",
-      "published_at": "Thu, 24 Dec 2026 00:00:00 -0500",
-      "first_seen_at": "2026-12-24T17:28:49.057222+00:00",
-      "long_summary": "Self-distillation for multi-objective alignment addresses the complexities involved in aligning foundation models (FMs) by framing it as a multi-objective optimization challenge. This involves balancing various competing goals, like minimizing undesirable behaviors while ensuring compliance with legitimate requests. Current methods generally approach this by optimizing weighted combinations of specific loss functions or resolving conflicting gradients, which can necessitate significant hyperparameter tuning and may inadvertently prioritize certain objectives over others. The exploration of self-distillation as a technique could offer innovative strategies for more efficient and effective alignment of FMs. Understanding this development is essential for our community as it highlights the complexities of AI alignment strategies and the potential for improvements in managing competing objectives in AI behavior.",
-      "summary_provenance": {
-        "model": "openai/gpt-4o-mini",
-        "generated": "2026-12-24",
-        "kind": "machine-generated"
-      }
-    },
-    {
-      "title": "Understanding Transformer Training Dynamics via Decompilation",
-      "source": "arXiv cs.LG",
-      "url": "https://arxiv.org/abs/2612.38070",
-      "relevance": 1,
-      "tags": [],
-      "summary": "Training data interventions, such as adding new datasets or changing data mixtures, are typically judged by loss curves, which show how quickly a model improves but not what changes inside the model. Comparing circuits across training runs, architectures, and model sizes is difficult because different parts of the models can perform the same computation.",
-      "implication": "Track for context; no immediate governance action required.",
-      "published_at": "Thu, 24 Dec 2026 00:00:00 -0500",
-      "first_seen_at": "2026-12-24T17:28:49.050677+00:00",
-      "long_summary": "Training data interventions, like adding new datasets or altering data mixtures, are usually evaluated using loss curves that indicate how quickly a model improves, but these curves do not reveal internal model changes. Furthermore, comparing different circuits across various training runs, architectures, and model sizes poses a challenge, as multiple components within the models may perform equivalent computations. This highlights a gap in understanding the intricate dynamics of transformer training. For a community focused on AI, grasping these training dynamics is crucial for effectively assessing improvements and refining model performance.",
-      "summary_provenance": {
-        "model": "openai/gpt-4o-mini",
-        "generated": "2026-12-24",
-        "kind": "machine-generated"
-      }
-    },
-    {
-      "title": "Tensor Geometry of Shared Representations: Information, Realizability, and Learning",
-      "source": "arXiv cs.LG",
-      "url": "https://arxiv.org/abs/2612.37997",
-      "relevance": 1,
-      "tags": [
-        "governance_policy"
-      ],
-      "summary": "How much accuracy do tasks lose when they must use the same representation? We measure this cost by comparing the best joint prediction with what each task can achieve on its own.",
-      "implication": "Update constitutional clauses and compliance mappings for community operators.",
-      "published_at": "Thu, 24 Dec 2026 00:00:00 -0500",
-      "first_seen_at": "2026-12-24T17:28:49.040244+00:00",
-      "long_summary": "The study explores the trade-off between accuracy and the use of shared representations in certain tasks by evaluating the accuracy loss that occurs when multiple tasks rely on the same representation. The researchers assess this loss by contrasting the performance of the best joint predictions against the optimal results that each individual task could achieve independently. Understanding this balance is crucial for refining learning models that utilize shared representations, particularly in improving overall task performance in machine learning applications. This exploration holds relevance for a community focused on AI as it sheds light on the intricacies of representation learning and its implications on the efficacy of AI systems.",
-      "summary_provenance": {
-        "model": "openai/gpt-4o-mini",
-        "generated": "2026-12-24",
-        "kind": "machine-generated"
-      }
-    },
-    {
-      "title": "DreamJEPA: Scaling Observation Fidelity from Traffic Maps to Cameras",
-      "source": "arXiv cs.LG",
-      "url": "https://arxiv.org/abs/2612.37926",
+      "title": "Even top AI agents still miss nearly a third of everyday tasks, new Google Deepmind benchmark finds",
+      "source": "The Decoder",
+      "url": "https://the-decoder.com/even-top-ai-agents-still-miss-nearly-a-third-of-everyday-tasks-new-google-deepmind-benchmark-finds/",
       "relevance": 1,
       "tags": [
         "capability_jump"
       ],
-      "summary": "Learning a sufficient representation is a key ingredient of successful world modelling. Such a representation encodes the information that downstream tasks need and can omit detail that these tasks do not need.",
+      "summary": "Google Deepmind's new MultiVerse benchmark tests 12 AI models on everyday tasks in replicas of Gmail, Slack, and 33 other services. GPT-6 Astra leads with a success rate of about 70 percent.",
       "implication": "Reassess role boundaries and human override for community deployments.",
-      "published_at": "Thu, 24 Dec 2026 00:00:00 -0500",
-      "first_seen_at": "2026-12-24T17:28:49.029579+00:00",
-      "long_summary": "Learning a sufficient representation is essential for effective world modeling, as it encodes necessary information for downstream tasks while excluding extraneous details. This ability facilitates better understanding and interaction with the environment, enhancing the performance of various AI applications. This matters for a community keeping up with AI because understanding representation learning can inform the development of more efficient and effective AI systems.",
+      "published_at": "Fri, 25 Dec 2026 08:00:10 +0000",
+      "first_seen_at": "2026-12-25T17:25:35.941985+00:00",
+      "long_summary": "Google Deepmind's new MultiVerse benchmark evaluates 12 AI models on a variety of everyday tasks performed in simulations of platforms like Gmail and Slack, among others. The leading model, GPT-6 Astra, achieves a success rate of approximately 70 percent, indicating that even top AI agents still fail to complete nearly a third of these tasks. This benchmarking highlights both the progress in AI capabilities and the challenges that remain in achieving consistent performance across practical applications. Understanding these limitations is crucial for the community as it navigates the evolving landscape of AI technology.",
       "summary_provenance": {
         "model": "openai/gpt-4o-mini",
-        "generated": "2026-12-24",
+        "generated": "2026-12-25",
         "kind": "machine-generated"
       }
     },
     {
-      "title": "Order or Not: TabPFN in Mixed-Variable Bayesian Optimization for Engineering Design",
-      "source": "arXiv cs.LG",
-      "url": "https://arxiv.org/abs/2612.37870",
+      "title": "Capabilities of Gemini 4 in Medicine",
+      "source": "arXiv cs.AI",
+      "url": "https://arxiv.org/abs/2612.38225",
       "relevance": 1,
-      "tags": [],
-      "summary": "Bayesian optimization (BO) uses surrogate models to reduce the number of expensive evaluations in engineering design. These problems combine continuous geometry with ordered catalog levels or unordered material and component choices, but the benefit of pretrained tabular surrogates in these mixed spaces remains unclear.",
-      "implication": "Track for context; no immediate governance action required.",
-      "published_at": "Thu, 24 Dec 2026 00:00:00 -0500",
-      "first_seen_at": "2026-12-24T17:28:49.021241+00:00",
-      "long_summary": "Bayesian optimization (BO) is a method that leverages surrogate models to minimize costly evaluations in engineering design. The challenge arises when dealing with mixed-variable problems that involve both continuous geometry and choices that can be categorized as either ordered, such as catalog levels, or unordered, like materials and components. The effectiveness of pretrained tabular surrogates in these mixed-variable spaces is not clearly understood, prompting further investigation into their benefits. This exploration could enhance the application of BO in complex engineering design scenarios, making it pertinent for the community to stay informed on advancements that may improve efficiency in optimizing such designs.",
+      "tags": [
+        "capability_jump",
+        "governance_policy"
+      ],
+      "summary": "Medical AI has moved from research pilots into routine clinical use, yet evidence on real-world workflow performance, clinical safety, and scalable efficiency lags behind. Evaluation must move beyond static, text-only benchmarks to test retrieval and synthesis from electronic health records (EHRs), multimodal and agentic reasoning, patient and care-team interactions, and clinical software operation.",
+      "implication": "Reassess role boundaries and human override for community deployments. Update constitutional clauses and compliance mappings for community operators.",
+      "published_at": "Fri, 25 Dec 2026 00:00:00 -0500",
+      "first_seen_at": "2026-12-25T17:25:34.780123+00:00",
+      "long_summary": "Medical AI is transitioning from experimental phases to regular clinical applications, but there is a notable gap in evidence regarding its performance in real-world workflows, clinical safety, and scalable efficiency. The evaluation of these systems needs to progress beyond traditional, static metrics that rely solely on text; it should encompass dynamic testing that includes retrieving and synthesizing data from electronic health records (EHRs), engaging in multimodal reasoning, understanding interactions among patients and healthcare teams, and evaluating the functionality of clinical software. This shift in evaluation strategies is crucial for ensuring that medical AI can effectively support real-world clinical environments. Understanding these developments is important for the community as it seeks to comprehend the advancements and implications of AI in healthcare.",
       "summary_provenance": {
         "model": "openai/gpt-4o-mini",
-        "generated": "2026-12-24",
+        "generated": "2026-12-25",
         "kind": "machine-generated"
       }
     },
     {
-      "title": "A Tell Is Not a Cartel: When Informative Prices Look Like Algorithmic Collusion",
-      "source": "arXiv cs.LG",
-      "url": "https://arxiv.org/abs/2612.37828",
+      "title": "Massively Collaborative Mathematics in the AI Era: Open Communities as a Path to the Frontier",
+      "source": "arXiv cs.AI",
+      "url": "https://arxiv.org/abs/2612.38135",
       "relevance": 1,
-      "tags": [],
-      "summary": "When one pricing algorithm knows more about demand than its rival, its prices can reveal what it knows. It is tempting to conclude that the algorithms coordinate by signalling: the rival's price becomes informative about demand, and profits fall when the signal is scrambled.",
-      "implication": "Track for context; no immediate governance action required.",
-      "published_at": "Thu, 24 Dec 2026 00:00:00 -0500",
-      "first_seen_at": "2026-12-24T17:28:49.018997+00:00",
-      "long_summary": "When one pricing algorithm possesses greater information about demand than its competitor, it can influence pricing in a way that suggests coordination between the algorithms. This situation can lead observers to mistakenly believe that the pricing decisions are a form of signaling, where the rival's price reflects insights about demand. As a consequence, profits may decline when this information becomes less clear or \"scrambled.\" This analysis sheds light on complex interactions between competing pricing algorithms and their potential implications for market dynamics. Understanding these mechanisms is crucial for communities engaged in AI and economics, as it highlights the sophisticated behaviors that algorithms can exhibit in response to competitive pressures.",
+      "tags": [
+        "capability_jump",
+        "market_platform"
+      ],
+      "summary": "AI now writes formal proofs, and laboratories and single experts have proved major theorems with it. What can people prove together with AI?",
+      "implication": "Reassess role boundaries and human override for community deployments. Monitor adoption pressure and revise formation cadence for tool onboarding.",
+      "published_at": "Fri, 25 Dec 2026 00:00:00 -0500",
+      "first_seen_at": "2026-12-25T17:25:34.770147+00:00",
+      "long_summary": "AI has reached a stage where it can write formal proofs, and both research laboratories and individual experts have successfully utilized it to prove significant mathematical theorems. This raises the question of the potential outcomes when people collaborate with AI in proving mathematical concepts. The exploration of massively collaborative environments involving AI could lead to new frontiers in mathematics, as teams leverage AI's capabilities to tackle problems that may have previously been insurmountable. This matters for a community keeping up with AI because understanding how collaborative efforts with AI can enhance mathematical research can inspire innovative approaches and solutions in various domains.",
       "summary_provenance": {
         "model": "openai/gpt-4o-mini",
-        "generated": "2026-12-24",
+        "generated": "2026-12-25",
         "kind": "machine-generated"
       }
     },
     {
-      "title": "When Decodable Grid States Fail to Compose",
-      "source": "arXiv cs.LG",
-      "url": "https://arxiv.org/abs/2612.37803",
+      "title": "Where Does the Error Live? A Three-Level Framework for Evaluating Multi-Agent Workflows in Production",
+      "source": "arXiv cs.AI",
+      "url": "https://arxiv.org/abs/2612.38007",
       "relevance": 1,
-      "tags": [],
-      "summary": "Can a model compute the right intermediate result and still fail to use it? Models often struggle to combine operations they have learned individually.",
-      "implication": "Track for context; no immediate governance action required.",
-      "published_at": "Thu, 24 Dec 2026 00:00:00 -0500",
-      "first_seen_at": "2026-12-24T17:28:49.016374+00:00",
-      "long_summary": "A recent study discusses the challenges models face in combining operations they have learned individually, even when they can compute the correct intermediate results. This highlights a critical aspect of model performance in AI, emphasizing that the ability to compute correctly does not necessarily correlate with the ability to effectively use those computations in a composite manner. Understanding these limitations is essential for improving AI systems and developing robust models that can seamlessly integrate learned operations. This matters for our community as it underscores the importance of not just teaching AI systems single tasks, but also ensuring they can work together efficiently to solve more complex problems.",
+      "tags": [
+        "capability_jump",
+        "misuse_security"
+      ],
+      "summary": "Agents that recommend under uncertainty, in medical triage, incident response, security operations, produce outputs whose correctness is revealed only when a human resolves the case. We present a three-level evaluation framework that exploits this structure: resolution records, generated as a byproduct of normal operations, serve as free ground truth requiring no labeling effort.",
+      "implication": "Reassess role boundaries and human override for community deployments. Prioritize provenance checks and misinformation/abuse response protocols.",
+      "published_at": "Fri, 25 Dec 2026 00:00:00 -0500",
+      "first_seen_at": "2026-12-25T17:25:34.740345+00:00",
+      "long_summary": "The paper introduces a three-level evaluation framework designed for multi-agent workflows that function under uncertainty, such as in medical triage, incident response, and security operations. These agents produce outputs where the accuracy can only be confirmed once a human resolves the case. The proposed framework utilizes resolution records—created as a byproduct of standard operations—as a source of free ground truth, eliminating the need for additional labeling efforts. This methodological approach aims to enhance the evaluation of these systems by providing a systematic way to assess their performance in real-world applications. Understanding such frameworks is essential for communities focused on AI, as they present new ways to measure effectiveness and improve AI reliability in critical decision-making scenarios.",
       "summary_provenance": {
         "model": "openai/gpt-4o-mini",
-        "generated": "2026-12-24",
+        "generated": "2026-12-25",
+        "kind": "machine-generated"
+      }
+    },
+    {
+      "title": "Glass-Box Your Compaction: Explaining and Controlling AgentWorking Memory with Graph Edits",
+      "source": "arXiv cs.AI",
+      "url": "https://arxiv.org/abs/2612.37982",
+      "relevance": 1,
+      "tags": [
+        "capability_jump",
+        "governance_policy"
+      ],
+      "summary": "Existing context compaction methods for agents remove or reorganize interaction histories to reduce computational cost while preserving task success as far as possible. However, these methods are primarily evaluated by context length and task success rates, without explicitly describing information retention, removal, and merging.",
+      "implication": "Reassess role boundaries and human override for community deployments. Update constitutional clauses and compliance mappings for community operators.",
+      "published_at": "Fri, 25 Dec 2026 00:00:00 -0500",
+      "first_seen_at": "2026-12-25T17:25:34.737059+00:00",
+      "long_summary": "Existing context compaction methods for AI agents focus on reducing computational costs by altering interaction histories while striving to maintain task success. However, current evaluations of these methods mainly consider context length and task success rates, lacking a detailed explanation of how information is retained, removed, or combined. This highlights a gap in understanding the effectiveness of context management in AI systems. Recognizing and addressing this gap is crucial as communities engage with AI to ensure that agents develop robust mechanisms for managing memory, which can directly influence their overall performance and reliability.",
+      "summary_provenance": {
+        "model": "openai/gpt-4o-mini",
+        "generated": "2026-12-25",
+        "kind": "machine-generated"
+      }
+    },
+    {
+      "title": "From Open-World Ontologies to Runtime Assurance Contracts: An Event-Sourced Knowledge Graph Architecture",
+      "source": "arXiv cs.AI",
+      "url": "https://arxiv.org/abs/2612.37956",
+      "relevance": 1,
+      "tags": [
+        "capability_jump"
+      ],
+      "summary": "Moving from file exchange at BIM Stage 2 to Digital Twin Construction at ISO 19650 Stage 3 requires machine-interpretable schemas and enforceable decision rules. Modular construction ontologies rarely reach live site control due to four mismatches: monolithic ifcOWL reasoning latency; OWL's Open-World Assumption (OWA), which treats missing BIM properties and uninspected hidden works as non-violations; in-place updates that erase 4D history and push payment trust toward blockchains; and missing version-bound revocation after engineering design changes.",
+      "implication": "Reassess role boundaries and human override for community deployments.",
+      "published_at": "Fri, 25 Dec 2026 00:00:00 -0500",
+      "first_seen_at": "2026-12-25T17:25:34.733753+00:00",
+      "long_summary": "The development from file exchanges at BIM Stage 2 to Digital Twin Construction at ISO 19650 Stage 3 necessitates machine-interpretable schemas and enforceable decision rules. Current modular construction ontologies often fail to support live site control due to four significant mismatches: the latency involved in monolithic ifcOWL reasoning, the Open-World Assumption (OWA) of OWL that does not recognize missing BIM properties or uninspected works as violations, in-place updates that erase historical data and shift payment trust towards blockchains, and a lack of version-bound revocation mechanisms following engineering design changes. Understanding these challenges is essential for communities engaged in AI, as they highlight the complexities and necessary advancements in ontology and knowledge graph architectures, which are crucial for effective digital construction practices.",
+      "summary_provenance": {
+        "model": "openai/gpt-4o-mini",
+        "generated": "2026-12-25",
+        "kind": "machine-generated"
+      }
+    },
+    {
+      "title": "Reveal Policies in Diffusion Language Models",
+      "source": "arXiv cs.AI",
+      "url": "https://arxiv.org/abs/2612.37904",
+      "relevance": 1,
+      "tags": [
+        "governance_policy"
+      ],
+      "summary": "Masked diffusion language models (DLMs) generate text by repeatedly predicting masked tokens and choosing which position to reveal next. We show that this reveal policy is part of the decoder specification.",
+      "implication": "Update constitutional clauses and compliance mappings for community operators.",
+      "published_at": "Fri, 25 Dec 2026 00:00:00 -0500",
+      "first_seen_at": "2026-12-25T17:25:34.727605+00:00",
+      "long_summary": "Masked diffusion language models (DLMs) function by generating text through a process that involves predicting masked tokens and making decisions about which position to reveal next. This process, referred to as the reveal policy, is an integral component of the decoder's design. Understanding how this policy operates is important for creating more effective text generation models. This matters for a community keeping up with AI as it highlights the importance of decoder specifications in the development and governance of AI text generation technologies.",
+      "summary_provenance": {
+        "model": "openai/gpt-4o-mini",
+        "generated": "2026-12-25",
+        "kind": "machine-generated"
+      }
+    },
+    {
+      "title": "Coordinate-Free Hidden-State Diagnostics Measure In-Context Meaning Override",
+      "source": "arXiv cs.AI",
+      "url": "https://arxiv.org/abs/2612.37899",
+      "relevance": 1,
+      "tags": [],
+      "summary": "A language model must sometimes follow a local convention that conflicts with a familiar meaning. The same flexibility can let misleading examples re-anchor the meaning of an unchanged literal prompt: a driving assistant told ``turn left'' to avoid an obstacle may then read it as ``turn right'', and no check of the text would catch it.",
+      "implication": "Track for context; no immediate governance action required.",
+      "published_at": "Fri, 25 Dec 2026 00:00:00 -0500",
+      "first_seen_at": "2026-12-25T17:25:34.723982+00:00",
+      "long_summary": "A language model can encounter situations where it needs to adhere to a local convention that contradicts a well-known meaning, indicating a potential failure in understanding context. This flexibility allows for misleading examples to shift the perceived meaning of a prompt without altering the words, creating a risk for misinterpretation. For instance, a driving assistant might interpret the command \"turn left\" as \"turn right\" to navigate around an obstacle, and such a shift could go unnoticed through text analysis. Understanding these dynamics is crucial for developers and users of AI systems, as it highlights the challenges in ensuring accurate and reliable communication with language models. This awareness is vital for a community committed to effectively engaging with and advancing in AI technology.",
+      "summary_provenance": {
+        "model": "openai/gpt-4o-mini",
+        "generated": "2026-12-25",
         "kind": "machine-generated"
       }
     }
