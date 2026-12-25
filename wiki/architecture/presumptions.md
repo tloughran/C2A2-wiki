@@ -27762,3 +27762,125 @@ PRESUMPTION-1278:
     Current status: UNTESTED
 
 *2026-12-22 14b (cloud pass): PRESUMPTION-1274 to -1278 (5). Checked against 14a 2176-2182 and by keyword against the register. Max PRESUMPTION-1278.*
+
+PRESUMPTION-1279:
+  Date surfaced: 2026-12-24
+  Statement: [inferred] A ruling and the axiom that encodes it are presumed to say the same thing. Who checks the step from Tom's answer to the formula?
+  Evidence it was operative: Proofs, countermodels, broken copies and the 200-axiom model all start from the K axioms. The ledger says its wording "is Claude's summary"; the theory file says "Drafted by Claude ... from those rulings". The theory comments do record parts of rulings the formula leaves out (K11, ruling 12), which is counter-evidence. No step was seen in which Tom confirmed the formulas; one may exist in a session not read.
+  Why it was unstated: obvious to participants
+  Type: epistemic
+  Related decisions: ASSUMPTION-2183; DECISION-091; extends PRESUMPTION-1274 (which asks about fidelity to Rohr and Wright, not to Tom)
+  Testability: testable via literature
+  Risk if wrong: High: the public ledger lists the rulings under Tom's name, and a mistranslation would pass every check run so far.
+  Confidence: high
+  Status: UNTESTED
+  Provenance:
+    Origin: 14b
+    Chain: [14b]
+    Original item: PRESUMPTION-1279
+    Item type: PRESUMPTION (unstated — surfaced by inference)
+    Transform at each step:
+      14b: Inferred from claude.ai Code session "Rohr-Wright bridge Isabelle checks" (code/session_017aNtf5), work of 2026-12-23 into the first minutes of 12-24; C2A2-Formal commit d32cce8 (RULINGS_LEDGER.md, check results, theory comments), read from GitHub, read 2026-12-24 ~23:40 EST in Claude in Chrome (PRIMARY transcript; collapsed tool steps not read)
+    Current status: UNTESTED
+
+PRESUMPTION-1280:
+  Date surfaced: 2026-12-24
+  Statement: [inferred] A standard that is met only after full exchange with every rival is presumed able to guide work now. If fruit seen today settles nothing, what present evidence should move C2A2's judgement of a reading?
+  Evidence it was operative: The model checks show that healing visible now "settles nothing" and that a right reading "can have poor results today"; the course that decides "may lie on a course not yet taken". The session treats these as good results. No link was drawn to what the live exchanges between traditions could then count as evidence for.
+  Why it was unstated: too foundational to notice
+  Type: epistemic
+  Related decisions: ASSUMPTION-2185; DECISION-091
+  Testability: testable via literature
+  Risk if wrong: High: the accelerator exists to produce evidence from exchanges; under this standard the evidence may never bear on rightness.
+  Confidence: medium
+  Status: UNTESTED
+  Provenance:
+    Origin: 14b
+    Chain: [14b]
+    Original item: PRESUMPTION-1280
+    Item type: PRESUMPTION (unstated — surfaced by inference)
+    Transform at each step:
+      14b: Inferred from claude.ai Code session "Rohr-Wright bridge Isabelle checks" (code/session_017aNtf5), work of 2026-12-23 into the first minutes of 12-24; C2A2-Formal commit d32cce8 (RULINGS_LEDGER.md, check results, theory comments), read from GitHub, read 2026-12-24 ~23:40 EST in Claude in Chrome (PRIMARY transcript; collapsed tool steps not read)
+    Current status: UNTESTED
+
+PRESUMPTION-1281:
+  Date surfaced: 2026-12-24
+  Statement: [inferred] Publication is presumed to be a matter of one repository at a time. If Tom's words must not appear in C2A2-Formal, is it settled that they may stay in the public wiki repository?
+  Evidence it was operative: The push was stopped because a file would have carried his words into C2A2-Formal, while the same words were noted as "already in your public wiki repo". That was reported and not asked about. These registers are in that public repository too, and earlier entries quote Tom.
+  Why it was unstated: oversight
+  Type: normative
+  Related decisions: ASSUMPTION-2186; OPEN-319
+  Testability: testable empirically (in-house)
+  Risk if wrong: High: if the wish is general, it is already breached in public; if it is specific, checks are stricter than needed.
+  Confidence: high
+  Status: UNTESTED
+  Provenance:
+    Origin: 14b
+    Chain: [14b]
+    Original item: PRESUMPTION-1281
+    Item type: PRESUMPTION (unstated — surfaced by inference)
+    Transform at each step:
+      14b: Inferred from claude.ai Code session "Rohr-Wright bridge Isabelle checks" (code/session_017aNtf5), work of 2026-12-23 into the first minutes of 12-24, read 2026-12-24 ~23:40 EST in Claude in Chrome (PRIMARY transcript; collapsed tool steps not read)
+    Current status: UNTESTED
+
+PRESUMPTION-1282:
+  Date surfaced: 2026-12-24
+  Statement: [inferred] A message showing an exact question and an exact yes is presumed to come from Tom. Does showing the question establish who answered it?
+  Evidence it was operative: After refusing a bare relay, the session acted on a later relayed yes because the question was shown. Specificity fixes scope, not origin. Counter-evidence: the action was reversible, and work was fingerprinted first; the public push followed a message in the user turn.
+  Why it was unstated: culturally embedded
+  Type: structural
+  Related decisions: ASSUMPTION-2187; cf. PRESUMPTION-1277 (scope of a short go-ahead)
+  Testability: testable via literature
+  Risk if wrong: High: a mistaken or injected relay in the right format could authorise a public or irreversible step.
+  Confidence: medium
+  Status: UNTESTED
+  Provenance:
+    Origin: 14b
+    Chain: [14b]
+    Original item: PRESUMPTION-1282
+    Item type: PRESUMPTION (unstated — surfaced by inference)
+    Transform at each step:
+      14b: Inferred from claude.ai Code session "Rohr-Wright bridge Isabelle checks" (code/session_017aNtf5), work of 2026-12-23 into the first minutes of 12-24, read 2026-12-24 ~23:40 EST in Claude in Chrome (PRIMARY transcript; collapsed tool steps not read)
+    Current status: UNTESTED
+
+PRESUMPTION-1283:
+  Date surfaced: 2026-12-24
+  Statement: [inferred] One working folder is presumed able to serve at once as a place to edit, a place to test and the source that nightly jobs publish from. What tells a job that the folder is in a publishable state?
+  Evidence it was operative: An unidentified process moved the wiki folder to a side branch at 17:28 on 12-23; the 22:00 vault sync failed and three morning jobs would have been blocked. The sorting change needed its own copy for the same reason. The remedy each time was care by a session, not a change in layout.
+  Why it was unstated: oversight
+  Type: structural
+  Related decisions: ASSUMPTION-2189; DECISION-087
+  Testability: testable empirically (in-house)
+  Risk if wrong: Medium: missed syncs so far; the worse case is an unapproved draft going public overnight.
+  Confidence: high
+  Status: UNTESTED
+  Provenance:
+    Origin: 14b
+    Chain: [14b]
+    Original item: PRESUMPTION-1283
+    Item type: PRESUMPTION (unstated — surfaced by inference)
+    Transform at each step:
+      14b: Inferred from claude.ai Code session "Rohr-Wright bridge Isabelle checks" (code/session_017aNtf5), work of 2026-12-23 into the first minutes of 12-24 and claude.ai session "Column sorting for lists" (chat/1c9f4463), messages of 2026-12-23 16:40, read 2026-12-24 ~23:40 EST in Claude in Chrome (PRIMARY transcript; collapsed tool steps not read)
+    Current status: UNTESTED
+
+PRESUMPTION-1284:
+  Date surfaced: 2026-12-24
+  Statement: [inferred] It is presumed to be good news that all the theories fit in one model. If rival traditions really disagree, should their axioms be jointly satisfiable, or does that show the disagreements have not been written down yet?
+  Evidence it was operative: The 200-axiom model was reported as a success with no comment on what it implies about rivalry. The ledger itself says the Wright-Carroll conflict over the resurrection is "still to be built", and ruling 20 gives the two men different propositions under one phrase.
+  Why it was unstated: culturally embedded (consistency is a virtue inside one theory)
+  Type: normative
+  Related decisions: ASSUMPTION-2184; cf. MacIntyre triplets on incommensurability
+  Testability: testable via literature
+  Risk if wrong: Medium: compatibility could come from separate vocabularies and be read as agreement.
+  Confidence: medium (partly speculative)
+  Status: UNTESTED
+  Provenance:
+    Origin: 14b
+    Chain: [14b]
+    Original item: PRESUMPTION-1284
+    Item type: PRESUMPTION (unstated — surfaced by inference)
+    Transform at each step:
+      14b: Inferred from claude.ai Code session "Rohr-Wright bridge Isabelle checks" (code/session_017aNtf5), work of 2026-12-23 into the first minutes of 12-24; C2A2-Formal commit d32cce8 (RULINGS_LEDGER.md, check results, theory comments), read from GitHub, read 2026-12-24 ~23:40 EST in Claude in Chrome (PRIMARY transcript; collapsed tool steps not read)
+    Current status: UNTESTED
+
+*2026-12-24 14b (cloud pass): PRESUMPTION-1279 to -1284 (6). Checked against 14a 2183-2189 and by keyword against the register. Max PRESUMPTION-1284.*

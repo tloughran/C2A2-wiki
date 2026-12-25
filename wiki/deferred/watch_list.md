@@ -23,8 +23,8 @@ WATCH-003:
   Check method: Check `review/archive/` for a later decisions file naming PROP-2026-07-19-001 or the beatitudes-week-two slug; check whether the file reappears in any proposals/ subfolder.
   Check cadence: Weekly
 
-  Last checked: 2026-12-23
-  Check count: 47
+  Last checked: 2026-12-25
+  Check count: 48
   Result history:
     - 2026-07-21: No disposition found in any decision archive file. File absent from pending/, approved/, denied/, needs_review/, inbox/, and the vault. Condition NOT met.
     - 2026-07-28: `review/archive/` unchanged at 16 files, latest still `2026-07-23_decisions.md` — no decision file has been written since intake, so no later disposition can exist. Content grep across `review/archive/` for `2026-07-19-001` and `beatitudes-week-two`: zero matches. Filename/content search across `pending/` (16 files), `approved/` (254), `denied/` (1), `needs_review/` (1): absent. Condition NOT met. No review pass has run since 2026-07-23, so this item cannot move until Tom next reviews.
@@ -93,6 +93,7 @@ WATCH-003:
     - 2026-12-19 (CHECK RUN OFF-CADENCE: new decision email; count now **45**; next on-cadence check stays 2026-12-25): Gmail `[C2A2-review-decision] 2026-12-18` (thread 1a28a50fc62227cf, sent 2026-12-18 18:01Z; 3 APPROVE: PROP-2026-12-18-001..-003) does not name PROP-2026-07-19-001 or the INTEGRITY FLAG. New `review/archive/2026-12-18_decisions.md` archives the 12-17 email (PROP-2026-12-17-001 only). Condition NOT met. Still STALE.
     - 2026-12-22 (CHECK RUN OFF-CADENCE: new decision email; count now **46**; next on-cadence check stays 2026-12-25): Gmail `[C2A2-review-decision] 2026-12-21` (thread 1a299c3742ae04da, sent 2026-12-21 18:00Z; 7 APPROVE: PROP-2026-12-19-001/-002, -12-20-001..-003, -12-21-001/-002; not yet in `review/archive/`, still 44 files, newest `2026-12-19_decisions.md`) does not name PROP-2026-07-19-001 or the INTEGRITY FLAG. grep for `2026-07-19-001` / `beatitudes-week-two` across `review/archive/`, `pending/`, `denied/`, `needs_review/`: only the known `2026-08-27_decisions.md`. Condition NOT met. Still STALE.
     - 2026-12-23 (CHECK RUN OFF-CADENCE: new decision email; count now **47**; next on-cadence check stays 2026-12-25): Gmail `[C2A2-review-decision] 2026-12-22` (thread 1a29f6cc0dc9cfbe, sent 2026-12-22 20:23Z; 10 APPROVE: PROP-2026-12-21-003..-008, -12-22-001..-004; not yet in `review/archive/`, 45 files, newest `2026-12-22_decisions.md`, which archives the 12-21 email already counted) does not name PROP-2026-07-19-001 or the INTEGRITY FLAG. grep for `2026-07-19-001` / `beatitudes-week-two` across `review/archive/`, `pending/`, `denied/`, `needs_review/`: only the known `2026-08-27_decisions.md`. Condition NOT met. Still STALE.
+    - 2026-12-25 (ON-CADENCE CHECK; count now **48**; next on-cadence check 2027-01-01): Gmail `subject:C2A2-review-decision after:2026/12/22` returns only thread 1a29f6cc0dc9cfbe (12-22, already counted); no newer decision email. New `review/archive/2026-12-24_decisions.md` records no decisions. grep for `2026-07-19-001` / `beatitudes-week-two` across `review/archive/`, `pending/`, `denied/`, `needs_review/`: only the known `2026-08-27_decisions.md`. The 12-24 evening summary (item 7) still lists the ruling as waiting on Tom. Condition NOT met. Still STALE.
 
   On resolution:
     Action: Close the item (archive to resolved/) if Tom confirms deliberate omission; re-queue to pending/ if Tom wants it reviewed.
@@ -115,8 +116,8 @@ WATCH-004:
   Check method: File check — grep `needs_review/2026-10-01_fredrickson_bipr-dementia-caregivers-conflict.md` and `pending/` (by proposal_id PROP-2026-10-01-001) for the false sentence; check `pending/` for a revised copy.
   Check cadence: Weekly
 
-  Last checked: 2026-12-18
-  Check count: 11
+  Last checked: 2026-12-25
+  Check count: 12
   Result history:
     - 2026-10-08: Intake. File in `needs_review/` carries Tom's CHANGE instruction appended (processed 2026-10-07); false sentence still present in Cross-Tradition Signals; no revised copy in `pending/`. Condition NOT met. Classified as a content correction needing a tradition-agent or human edit — not a real-world event. Agent 16 does not edit proposal content.
     - 2026-10-13: On-cadence check. `needs_review/2026-10-01_fredrickson_bipr-dementia-caregivers-conflict.md` unchanged since 2026-10-08 02:38; flagged sentence still present at line 38 (CT Signals "C2A2 core" bullet) as well as in Tom's quoted instruction at line 46. grep of `pending/` for PROP-2026-10-01-001: no match. Condition NOT met. Next on-cadence check 2026-10-20.
@@ -129,6 +130,7 @@ WATCH-004:
     - 2026-12-04: On-cadence check; count now **9**; next check 2026-12-11. File mtime still 2026-10-08 02:38; flagged sentence ("…structurally a conflict conversation between unequal-capacity partners…") still in the CT Signals bullet at line 38 (and quoted in Tom's instruction at line 46). grep of `pending/` (3 files, none Fredrickson) for PROP-2026-10-01-001: no match. No decision email since 12-01; `review/archive/2026-12-02_decisions.md` does not name the item. Condition NOT met. Stale flag stands.
     - 2026-12-11: On-cadence check; count now **10**; next check 2026-12-18. File mtime still 2026-10-08 02:38; flagged sentence ("…structurally a conflict conversation between unequal-capacity partners…") still present (2 matches: CT Signals bullet and Tom's quoted instruction). `pending/` (1 file, Stump) has no PROP-2026-10-01-001 copy. Neither the 12-10 email nor `2026-12-10_decisions.md` names the item. Condition NOT met. Stale flag stands.
     - 2026-12-18: On-cadence check; count now **11**; next check 2026-12-25. File mtime still 2026-10-08; flagged sentence ("…structurally a conflict conversation between unequal-capacity partners…") still present (2 matches: CT Signals bullet and Tom's quoted instruction). `pending/` holds 1 file, `2026-12-17_fredrickson_positive-emotions-well-being-collective.md` (PROP-2026-12-17-001, a different item, approved in the 12-17 email); no PROP-2026-10-01-001 copy. Decision emails/files since 12-11 do not name the item. Condition NOT met. Stale flag stands.
+    - 2026-12-25: On-cadence check; count now **12**; next check 2027-01-01. File mtime still 2026-10-08; flagged sentence ("…structurally a conflict conversation between unequal-capacity partners…") still present (2 matches: CT Signals bullet and Tom's quoted instruction). grep of `pending/` and `approved/` for PROP-2026-10-01-001: no match (the Fredrickson card in `pending/`, 12-24, is a different item). No decision email since 12-22. Condition NOT met. Stale flag stands.
 
   On resolution:
     Action: re-queue proposal to pending/ with note [RESOLVED by Agent 16: date — condition met: CT Signals sentence corrected per Tom's CHANGE]
@@ -188,8 +190,8 @@ WATCH-006:
   Check method: File check — pending/ for PROP-2026-10-13-001 revised copy; macintyre PRS triplet files for the overlap passages (pp.116, 124-126, 202-205, 229, 233, 134, 33). No sewing-agent definition exists in agents/ (only 01-20), so ownership is unclear.
   Check cadence: Weekly
 
-  Last checked: 2026-12-19
-  Check count: 14
+  Last checked: 2026-12-25
+  Check count: 15
   Result history:
     - 2026-10-17: Intake. Classified as agent action / possibly human. No revised copy in pending/. Condition NOT met. Flag: no "sewing agent" in agents/; Tom to confirm which agent/session owns this. Also PROP-2026-10-13-001/-002 ID collision still open.
 
@@ -210,13 +212,18 @@ WATCH-006:
     - 2026-12-14: Off-cadence event check (not counted, following the 11-30 convention; count stays 13; next on-cadence check 2026-12-19). Trigger: `architecture/sewing_agent_log.md` updated 2026-12-13 09:36 with `## Run: 2026-12-13` (bootstrap census entry at 04:09 local, then the weekly sewing run ~09:33 UTC). The run processed 10 pages (Wolfram ×2 and Rohr ×2 / Wright 12-13 in `pending/`, plus inbox cards Carroll AMA, Stump, Kastrup–Levin, Hoffman, Levin), injected 51 calls, wrote 9 bridge sections. grep of the 12-13 entries for `macintyre` / `PROP-2026-10-13-001` / `needs_review` / `PRS-0` / `prs_triplets`: no match. `traditions/macintyre/prs_triplets.md` unchanged since 2026-10-16; `pending/` (5 cards) holds no MacIntyre card or PROP-2026-10-13-001 copy; needs_review card mtime unchanged (10-17). Condition NOT met. Still STALE. Next event trigger: Sewing run Sun 2026-12-20.
     - 2026-12-19: On-cadence check; count now **14**. `pending/` holds 4 cards (Arkani-Hamed ×2, Carroll Mindscape 377 12-18; Fields 12-19); grep for PROP-2026-10-13-001: no match (Carroll 377 and Fields mention MacIntyre only as tradition cross-references, not this card). `traditions/macintyre/prs_triplets.md` unchanged since 2026-10-16; `architecture/sewing_agent_log.md` unchanged since 2026-12-13 09:36; needs_review card mtime unchanged (10-17). Decision emails 12-17 and 12-18 do not name the item. Condition NOT met. Still STALE. Event trigger: Sewing run Sun 2026-12-20. Next on-cadence check 2026-12-26.
     - 2026-12-21: Off-cadence event check (not counted, following the 11-30 convention; count stays 14; next on-cadence check 2026-12-26). Trigger: `architecture/sewing_agent_log.md` updated 2026-12-20 09:37 with `## 2026-12-20 — Bootstrap run 27 (census only)` and `## Run: 2026-12-20` (weekly sewing run, ~09:33 UTC). grep of the 12-20 entries for `macintyre` / `PROP-2026-10-13-001` / `needs_review` / `triplet` / `3rv`: no match (only PRS hit is a Kastrup PRS-02/03 source caveat). `traditions/macintyre/prs_triplets.md` unchanged since 2026-10-16; `pending/` (5 cards: Fields, Wolfram 12-19; Rohr ×2, Wright 12-20) holds no MacIntyre card or PROP-2026-10-13-001 copy; needs_review card mtime unchanged (10-17). Condition NOT met. Still STALE. Next event trigger: Sewing run Sun 2026-12-27.
+    - 2026-12-25 (CHECK RUN OFF-CADENCE: awaited event occurred; count now **15**; next on-cadence check stays 2026-12-26): **the overlap write Tom asked for has been done; the "revised proposal in pending/" half has not, and now looks superseded.** On 2026-12-24 (file mtimes 09:50 UTC) `traditions/macintyre/prs_triplets.md` gained dated 3RV additions in the Evidence lines of PRS-01..PRS-07 plus new PRS-09..PRS-35; `traditions/macintyre/wiki.md` logs this against WATCH-006, and the card carries `[DONE 2026-12-24]`.
+      Coverage against the card's overlap list (card pages are scan pages; book page = scan minus 5 here): scan 33 -> PRS-01 (book p.28); 124-126 -> PRS-14/-15 (pp.118-122), linked from PRS-02; 202-205 -> PRS-04 (p.197) and PRS-20 (pp.196-202); 229 -> PRS-03 (pp.224-225); 134 -> PRS-06 (p.129). Not found cited by page: scan 116 (book 111; nearest is PRS-10, p.112) and scan 233 (book 228; its theme, enforced consensus, is in PRS-03). File check only; quotations not compared with the book.
+      The three candidates are recorded as replaced: MC-01 by PRS-25, MC-02 by PRS-12, MC-03 by PRS-19 (all three confirmed present and naming the card).
+      **Not re-queued, not archived.** The scripted action (re-queue to `pending/`) conflicts with the card's note "Do not ingest this card again"; following it would risk duplicate triplets. Closing without the re-queue changes the resolution terms, which is Tom's call. Provenance also open: the 12-24 cowork summary (item 2) asks whether Tom approved this write and found no session where he said so.
+      **Ask to Tom: (1) did you approve the 12-24 MacIntyre write? (2) If so, may WATCH-006 close with no re-queue?** On yes to both: archive to `resolved/` and mark the card superseded.
 
   On resolution:
     Action: re-queue proposal to pending/ with note
     Destination: wiki/inbox/proposals/pending/
     Context to attach: Tom's CHANGE text; overlap list from the proposal.
 
-  Status: WATCHING (AWAITING-AGENT / owner unclear)
+  Status: WATCHING (AWAITING-HUMAN: overlap write done 2026-12-24; Tom to confirm it and close without re-queue)
 
   PROVENANCE:
     Origin: review decision (CHANGE, 2026-10-15)
@@ -8354,4 +8361,21 @@ A second Agent 16 instance started at ~02:37, while the first was still writing.
 
   Duplicate firing (OPEN-299 pattern): the full 2026-12-24 run above wrote at 02:34. Re-verified before acting: `needs_review/` 5 files, all [TRACKED-16], none modified since 11-15; `review/archive/` 46 files, newest still `2026-12-23_decisions.md`; `pending/` 6 cards, none watched; `resolved/` unchanged (2 files); `sewing_agent_log.md` (12-20) and MacIntyre `prs_triplets.md` (10-16) unchanged. Only vault `.md` outside deferred/ newer than the 02:34 write is `review/2026-12-24_lit-pipeline_skipped-lock-unavailable.md`, which names no watched item.
   Items checked: 0 (none due; WATCH-007 on-cadence check already done above, not re-counted) · Resolved: 0 · Watching: 5 · Stale: 5 (flags stand) · New: 0.
+  *No files moved or routed; Gmail not re-queried; no notification sent. Paired daily firings still await Tom's ruling (OPEN-299).*
+
+## AGENT 16 RUN SUMMARY — 2026-12-25
+
+  Intake: all 5 `needs_review/` files carry [TRACKED-16]; the MacIntyre card was modified 2026-12-24 (a `[DONE]` note), the others are unchanged. New items added: 0.
+  Event sweep: no new `[C2A2-review-decision]` email since 12-22 (already counted), so no WATCH-007 trigger. `review/archive/2026-12-24_decisions.md` records no decisions. `pending/` 8 cards (Loughran ×3 12-22; Kastrup, McGilchrist ×2 12-23; Fredrickson, Stump 12-24), none watched.
+  Items checked: 3 (WATCH-003 count 48 and WATCH-004 count 12, on cadence, both NOT met; WATCH-006 count 15, off-cadence event check, **overlap write done, closure needs Tom**).
+  Resolved: 0 · Watching: 5 (WATCH-003..007) · Stale: 5 flags on file (WATCH-006 has now progressed; its flag is overtaken by the ask below; no new STALE-WATCH-FLAG).
+  Next scheduled checks: WATCH-005/-006 12-26 · WATCH-007 12-31 · WATCH-003/-004 2027-01-01 · any new decision email triggers WATCH-003/-007.
+  Waiting on Tom: **WATCH-006 (new ask): confirm the 12-24 MacIntyre write and that the item may close without re-queueing the card** · unchanged: WATCH-003 INTEGRITY ruling · WATCH-004 Fredrickson CT-Signals edit · WATCH-005 YouTube "Show transcript" text (xZcB-tmvJaU) · WATCH-007 what the CHECK is for.
+
+*Nothing routed to pending/, resolved/, or incoming_dispatches.md. No web checks run (none due). Tom notified of the WATCH-006 change. Standing advisories: watch_list.md over 1 MiB (split recommended); paired daily firings (OPEN-299) await Tom; off-cadence counting rule awaits Tom.*
+
+## AGENT 16 RUN SUMMARY — 2026-12-25 (second firing, 02:37)
+
+  Duplicate firing (OPEN-299 pattern): the full 2026-12-25 run above wrote at 02:34. Re-verified before acting: `needs_review/` 5 files, all [TRACKED-16]; `review/archive/` newest still `2026-12-24_decisions.md` (no decisions recorded); `pending/` 8 cards, none watched; `resolved/` unchanged (2 files). WATCH-003: no disposition found. WATCH-004: flagged sentence still present. WATCH-006: `[DONE 2026-12-24]` note present on the card, awaiting Tom. Only vault `.md` outside deferred/ newer than the 02:34 write is `review/2026-12-25_lit-pipeline_skipped-lock-unavailable.md`, which names no watched item.
+  Items checked: 0 (this morning's checks already done above, not re-counted) · Resolved: 0 · Watching: 5 · Stale: 5 (flags stand) · New: 0.
   *No files moved or routed; Gmail not re-queried; no notification sent. Paired daily firings still await Tom's ruling (OPEN-299).*

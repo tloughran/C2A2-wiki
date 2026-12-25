@@ -41149,3 +41149,124 @@ ASSUMPTION-2182:
     Current status: UNTESTED
 
 *2026-12-22 14a (cloud pass): ASSUMPTION-2176 to -2182 (7), from primary claude.ai transcripts; 2182 is a late pick-up from 12-21. Max ASSUMPTION-2182.*
+
+ASSUMPTION-2183:
+  Date identified: 2026-12-24
+  Statement: [stated, brief and theory comments] Tom's rulings are written as axioms (K1 to KX, 19 of them) "so that they can be tested together", and "a model matters as much as the proofs". Four of the first 20 rulings change no formula.
+  Context: Rohr-Wright bridge rebuilt from the 12-23 rulings, replacing the 12-22 draft, which added no axiom (ASSUMPTION-2176)
+  Type: methodological
+  Related decisions: DECISION-091; PRESUMPTION-1279; supersedes the no-axiom basis of ASSUMPTION-2176
+  Testability: framework commitment (not testable)
+  Status: UNTESTED
+  Provenance:
+    Origin: 14a
+    Chain: [14a]
+    Original item: ASSUMPTION-2183
+    Item type: ASSUMPTION (stated)
+    Transform at each step:
+      14a: Extracted from claude.ai Code session "Rohr-Wright bridge Isabelle checks" (code/session_017aNtf5), work of 2026-12-23 into the first minutes of 12-24; C2A2-Formal commit d32cce8 (RULINGS_LEDGER.md, check results, theory comments), read from GitHub, read 2026-12-24 ~23:40 EST in Claude in Chrome (PRIMARY transcript; collapsed tool steps not read)
+    Current status: UNTESTED
+
+ASSUMPTION-2184:
+  Date identified: 2026-12-24
+  Statement: [stated, results file] One hand-built model satisfies all 200 axioms of the 34 theories plus the 19 rulings, "so no contradiction can be derived from them (given that HOL itself is consistent)". Stated limits: a model "does not show that they are true, or that the model is the intended reading", and principles held only as definitions (NO1 to NO8, never_mature_alone, hope_of_resolution, awake_is_seeing) were not tested jointly.
+  Context: Evening check of 12-23, after Nitpick alone could not settle the question
+  Type: epistemic
+  Related decisions: PRESUMPTION-1284; DECISION-091
+  Testability: testable empirically (in-house)
+  Status: UNTESTED
+  Provenance:
+    Origin: 14a
+    Chain: [14a]
+    Original item: ASSUMPTION-2184
+    Item type: ASSUMPTION (stated)
+    Transform at each step:
+      14a: Extracted from claude.ai Code session "Rohr-Wright bridge Isabelle checks" (code/session_017aNtf5), work of 2026-12-23 into the first minutes of 12-24; C2A2-Formal commit d32cce8 (RULINGS_LEDGER.md, check results, theory comments), read from GitHub, read 2026-12-24 ~23:40 EST in Claude in Chrome (PRIMARY transcript; collapsed tool steps not read)
+    Current status: UNTESTED
+
+ASSUMPTION-2185:
+  Date identified: 2026-12-24
+  Statement: [stated, ledger summary] A reading is right when it belongs to the full account of a tradition no rival could defeat in a full exchange, and equally when mature members of such a tradition, after that exchange, would find its whole outcome good. Two consequences are proved: the two tests never disagree, and if any reading is right then some possible course has one tradition meeting every rival and coming through. The second is recorded as accepted by Tom. A right reading may have poor results today.
+  Context: Rulings 7 and 8 (K7s, K8) and theorems T9 and T9c. Registered here because this is also the standard by which C2A2 would judge its own exchanges
+  Type: epistemic
+  Related decisions: DECISION-091; PRESUMPTION-1280
+  Testability: testable via literature (philosophical debate, not experiment)
+  Status: UNTESTED
+  Provenance:
+    Origin: 14a
+    Chain: [14a]
+    Original item: ASSUMPTION-2185
+    Item type: ASSUMPTION (stated)
+    Transform at each step:
+      14a: Extracted from claude.ai Code session "Rohr-Wright bridge Isabelle checks" (code/session_017aNtf5), work of 2026-12-23 into the first minutes of 12-24; C2A2-Formal commit d32cce8 (RULINGS_LEDGER.md, check results, theory comments), read from GitHub, read 2026-12-24 ~23:40 EST in Claude in Chrome (PRIMARY transcript; collapsed tool steps not read)
+    Current status: UNTESTED
+
+ASSUMPTION-2186:
+  Date identified: 2026-12-24
+  Statement: [stated, Claude] The scan for Tom's own words is not sufficient alone, "because the scan only knows your words on these rulings", so public-bound files must also be read by eye. The eye reading then caught what the scan missed: trip.json would have added 14 Loughran triplets, several quoting Tom directly.
+  Context: Pre-publication check for C2A2-Formal. Session stopped before the commit and proposed keeping the older triplet file
+  Type: methodological
+  Related decisions: DECISION-092; PRESUMPTION-1281; OPEN-319
+  Testability: testable empirically (in-house)
+  Status: UNTESTED
+  Provenance:
+    Origin: 14a
+    Chain: [14a]
+    Original item: ASSUMPTION-2186
+    Item type: ASSUMPTION (stated)
+    Transform at each step:
+      14a: Extracted from claude.ai Code session "Rohr-Wright bridge Isabelle checks" (code/session_017aNtf5), work of 2026-12-23 into the first minutes of 12-24, read 2026-12-24 ~23:40 EST in Claude in Chrome (PRIMARY transcript; collapsed tool steps not read)
+    Current status: UNTESTED
+
+ASSUMPTION-2187:
+  Date identified: 2026-12-24
+  Statement: [stated, Claude] An approval passed on by another session does not authorise a public push unless it shows which question was answered: the relay "didn't show which post you were answering, and a public push is hard to take back". Later: "This time Tom's yes is tied to the exact question, which is shown."
+  Context: Requests reached the session through Claude Duet. The session limited itself to read-only checks until a direct yes arrived
+  Type: methodological
+  Related decisions: DECISION-092; PRESUMPTION-1282
+  Testability: testable empirically (in-house)
+  Status: UNTESTED
+  Provenance:
+    Origin: 14a
+    Chain: [14a]
+    Original item: ASSUMPTION-2187
+    Item type: ASSUMPTION (stated)
+    Transform at each step:
+      14a: Extracted from claude.ai Code session "Rohr-Wright bridge Isabelle checks" (code/session_017aNtf5), work of 2026-12-23 into the first minutes of 12-24, read 2026-12-24 ~23:40 EST in Claude in Chrome (PRIMARY transcript; collapsed tool steps not read)
+    Current status: UNTESTED
+
+ASSUMPTION-2188:
+  Date identified: 2026-12-24
+  Statement: [stated, Claude] A known-red check should be cleared, because "a red check can hide other real failures" and the revert is "small and easy to undo". The one stated reason to wait, unpushed work elsewhere that gives the longer reply, was judged a small risk because Tom did not know of any.
+  Context: Advice on wiki PR #24 (voice-guide test F8)
+  Type: methodological
+  Related decisions: DECISION-093
+  Testability: testable empirically (in-house)
+  Status: UNTESTED
+  Provenance:
+    Origin: 14a
+    Chain: [14a]
+    Original item: ASSUMPTION-2188
+    Item type: ASSUMPTION (stated)
+    Transform at each step:
+      14a: Extracted from claude.ai session "C2A2 explorer visualization" (chat/51e73faa), messages of 2026-12-23 about 17:30, read 2026-12-24 ~23:40 EST in Claude in Chrome (PRIMARY transcript; collapsed tool steps not read)
+    Current status: UNTESTED
+
+ASSUMPTION-2189:
+  Date identified: 2026-12-24
+  Statement: [stated, Claude] Unapproved changes to the Formal page must be kept in a separate copy, "because the 04:50 job publishes whatever is in the working template".
+  Context: Column sorting built as a preview, not committed
+  Type: architectural
+  Related decisions: PRESUMPTION-1283; OPEN-320; ASSUMPTION-2172
+  Testability: testable empirically (in-house)
+  Status: UNTESTED
+  Provenance:
+    Origin: 14a
+    Chain: [14a]
+    Original item: ASSUMPTION-2189
+    Item type: ASSUMPTION (stated)
+    Transform at each step:
+      14a: Extracted from claude.ai session "Column sorting for lists" (chat/1c9f4463), messages of 2026-12-23 16:40, read 2026-12-24 ~23:40 EST in Claude in Chrome (PRIMARY transcript; collapsed tool steps not read)
+    Current status: UNTESTED
+
+*2026-12-24 14a (cloud pass): ASSUMPTION-2183 to -2189 (7), from primary claude.ai transcripts of 12-23, closing just after midnight. Tom is paraphrased, not quoted: see OPEN-319. Max ASSUMPTION-2189.*

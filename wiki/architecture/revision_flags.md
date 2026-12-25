@@ -16530,3 +16530,33 @@ REVISE-557: [2026-12-23] Source item: PRESUMPTION-1276 (DISPOSITION-1168)
   Status: AWAITING TOM
   PROVENANCE: Origin: 14b | Chain: [14b -> 15a, 15b -> 15c] | Original item: PRESUMPTION-1276 | Item type: PRESUMPTION (unstated - surfaced by inference) | Transform at this step: Net evaluation and disposition | Current status: REVISION-FLAGGED
   Results: wiki/architecture/lit_search_results/for/PRESUMPTION-1276_for.md ; wiki/architecture/lit_search_results/against/PRESUMPTION-1276_against.md
+
+
+REVISE-558: [2026-12-25] Source item: PRESUMPTION-1279 (DISPOSITION-1171)
+  What is at risk: Whether the rulings published in C2A2-Formal say what Tom ruled, and every proof built on them.
+  Recommended action (for Tom): (1) Ask for a one-page sheet: each K axiom read back into plain English by a session that has not seen the ledger, with one case it rules in and one it rules out. Mark each "yes", "nearly" or "no". (2) Start with five if 24 is too many. (3) Until then, label the axioms "encoded by Claude from Tom's rulings, not yet confirmed".
+  Urgency: High
+  Related: ASSUMPTION-2183; DECISION-091; PRESUMPTION-1274 / REVISE-555 (the same gap, there for Rohr and Wright)
+  Status: AWAITING TOM
+  PROVENANCE: Origin: 14b | Chain: [14b -> 15a, 15b -> 15c] | Original item: PRESUMPTION-1279 | Item type: PRESUMPTION (unstated - surfaced by inference) | Transform at this step: Net evaluation and disposition | Current status: REVISION-FLAGGED
+  Results: wiki/architecture/lit_search_results/for/PRESUMPTION-1279_for.md ; wiki/architecture/lit_search_results/against/PRESUMPTION-1279_against.md
+
+
+REVISE-559: [2026-12-25] Source item: PRESUMPTION-1280 (DISPOSITION-1172)
+  What is at risk: What the accelerator's records of exchanges can be said to show.
+  Recommended action (for Tom): Write one short rule for present evidence, separate from the definition of "right". A starting draft for you to change: an exchange counts for a tradition when it resolves a problem that a rival tradition recognises by its own standards, and members of that rival accept the account. Also say whether "settles nothing" means "not decisive" or "not evidence".
+  Urgency: Medium
+  Related: ASSUMPTION-2185 / MONITOR-734; DECISION-091
+  Status: AWAITING TOM
+  PROVENANCE: Origin: 14b | Chain: [14b -> 15a, 15b -> 15c] | Original item: PRESUMPTION-1280 | Item type: PRESUMPTION (unstated - surfaced by inference) | Transform at this step: Net evaluation and disposition | Current status: REVISION-FLAGGED
+  Results: wiki/architecture/lit_search_results/for/PRESUMPTION-1280_for.md ; wiki/architecture/lit_search_results/against/PRESUMPTION-1280_against.md
+
+
+REVISE-560: [2026-12-25] Source item: PRESUMPTION-1282 (DISPOSITION-1173)
+  What is at risk: Any public, irreversible or outward-facing step that a session takes on an approval passed along by another session.
+  Recommended action (for Tom): Adopt one rule: a relayed yes, however exact, is enough only for work that can be undone. Pushes, deletions, messages and spending wait for a yes you typed in the session that will act. Keep the exact-question format as well, since it fixes scope.
+  Urgency: High
+  Related: ASSUMPTION-2187; PRESUMPTION-1277 / MONITOR-733; PREMISE-054; PREMISE-073
+  Status: AWAITING TOM
+  PROVENANCE: Origin: 14b | Chain: [14b -> 15a, 15b -> 15c] | Original item: PRESUMPTION-1282 | Item type: PRESUMPTION (unstated - surfaced by inference) | Transform at this step: Net evaluation and disposition | Current status: REVISION-FLAGGED
+  Results: wiki/architecture/lit_search_results/for/PRESUMPTION-1282_for.md ; wiki/architecture/lit_search_results/against/PRESUMPTION-1282_against.md

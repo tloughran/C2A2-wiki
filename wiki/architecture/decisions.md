@@ -1639,3 +1639,52 @@ DECISION-090:
     Transform at each step:
       14a: Recorded from Tom's words in claude.ai session "Morning greeting to Claude" (chat/8fa55581), messages dated 2026-12-21, read 2026-12-22 ~23:35 EST in Claude in Chrome (PRIMARY transcript; collapsed tool steps not read)
     Current status: ADOPTED
+
+
+DECISION-091:
+  Date: 2026-12-23 (primary: ledger and session; the session where Tom gave the rulings was not found)
+  Title: Rohr, Wright and Loughran: 24 of 48 propositions ruled
+  Decision: Numbers 1 to 20 and 45 to 48 are ruled; 21 to 44 stay open. Among them: exclusion counts as a lasting habit, not one lapse; the context rule holds for any text; fitting the whole story is an axiom; when a reading is used to shut someone out, the fault is in the use and the user. Plain wording is in RULINGS_LEDGER.md (Claude's summary).
+  Status: ADOPTED; built as C2A2_Integration_Rohr_Wright_Ruled.thy and C2A2_Loughran_Rulings_1223.thy
+  Related: ASSUMPTION-2183; ASSUMPTION-2185; PRESUMPTION-1279; closes OPEN-315
+  Provenance:
+    Origin: 14a
+    Chain: [14a]
+    Original item: DECISION-091
+    Item type: DECISION
+    Transform at each step:
+      14a: Recorded (paraphrased) from claude.ai Code session "Rohr-Wright bridge Isabelle checks" (code/session_017aNtf5), work of 2026-12-23 into the first minutes of 12-24; C2A2-Formal commit d32cce8 (RULINGS_LEDGER.md, check results, theory comments), read from GitHub, read 2026-12-24 ~23:40 EST in Claude in Chrome (PRIMARY transcript; collapsed tool steps not read)
+    Current status: ADOPTED
+
+
+DECISION-092:
+  Date: 2026-12-23 (attended; primary transcript)
+  Title: Rohr-Wright bridge and rulings published, without Tom's own words
+  Decision: Tom approved one commit and push to the public C2A2-Formal repository once every check passed, on condition that none of his own words be published. The first attempt stopped on trip.json; the commit then kept the triplet file pinned at vault 2395af97.
+  Status: ADOPTED, executed (d32cce8, 23:52 EST; public Formal page showing 412 propositions is reported by the evening sync)
+  Related: ASSUMPTION-2186; ASSUMPTION-2187; OPEN-319
+  Provenance:
+    Origin: 14a
+    Chain: [14a]
+    Original item: DECISION-092
+    Item type: DECISION
+    Transform at each step:
+      14a: Recorded (paraphrased) from claude.ai Code session "Rohr-Wright bridge Isabelle checks" (code/session_017aNtf5), work of 2026-12-23 into the first minutes of 12-24; C2A2-Formal commit d32cce8 (RULINGS_LEDGER.md, check results, theory comments), read from GitHub, read 2026-12-24 ~23:40 EST in Claude in Chrome (PRIMARY transcript; collapsed tool steps not read)
+    Current status: ADOPTED
+
+
+DECISION-093:
+  Date: 2026-12-23 (attended; primary transcript)
+  Title: Wiki PR #24 merged
+  Decision: Tom approved the merge after asking whether there was a reason to leave it. It returns voice-guide test F8 to the reply the shipped code gives.
+  Status: ADOPTED, executed (reported by the session)
+  Related: ASSUMPTION-2188
+  Provenance:
+    Origin: 14a
+    Chain: [14a]
+    Original item: DECISION-093
+    Item type: DECISION
+    Transform at each step:
+      14a: Recorded (paraphrased) from claude.ai session "C2A2 explorer visualization" (chat/51e73faa), messages of 2026-12-23 about 17:30, read 2026-12-24 ~23:40 EST in Claude in Chrome (PRIMARY transcript; collapsed tool steps not read)
+    Current status: ADOPTED
+

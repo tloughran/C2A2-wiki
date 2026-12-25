@@ -26336,3 +26336,31 @@ MONITOR-733:
   Related: DECISION-089; DECISION-090; ASSUMPTION-2181; PREMISE-073
   PROVENANCE: Origin: 14b | Chain: [14b -> 15a, 15b -> 15c] | Original item: PRESUMPTION-1277 | Item type: PRESUMPTION (unstated - surfaced by inference) | Transform at this step: Net evaluation and disposition | Current status: MONITORING
   Results: wiki/architecture/lit_search_results/for/PRESUMPTION-1277_for.md ; wiki/architecture/lit_search_results/against/PRESUMPTION-1277_against.md
+
+
+MONITOR-734:
+  Date: 2026-12-25
+  Source item: ASSUMPTION-2185 (DISPOSITION-1170)
+  Item type: ASSUMPTION (stated)
+  Priority: Medium
+  Disposition basis: 15a PARTIALLY-SUPPORTED (Moderate, preliminary); 15b PARTIALLY-CHALLENGED (Moderate, preliminary). The standard belongs to a respected family of positions, and the objections to that family are old, serious and unresolved. Nothing found refutes it, and nothing found could establish it.
+  What would change the disposition: (-> INCORPORATE, as a definition and not a finding) the theory states who fixes "full", "mature" and "defeat" and how ties are handled; (-> REVISE) two undefeated traditions with opposed readings turn out to be consistent with the axioms and no rule covers it.
+  Owed check: In-house: the two-undefeated-traditions test in a scratch copy.
+  Monitoring cadence: Weekly (default); first check due 2027-01-01
+  Related: DECISION-091; PRESUMPTION-1280 / REVISE-559; PREMISE-114
+  PROVENANCE: Origin: 14a | Chain: [14a -> 15a, 15b -> 15c] | Original item: ASSUMPTION-2185 | Item type: ASSUMPTION (stated) | Transform at this step: Net evaluation and disposition | Current status: MONITORING
+  Results: wiki/architecture/lit_search_results/for/ASSUMPTION-2185_for.md ; wiki/architecture/lit_search_results/against/ASSUMPTION-2185_against.md
+
+
+MONITOR-735:
+  Date: 2026-12-25
+  Source item: PRESUMPTION-1284 (DISPOSITION-1174)
+  Item type: PRESUMPTION (unstated - surfaced by inference)
+  Priority: Medium
+  Disposition basis: 15a PARTIALLY-SUPPORTED (Moderate, preliminary); 15b PARTIALLY-CHALLENGED (Moderate, preliminary). Joint satisfiability is worth having as a safety check and says nothing by itself about agreement. How much it says depends on the shared vocabulary, which has not been counted.
+  What would change the disposition: (-> INCORPORATE, narrowed to "joint satisfiability is a safety check on the logic, not evidence of agreement") the shared-term count is reported beside the result; (-> REVISE) the result is presented publicly as harmony among traditions, or the count shows almost no shared terms.
+  Owed check: In-house: the pairwise shared-constant count over the 34 theories; then the Wright-Carroll conflict.
+  Monitoring cadence: Weekly (default); first check due 2027-01-01
+  Related: ASSUMPTION-2184; ASSUMPTION-2185
+  PROVENANCE: Origin: 14b | Chain: [14b -> 15a, 15b -> 15c] | Original item: PRESUMPTION-1284 | Item type: PRESUMPTION (unstated - surfaced by inference) | Transform at this step: Net evaluation and disposition | Current status: MONITORING
+  Results: wiki/architecture/lit_search_results/for/PRESUMPTION-1284_for.md ; wiki/architecture/lit_search_results/against/PRESUMPTION-1284_against.md

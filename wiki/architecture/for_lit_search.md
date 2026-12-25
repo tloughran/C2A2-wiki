@@ -30599,3 +30599,72 @@ Weekly: no new re-trigger filed. Every MONITOR item due on or before 2026-12-20 
 *2026-12-22 (14a/14b cloud pass): 10 items queued: 5 literature-lane, 5 [IN-HOUSE]. Not queued: ASSUMPTION-2176 (proofs run in session) and ASSUMPTION-2180 (framework commitment).*
 
 *2026-12-24 (cloud-lit-2026-12-24): null run, queue empty for new intake. Nothing registered for 12-23: the cloud 14a/14b copy could reach no transcripts (Claude in Chrome not connected); the local copy found no interactive local Cowork session (changelog 2026-12-23_changes.md). So "empty" means nothing was queued, not that nothing happened on 12-23. Maxima unchanged: ASSUMPTION-2182, PRESUMPTION-1278. The 5 items of 12-23 (ASSUMPTION-2177; PRESUMPTION-1274 to -1277) each have for/against files with PROVENANCE and a disposition on record (DISPOSITION-1165 to -1169). Direct grep for "[QUEUED] [TYPE] ID" headers: 0 literature-lane items unsearched, 0 searched-but-undispositioned; 10 [IN-HOUSE] items from 12-21/12-22 remain UNTESTED and are not literature work. NOT done (fail loud): queue_scan.py still shows 163 bare literature-lane items (2026-07: 120, 2026-08: 6, 2026-10: 11, 2026-11: 26), plus the 78 [RE-CHECK by 15d: 2026-12-06] premise blocks. Correction of emphasis: earlier notes call skipping these "standing scope", but whether this pipeline should take re-queued items is an unanswered question to Tom (OPEN-296, raised 2026-11-08), not a ruling. ASSUMPTION-2109 is the known parser artifact. Lock not taken; no searches, result files, dispositions or backup.*
+
+[QUEUED] [IN-HOUSE] [ASSUMPTION] ASSUMPTION-2184
+  Statement: [stated, results file] One hand-built model satisfies all 200 axioms of the 34 theories plus the 19 rulings, "so no contradiction can be derived from them (given that HOL itself is consistent)". Stated limits: a model "does not show that they are true, or that the model is the intended reading", and principles held only as definitions (NO1 to NO8, never_mature_alone, hope_of_resolution, awake_is_seeing) were not tested jointly.
+  Claim to test: Add the definition-only principles to the model one at a time and report which, if any, cannot hold with the 200 axioms.
+  PROVENANCE: Origin: 14a | Chain: [14a] | Original item: ASSUMPTION-2184 | Item type: ASSUMPTION (stated) | Current status: UNTESTED
+
+[QUEUED] [SEARCHED-15a: 2026-12-25] [SEARCHED-15b: 2026-12-25] [DISPOSITIONED-15c: 2026-12-25] [ASSUMPTION] ASSUMPTION-2185
+  Statement: [stated, ledger summary] A reading is right when it belongs to the full account of a tradition no rival could defeat in a full exchange, and equally when mature members of such a tradition, after that exchange, would find its whole outcome good. Two consequences are proved: the two tests never disagree, and if any reading is right then some possible course has one tradition meeting every rival and coming through. The second is recorded as accepted by Tom. A right reading may have poor results today.
+  Claim to test: Literature: ideal-limit and superassertibility accounts of truth (Peirce, Putnam, Crispin Wright) and MacIntyre on rational superiority; standard objections to defining rightness by an exchange that may never happen.
+  Result (2026-12-25): 15a PARTIALLY-SUPPORTED (Moderate); 15b PARTIALLY-CHALLENGED (Moderate); DISPOSITION-1170 -> MONITOR-734 (Medium)
+  PROVENANCE: Origin: 14a | Chain: [14a -> 15a, 15b -> 15c] | Original item: ASSUMPTION-2185 | Item type: ASSUMPTION (stated) | Current status: MONITORING
+
+[QUEUED] [IN-HOUSE] [ASSUMPTION] ASSUMPTION-2186
+  Statement: [stated, Claude] The scan for Tom's own words is not sufficient alone, "because the scan only knows your words on these rulings", so public-bound files must also be read by eye. The eye reading then caught what the scan missed: trip.json would have added 14 Loughran triplets, several quoting Tom directly.
+  Claim to test: Seed a copy of the staged files with known quotations from other sessions and count what the scan catches against what reading catches.
+  PROVENANCE: Origin: 14a | Chain: [14a] | Original item: ASSUMPTION-2186 | Item type: ASSUMPTION (stated) | Current status: UNTESTED
+
+[QUEUED] [IN-HOUSE] [ASSUMPTION] ASSUMPTION-2187
+  Statement: [stated, Claude] An approval passed on by another session does not authorise a public push unless it shows which question was answered: the relay "didn't show which post you were answering, and a public push is hard to take back". Later: "This time Tom's yes is tied to the exact question, which is shown."
+  Claim to test: List the relayed approvals of December and count how many show the question answered, and whether receiving sessions treated them differently.
+  PROVENANCE: Origin: 14a | Chain: [14a] | Original item: ASSUMPTION-2187 | Item type: ASSUMPTION (stated) | Current status: UNTESTED
+
+[QUEUED] [IN-HOUSE] [ASSUMPTION] ASSUMPTION-2188
+  Statement: [stated, Claude] A known-red check should be cleared, because "a red check can hide other real failures" and the revert is "small and easy to undo". The one stated reason to wait, unpushed work elsewhere that gives the longer reply, was judged a small risk because Tom did not know of any.
+  Claim to test: Check whether the nightly voice-shell run after the merge shows F8 green and whether any other failure became visible.
+  PROVENANCE: Origin: 14a | Chain: [14a] | Original item: ASSUMPTION-2188 | Item type: ASSUMPTION (stated) | Current status: UNTESTED
+
+[QUEUED] [IN-HOUSE] [ASSUMPTION] ASSUMPTION-2189
+  Statement: [stated, Claude] Unapproved changes to the Formal page must be kept in a separate copy, "because the 04:50 job publishes whatever is in the working template".
+  Claim to test: Dry-run the 04:50 job with an uncommitted template change and record whether it publishes, holds or fails.
+  PROVENANCE: Origin: 14a | Chain: [14a] | Original item: ASSUMPTION-2189 | Item type: ASSUMPTION (stated) | Current status: UNTESTED
+
+[QUEUED] [SEARCHED-15a: 2026-12-25] [SEARCHED-15b: 2026-12-25] [DISPOSITIONED-15c: 2026-12-25] [PRESUMPTION] PRESUMPTION-1279
+  Statement: [inferred] A ruling and the axiom that encodes it are presumed to say the same thing. Who checks the step from Tom's answer to the formula?
+  Claim to test: Literature: autoformalization and requirements-to-specification fidelity; how often expert-approved prose and its formal version diverge, and which review steps catch it.
+  Result (2026-12-25): 15a PARTIALLY-SUPPORTED (Weak-to-Moderate); 15b CHALLENGED (Strong); DISPOSITION-1171 -> REVISE-558 (High)
+  PROVENANCE: Origin: 14b | Chain: [14b -> 15a, 15b -> 15c] | Original item: PRESUMPTION-1279 | Item type: PRESUMPTION (unstated — surfaced by inference) | Current status: REVISION-FLAGGED
+
+[QUEUED] [SEARCHED-15a: 2026-12-25] [SEARCHED-15b: 2026-12-25] [DISPOSITIONED-15c: 2026-12-25] [PRESUMPTION] PRESUMPTION-1280
+  Statement: [inferred] A standard that is met only after full exchange with every rival is presumed able to guide work now. If fruit seen today settles nothing, what present evidence should move C2A2's judgement of a reading?
+  Claim to test: Literature: whether ideal-convergence standards give usable guidance to non-ideal inquirers; proposals for proxy or interim evidence.
+  Result (2026-12-25): 15a PARTIALLY-SUPPORTED (Moderate); 15b CHALLENGED (Moderate); DISPOSITION-1172 -> REVISE-559 (Medium)
+  PROVENANCE: Origin: 14b | Chain: [14b -> 15a, 15b -> 15c] | Original item: PRESUMPTION-1280 | Item type: PRESUMPTION (unstated — surfaced by inference) | Current status: REVISION-FLAGGED
+
+[QUEUED] [IN-HOUSE] [PRESUMPTION] PRESUMPTION-1281
+  Statement: [inferred] Publication is presumed to be a matter of one repository at a time. If Tom's words must not appear in C2A2-Formal, is it settled that they may stay in the public wiki repository?
+  Claim to test: Ask Tom for the scope (OPEN-319), then search the public wiki files for passages marked as his own words.
+  PROVENANCE: Origin: 14b | Chain: [14b] | Original item: PRESUMPTION-1281 | Item type: PRESUMPTION (unstated — surfaced by inference) | Current status: UNTESTED
+
+[QUEUED] [SEARCHED-15a: 2026-12-25] [SEARCHED-15b: 2026-12-25] [DISPOSITIONED-15c: 2026-12-25] [PRESUMPTION] PRESUMPTION-1282
+  Statement: [inferred] A message showing an exact question and an exact yes is presumed to come from Tom. Does showing the question establish who answered it?
+  Claim to test: Literature: confused-deputy and delegated-authority problems in multi-agent systems; provenance or signing of human approvals passed between agents.
+  Result (2026-12-25): 15a PARTIALLY-SUPPORTED (Weak); 15b CHALLENGED (Strong); DISPOSITION-1173 -> REVISE-560 (High)
+  PROVENANCE: Origin: 14b | Chain: [14b -> 15a, 15b -> 15c] | Original item: PRESUMPTION-1282 | Item type: PRESUMPTION (unstated — surfaced by inference) | Current status: REVISION-FLAGGED
+
+[QUEUED] [IN-HOUSE] [PRESUMPTION] PRESUMPTION-1283
+  Statement: [inferred] One working folder is presumed able to serve at once as a place to edit, a place to test and the source that nightly jobs publish from. What tells a job that the folder is in a publishable state?
+  Claim to test: Count nightly failures since 11-01 traced to branch or uncommitted state, and compare with a run from a separate clean checkout.
+  PROVENANCE: Origin: 14b | Chain: [14b] | Original item: PRESUMPTION-1283 | Item type: PRESUMPTION (unstated — surfaced by inference) | Current status: UNTESTED
+
+[QUEUED] [SEARCHED-15a: 2026-12-25] [SEARCHED-15b: 2026-12-25] [DISPOSITIONED-15c: 2026-12-25] [PRESUMPTION] PRESUMPTION-1284
+  Statement: [inferred] It is presumed to be good news that all the theories fit in one model. If rival traditions really disagree, should their axioms be jointly satisfiable, or does that show the disagreements have not been written down yet?
+  Claim to test: Literature: merging formal theories from rival frameworks; whether joint satisfiability with disjoint vocabularies says anything about agreement; incommensurability and formalization.
+  Result (2026-12-25): 15a PARTIALLY-SUPPORTED (Moderate); 15b PARTIALLY-CHALLENGED (Moderate); DISPOSITION-1174 -> MONITOR-735 (Medium)
+  PROVENANCE: Origin: 14b | Chain: [14b -> 15a, 15b -> 15c] | Original item: PRESUMPTION-1284 | Item type: PRESUMPTION (unstated — surfaced by inference) | Current status: MONITORING
+
+*2026-12-24 (14a/14b cloud pass): 12 items queued: 5 literature-lane (ASSUMPTION-2185; PRESUMPTION-1279, -1280, -1282, -1284), 7 [IN-HOUSE]. Not queued: ASSUMPTION-2183 (framework commitment).*
+
+*2026-12-25 (cloud-lit-2026-12-25): 5 literature-lane items from the 12-24 14a/14b pass processed. ASSUMPTION-2185 and PRESUMPTION-1279, -1280, -1282, -1284 searched 15a/15b (preliminary: 13 web searches, 13 pages fetched). DISPOSITION-1170 -> MONITOR-734 (Medium); DISPOSITION-1171 -> REVISE-558 (High); DISPOSITION-1172 -> REVISE-559 (Medium); DISPOSITION-1173 -> REVISE-560 (High); DISPOSITION-1174 -> MONITOR-735 (Medium). No PREMISE minted; validated_premises.md unchanged. SYSTEMIC-RISK 2026-12-25 (formal results read as saying more than they do). NOT done (fail loud): the 7 [IN-HOUSE] items of 12-24 and the 10 from 12-21/12-22, which are not literature work; the re-queued backlog and 15d cohorts (163 bare literature-lane items and 78 [RE-CHECK by 15d: 2026-12-06] premise blocks as last counted 12-24, not recounted), left alone while OPEN-296 is unanswered. So "all queued items searched" is met for new intake only. Backups *.md.bak.20261225-pre-15pipeline. Lock taken and released this run. Budget: over the 4k/30k guideline. Prompt WIKI path ".../Wiki" resolved to mounted ".../wiki".*

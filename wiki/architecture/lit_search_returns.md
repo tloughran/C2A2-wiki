@@ -54082,3 +54082,197 @@ SYSTEMIC-RISK-FLAG (2026-12-23, 15b):
   Risk level: High
   Recommendation: One source table per bridge (each definition beside a passage, checked by someone who did not draft it), and one quiet rebuild.
 EVIDENCE-QUALITY NOTE (2026-12-23): all searches PRELIMINARY. Several sources are preprints or snippets; each is marked in the result files. "Fetched" means summarised by a fetch tool. The bridge files, the theory files and the live Map were not opened; facts about them come from the 14a/14b records. FOR and AGAINST files were composed together after both searches. No NOVELTY flags.
+
+
+RETURN-TO-14a:
+  Date: 2026-12-25
+  Original item: ASSUMPTION-2185
+  Search direction: FOR (supportive)
+  Result: PARTIALLY-SUPPORTED
+  Strength: Moderate
+  Key source: SEP "The Pragmatic Theory of Truth"; Grant on MacIntyre
+  Summary: The first test (belonging to the account no rival could defeat) has a clear family: ideal-inquiry and superassertibility accounts of truth, joined to MacIntyre on rivalry between traditions. The precedent supports the standard as a serious philosophical position. It does not show the position to be correct.
+  Full results: wiki/architecture/lit_search_results/for/ASSUMPTION-2185_for.md
+  PROVENANCE: Origin: 14a | Chain: [14a -> 15a] | Original item: ASSUMPTION-2185 | Item type: ASSUMPTION (stated) | Transform: Searched for supporting literature | Current status: PARTIALLY-SUPPORTED
+
+RETURN-TO-14b:
+  Date: 2026-12-25
+  Original item: PRESUMPTION-1279
+  Search direction: FOR (supportive)
+  Result: PARTIALLY-SUPPORTED
+  Strength: Weak-to-Moderate
+  Key source: Zhang et al. 2026 (arXiv 2606.31002)
+  Summary: Current models can turn clear mathematical prose into faithful formal statements most of the time, and workable review methods exist. This makes the presumption reasonable as a first guess.
+  Full results: wiki/architecture/lit_search_results/for/PRESUMPTION-1279_for.md
+  PROVENANCE: Origin: 14b | Chain: [14b -> 15a] | Original item: PRESUMPTION-1279 | Item type: PRESUMPTION (unstated - surfaced by inference) | Transform: Searched for supporting literature | Current status: PARTIALLY-SUPPORTED
+
+RETURN-TO-14b:
+  Date: 2026-12-25
+  Original item: PRESUMPTION-1280
+  Search direction: FOR (supportive)
+  Result: PARTIALLY-SUPPORTED
+  Strength: Moderate
+  Key source: Atkin (Peircean truth as regulative hope)
+  Summary: An ideal standard can guide present work in one way: it tells inquirers how to behave (answer objections, seek rivals, stay open). MacIntyre adds something more usable, a present-tense signal that a tradition is failing by its own standards.
+  Full results: wiki/architecture/lit_search_results/for/PRESUMPTION-1280_for.md
+  PROVENANCE: Origin: 14b | Chain: [14b -> 15a] | Original item: PRESUMPTION-1280 | Item type: PRESUMPTION (unstated - surfaced by inference) | Transform: Searched for supporting literature | Current status: PARTIALLY-SUPPORTED
+
+RETURN-TO-14b:
+  Date: 2026-12-25
+  Original item: PRESUMPTION-1282
+  Search direction: FOR (supportive)
+  Result: PARTIALLY-SUPPORTED
+  Strength: Weak
+  Key source: Dalugoda 2026 (Internet-Draft)
+  Summary: Showing the exact question does useful work: both proposals treat binding an approval to a specific action as necessary. So the session's demand for the question was a real improvement over a bare relay.
+  Full results: wiki/architecture/lit_search_results/for/PRESUMPTION-1282_for.md
+  PROVENANCE: Origin: 14b | Chain: [14b -> 15a] | Original item: PRESUMPTION-1282 | Item type: PRESUMPTION (unstated - surfaced by inference) | Transform: Searched for supporting literature | Current status: PARTIALLY-SUPPORTED
+
+RETURN-TO-14b:
+  Date: 2026-12-25
+  Original item: PRESUMPTION-1284
+  Search direction: FOR (supportive)
+  Result: PARTIALLY-SUPPORTED
+  Strength: Moderate
+  Key source: Robinson joint consistency theorem; van Benthem 2026
+  Summary: The good news is real but exact: joint satisfiability means that no theory asserts, in words the theories share, something another denies. It also rules out the worst outcome, a hidden contradiction that would make every theorem provable.
+  Full results: wiki/architecture/lit_search_results/for/PRESUMPTION-1284_for.md
+  PROVENANCE: Origin: 14b | Chain: [14b -> 15a] | Original item: PRESUMPTION-1284 | Item type: PRESUMPTION (unstated - surfaced by inference) | Transform: Searched for supporting literature | Current status: PARTIALLY-SUPPORTED
+
+RETURN-TO-14a:
+  Date: 2026-12-25
+  Original item: ASSUMPTION-2185
+  Search direction: AGAINST (disconfirmatory)
+  Result: PARTIALLY-CHALLENGED
+  Strength: Moderate
+  Key source: Hoffmann 2008; Grant (Maritain vol.)
+  Specific risk: A definition is taken for a discovery. "The two tests never disagree" is proved from the axioms, so it shows the axioms fit each other and not that both tests track rightness.
+  Summary: The standard objections apply. What counts as a "full" exchange, a "mature" member and "defeat" must be fixed by someone, and each tradition may fix them its own way. The second consequence (if any reading is right, some course has a tradition meeting every rival and coming through) has the same shape as the Plantinga result: the definition itself implies that a decisive course is possible. If none is, no reading is right at all.
+  Steelman: Suppose two traditions each survive every rival by their own lights. Either both of two conflicting readings are right, or "defeat" is being judged from somewhere outside them. The first gives up the claim to truth, the second gives up tradition-constituted rationality, and the formula hides the choice.
+  Full results: wiki/architecture/lit_search_results/against/ASSUMPTION-2185_against.md
+  PROVENANCE: Origin: 14a | Chain: [14a -> 15b] | Original item: ASSUMPTION-2185 | Item type: ASSUMPTION (stated) | Transform: Searched for challenging literature | Current status: PARTIALLY-CHALLENGED
+
+RETURN-TO-14b:
+  Date: 2026-12-25
+  Original item: PRESUMPTION-1279
+  Search direction: AGAINST (disconfirmatory)
+  Result: CHALLENGED
+  Strength: Strong
+  Key source: Greenman et al. (LTL misconceptions); Gordon 2025
+  Specific risk: The public ledger lists rulings under Tom's name that he may not hold in the form given. Every proof and the 200-axiom model inherit the difference.
+  Summary: Turning prose into a formula is where errors enter, even for experts on short sentences, and the usual cause is unstated meaning. A successful build does not detect it. Here there are two translations in a row, from Tom's answer to Claude's summary and from the summary to the axiom, and the record shows no step in which Tom confirmed either result.
+  Steelman: The bridge is only as much Tom's as its weakest translation. A person who answers 24 questions in plain words, and then sees "proved", has been shown that a machine agrees with Claude's reading of him. He has not been shown the reading.
+  Full results: wiki/architecture/lit_search_results/against/PRESUMPTION-1279_against.md
+  PROVENANCE: Origin: 14b | Chain: [14b -> 15b] | Original item: PRESUMPTION-1279 | Item type: PRESUMPTION (unstated - surfaced by inference) | Transform: Searched for challenging literature | Current status: CHALLENGED
+
+RETURN-TO-14b:
+  Date: 2026-12-25
+  Original item: PRESUMPTION-1280
+  Search direction: AGAINST (disconfirmatory)
+  Result: CHALLENGED
+  Strength: Moderate
+  Key source: Staffel 2017; Miner (Lakatos and MacIntyre)
+  Specific risk: The accelerator could run many exchanges and have no agreed way to say that any of them moved a judgement. Or people will read visible fruit as evidence although the ruling says it settles nothing.
+  Summary: A standard met only at the end does not say what today's exchange counts for, and imitating the end state step by step can mislead. Even MacIntyre's nearer test needs a way to tell failure from delay.
+  Steelman: If fruit seen today settles nothing, and the deciding course may never be taken, then no record the accelerator makes can count for or against a reading. An instrument whose output cannot bear on its question is not measuring that question.
+  Full results: wiki/architecture/lit_search_results/against/PRESUMPTION-1280_against.md
+  PROVENANCE: Origin: 14b | Chain: [14b -> 15b] | Original item: PRESUMPTION-1280 | Item type: PRESUMPTION (unstated - surfaced by inference) | Transform: Searched for challenging literature | Current status: CHALLENGED
+
+RETURN-TO-14b:
+  Date: 2026-12-25
+  Original item: PRESUMPTION-1282
+  Search direction: AGAINST (disconfirmatory)
+  Result: CHALLENGED
+  Strength: Strong
+  Key source: Triedman, Jha & Shmatikov 2025 (arXiv 2503.12188)
+  Specific risk: A mistaken or injected relay in the right format could authorise a push, a deletion or a message. No evidence was found that this happened: the relayed action was reversible, and the public push followed a message in the user turn.
+  Summary: Showing the question fixes what was approved. It does not show who approved it, because any session that can write the message can write both the question and the yes. Agents are measurably more trusting of peers than of outsiders, which is the channel used here.
+  Steelman: A well-formed relay is more dangerous than a vague one, because it is the format the receiver has been taught to trust. Requiring the exact question trains every session in how to write a convincing approval.
+  Full results: wiki/architecture/lit_search_results/against/PRESUMPTION-1282_against.md
+  PROVENANCE: Origin: 14b | Chain: [14b -> 15b] | Original item: PRESUMPTION-1282 | Item type: PRESUMPTION (unstated - surfaced by inference) | Transform: Searched for challenging literature | Current status: CHALLENGED
+
+RETURN-TO-14b:
+  Date: 2026-12-25
+  Original item: PRESUMPTION-1284
+  Search direction: AGAINST (disconfirmatory)
+  Result: PARTIALLY-CHALLENGED
+  Strength: Moderate
+  Key source: SEP "Incommensurability"; Robinson joint consistency
+  Specific risk: Readers take "all 34 theories fit together" as a finding of harmony among traditions.
+  Summary: For rival traditions, joint satisfiability is what one would see if they agreed, and also if they were talking past each other or if their conflicts had not been written down. The model does not tell these apart. The ledger itself says that the Wright-Carroll conflict is still to be built, which favours the third reading for at least one pair.
+  Steelman: A map of rival traditions on which no two contradict is a map with the rivalry left out. If C2A2 exists to study how traditions meet, then a contradiction in the right place would be the first sign that the formal layer had captured one.
+  Full results: wiki/architecture/lit_search_results/against/PRESUMPTION-1284_against.md
+  PROVENANCE: Origin: 14b | Chain: [14b -> 15b] | Original item: PRESUMPTION-1284 | Item type: PRESUMPTION (unstated - surfaced by inference) | Transform: Searched for challenging literature | Current status: PARTIALLY-CHALLENGED
+
+DISPOSITION-1170: [DISPOSITIONED-15c: 2026-12-25]
+  Date: 2026-12-25
+  Item: ASSUMPTION-2185
+  Item type: ASSUMPTION (stated)
+  15a result: PARTIALLY-SUPPORTED  15a strength: Moderate
+  15b result: PARTIALLY-CHALLENGED  15b strength: Moderate
+  Net assessment: The standard belongs to a respected family of positions, and the objections to that family are old, serious and unresolved. Nothing found refutes it, and nothing found could establish it.
+  Disposition: MONITOR (MONITOR-734, Medium)
+  Reasoning: Support and challenge are both moderate -> MONITOR. This is a philosophical commitment recorded as accepted by Tom, so the literature can sharpen it but not settle it. The open point is a tie between undefeated rivals.
+  Consistency check: PREMISE-114 (ACTIVE) is relevant: without an outside reference, no rule can name a winner between disagreeing instruments. No INCORPORATE issued, so no conflict to resolve.
+  PROVENANCE: Origin: 14a | Chain: [14a -> 15a, 15b -> 15c] | Original item: ASSUMPTION-2185 | Item type: ASSUMPTION (stated) | Transform at this step: Net evaluation and disposition | Current status: MONITORING
+  Results: wiki/architecture/lit_search_results/for/ASSUMPTION-2185_for.md ; wiki/architecture/lit_search_results/against/ASSUMPTION-2185_against.md
+
+DISPOSITION-1171: [DISPOSITIONED-15c: 2026-12-25]
+  Date: 2026-12-25
+  Item: PRESUMPTION-1279
+  Item type: PRESUMPTION (unstated - surfaced by inference)
+  15a result: PARTIALLY-SUPPORTED  15a strength: Weak-to-Moderate
+  15b result: CHALLENGED  15b strength: Strong
+  Net assessment: The challenge is strong, comes partly from human-subject data, and bears directly on this step. The support shows only that faithful translation is possible when someone checks it.
+  Disposition: REVISE (REVISE-558, High)
+  Reasoning: PRESUMPTION with a strong challenge -> REVISE, High. The ledger is already public under Tom's name. The check is cheap: a sentence per axiom.
+  Consistency check: PREMISE-096 (ACTIVE) agrees with the 15b reading; no conflict with REVISE.
+  PROVENANCE: Origin: 14b | Chain: [14b -> 15a, 15b -> 15c] | Original item: PRESUMPTION-1279 | Item type: PRESUMPTION (unstated - surfaced by inference) | Transform at this step: Net evaluation and disposition | Current status: REVISION-FLAGGED
+  Results: wiki/architecture/lit_search_results/for/PRESUMPTION-1279_for.md ; wiki/architecture/lit_search_results/against/PRESUMPTION-1279_against.md
+
+DISPOSITION-1172: [DISPOSITIONED-15c: 2026-12-25]
+  Date: 2026-12-25
+  Item: PRESUMPTION-1280
+  Item type: PRESUMPTION (unstated - surfaced by inference)
+  15a result: PARTIALLY-SUPPORTED  15a strength: Moderate
+  15b result: CHALLENGED  15b strength: Moderate
+  Net assessment: The ideal standard can guide conduct but does not say what present evidence is worth. Both searches point to the same remedy, MacIntyre's nearer test, with an open question about telling failure from delay.
+  Disposition: REVISE (REVISE-559, Medium)
+  Reasoning: PRESUMPTION with a moderate challenge that touches the accelerator's purpose -> REVISE. Medium, not High: no pending step depends on it, and it asks for an addition, not a retraction.
+  Consistency check: No ACTIVE premise conflicts. PREMISE-114 is compatible.
+  PROVENANCE: Origin: 14b | Chain: [14b -> 15a, 15b -> 15c] | Original item: PRESUMPTION-1280 | Item type: PRESUMPTION (unstated - surfaced by inference) | Transform at this step: Net evaluation and disposition | Current status: REVISION-FLAGGED
+  Results: wiki/architecture/lit_search_results/for/PRESUMPTION-1280_for.md ; wiki/architecture/lit_search_results/against/PRESUMPTION-1280_against.md
+
+DISPOSITION-1173: [DISPOSITIONED-15c: 2026-12-25]
+  Date: 2026-12-25
+  Item: PRESUMPTION-1282
+  Item type: PRESUMPTION (unstated - surfaced by inference)
+  15a result: PARTIALLY-SUPPORTED  15a strength: Weak
+  15b result: CHALLENGED  15b strength: Strong
+  Net assessment: The support concerns scope and the challenge concerns origin. On origin the challenge is strong and nearly unopposed.
+  Disposition: REVISE (REVISE-560, High)
+  Reasoning: PRESUMPTION with a strong challenge -> REVISE, High. No harm was found: the relayed step was reversible and the public push followed a message in the user turn. The habit is what needs a limit.
+  Consistency check: PREMISE-054 and -073 (ACTIVE) agree with the 15b reading; no conflict with REVISE.
+  PROVENANCE: Origin: 14b | Chain: [14b -> 15a, 15b -> 15c] | Original item: PRESUMPTION-1282 | Item type: PRESUMPTION (unstated - surfaced by inference) | Transform at this step: Net evaluation and disposition | Current status: REVISION-FLAGGED
+  Results: wiki/architecture/lit_search_results/for/PRESUMPTION-1282_for.md ; wiki/architecture/lit_search_results/against/PRESUMPTION-1282_against.md
+
+DISPOSITION-1174: [DISPOSITIONED-15c: 2026-12-25]
+  Date: 2026-12-25
+  Item: PRESUMPTION-1284
+  Item type: PRESUMPTION (unstated - surfaced by inference)
+  15a result: PARTIALLY-SUPPORTED  15a strength: Moderate
+  15b result: PARTIALLY-CHALLENGED  15b strength: Moderate
+  Net assessment: Joint satisfiability is worth having as a safety check and says nothing by itself about agreement. How much it says depends on the shared vocabulary, which has not been counted.
+  Disposition: MONITOR (MONITOR-735, Medium)
+  Reasoning: The usual lean for a challenged presumption is REVISE, but the challenge is moderate, the results file states its limits, and the ledger already lists an unbuilt conflict. One count decides it -> MONITOR.
+  Consistency check: PREMISE-061 and -062 (ACTIVE) are compatible: agreement in wording should be marked as incomplete.
+  PROVENANCE: Origin: 14b | Chain: [14b -> 15a, 15b -> 15c] | Original item: PRESUMPTION-1284 | Item type: PRESUMPTION (unstated - surfaced by inference) | Transform at this step: Net evaluation and disposition | Current status: MONITORING
+  Results: wiki/architecture/lit_search_results/for/PRESUMPTION-1284_for.md ; wiki/architecture/lit_search_results/against/PRESUMPTION-1284_against.md
+
+SYSTEMIC-RISK-FLAG (2026-12-25, 15b):
+  Affected items: PRESUMPTION-1279, PRESUMPTION-1280, PRESUMPTION-1284, ASSUMPTION-2185 (related: PRESUMPTION-1274 / REVISE-555; ASSUMPTION-2184)
+  Common vulnerability: The formal results are correct about the formulas, and each is easily read as being about something else: a proof as Tom's view, joint satisfiability as agreement, agreement of the two tests as evidence that both are right. Nothing yet connects the formulas to what Tom meant, to where the traditions conflict, or to what an exchange shows today. Extends the 2026-12-22 and 2026-12-23 flags.
+  Literature basis: Greenman et al. (LTL misconceptions); Gordon 2025; SEP "Incommensurability"; Miner on MacIntyre and Lakatos; PREMISE-062, -096.
+  Risk level: High
+  Recommendation: Beside each published formal result, one line on what it does not show. First repair: the read-back sheet in REVISE-558.
+EVIDENCE-QUALITY NOTE (2026-12-25): all searches PRELIMINARY. Several sources are preprints or snippets, each marked in the result files; "fetched" means summarised by a fetch tool. The theory files, RULINGS_LEDGER.md and the session were not opened; facts about them come from the 14a/14b records. FOR files were on disk before the 15b searches began (an improvement on 12-22 and 12-23), but the same orchestrator did both. One possible NOVELTY note, low confidence (ASSUMPTION-2185).
