@@ -5,7 +5,7 @@ url: https://www.youtube.com/watch?v=YdO6pqCe0mg
 title: Who Has Faith
 summa_ref: II-II Q.4-5
 duration_seconds: 1021
-word_count: 2814
+word_count: 2813
 raw_asr_word_count: 2795
 length_tier: medium
 segment_count: 393
@@ -16,25 +16,27 @@ fetch_path: youtube-transcript-api via bash sandbox
 synthesis: "[[Day-120 - Who Has Faith - Contemporary]]"
 fidelity_checked: true
 tags: [summa, day/120, pars/2, q/4-5]
-last_qc_at: "2026-12-23T12:17:48"
+last_qc_at: "2026-12-24T16:17:27"
 last_qc_outcome: "rewrote"
 ---
 
 # Day 120 — Who Has Faith
 
+> Typo cleanup (audit trail added at QC 2026-12-24, against the cached ASR): Habish → Habash (×2); Suma → Summa; Suma near → Summa in a Year; theologia → Theologiae; aquinus / aquanus → Aquinas; aquanis / ainus / aanus → Aquinas; day 20 → day 120; sukunda suunde → Secunda Secundae (×2); Maria Press / a Maria Press → Ave Maria Press; arle → article; Ascent → assent (×4); Marty um → martyrdom; erasable → irascible; can longer be → can no longer be; necess necessity → necessity; befic → beatific; Angels in man → Angels and man; holy RIT → holy writ; Bel believing → believing. Kept as heard: the episode calls Q.5 a.3 'article two'.
+
 ## Transcript
 
-[00:04] hello my name is Austin Habash the founder of Think Catholic and you're listening to the Summa podcast where we study St Thomas aquanis Summa Theologiae
+[00:04] hello my name is Austin Habash the founder of Think Catholic and you're listening to the Summa podcast where we study St Thomas Aquinas Summa Theologiae
 
 [00:13] in a way simple and insightful for anyone to understand the Summa in a Year podcast is brought to you by think Catholic taking two questions of the
 
-[00:21] Summa a day will seek to summarize St Thomas' responses discovering the Brilliance of Aquinas and his Catholic faith this day 20 so let's get started
+[00:21] Summa a day will seek to summarize St Thomas' responses discovering the Brilliance of Aquinas and his Catholic faith this day 120 so let's get started
 
-[00:31] we're covering today questions four and five of the sukunda suunde that is of The Virtue itself of faith and of those who have faith the translation that I
+[00:31] we're covering today questions four and five of the Secunda Secundae that is of The Virtue itself of faith and of those who have faith the translation that I
 
-[00:41] always use in these podcasts is the one generously provided to me by Maria Press the five volume set translated by the fathers of the English Dominican
+[00:41] always use in these podcasts is the one generously provided to me by Ave Maria Press the five volume set translated by the fathers of the English Dominican
 
-[00:50] province which you can now get at a discounted price from a Maria Press's site by typing in the code Summa 10 and so here we go or arle one whether this
+[00:50] province which you can now get at a discounted price from Ave Maria Press's site by typing in the code Summa 10 and so here we go or article one whether this
 
 [01:01] is a fitting definition of faith faith is the substance of things to be hoped for the evidence of things that appear not which comes to us from Hebrews 11:1
 
@@ -46,7 +48,7 @@ last_qc_outcome: "rewrote"
 
 [01:42] God as well yet via the beatific Vision second it is hoped for because Faith implicates the will whose proper object is the good faith requires the will
 
-[01:54] because we do not see that God is Triune as an example like we see that 2 and 2 equals 4 therefore we have to Ascent to that truth the Triune God we have to
+[01:54] because we do not see that God is Triune as an example like we see that 2 and 2 equals 4 therefore we have to assent to that truth the Triune God we have to
 
 [02:07] choose to believe it and we choose things or we will Things based on some kind of goodness here it is the goodness of God a kind of Hope or trust in him in
 
@@ -66,13 +68,13 @@ last_qc_outcome: "rewrote"
 
 [03:32] whatever various other religions and as a final piece from this article which we will unpack in the subsequent articles St Thomas Aquinas defines the virtue of
 
-[03:41] Faith as a habit of the Mind whereby eternal life is begun in us making the intellect Ascent to what is not apparent article two whether Faith resides in the
+[03:41] Faith as a habit of the Mind whereby eternal life is begun in us making the intellect assent to what is not apparent article two whether Faith resides in the
 
-[03:54] intellect and it does acts are specified by their objects so the act of Marty um being specified by or about witnessing Christ even unto death and habits are
+[03:54] intellect and it does acts are specified by their objects so the act of martyrdom being specified by or about witnessing Christ even unto death and habits are
 
 [04:07] known by their corresponding acts like the habit of fortitude being made known in one's perseverance in this act of martyrdom for example lastly powers or
 
-[04:19] faculties are modified by habits in this case it would be the erasable passions which are being perfected by the habit of fortitude in this Act of martyrdom so
+[04:19] faculties are modified by habits in this case it would be the irascible passions which are being perfected by the habit of fortitude in this Act of martyrdom so
 
 [04:31] when it comes to the Act of Faith and the habit of Faith they both involve the intellect primarily because the object of Faith what it's about is the first
 
@@ -80,7 +82,7 @@ last_qc_outcome: "rewrote"
 
 [04:54] intellect article three whether charity is the form of Faith so in the last article we said that both the Act and the habit of Faith pertain to the
 
-[05:03] intellect primarily but since we also know that to believe is to think with Ascent that was our definition from a previous episode that Ascent piece which
+[05:03] intellect primarily but since we also know that to believe is to think with assent that was our definition from a previous episode that assent piece which
 
 [05:14] engages the will must also be accounted for and that is the faculty which is modified by charity and being explained in part in this article so any voluntary
 
@@ -88,13 +90,13 @@ last_qc_outcome: "rewrote"
 
 [05:36] proper object of sight so charity which is the love of God can be said to be the form of faith in that it quickens and adds to the Perfection of the Act of
 
-[05:46] Faith as ainus puts it so in his words The Act of Faith is directed to the object of the will IE the good as to its end and this good which is the end of
+[05:46] Faith as Aquinas puts it so in his words The Act of Faith is directed to the object of the will IE the good as to its end and this good which is the end of
 
 [05:58] Faith the Divine good is the proper object of Charity therefore charity is called the form of faith in so far as the Act of Faith is perfected and formed
 
 [06:10] by charity Article 4 whether lifeless faith can become living or Living Faith lifeless these terms come to us from the
 
-[06:19] letter of James where it is written in chapter 2:20 faith without works is dead so faith without charity or the supernatural love of God can longer be
+[06:19] letter of James where it is written in chapter 2:20 faith without works is dead so faith without charity or the supernatural love of God can no longer be
 
 [06:30] meritorious before God because the person holding that habit is at enmity with god he has made himself an enemy of God we lose charity when we sin mortally
 
@@ -144,7 +146,7 @@ last_qc_outcome: "rewrote"
 
 [10:18] faith hope and charity St Thomas concludes as the last end is present in the will by hope and charity and in the intellect by faith the first of all the
 
-[10:27] virtues must of necess necessity be Faith because natural knowledge cannot reach God as the object of heavenly Bliss which is the aspect under which
+[10:27] virtues must of necessity be Faith because natural knowledge cannot reach God as the object of heavenly Bliss which is the aspect under which
 
 [10:38] hope and charity tend towards him article 8 whether faith is more certain than science and the other intellectual virtues and although we kind of
 
@@ -162,13 +164,13 @@ last_qc_outcome: "rewrote"
 
 [11:47] article one whether there was faith in the Angels or in man in their original state in a word from St Thomas it is written in Hebrews 11:6 for whoever
 
-[11:56] would draw near to God must believe that he exists and that he rewards those who seek him now the original state of Angels in man was one of approach to God
+[11:56] would draw near to God must believe that he exists and that he rewards those who seek him now the original state of Angels and man was one of approach to God
 
 [12:05] therefore they had need of faith if man had not been created in Grace which we've already established that he was which includes the virtues which flowed
 
 [12:13] From Grace such as the virtue of faith hope and charity then he would have been created in a state through no fault of his own disjointed or not oriented
 
-[12:22] towards his divinely appointed end which is God via the befic vision which is repugnant to the Divine wisdom and Justice to do to have chosen such an end
+[12:22] towards his divinely appointed end which is God via the beatific vision which is repugnant to the Divine wisdom and Justice to do to have chosen such an end
 
 [12:33] for man and then not create him directed towards it in Grace and Faith and this holds true not only for us but also for the Angels article two whether in the
 
@@ -206,17 +208,17 @@ last_qc_outcome: "rewrote"
 
 [15:33] whoever does not adhere as to an infallible and divine rule to the teaching of the church which proceeds from the first truth manifested in holy
 
-[15:43] RIT has not the habit of Faith but holds that which is of Faith otherwise than by faith in other words he holds something to be true based upon his own opinions
+[15:43] writ has not the habit of Faith but holds that which is of Faith otherwise than by faith in other words he holds something to be true based upon his own opinions
 
-[15:56] which cannot be said to be Bel believing God which is what faith is article four in our last article whether faith can be greater in one man than in another and
+[15:56] which cannot be said to be believing God which is what faith is article four in our last article whether faith can be greater in one man than in another and
 
-[16:07] it can as aanus tells us here his words the matter of our belief are many and can be received more or less explicitly and in this respect one man can believe
+[16:07] it can as Aquinas tells us here his words the matter of our belief are many and can be received more or less explicitly and in this respect one man can believe
 
 [16:17] explicitly more things than another a man's Faith may be described as being greater in one way on the part of his intellect on account of his greater
 
 [16:26] certitude and firmness and in another way on the part of his will on account of his greater promptitude devotion or confidence which brings us to the end of
 
-[16:35] another episode we have just finished covering questions four and five of the sukunda suunde that is of The Virtue itself of faith and of those who have
+[16:35] another episode we have just finished covering questions four and five of the Secunda Secundae that is of The Virtue itself of faith and of those who have
 
 [16:45] faith my name is Austin Habash with Think Catholic and I cannot wait to see you tomorrow [Music]
 

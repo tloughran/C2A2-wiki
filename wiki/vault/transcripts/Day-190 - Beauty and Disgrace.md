@@ -15,14 +15,14 @@ fetched_at: 2026-06-02
 fetch_path: youtube-transcript-api via bash sandbox
 synthesis: "[[Day-190 - Beauty and Disgrace - Contemporary]]"
 fidelity_checked: true
-last_qc_at: "2026-12-23T12:17:49"
+last_qc_at: "2026-12-24T16:17:28"
 last_qc_outcome: "rewrote"
 tags: [summa, day/190, pars/II, q/144]
 ---
 
 # Day 190 — Beauty & Disgrace
 
-> Typo cleanup (QC sweep 2026-06-12): Theologia → Theologiae (episode intro). Verified against raw ASR refetched 2026-06-12. Audit trail completed at QC 2026-12-23 against a fresh ASR refetch: Habish → Habash; Sumanir → Summa in a Year (×2); suma → Summa; Sukunda Sukund day → Secunda Secundae; a Maria Press → Ave Maria Press; Aquinus → Aquinas; Dionius → Dionysius; inmperance → intemperance.
+> Typo cleanup (QC sweep 2026-06-12): Theologia → Theologiae (episode intro). Verified against raw ASR refetched 2026-06-12. Audit trail completed at QC 2026-12-23 against a fresh ASR refetch: Habish → Habash; Sumanir → Summa in a Year (×2); suma → Summa; Sukunda Sukund day → Secunda Secundae; a Maria Press → Ave Maria Press; Aquinus → Aquinas; Dionius → Dionysius; inmperance → intemperance. Further fixes at QC 2026-12-24: inmperate → intemperate; ignomy → ignominy; onest → onestum; Isidor → Isidore; So two evil → So too evil.
 
 *Aquinas treats the two integral parts of temperance: shamefacedness (Q.144), the fear of disgrace, and onestum (Q.145) — honorableness, decency, the spiritual beauty of a life ordered to reason. Shame is the recoil from the disgraceful; onestum is the love of the beautiful that draws the soul forward.*
 
@@ -58,7 +58,7 @@ glutton, drunkard, these people are held as disgraceful by essentially all. And 
 
 clarity of glory consists in a person being honored." And since this reproach has the character of an arduous evil, just as honor has the character of an
 
-arduous good, shamefacedness, which is fear of disgrace, regards first and foremost reproach or ignomy. Article three, whether man is more shamefaced of
+arduous good, shamefacedness, which is fear of disgrace, regards first and foremost reproach or ignominy. Article three, whether man is more shamefaced of
 
 those who are more closely connected with him. And this is a great article and meditation for us to prayerfully consider those whose opinions matter to
 
@@ -92,13 +92,13 @@ can then explain, Aquinas writes, "A lack of shame occurs in the best and the wo
 
 do not take the evil things they do to merit disgrace. And that's just like Jesus Christ despised the shame of the cross as it says in Hebrews because he
 
-knew himself unworthy of it. So two evil people are not ashamed or fear the disgrace which may occur from the evil they do. On the opposite end of the
+knew himself unworthy of it. So too evil people are not ashamed or fear the disgrace which may occur from the evil they do. On the opposite end of the
 
 [05:46] spectrum, neither does the virtuous man fear shame. For the reason Christ did not fear shame, as we've already mentioned, but also because when it
 
 comes to voluntary culpable sins, the virtuous man does not see such evils as possible for him to fall into and so does not fear the possibility of them.
 
-But for the average man, to use Aquinas's term, the fear of disgrace, which may follow inmperate acts does occur, and it's quite useful in keeping
+But for the average man, to use Aquinas's term, the fear of disgrace, which may follow intemperate acts does occur, and it's quite useful in keeping
 
 such a one from conducting such acts. For the man afraid of being caught and disgraced as an adulterer is simply less likely to become an adulterer to begin
 
@@ -108,7 +108,7 @@ we can translate honesty. We can also translate it nobility or decency. And sadl
 
 be helpful to us. So I'm simply going to leave the word in the Latin onestum as we move forward. Article one whether onestum is the same as virtue. St.
 
-[06:53] Isidor says onestum means an honorable state. And to be in an honorable state, to be worthy of honor because of what one is, one's character is the same as
+[06:53] Isidore says onestum means an honorable state. And to be in an honorable state, to be worthy of honor because of what one is, one's character is the same as
 
 being virtuous. As the article goes on to say, now honor is due to excellence and the excellence of a man is gauged chiefly according to his virtue.
 
@@ -160,7 +160,7 @@ spiritually beautiful which temperance especially protects and this motivates te
 
 tarnish his beauty his honor. Therefore, onestum is especially attributed to temperance as a motivating reason for temperance and as the effect of
 
-[11:13] temperance, preserving a man from a disgrace, spiritual ugliness. Giving the last word of our episode to St. Thomas, he teaches onest belongs especially to
+[11:13] temperance, preserving a man from a disgrace, spiritual ugliness. Giving the last word of our episode to St. Thomas, he teaches onestum belongs especially to
 
 temperance since the latter repels that which is most disgraceful and unbecoming to man, namely animal lust. Also by its very name, temperance is most signifying
 

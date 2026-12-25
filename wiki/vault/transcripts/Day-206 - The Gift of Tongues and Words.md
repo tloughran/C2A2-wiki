@@ -5,8 +5,8 @@ url: https://www.youtube.com/watch?v=QRcvowtKXnk
 title: The Gift of Tongues and Words
 summa_ref: Secunda Secundae (II-II), Q.176-177
 duration_seconds: 434
-word_count: 1243
-raw_asr_word_count: 1243
+word_count: 1241
+raw_asr_word_count: 1236
 length_tier: short
 segment_count: 178
 caption_kind: asr
@@ -16,25 +16,27 @@ fetch_path: youtube-transcript-api (bash sandbox)
 synthesis: "[[Day-206 - The Gift of Tongues and Words - Contemporary]]"
 fidelity_checked: true
 tags: [summa, day/206, pars/II, q/176 q/177]
-last_qc_at: "2026-11-15T08:18:01"
-last_qc_outcome: "pass"
+last_qc_at: "2026-12-24T16:17:28"
+last_qc_outcome: "rewrote"
 ---
 
 # Day 206 — The Gift of Tongues and Words
 
+> Typo cleanup (audit trail added at QC 2026-12-24 against a fresh ASR refetch): Habish → Habash (×2); Sumanir → Summa in a Year (×2); Aquinus → Aquinas (×3); suma theologia → Summa Theologiae; Suma → Summa; sukunda sukund / secunda secund → Secunda Secundae; a Maria Press → Ave Maria Press (×2); sumat 10 → Summa 10; tonesues → tongues; fantasms → phantasms; question 117 → 177; Sierak → Sirach; Dewey Res → Douay-Rheims; multiplyth → multiplieth; aerodite → erudite; homaly → homily (×2). Quotation restored: Sirach 6:5 (Douay-Rheims), "a gracious tongue in a good man aboundeth" (ASR: "and a good man"). Further fixes at QC 2026-12-24: stray 'day' after Secunda Secundae removed.
+
 Context: Day 206 covers II-II Q.176 (the grace of tongues) and Q.177 (the gratuitous grace consisting in words) — two of the gratuitous graces (gratiae gratis datae) ordered to the instruction and unification of others. Austin Habash frames the gift of tongues as the reversal of Babel: a re-gathering of scattered humankind under one name. He distinguishes tongues (knowledge of words) from prophecy (knowledge of things, the more excellent), describes the gift as content rendered into each hearer's own language, and turns to the grace of the word as an above-natural aptitude for instruction in which the Holy Spirit works within the hearer.
 
-[00:05] Hello, my name is Austin Habash, the founder of Think Catholic, and you're listening to the Summa podcast, where we study St. Thomas Aquinas's Summa
+[00:05] Hello, my name is Austin Habash, the founder of Think Catholic, and you're listening to the Summa in a Year podcast, where we study St. Thomas Aquinas's Summa
 
-Theologiae in a way simple and insightful for anyone to understand. The Summa podcast is brought to you by Think Catholic. Taking two questions to the
+Theologiae in a way simple and insightful for anyone to understand. The Summa in a Year podcast is brought to you by Think Catholic. Taking two questions to the
 
 Summa a day will seek to summarize St. Thomas's responses discovering the brilliance of Aquinas and his Catholic faith is day 206. So let's get started.
 
-We're covering today questions 176 and 177 of the Secunda Secundae day that is of [00:37] the grace of tongues and of the gratuitous grace consisting in words.
+We're covering today questions 176 and 177 of the Secunda Secundae that is of [00:37] the grace of tongues and of the gratuitous grace consisting in words.
 
-The translation that I always use in these podcasts is the one generously provided to me by a Maria Press. the five volumes set translated by the
+The translation that I always use in these podcasts is the one generously provided to me by Ave Maria Press. the five volumes set translated by the
 
-fathers of the English Dominican province which you can now get at a discounted price from a Maria Press's site by typing in the code sumat 10. And
+fathers of the English Dominican province which you can now get at a discounted price from Ave Maria Press's site by typing in the code Summa 10. And
 
 so here we go. Article one. Whether those who received the gift of tongues spoke in every language. The apostles as recorded in the book of acts received
 
@@ -52,7 +54,7 @@ would they easily have found a translator in these foreign lands since they were
 
 whether the gift of tongues is more excellent than the grace of prophecy. As St. Paul taught in his first letter to the Corinthians, he who prophesies is
 
-[02:12] greater than he who speaks in tonesues. And why that is in a sentence from St. Thomas, he says, because the gift of prophecy regards the knowledge of things
+[02:12] greater than he who speaks in tongues. And why that is in a sentence from St. Thomas, he says, because the gift of prophecy regards the knowledge of things
 
 which is more excellent than the knowledge of words. to which the gift of tongues pertains. In this article, we learn how the gift of tongues work. As
 
@@ -76,7 +78,7 @@ simply that these people who mocked were the Jews native to Jerusalem who were a
 
 question 177 of the gratuitous grace consisting in words. Article one. Whether any gratuitous grace attaches to words. As it is written in the book of
 
-Sirach according to the Douay-Rheims translation, a sweet word multiplyth friends and appeaseth enemies and a gracious tongue and a good man
+Sirach according to the Douay-Rheims translation, a sweet word multiplieth friends and appeaseth enemies and a gracious tongue in a good man
 
 aboundeth. Then explaining this grace [04:17] more scientifically, St. Thomas will say in the next article, now the grace of the word pertains to the instruction of
 

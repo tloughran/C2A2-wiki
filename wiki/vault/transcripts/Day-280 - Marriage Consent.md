@@ -5,7 +5,7 @@ url: https://www.youtube.com/watch?v=4LiLO3KF-6A
 title: Marriage Consent
 summa_ref: Suppl. Q.45-46
 duration_seconds: 467
-word_count: 1288
+word_count: 1283
 segment_count: 192
 caption_kind: asr
 language: en
@@ -16,13 +16,15 @@ raw_asr_word_count: 1277
 length_tier: short
 fidelity_checked: true
 tags: [summa, day/280, pars/suppl, q/45-46]
-last_qc_at: "2026-10-27T20:17:25"
-last_qc_outcome: "pass"
+last_qc_at: "2026-12-24T20:17:05"
+last_qc_outcome: "rewrote"
 ---
 
 # Day 280 — Marriage Consent
 
 *Supplement to the Tertia Pars, Suppl. Q.45-46. Verbatim ASR (lightly cleaned) from the Think Catholic “Summa in a Year” podcast, Austin Habash.*
+
+> Typo cleanup: Habish → Habash; Sumanir/Sumeir → Summa in a Year; Suma → Summa; Aquinus → Aquinas; a Maria Press → Ave Maria Press (×2); betroal(s) → betrothal(s) (×2); "or to the sacrament" → "are to the sacrament"; justest → jest; "So to" → "So too"; council of Trenton → Trent; holy senate → holy synod; enols → annuls; canon 11:30 → canon 1130. (List added by QC 2026-12-24, from a word-by-word diff against a fresh ASR fetch.)
 
 [00:05] Hello, my name is Austin Habash, the founder of Think Catholic, and you're listening to the Summa in a Year podcast, where we study St. Thomas Aquinas's Summa
 
@@ -32,9 +34,9 @@ Summa a day will seek to summarize St. Thomas's responses discovering the brilli
 
 We're covering today questions 45 and 46 of the supplement to the Summa that is of the marriage consent considered in itself and of the consent to which an
 
-[00:39] oath or carnal intercourse is added. The translation that I always use in these podcasts is the one generously provided to me by a Maria Press, a five volume
+[00:39] oath or carnal intercourse is added. The translation that I always use in these podcasts is the one generously provided to me by Ave Maria Press, a five volume
 
-set translated by the fathers of the English Dominican province, which you can now get at a discounted price from a Maria Press's site by typing in the code
+set translated by the fathers of the English Dominican province, which you can now get at a discounted price from Ave Maria Press's site by typing in the code
 
 Summa 10. And so here we go. Article one, whether consent is the efficient cause of matrimony. An efficient cause is the cause, simply put, which brings about
 
@@ -54,7 +56,7 @@ divine power by means of the material joining. But take that causal distinction 
 
 in some way though are the efficient cause of matrimony." Article two, whether the consent needs to be expressed in words. What outward washing
 
-[02:23] is to the sacrament of baptism, the spoken words of consent, or to the sacrament of marriage. And since one cannot put down on paper a contract
+[02:23] is to the sacrament of baptism, the spoken words of consent are to the sacrament of marriage. And since one cannot put down on paper a contract
 
 consent unless normally speaking the will of each person has already been expressed to one another. That's normally how deals work out. There's a
 
@@ -62,9 +64,9 @@ verbal consent then a written one. It is appropriate that the will of the man an
 
 [02:51] the consent of marriage. Article three. Whether consent given in words expressive of the future makes a marriage. To promise to marry in the
 
-future sense which is a betroal or engagement does not make one married does not make for marriage for it could always be dissolved before consent is
+future sense which is a betrothal or engagement does not make one married does not make for marriage for it could always be dissolved before consent is
 
-actually given in the present tense. This follows from the fact that engagements and betroals are concerning something unrealized which is in the
+actually given in the present tense. This follows from the fact that engagements and betrothals are concerning something unrealized which is in the
 
 future. St. Thomas writes here further, he who promises to do a certain thing does it not yet. Now he who consents in words of the future tense promises to
 
@@ -82,7 +84,7 @@ form, but the person being baptized does not want to be baptized, then he is not
 
 [04:28] relation to baptism as the expression of words to the sacrament. Wherefore, just as were a person to receive the outward cleansing with the intention not of
 
-receiving the sacrament, but of acting in justest or deceit, he would not be baptized. So to expression of words without inward consent makes no
+receiving the sacrament, but of acting in jest or deceit, he would not be baptized. So too expression of words without inward consent makes no
 
 marriage. Article five, whether consent given secretly in words of the present makes a marriage. Is a secret wedding valid? And Aquinas says on the one hand
 
@@ -92,13 +94,13 @@ in public or in private the result is a marriage. However, marriage for the Cath
 
 but also ecclesiastical law since the sacraments were instituted by Christ and given over to his apostles, the church, to administer. Thus the council of
 
-[05:29] Trenton declared those who shall attempt to contract marriage otherwise than in the presence of the parish priest or of some other priest by permission of the
+[05:29] Trent declared those who shall attempt to contract marriage otherwise than in the presence of the parish priest or of some other priest by permission of the
 
-said parish priest or of the ordinary and in the presence of two or three witnesses. The holy senate renders such wholly incapable of thus contracting and
+said parish priest or of the ordinary and in the presence of two or three witnesses. The holy synod renders such wholly incapable of thus contracting and
 
-declares such contracts invalid and null as by the present decree it invalidates and enols them. And canon law also has many things to say on this topic, but as
+declares such contracts invalid and null as by the present decree it invalidates and annuls them. And canon law also has many things to say on this topic, but as
 
-[05:59] to the possibility of a secret wedding, if it has pastoral approval, it states as canon 11:30, for a grave and urgent cause, the local ordinary can permit a
+[05:59] to the possibility of a secret wedding, if it has pastoral approval, it states as canon 1130, for a grave and urgent cause, the local ordinary can permit a
 
 marriage to be celebrated secretly. We move then on to question 46 of the consent to which an oath or carnal intercourse is appended. Article one,
 

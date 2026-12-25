@@ -3,9 +3,9 @@ day: 276
 title: Distinction of Orders (Contemporary)
 pairs_with: "[[Day-276 - Distinction of Orders]]"
 length_target_words: 1500
-length_actual_words: 1207
+length_actual_words: 1210
 length_tier: short
-length_note: "Runs under tier target by design — written for substantive completeness over word count (per tiered+flexible length policy and concision preference); not padded. Not a silent breach. RECOUNTED 2026-09-16 BEFORE editing: 996 exactly as stored. This run's Rohr PRS-03 to PRS-21 repoint then added 42 words of citation apparatus: 996 → 1038, ratio 0.664 → 0.692. No argument altered. RECOUNTED 2026-09-21 BEFORE editing: 1038 exactly as stored, delta 0. This run's badge repairs then added 169 words of citation apparatus — Kastrup PRS-02 corrected from a 'speculative' badge to the record's actual Confidence High with the speculation relocated to this commentary's sacramental-role extension, and the Friston PRS-05/PRS-06 bullet given the (Implicit)/Medium disclosure it had never carried on the leg that does the ex-opere-operato work. No argument altered. Boundary used: top frontmatter stripped, the Related-tradition-records auto-linker trailer excluded, bare horizontal-rule separator lines dropped, regex of ASCII letters plus apostrophe. New total 1207, ratio 0.805."
+length_note: "Runs under tier target by design — written for substantive completeness over word count (per tiered+flexible length policy and concision preference); not padded. Not a silent breach. RECOUNTED 2026-09-16 BEFORE editing: 996 exactly as stored. This run's Rohr PRS-03 to PRS-21 repoint then added 42 words of citation apparatus: 996 → 1038, ratio 0.664 → 0.692. No argument altered. RECOUNTED 2026-09-21 BEFORE editing: 1038 exactly as stored, delta 0. This run's badge repairs then added 169 words of citation apparatus — Kastrup PRS-02 corrected from a 'speculative' badge to the record's actual Confidence High with the speculation relocated to this commentary's sacramental-role extension, and the Friston PRS-05/PRS-06 bullet given the (Implicit)/Medium disclosure it had never carried on the leg that does the ex-opere-operato work. No argument altered. Boundary used: top frontmatter stripped, the Related-tradition-records auto-linker trailer excluded, bare horizontal-rule separator lines dropped, regex of ASCII letters plus apostrophe. New total 1207, ratio 0.805. UPDATED 2026-12-24 (reviewer, same boundary): the closing said Q.39-40 treat the rite of ordination; they do not. Corrected. Recount 1207 to 1210, ratio 0.807."
 karpathy_wiki_sources:
   - "wiki/traditions/rohr/prs_triplets.md (PRS-21 creation as the first incarnation, repointed from PRS-03 on 2026-09-16 (see Bridges); PRS-04 embodied love as epistemology)"
   - "wiki/traditions/levin/prs_triplets.md (PRS-08 cells as cognitive agents in morphospace, PRS-17 bioelectric interface to collective intelligence)"
@@ -13,12 +13,12 @@ karpathy_wiki_sources:
   - "wiki/traditions/kastrup/prs_triplets.md (PRS-02 individual identity within monism)"
   - "vault/refs/Karpathy wiki bridges.md (sacraments locus, III Q.60-90 topical-priors row)"
 evidence_strength_summary: "Theological (Rohr, sacramental presence) firm within its tradition; Levin morphogenetic/collective-intelligence claims empirical at cell scale, speculative when scaled to social bodies; Friston multi-agent active inference formal/speculative."
-length_ratio_to_target: 0.805
+length_ratio_to_target: 0.807
 mind_first_reframe: "The priestly character is the theological limit-case of durable, function-bearing form assigned to a member by the whole it serves — a real-but-immaterial role, which mind-monism accommodates more readily than physicalism."
 central_theme_thread: "An order is the institutional admission that no single member sees the whole; ordination is a confessed perspective-limitation made fruitful within a body that together perceives more than any of its members."
 tags: [synthesis, day/276, theme/order-as-form-in-a-body]
-last_qc_at: "2026-12-17T12:17:00"
-last_qc_outcome: "pass"
+last_qc_at: "2026-12-24T14:18:59"
+last_qc_outcome: "rewrote"
 ---
 
 # Day 276 — Distinction of Orders (Contemporary Parallel)
@@ -53,4 +53,4 @@ The project's claim is that conscious agents are individuated by the limits of t
 
 ## Where this leaves us
 
-Tomorrow (Q.39–40) turns to vestments, the rite, and the impediments that bar reception of Orders — which sharpens precisely the *role-versus-agent* distinction opened here: if the character is real and conferred by the whole, why should the agent's worthiness or condition matter at all? Open thread flagged for follow-up: the analogy from biological role-assignment to sacramental character needs a principled account of *what plays the part of the bioelectric field* in a social body before it can be more than suggestive.
+Tomorrow (Q.39–40) turns to the impediments that bar reception of Orders, the tonsure, the episcopate, and the vestments — which sharpens precisely the *role-versus-agent* distinction opened here: if the character is real and conferred by the whole, why should the agent's worthiness or condition matter at all? Open thread flagged for follow-up: the analogy from biological role-assignment to sacramental character needs a principled account of *what plays the part of the bioelectric field* in a social body before it can be more than suggestive.

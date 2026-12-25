@@ -5,7 +5,7 @@ url: https://www.youtube.com/watch?v=bpHa4Qcg9fc
 title: Compulsory Consent
 summa_ref: Suppl. Q.47-48
 duration_seconds: 543
-word_count: 1603
+word_count: 1599
 segment_count: 236
 caption_kind: asr
 language: en
@@ -16,13 +16,15 @@ raw_asr_word_count: 1593
 length_tier: short
 fidelity_checked: true
 tags: [summa, day/281, pars/suppl, q/47-48]
-last_qc_at: "2026-10-27T20:17:25"
-last_qc_outcome: "pass"
+last_qc_at: "2026-12-24T20:17:05"
+last_qc_outcome: "rewrote"
 ---
 
 # Day 281 — Compulsory Consent
 
 *Supplement to the Tertia Pars, Suppl. Q.47-48. Verbatim ASR (lightly cleaned) from the Think Catholic “Summa in a Year” podcast, Austin Habash.*
+
+> Typo cleanup: Habish → Habash; Sumanir → Summa in a Year; Suma → Summa; Aquinus → Aquinas; a Maria Press → Ave Maria Press (×2); betroal → betrothal; "a son made lawfully into religion" → "a son may lawfully enter religion"; two [music] caption tags dropped. Left as heard, unclear: "St. Helma" [04:26] (a saint's name; the ASR does not settle which). (List added by QC 2026-12-24, from a word-by-word diff against a fresh ASR fetch.)
 
 [00:04] Hello, my name is Austin Habash, the founder of Think Catholic, and you're listening to the Summa in a Year podcast, where we study St. Thomas Aquinas's Summa
 
@@ -32,9 +34,9 @@ Summa a day will seek to summarize St. Thomas's responses, discovering the brill
 
 We're covering today questions 47 and 48 of the supplement to the Summa that is of compulsory and conditional consent and of the object of the consent. The
 
-[00:40] translation that I always use in these podcasts is the one generously provided to me by a Maria Press, the five volume set translated by the fathers of the
+[00:40] translation that I always use in these podcasts is the one generously provided to me by Ave Maria Press, the five volume set translated by the fathers of the
 
-English Dominican province, which you can now get at a discounted price from a Maria Press's site by typing in the code Summa 10. And so here we go. Article one,
+English Dominican province, which you can now get at a discounted price from Ave Maria Press's site by typing in the code Summa 10. And so here we go. Article one,
 
 whether a compulsory consent is possible. In one way, no one can compel the will because our will is an immaterial faculty. Feel free to jump
 
@@ -98,9 +100,9 @@ Catholic. That consent would bind me in the present, provided those conditions w
 
 [05:39] which is what we're talking about in this article, if met, would make for a valid consent. Article six, whether one can be compelled by one's father's
 
-command to marry. And a word from St. Thomas, a son made lawfully into religion, though his father commanded him to marry. Therefore, he is not bound
+command to marry. And a word from St. Thomas, a son may lawfully enter religion, though his father commanded him to marry. Therefore, he is not bound
 
-to obey him in this. Further, if he were bound to obey, a betroal contracted by the parents would hold good without their children's consent. But this is
+to obey him in this. Further, if he were bound to obey, a betrothal contracted by the parents would hold good without their children's consent. But this is
 
 against the law. We move then on to question 48 of the object of the consent. Article one, whether the consent that makes a marriage is a
 

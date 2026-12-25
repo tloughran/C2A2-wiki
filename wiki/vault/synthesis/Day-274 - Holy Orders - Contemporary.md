@@ -3,9 +3,9 @@ day: 274
 title: Holy Orders (Contemporary)
 pairs_with: "[[Day-274 - Holy Orders]]"
 length_target_words: 1500
-length_actual_words: 1081
-length_ratio_to_target: 0.72
-length_note: "Short tier — the repetition/character question and the opening of Order (Q.33–34) are brief in Habash's treatment; the contemporary engagement on durable role-differentiation is complete, not padded. RECOUNTED 2026-09-21: 1081, exactly as stored, and unchanged by that run — a criterion-(a) article-anchoring edit was made and then REVERTED in the same run once the standing disposition was re-read (article attribution in the 241-307 tail is escalate-not-rewrite pending Tom's open ruling; see the QC log CORRECTION row of 2026-09-21). File is byte-identical to its 2026-09-16 state. New total 1081, ratio 0.720."
+length_actual_words: 1102
+length_ratio_to_target: 0.735
+length_note: "Short tier — the repetition/character question and the opening of Order (Q.33–34) are brief in Habash's treatment; the contemporary engagement on durable role-differentiation is complete, not padded. RECOUNTED 2026-09-21: 1081, exactly as stored, and unchanged by that run — a criterion-(a) article-anchoring edit was made and then REVERTED in the same run once the standing disposition was re-read (article attribution in the 241-307 tail is escalate-not-rewrite pending Tom's open ruling; see the QC log CORRECTION row of 2026-09-21). File is byte-identical to its 2026-09-16 state. New total 1081, ratio 0.720. UPDATED 2026-12-24 (reviewer, same boundary): the Frame placed the distinct grades of Order in Q.34; they come at Q.37. Corrected, with Q.34's own body image quoted. Recount 1081 to 1102, ratio 0.735."
 length_tier: short
 karpathy_wiki_sources:
   - "traditions/levin/prs_triplets.md (PRS-01 bioelectric anatomical target states as morphogenetic memory — a stable imprinted target)"
@@ -16,15 +16,15 @@ evidence_strength_summary: "Role-differentiation within a collective agent is fo
 mind_first_reframe: "Order is read as durable role-differentiation within a collective agent: ordination imprints a stable functional target-state (Levin PRS-01) that gives the body of Christ differentiated members coordinating one act of inference (Friston PRS-06), structured as perichoretic gift rather than hierarchy-of-domination (Rohr PRS-7)."
 central_theme_thread: "No single limited perspective can hold the whole; differentiated, durable roles are how a community distributes the labor of perceiving and serving the whole across many partial agents."
 tags: [synthesis, day/274, theme/durable-role-differentiation]
-last_qc_at: "2026-12-17T12:17:00"
-last_qc_outcome: "pass"
+last_qc_at: "2026-12-24T14:18:59"
+last_qc_outcome: "rewrote"
 ---
 
 # Day 274 — Holy Orders (Contemporary)
 
 ## Frame
 
-Aquinas finishes Extreme Unction by asking whether it may be repeated (Q.33), then opens the sacrament of Order as to its essence and its parts (Q.34). Two themes meet here. First, the contrast between sacraments that *repeat* (penance, unction, the Eucharist) and sacraments that imprint an *indelible character* and so are received once only (baptism, confirmation, order). Second, the *structure* of Order itself — that it is articulated into distinct grades, parts of one ordered whole. The medieval question is sacramental-metaphysical: what kind of change is permanent and unrepeatable, and why is the priesthood differentiated rather than uniform? The contemporary version under mind/conscious-realist monism: what is durable role-differentiation within a collective agent, and how does a stable functional identity get imprinted on a member?
+Aquinas finishes Extreme Unction by asking whether it may be repeated (Q.33), then opens the sacrament of Order as to its essence and its parts (Q.34). Two themes meet here. First, the contrast between sacraments that *repeat* (penance, unction, the Eucharist) and sacraments that imprint an *indelible character* and so are received once only (baptism, confirmation, order). Second, the *structure* of Order itself: Q.34 says it was established so that some should deliver the sacraments to others, "even as in the natural body some members act on others." The distinct grades come later, at Q.37 (Day 276). The medieval question is sacramental-metaphysical: what kind of change is permanent and unrepeatable, and why is the priesthood differentiated rather than uniform? The contemporary version under mind/conscious-realist monism: what is durable role-differentiation within a collective agent, and how does a stable functional identity get imprinted on a member?
 
 ## Problem
 

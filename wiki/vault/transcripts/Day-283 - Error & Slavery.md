@@ -16,7 +16,7 @@ fetched_at: 2026-06-22
 fetch_path: sandbox youtube-transcript-api (innertube playlist id resolve)
 synthesis: "[[Day-283 - Error & Slavery - Contemporary]]"
 tags: [summa, day/283, pars/suppl, q/51-52]
-last_qc_at: "2026-12-02T16:17:59"
+last_qc_at: "2026-12-24T20:17:05"
 last_qc_outcome: "rewrote"
 ---
 
@@ -24,7 +24,7 @@ last_qc_outcome: "rewrote"
 
 *Supplement to the Tertia Pars, Suppl. Q.51-52. Verbatim ASR (lightly cleaned) from the Think Catholic “Summa in a Year” podcast, Austin Habash.*
 
-> Typo cleanup: QC 2026-12-02: a Maria Press → Ave Maria Press (×2, sponsor, incl. possessive); discount code "Summa 10" left as heard. (Typo-cleanup blockquote added by QC 2026-12-02; earlier fixes, if any, were unlogged.)
+> Typo cleanup: QC 2026-12-02: a Maria Press → Ave Maria Press (×2, sponsor, incl. possessive); discount code "Summa 10" left as heard. (Typo-cleanup blockquote added by QC 2026-12-02; earlier fixes, if any, were unlogged.) QC 2026-12-24, from a word-by-word diff against a fresh ASR fetch: chhatel → chattel; impediment of air → impediment of error; "the condition of St. And Thomas believes" → "the condition of? And St. Thomas believes". Earlier unlogged fixes: Habish → Habash; Sumir → Summa in a Year; Suma → Summa; Aquinus → Aquinas.
 
 [00:04] Hello, my name is Austin Habash, the founder of Think Catholic, and you're listening to the Summa in a Year podcast, where we study St. Thomas Aquinas's Summa
 
@@ -64,7 +64,7 @@ to pay those debts. Slavery can also be considered a punishment for a crime, lik
 
 made satisfaction for their crimes. Thus, although according to nature, man is equal, according to those laws to a law a nation may enact, one could become
 
-[02:57] an indentured servant or could be sentenced to a prison-like state analogous to slavery. As Aquinas puts it, a slave is his master's chhatel in
+[02:57] an indentured servant or could be sentenced to a prison-like state analogous to slavery. As Aquinas puts it, a slave is his master's chattel in
 
 matters super added to nature, but in natural things, all are equal. So we turn then article one whether the condition of slavery is an impediment to
 
@@ -92,7 +92,7 @@ master without his wife's consent. Article four in our last article, whether chi
 
 is if the father is sold into slavery or he voluntarily makes himself a slave to pay his debts let's say and the mother is free to whom does the child go with
 
-live with inherit the condition of St. And Thomas believes although the father is a more noble principle than the mother, nevertheless the mother provides
+live with inherit the condition of? And St. Thomas believes although the father is a more noble principle than the mother, nevertheless the mother provides
 
 [05:12] the substance of the body and it is to this that the condition of slavery attaches. So in his day what he's saying is according to the laws he was familiar
 
@@ -100,7 +100,7 @@ with honors, franchise, inheritance and so forth come to a child through the fat
 
 mother. And with that we conclude a possibly less relevant to the everyday questions but part of the supplement of the Summa. Nonetheless, we have finished
 
-covering questions 51 and 52 of the supplement to the Summa. That is of the impediment of air and of the impediment of the condition of slavery. My name is
+covering questions 51 and 52 of the supplement to the Summa. That is of the impediment of error and of the impediment of the condition of slavery. My name is
 
 [05:48] Austin Habash with Think Catholic and I cannot wait to see you tomorrow.
 

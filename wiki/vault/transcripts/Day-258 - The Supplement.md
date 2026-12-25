@@ -5,7 +5,7 @@ url: https://www.youtube.com/watch?v=unri7bkszL8
 title: The Supplement
 summa_ref: Supplement, Suppl. Q.1-2
 duration_seconds: 782
-word_count: 2242
+word_count: 2241
 raw_asr_word_count: 2234
 length_tier: medium
 fidelity_checked: true
@@ -16,13 +16,13 @@ fetched_at: 2026-06-16
 fetch_path: youtube-transcript-api (bash sandbox)
 synthesis: "[[Day-258 - The Supplement - Contemporary]]"
 tags: [summa, day/258, pars/suppl, q/1]
-last_qc_at: "2026-12-23T12:17:49"
+last_qc_at: "2026-12-24T16:17:28"
 last_qc_outcome: "rewrote"
 ---
 
 # Day 258 — The Supplement
 
-> Aquinas's *Summa Theologiae*, Supplement, Suppl. Q.1-2. Verbatim ASR captured 2026-06-16; light cleanup of common transcription errors (Summa, Aquinas, Theologiae, Damascene, narrator "Austin Habash"). Episode-intro name garble ("Summa in a Year") normalized. Residual intro garbles fixed at QC 2026-07-09: Sumeir (×2) → Summa in a Year; Theologia → Theologiae. Quote restored at QC 2026-12-23, Psalm 51:17 (ESV, the translation Habash names): "contrite heart of God" → "contrite heart, O God,".
+> Aquinas's *Summa Theologiae*, Supplement, Suppl. Q.1-2. Verbatim ASR captured 2026-06-16; light cleanup of common transcription errors (Summa, Aquinas, Theologiae, Damascene, narrator "Austin Habash"). Episode-intro name garble ("Summa in a Year") normalized. Residual intro garbles fixed at QC 2026-07-09: Sumeir (×2) → Summa in a Year; Theologia → Theologiae. Quote restored at QC 2026-12-23, Psalm 51:17 (ESV, the translation Habash names): "contrite heart of God" → "contrite heart, O God,". Proper nouns fixed at QC 2026-12-24: a Maria Press → Ave Maria Press; suma → Summa; Terrell → Torrell; Frier → Friar; Renald → Reginald; Lumbard → Lombard. Further fixes at QC 2026-12-24: an heir → in error; survile → servile; felial → filial; penitant → penitent; for and other sins → for another's sins.
 
 [00:05] Hello, my name is Austin Habash, the founder of Think Catholic, and you're listening to the Summa in a Year podcast, where we study St. Thomas Aquinas's Summa
 
@@ -30,27 +30,27 @@ Theologiae in a way simple and insightful for anyone to understand. The Summa in
 
 Summa a day will seek to summarize St. Thomas's responses discovering the brilliance of Aquinas [music] and his Catholic faith is day 258. So let's get
 
-started. We're covering today questions one and two of the supplement to the suma that is of the parts of penance in [00:36] particular and first of contrition and
+started. We're covering today questions one and two of the supplement to the Summa that is of the parts of penance in [00:36] particular and first of contrition and
 
-of the object of contrition. The translation that I always use in these podcasts is the one generously provided to me by a Maria Press. five volume set
+of the object of contrition. The translation that I always use in these podcasts is the one generously provided to me by Ave Maria Press. five volume set
 
-translated by the fathers of the English Dominican province which you can now get at a discounted price from a Maria Press's site by typing the code suma 10
+translated by the fathers of the English Dominican province which you can now get at a discounted price from Ave Maria Press's site by typing the code Summa 10
 
-and so here we go but first a brief word on the supplement according to one of Aquinas's modern-day biographers is from Jean-Pierre Terrell in the year 1273 AD
+and so here we go but first a brief word on the supplement according to one of Aquinas's modern-day biographers is from Jean-Pierre Torrell in the year 1273 AD
 
-[01:08] St. Thomas had a mystical experience while celebrating the mass from which he would never write or dictate again. His friend and fellow Dominican Renald,
+[01:08] St. Thomas had a mystical experience while celebrating the mass from which he would never write or dictate again. His friend and fellow Dominican Reginald,
 
 shocked at such a change, then inquired as to why St. Thomas had decided to put off writing or dictating for good. St. Thomas responded, "I can no longer do
 
 it. Everything that I have written seems to me to be straw in comparison." And we're assuming in comparison to what he saw in this mystical experience. And
 
-[01:39] therefore the rest of the suma which we are going to cover which is considered the supplement along with the appendix questions they're still based on St.
+[01:39] therefore the rest of the Summa which we are going to cover which is considered the supplement along with the appendix questions they're still based on St.
 
-Thomas's actual words but is pulled by Frier Renald from an earlier work of St. Thomas which was his commentary on the sentences of Peter Lumbard which was a
+Thomas's actual words but is pulled by Friar Reginald from an earlier work of St. Thomas which was his commentary on the sentences of Peter Lombard which was a
 
 work very regularly commented on by Catholic students in Aquinas's day. It covered a large number of topics and thus we have these topics and Aquinas's
 
-thoughts on them to cover moving forward rounding out the rest of the suma. Article one, whether contrition is an [02:11] assumed sorrow for sins together with
+thoughts on them to cover moving forward rounding out the rest of the Summa. Article one, whether contrition is an [02:11] assumed sorrow for sins together with
 
 the purpose of confessing them and of making satisfaction for them. A very close word to contrition in the Latin also means to break. And we see that
 
@@ -58,7 +58,7 @@ represented in scripture as well where the psalmist says as Psalm 51 has transla
 
 contrite heart, O God, you will not despise. So just like sticking in an obstinate way to one's deeds and opinions, we would call a kind of
 
-[02:41] hardening. So to admitting that one's wrong, turning [clears throat] away from that wrong, convicting oneself of being an heir, we call contrition. It's a kind
+[02:41] hardening. So to admitting that one's wrong, turning [clears throat] away from that wrong, convicting oneself of being in error, we call contrition. It's a kind
 
 of breaking of the man. And Aquinas stands by the above definition in our article because it gives credence to this fact that we've mentioned in the
 
@@ -92,7 +92,7 @@ important distinction to make. Sometimes it is made in the words contrition vers
 
 imperfect contrition. And although we might use different words to denote these categories, we are using them to make the same distinction. And that
 
-[05:18] distinction is the following according to the text. Now the principle of attrition is survile fear while felial fear is the cause of contrition. In
+[05:18] distinction is the following according to the text. Now the principle of attrition is servile fear while filial fear is the cause of contrition. In
 
 other words, the fear of the slave is that of possible or incoming punishment. A man can be sorry for his sins because he dreads the pains of hell. And this is
 
@@ -120,7 +120,7 @@ Therefore I tell you her sins which are many are forgiven for she loved much. Bu
 
 should be contrite on account of the punishment and not only on account of his sin. And a word from Aquinas, no one holds to that which he is sorry, but a
 
-penitant by the very signification of the word is one who holds to his punishment. Therefore, he is not sorry on account of his punishment. So that
+penitent by the very signification of the word is one who holds to his punishment. Therefore, he is not sorry on account of his punishment. So that
 
 contrition which is penitential sorrow is not on account of punishment. So the [07:57] contrite man knows he is due punishment. Therefore he willingly holds on to the
 
@@ -156,7 +156,7 @@ sins be repentant as well as careful to avoid future sins. And this is the angle
 
 for his past sins and is cautious of future sins. Yet we do not speak of contrition for future sins, but of caution, which is a part of prudence
 
-conjoined to penance. Article five, [10:35] whether a man ought to have contrition for and other sins. And this is just a straightforward no from Aquinas. We are
+conjoined to penance. Article five, [10:35] whether a man ought to have contrition for another's sins. And this is just a straightforward no from Aquinas. We are
 
 contrite or broken in spirit in regard to those things we were once hardened in spirit on in a sinful way. And since our sins must come from our will, they must
 
@@ -184,7 +184,7 @@ some place nothing before the divine goodness for remission through the mediatio
 
 to the doctor, the medicine or the doctor more properly speaking cannot heal what it does not know. And so we close another episode. We have just
 
-finished covering questions one and two of the supplement to the suma that is of [12:41] the parts of penance in particular and first of contrition and of the object of
+finished covering questions one and two of the supplement to the Summa that is of [12:41] the parts of penance in particular and first of contrition and of the object of
 
 contrition. My name is Austin Habash with Think Catholic and I cannot wait to see you tomorrow. [music]
 
