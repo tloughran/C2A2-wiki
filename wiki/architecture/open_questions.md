@@ -4366,3 +4366,31 @@ OPEN-320:
     Transform at each step:
       14a: Raised from claude.ai session "Column sorting for lists" (chat/1c9f4463), messages of 2026-12-23 16:40, read 2026-12-24 ~23:40 EST in Claude in Chrome (PRIMARY transcript; collapsed tool steps not read); the phone-width and Explorer limits are as reported in the 12-24 chat summary
     Current status: OPEN
+
+OPEN-321:
+  Raised: 2026-12-25 by 14a (left open for Tom by the session)
+  Question: Merge the backup alert into main now, or wait until after the key switch? Unanswered when read at ~23:33 EST. Until it is merged, the 05:45 health report has no backup row, and a merge is pushed to public GitHub by the next 21:00 sync.
+  Needs: Tom
+  Status: OPEN
+  Provenance:
+    Origin: 14a
+    Chain: [14a]
+    Original item: OPEN-321
+    Item type: OPEN QUESTION
+    Transform at each step:
+      14a: Raised from claude.ai Code session "C2A2 Formal ROOT and ledger resume" (code/session_017aNtf6), backup messages of 2026-12-25, read 2026-12-25 ~23:33 EST in Claude in Chrome (PRIMARY transcript; collapsed tool steps not read)
+    Current status: OPEN
+
+OPEN-322:
+  Raised: 2026-12-25 by 14b (PRESUMPTION-1288)
+  Question: If the Mini were lost, could the offsite copy be opened from another computer with what is kept elsewhere? Please answer yes or no only; do not write where anything is kept, because these registers are public.
+  Needs: Tom
+  Status: OPEN
+  Provenance:
+    Origin: 14b
+    Chain: [14b]
+    Original item: OPEN-322
+    Item type: OPEN QUESTION
+    Transform at each step:
+      14b: Raised from claude.ai Code session "C2A2 Formal ROOT and ledger resume" (code/session_017aNtf6), backup messages of 2026-12-25, read 2026-12-25 ~23:33 EST in Claude in Chrome (PRIMARY transcript; collapsed tool steps not read)
+    Current status: OPEN

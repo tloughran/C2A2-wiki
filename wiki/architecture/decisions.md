@@ -1688,3 +1688,19 @@ DECISION-093:
       14a: Recorded (paraphrased) from claude.ai session "C2A2 explorer visualization" (chat/51e73faa), messages of 2026-12-23 about 17:30, read 2026-12-24 ~23:40 EST in Claude in Chrome (PRIMARY transcript; collapsed tool steps not read)
     Current status: ADOPTED
 
+
+
+DECISION-094:
+  Date: 2026-12-25 (user turn; primary transcript)
+  Title: Prepare the offsite backup for a new Google key, but do not switch yet
+  Decision: Slow the uploads now; build the failure alert; write but do not run the staged switch to a new folder; write out the key-entry steps for doing by hand. Limits set: no secrets read or asked for, nothing deleted in Drive, commits kept local.
+  Status: ADOPTED; preparation done (reported by the session). Key not created, switch not run, alert not merged
+  Related: ASSUMPTION-2190 to -2194; OPEN-321
+  Provenance:
+    Origin: 14a
+    Chain: [14a]
+    Original item: DECISION-094
+    Item type: DECISION
+    Transform at each step:
+      14a: Recorded (paraphrased) from claude.ai Code session "C2A2 Formal ROOT and ledger resume" (code/session_017aNtf6), backup messages of 2026-12-25, read 2026-12-25 ~23:33 EST in Claude in Chrome (PRIMARY transcript; collapsed tool steps not read)
+    Current status: ADOPTED

@@ -27884,3 +27884,85 @@ PRESUMPTION-1284:
     Current status: UNTESTED
 
 *2026-12-24 14b (cloud pass): PRESUMPTION-1279 to -1284 (6). Checked against 14a 2183-2189 and by keyword against the register. Max PRESUMPTION-1284.*
+
+PRESUMPTION-1285:
+  Date surfaced: 2026-12-25
+  Statement: [inferred] A new scheduled job was presumed to be working once it had been set up and had started. Should a job count as live only after its first confirmed success?
+  Evidence it was operative: By the session's own account the failure was visible the evening the job was set up, while it was reporting the job as running. The only follow-up was a request that someone check the next day; nobody did, and nine more runs failed unnoticed.
+  Why it was unstated: oversight
+  Type: methodological
+  Related decisions: ASSUMPTION-2193; extends the existing entry "Silence is presumed to be health" from old jobs to new ones
+  Testability: testable via literature
+  Risk if wrong: High: a safeguard can be absent for as long as nobody looks, while plans rely on it.
+  Confidence: high
+  Status: UNTESTED
+  Provenance:
+    Origin: 14b
+    Chain: [14b]
+    Original item: PRESUMPTION-1285
+    Item type: PRESUMPTION (unstated — surfaced by inference)
+    Transform at each step:
+      14b: Inferred from claude.ai Code session "C2A2 Formal ROOT and ledger resume" (code/session_017aNtf6), backup messages of 2026-12-25, read 2026-12-25 ~23:33 EST in Claude in Chrome (PRIMARY transcript; collapsed tool steps not read)
+    Current status: UNTESTED
+
+PRESUMPTION-1286:
+  Date surfaced: 2026-12-25
+  Statement: [inferred] A recent run that exits 0 is presumed to mean the backup can be restored. Does a green row say anything about restorability?
+  Evidence it was operative: The new alert reads only the age and exit code of the status file. The test restore belongs to the one-time switch; no repeated restore or integrity check is mentioned for afterwards.
+  Why it was unstated: culturally embedded
+  Type: epistemic
+  Related decisions: ASSUMPTION-2193; ASSUMPTION-2194
+  Testability: testable via literature
+  Risk if wrong: High: damage or missing folders would show only when a restore is needed.
+  Confidence: high
+  Status: UNTESTED
+  Provenance:
+    Origin: 14b
+    Chain: [14b]
+    Original item: PRESUMPTION-1286
+    Item type: PRESUMPTION (unstated — surfaced by inference)
+    Transform at each step:
+      14b: Inferred from claude.ai Code session "C2A2 Formal ROOT and ledger resume" (code/session_017aNtf6), backup messages of 2026-12-25, read 2026-12-25 ~23:33 EST in Claude in Chrome (PRIMARY transcript; collapsed tool steps not read)
+    Current status: UNTESTED
+
+PRESUMPTION-1287:
+  Date surfaced: 2026-12-25
+  Statement: [inferred] A repair to monitoring is presumed able to wait for the same approval as any other change. Should the alert for a known silent failure wait in a queue that itself makes no noise?
+  Evidence it was operative: The alert was finished and tested, then left on a branch pending an answer. The question was still unanswered when read at ~23:33 EST, so the 05:45 report on 12-26 will not carry the row and the first throttled run will not be reported there. Counter-evidence: holding was the instructed behaviour, and the evening sync did pass the question on.
+  Why it was unstated: too foundational to notice
+  Type: structural
+  Related decisions: ASSUMPTION-2194; OPEN-321; cf. REVISE-560
+  Testability: testable empirically (in-house)
+  Risk if wrong: Medium: the gap being closed stays open for as long as the question waits.
+  Confidence: high
+  Status: UNTESTED
+  Provenance:
+    Origin: 14b
+    Chain: [14b]
+    Original item: PRESUMPTION-1287
+    Item type: PRESUMPTION (unstated — surfaced by inference)
+    Transform at each step:
+      14b: Inferred from claude.ai Code session "C2A2 Formal ROOT and ledger resume" (code/session_017aNtf6), backup messages of 2026-12-25, read 2026-12-25 ~23:33 EST in Claude in Chrome (PRIMARY transcript; collapsed tool steps not read)
+    Current status: UNTESTED
+
+PRESUMPTION-1288:
+  Date surfaced: 2026-12-25
+  Statement: [inferred] It is presumed that whatever is needed to open the offsite copy would survive the loss of the Mini. Could the copy be restored on a different machine?
+  Evidence it was operative: The planned test restore runs on the Mini itself. No message read mentions restoring elsewhere, or where the means of restoring are kept apart from the machine being backed up. Tom may have settled this outside the session.
+  Why it was unstated: oversight
+  Type: structural
+  Related decisions: ASSUMPTION-2193; OPEN-322
+  Testability: testable empirically (in-house)
+  Risk if wrong: Critical if wrong: the copy would be unreadable in exactly the case it exists for.
+  Confidence: medium (argument from silence)
+  Status: UNTESTED
+  Provenance:
+    Origin: 14b
+    Chain: [14b]
+    Original item: PRESUMPTION-1288
+    Item type: PRESUMPTION (unstated — surfaced by inference)
+    Transform at each step:
+      14b: Inferred from claude.ai Code session "C2A2 Formal ROOT and ledger resume" (code/session_017aNtf6), backup messages of 2026-12-25, read 2026-12-25 ~23:33 EST in Claude in Chrome (PRIMARY transcript; collapsed tool steps not read)
+    Current status: UNTESTED
+
+*2026-12-25 14b (cloud pass): PRESUMPTION-1285 to -1288 (4). Checked against 14a 2190-2194 and by keyword against the register. Max PRESUMPTION-1288.*

@@ -8339,3 +8339,18 @@ PREMISE-239:
   Consistency: checked against PREMISE-100 (liveness ≠ correctness) — same family, consistent. Proposed (not applied): cross-reference or merge with PREMISE-100.
   PROVENANCE: Origin: 14b | Chain: [14b → 15a, 15b → 15c → 15d → 15a, 15b → 15c] | Original item: PRESUMPTION-1100 | Item type: PRESUMPTION (unstated — surfaced by inference) | Transform at this step: Net evaluation and disposition | Current status: INCORPORATED
   Results: wiki/architecture/lit_search_results/for/PRESUMPTION-1100_retrigger-2026-10-17_for.md ; wiki/architecture/lit_search_results/against/PRESUMPTION-1100_retrigger-2026-10-17_against.md
+
+PREMISE-240:
+  Date validated: 2026-12-26
+  Source item: ASSUMPTION-2192 | DISPOSITION-1175
+  Statement: Under Google's drive.file scope, rclone sees only files made with the same client_id. After a change to a key in another Cloud project the old files stay in Drive but are hidden from rclone, so a backup needs a new location unless a wider scope is used or the data is copied while the old key still works. Not seeing the old files is consistent with the new key being in use; it does not prove it.
+  Item type: ASSUMPTION (stated)
+  Supporting evidence: rclone Google Drive documentation [fetched]; rclone forum thread 6693 [fetched]; Google Drive API scopes guide [fetched]
+  Challenges noted: 15b (Weak): Google treats consent as project-wide, so two keys in one project might share files (not confirmed for drive.file); the `drive` scope removes the limit. Both are folded into the statement.
+  Confidence: High for the visibility rule; the same-project case is untested
+  Applicable to: DECISION-094; the staged backup switch and its preflight check
+  Re-check due: 2027-03-26 (Quarterly); via 15d
+  Status: ACTIVE
+  Consistency: checked by keyword against the register; no existing premise on client IDs or drive.file. Compatible with PREMISE-100.
+  PROVENANCE: Origin: 14a | Chain: [14a -> 15a, 15b -> 15c] | Original item: ASSUMPTION-2192 | Item type: ASSUMPTION (stated) | Transform at this step: Net evaluation and disposition | Current status: INCORPORATED
+  Results: wiki/architecture/lit_search_results/for/ASSUMPTION-2192_for.md ; wiki/architecture/lit_search_results/against/ASSUMPTION-2192_against.md

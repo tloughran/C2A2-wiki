@@ -153,8 +153,8 @@ WATCH-005:
   Check method: Fetch channelmcgilchrist.com episode page; web search for transcript; test YouTube caption route (https://www.youtube.com/watch?v=xZcB-tmvJaU) and Wonderstruck/Acast show notes.
   Check cadence: Weekly
 
-  Last checked: 2026-12-19
-  Check count: 10
+  Last checked: 2026-12-26
+  Check count: 11
   Result history:
     - 2026-10-17: Intake. Channel McGilchrist page fetched: title, 47:39 runtime and embedded YouTube player only; no body text, no transcript link. Web search "Wisdom of Uncertainty Wonderstruck Elizabeth Rovere transcript": only generic Wonderstruck show pages, no transcript. Agent 16 did not attempt a caption pull (outside targeted condition check). Condition NOT met. Needs Tom: paste the YouTube URL / transcript into a Cowork session, per his own "ask for Tom's assistance" instruction.
       [ADDENDUM 2026-10-17, second Agent 16 instance — same day, count NOT incremented]: The YouTube watch page itself (https://www.youtube.com/watch?v=xZcB-tmvJaU) was fetched. Its player data lists an auto-generated (ASR) caption track, so a transcript does exist. The track is labelled `lang=ar`, which suggests YouTube misdetected the spoken language; if so, the auto-captions may be garbled. The timedtext URL is not in this agent's fetch provenance set, so the pull was refused. Sharpened ask for Tom: open the video's "Show transcript" panel and paste the text into a session or a vault file. Pasting the watch URL alone may not be enough, because the caption URL is derived from it and is still refused.
@@ -168,6 +168,7 @@ WATCH-005:
     - 2026-12-05: Weekly check; count now **8** (STALE flag of 11-21 stands). Web search `McGilchrist "Wisdom of Uncertainty" Wonderstruck transcript`: no transcript. Hits were the same set of other McGilchrist transcripts (Consilience 2023 PDF, UnHerd 2023/2026-09, BatGap, TGS 85/165/217 PDFs, resilience.org, Big Think, Jim Rutt ep 333) and the Channel McGilchrist listing of the different 2024 Kinross House Wonderstruck keynote (transcript on singjupost; not this episode). Nothing names this episode. Vault grep for `xZcB-tmvJaU` / "Wisdom of Uncertainty" outside deferred/: only the needs_review card and the 11-21/11-28 cowork_to_chat summaries (no transcript). Caption pull not attempted (needs Tom). Condition NOT met. Next check 2026-12-12.
     - 2026-12-12: Weekly check; count now **9** (STALE flag of 11-21 stands). Web search `McGilchrist "Wisdom of Uncertainty" Wonderstruck transcript`: no transcript. Hits were the same set of other McGilchrist transcripts (Consilience 2023 PDF, UnHerd 2023/2026-09, BatGap, TGS 85/165/217 PDFs, resilience.org, Big Think, Jim Rutt ep 333, rosetta.to, an Audible listing) and the Channel McGilchrist listing of the different 2024 Kinross House Wonderstruck keynote. Nothing names this episode. Vault grep for `xZcB-tmvJaU` / "Wisdom of Uncertainty" outside deferred/: only the needs_review card and the 11-21/11-28 cowork summaries (no transcript). Caption pull not attempted (refused 10-17; nothing changed). Condition NOT met. Next check 2026-12-19. Ask to Tom unchanged: paste YouTube "Show transcript" text into a session or vault file.
     - 2026-12-19: Weekly check; count now **10** (STALE flag of 11-21 stands). Web search `McGilchrist "Wisdom of Uncertainty" Wonderstruck transcript`: no transcript. Hits were the same set of other McGilchrist transcripts (Consilience 2023 PDF, UnHerd 2023/2026-09, BatGap, TGS 85/165/217 PDFs, resilience.org, Big Think, Jim Rutt ep 333, rosetta.to, an Audible TGS listing); nothing names Wonderstruck or this episode. Vault grep for `xZcB-tmvJaU` / "Wisdom of Uncertainty" outside deferred/: only the needs_review card and the 11-21/11-28 cowork summaries (no transcript). Caption pull not attempted (refused 10-17; nothing changed). Condition NOT met. Next check 2026-12-26. Ask to Tom unchanged: paste YouTube "Show transcript" text into a session or vault file.
+    - 2026-12-26: Weekly check; count now **11** (STALE flag of 11-21 stands). Web search `McGilchrist "Wisdom of Uncertainty" Wonderstruck transcript`: no transcript of this episode. Hits were other McGilchrist items (Consilience 2023 PDF, UnHerd 2023/2026-09, BatGap, TGS 165/217 PDFs, resilience.org, Big Think, Jim Rutt ep 333, rosetta.to, an Audible TGS listing). Vault grep for `xZcB-tmvJaU` / "Wisdom of Uncertainty" outside deferred/: only the needs_review card and the 11-21/11-28 cowork summaries (no transcript). Episode page and YouTube captions not re-fetched. Condition NOT met. Next check 2027-01-02. Ask to Tom unchanged: paste YouTube "Show transcript" text into a session or vault file.
 
   On resolution:
     Action: re-queue proposal to pending/ with transcript attached; route to 05_mcgilchrist_agent for reprocessing
@@ -190,8 +191,8 @@ WATCH-006:
   Check method: File check — pending/ for PROP-2026-10-13-001 revised copy; macintyre PRS triplet files for the overlap passages (pp.116, 124-126, 202-205, 229, 233, 134, 33). No sewing-agent definition exists in agents/ (only 01-20), so ownership is unclear.
   Check cadence: Weekly
 
-  Last checked: 2026-12-25
-  Check count: 15
+  Last checked: 2026-12-26
+  Check count: 16
   Result history:
     - 2026-10-17: Intake. Classified as agent action / possibly human. No revised copy in pending/. Condition NOT met. Flag: no "sewing agent" in agents/; Tom to confirm which agent/session owns this. Also PROP-2026-10-13-001/-002 ID collision still open.
 
@@ -217,6 +218,7 @@ WATCH-006:
       The three candidates are recorded as replaced: MC-01 by PRS-25, MC-02 by PRS-12, MC-03 by PRS-19 (all three confirmed present and naming the card).
       **Not re-queued, not archived.** The scripted action (re-queue to `pending/`) conflicts with the card's note "Do not ingest this card again"; following it would risk duplicate triplets. Closing without the re-queue changes the resolution terms, which is Tom's call. Provenance also open: the 12-24 cowork summary (item 2) asks whether Tom approved this write and found no session where he said so.
       **Ask to Tom: (1) did you approve the 12-24 MacIntyre write? (2) If so, may WATCH-006 close with no re-queue?** On yes to both: archive to `resolved/` and mark the card superseded.
+    - 2026-12-26: On-cadence check; count now **16**. No change since 12-25: MacIntyre `prs_triplets.md`, `wiki.md` and the card are all unchanged since 2026-12-24 09:50 UTC; no revised copy of PROP-2026-10-13-001 in `pending/` (the one ID match in `approved/` is the Hoffman card, the known ID collision). No confirmation from Tom found. The question is now registered as OPEN-318; the 12-25 cowork summary (item 2) adds that the write went in as PR #26, merged under Tom's GitHub account about 12:08 AM on 12-24, and says this does not show who gave the go-ahead (reported there; not checked by Agent 16). Not re-queued, not archived. Next on-cadence check 2027-01-02. Ask to Tom unchanged: (1) did you approve the write? (2) if so, may WATCH-006 close with no re-queue?
 
   On resolution:
     Action: re-queue proposal to pending/ with note
@@ -8379,3 +8381,20 @@ A second Agent 16 instance started at ~02:37, while the first was still writing.
   Duplicate firing (OPEN-299 pattern): the full 2026-12-25 run above wrote at 02:34. Re-verified before acting: `needs_review/` 5 files, all [TRACKED-16]; `review/archive/` newest still `2026-12-24_decisions.md` (no decisions recorded); `pending/` 8 cards, none watched; `resolved/` unchanged (2 files). WATCH-003: no disposition found. WATCH-004: flagged sentence still present. WATCH-006: `[DONE 2026-12-24]` note present on the card, awaiting Tom. Only vault `.md` outside deferred/ newer than the 02:34 write is `review/2026-12-25_lit-pipeline_skipped-lock-unavailable.md`, which names no watched item.
   Items checked: 0 (this morning's checks already done above, not re-counted) · Resolved: 0 · Watching: 5 · Stale: 5 (flags stand) · New: 0.
   *No files moved or routed; Gmail not re-queried; no notification sent. Paired daily firings still await Tom's ruling (OPEN-299).*
+
+## AGENT 16 RUN SUMMARY — 2026-12-26
+
+  Intake: all 5 `needs_review/` files carry [TRACKED-16]; none modified since 12-24. New items added: 0.
+  Event sweep: no new `[C2A2-review-decision]` email since 12-22 (already counted), so no WATCH-003/-007 trigger. `review/archive/2026-12-25_decisions.md` records no decisions. `pending/` 10 cards (Loughran ×3 12-22; Kastrup, McGilchrist ×2 12-23; Fredrickson, Stump 12-24; Arkani-Hamed, Carroll 12-25), none watched. `sewing_agent_log.md` unchanged since 12-20. WATCH-004 flagged sentence still present (spot check, not counted). The 12-25 daily syncs, changelog and other key logs were searched for watched IDs: no Tom ruling found.
+  Items checked: 2 on cadence (WATCH-005 count 11, WATCH-006 count 16). Both NOT met.
+  Resolved: 0 · Watching: 5 (WATCH-003..007) · Stale: 5 flags on file (existing flags stand; no new STALE-WATCH-FLAG).
+  Next scheduled checks: WATCH-006 event trigger Sewing run Sun 12-27 · WATCH-007 12-31 · WATCH-003/-004 2027-01-01 · WATCH-005/-006 2027-01-02 · any new decision email triggers WATCH-003/-007.
+  Waiting on Tom (unchanged): WATCH-003 INTEGRITY ruling · WATCH-004 Fredrickson CT-Signals edit · WATCH-005 YouTube "Show transcript" text (xZcB-tmvJaU) · WATCH-006 confirm the 12-24 MacIntyre write and closure without re-queue (OPEN-318) · WATCH-007 what the CHECK is for.
+
+*Nothing routed to pending/, resolved/, or incoming_dispatches.md. One web search run (WATCH-005). No notification sent (no state change). Standing advisories: watch_list.md over 1 MiB (split recommended); paired daily firings (OPEN-299) await Tom; off-cadence counting rule awaits Tom.*
+
+## AGENT 16 RUN SUMMARY — 2026-12-26 (second firing, 02:37)
+
+  Duplicate firing (OPEN-299 pattern): the full 2026-12-26 run above wrote at 02:34. Re-verified before acting: `needs_review/` 5 files, all [TRACKED-16], none modified since 12-24; `review/archive/` 48 files, newest still `2026-12-25_decisions.md` (no decisions recorded); `pending/` 10 cards, none watched; `resolved/` unchanged (2 files); `sewing_agent_log.md` unchanged since 12-20. WATCH-006: `[DONE 2026-12-24]` note present on the card, awaiting Tom. Only vault `.md` outside deferred/ newer than the 02:34 write is `review/2026-12-26_lit-pipeline_skipped-lock-unavailable.md`, which names no watched item.
+  Items checked: 0 (this morning's checks already done above, not re-counted) · Resolved: 0 · Watching: 5 · Stale: 5 (flags stand) · New: 0.
+  *No files moved or routed; Gmail not re-queried; web search not repeated; no notification sent. Paired daily firings still await Tom's ruling (OPEN-299).*

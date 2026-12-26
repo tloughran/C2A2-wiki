@@ -16560,3 +16560,23 @@ REVISE-560: [2026-12-25] Source item: PRESUMPTION-1282 (DISPOSITION-1173)
   Status: AWAITING TOM
   PROVENANCE: Origin: 14b | Chain: [14b -> 15a, 15b -> 15c] | Original item: PRESUMPTION-1282 | Item type: PRESUMPTION (unstated - surfaced by inference) | Transform at this step: Net evaluation and disposition | Current status: REVISION-FLAGGED
   Results: wiki/architecture/lit_search_results/for/PRESUMPTION-1282_for.md ; wiki/architecture/lit_search_results/against/PRESUMPTION-1282_against.md
+
+
+REVISE-561: [2026-12-26] Source item: PRESUMPTION-1285 (DISPOSITION-1176)
+  What is at risk: Any new safeguard that is announced as running before it has worked once; at present, the offsite backup.
+  Recommended action (for Tom): (1) Adopt one rule: a new scheduled job is "installed, unproven" until its first confirmed success, and the 05:45 report shows it that way. (2) Before merging the backup alert (OPEN-321), confirm that a missing status file shows red. (3) When the new Google key is made, publish the Google app; if it is left in "Testing", rclone's documentation says its grants expire after a week.
+  Urgency: High
+  Related: OPEN-321; ASSUMPTION-2193; ASSUMPTION-2194; PRESUMPTION-1287; PREMISE-086; PREMISE-100; SYSTEMIC-RISK 2026-12-26
+  Status: AWAITING TOM
+  PROVENANCE: Origin: 14b | Chain: [14b -> 15a, 15b -> 15c] | Original item: PRESUMPTION-1285 | Item type: PRESUMPTION (unstated - surfaced by inference) | Transform at this step: Net evaluation and disposition | Current status: REVISION-FLAGGED
+  Results: wiki/architecture/lit_search_results/for/PRESUMPTION-1285_for.md ; wiki/architecture/lit_search_results/against/PRESUMPTION-1285_against.md
+
+
+REVISE-562: [2026-12-26] Source item: PRESUMPTION-1286 (DISPOSITION-1177)
+  What is at risk: Whether the offsite backup can be relied on after the switch is finished.
+  Recommended action (for Tom): (1) Make the test restore a repeating step: one small folder, restored and compared, every quarter. (2) Show "last restore tested on" beside the backup row, turning red after about 100 days. (3) Do one of these restores on another computer, which also answers OPEN-322.
+  Urgency: Medium
+  Related: ASSUMPTION-2193; ASSUMPTION-2194; PRESUMPTION-1288; OPEN-322; REVISE-556; PREMISE-100; PREMISE-239
+  Status: AWAITING TOM
+  PROVENANCE: Origin: 14b | Chain: [14b -> 15a, 15b -> 15c] | Original item: PRESUMPTION-1286 | Item type: PRESUMPTION (unstated - surfaced by inference) | Transform at this step: Net evaluation and disposition | Current status: REVISION-FLAGGED
+  Results: wiki/architecture/lit_search_results/for/PRESUMPTION-1286_for.md ; wiki/architecture/lit_search_results/against/PRESUMPTION-1286_against.md

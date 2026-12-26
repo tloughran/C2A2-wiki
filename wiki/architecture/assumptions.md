@@ -41270,3 +41270,90 @@ ASSUMPTION-2189:
     Current status: UNTESTED
 
 *2026-12-24 14a (cloud pass): ASSUMPTION-2183 to -2189 (7), from primary claude.ai transcripts of 12-23, closing just after midnight. Tom is paraphrased, not quoted: see OPEN-319. Max ASSUMPTION-2189.*
+
+ASSUMPTION-2190:
+  Date identified: 2026-12-25
+  Statement: [stated, Claude] The offsite backup fails because rclone users share one Google access key and its per-minute limit, so "Your own Google client ID now" is "the real fix".
+  Context: All 10 runs since 12-16 failed; 9 ended on a server error, with 816 rate-limit refusals in the log. The session labels the cause an inference. The 12-24 run failed differently and is only "probably" the same. Rationale drift: the reason for urgency moved from an April 2027 cut-off to rclone's own notice that the shared key stops working "during 2026"
+  Type: empirical
+  Related decisions: DECISION-094; ASSUMPTION-2191
+  Testability: testable empirically (in-house)
+  Status: UNTESTED
+  Provenance:
+    Origin: 14a
+    Chain: [14a]
+    Original item: ASSUMPTION-2190
+    Item type: ASSUMPTION (stated)
+    Transform at each step:
+      14a: Extracted from claude.ai Code session "C2A2 Formal ROOT and ledger resume" (code/session_017aNtf6), backup messages of 2026-12-25, read 2026-12-25 ~23:33 EST in Claude in Chrome (PRIMARY transcript; collapsed tool steps not read)
+    Current status: UNTESTED
+
+ASSUMPTION-2191:
+  Date identified: 2026-12-25
+  Statement: [stated, Claude] Slower uploads (2 connections, 4 requests a second) and a longer connection timeout should let a nightly run finish, but this is "Not verified": "Tonight's run on the old shared key will be the first real test."
+  Context: Settings are live from the 12-26 01:30 run. They were tested only against a local throwaway repository, which cannot show Google's limit
+  Type: empirical
+  Related decisions: ASSUMPTION-2190; DECISION-094
+  Testability: testable empirically (in-house)
+  Status: UNTESTED
+  Provenance:
+    Origin: 14a
+    Chain: [14a]
+    Original item: ASSUMPTION-2191
+    Item type: ASSUMPTION (stated)
+    Transform at each step:
+      14a: Extracted from claude.ai Code session "C2A2 Formal ROOT and ledger resume" (code/session_017aNtf6), backup messages of 2026-12-25, read 2026-12-25 ~23:33 EST in Claude in Chrome (PRIMARY transcript; collapsed tool steps not read)
+    Current status: UNTESTED
+
+ASSUMPTION-2192:
+  Date identified: 2026-12-25
+  Statement: [stated, user turn, paraphrased] Under the narrow Drive permission in use, a new key cannot see files made with the old key, so the backup must start again in a new folder with a new repository. This corrected the session's plan, which had not mentioned it.
+  Context: Attributed in the message to rclone's Drive documentation. The switch script depends on it twice: it targets a new folder, and it treats still seeing the old folder as proof that the old key is in use
+  Type: empirical
+  Related decisions: DECISION-094
+  Testability: testable via literature (rclone and Google Drive documentation)
+  Status: UNTESTED
+  Provenance:
+    Origin: 14a
+    Chain: [14a]
+    Original item: ASSUMPTION-2192
+    Item type: ASSUMPTION (stated)
+    Transform at each step:
+      14a: Extracted from claude.ai Code session "C2A2 Formal ROOT and ledger resume" (code/session_017aNtf6), backup messages of 2026-12-25, read 2026-12-25 ~23:33 EST in Claude in Chrome (PRIMARY transcript; collapsed tool steps not read)
+    Current status: UNTESTED
+
+ASSUMPTION-2193:
+  Date identified: 2026-12-25
+  Statement: [stated, Claude] The backup may be called fixed only once a snapshot is confirmed to exist; the staged switch goes further and requires a test restore and compare before the large folders are copied.
+  Context: The user turn set the stages: one small repository, restore and compare, Documents, then everything. The compare stage was shown to stop when one file differed
+  Type: methodological
+  Related decisions: DECISION-094; PRESUMPTION-1286
+  Testability: testable empirically (in-house)
+  Status: UNTESTED
+  Provenance:
+    Origin: 14a
+    Chain: [14a]
+    Original item: ASSUMPTION-2193
+    Item type: ASSUMPTION (stated)
+    Transform at each step:
+      14a: Extracted from claude.ai Code session "C2A2 Formal ROOT and ledger resume" (code/session_017aNtf6), backup messages of 2026-12-25, read 2026-12-25 ~23:33 EST in Claude in Chrome (PRIMARY transcript; collapsed tool steps not read)
+    Current status: UNTESTED
+
+ASSUMPTION-2194:
+  Date identified: 2026-12-25
+  Statement: [stated] The backup is unhealthy if its status file is more than 26 hours old or its exit code is not 0; that rule can run inside the 05:45 health job with no model. An exit of 3 now means a finding to report, not a broken job.
+  Context: Threshold and three-tier rule come from the user turn; the exit-3 reading is Claude's, "the same as the other checking jobs". Four tests cover the failure cases. Without a date-parsing fix the row could never have turned green
+  Type: architectural
+  Related decisions: PRESUMPTION-1286; PRESUMPTION-1287; OPEN-321
+  Testability: testable empirically (in-house)
+  Status: UNTESTED
+  Provenance:
+    Origin: 14a
+    Chain: [14a]
+    Original item: ASSUMPTION-2194
+    Item type: ASSUMPTION (stated)
+    Transform at each step:
+      14a: Extracted from claude.ai Code session "C2A2 Formal ROOT and ledger resume" (code/session_017aNtf6), backup messages of 2026-12-25, read 2026-12-25 ~23:33 EST in Claude in Chrome (PRIMARY transcript; collapsed tool steps not read)
+    Current status: UNTESTED
+
+*2026-12-25 14a (cloud pass): ASSUMPTION-2190 to -2194 (5), from one primary claude.ai transcript. The user turn is paraphrased, not quoted: see OPEN-319. Max ASSUMPTION-2194.*

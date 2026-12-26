@@ -54276,3 +54276,119 @@ SYSTEMIC-RISK-FLAG (2026-12-25, 15b):
   Risk level: High
   Recommendation: Beside each published formal result, one line on what it does not show. First repair: the read-back sheet in REVISE-558.
 EVIDENCE-QUALITY NOTE (2026-12-25): all searches PRELIMINARY. Several sources are preprints or snippets, each marked in the result files; "fetched" means summarised by a fetch tool. The theory files, RULINGS_LEDGER.md and the session were not opened; facts about them come from the 14a/14b records. FOR files were on disk before the 15b searches began (an improvement on 12-22 and 12-23), but the same orchestrator did both. One possible NOVELTY note, low confidence (ASSUMPTION-2185).
+
+RETURN-TO-14a:
+  Date: 2026-12-26
+  Original item: ASSUMPTION-2192
+  Search direction: FOR (supportive)
+  Result: SUPPORTED
+  Strength: Strong
+  Key source: rclone Google Drive documentation
+  Summary: The tool's own documentation says that access under drive.file belongs to the client_id that made the files; a forum user confirms it.
+  Full results: wiki/architecture/lit_search_results/for/ASSUMPTION-2192_for.md
+  PROVENANCE: Origin: 14a | Chain: [14a -> 15a] | Original item: ASSUMPTION-2192 | Item type: ASSUMPTION (stated) | Transform: Searched for supporting literature | Current status: SUPPORTED
+
+RETURN-TO-14a:
+  Date: 2026-12-26
+  Original item: ASSUMPTION-2192
+  Search direction: AGAINST (disconfirmatory)
+  Result: PARTIALLY-CHALLENGED
+  Strength: Weak
+  Key source: Google "Cross-client Identity"; rclone Drive documentation
+  Specific risk: The preflight could read a failed listing as proof of the new key; a new key left in "Testing" would stop after a week.
+  Summary: The main point stands. "Must" is slightly strong, and the exceptions found should not apply to this switch.
+  Full results: wiki/architecture/lit_search_results/against/ASSUMPTION-2192_against.md
+  PROVENANCE: Origin: 14a | Chain: [14a -> 15b] | Original item: ASSUMPTION-2192 | Item type: ASSUMPTION (stated) | Transform: Searched for challenging literature | Current status: PARTIALLY-CHALLENGED
+
+RETURN-TO-14b:
+  Date: 2026-12-26
+  Original item: PRESUMPTION-1285
+  Search direction: FOR (supportive)
+  Result: NO-SUPPORT-FOUND
+  Strength: Weak
+  Key source: none direct (a weak analogue on grace periods)
+  Summary: No source found treats set-up-and-started as working.
+  Full results: wiki/architecture/lit_search_results/for/PRESUMPTION-1285_for.md
+  PROVENANCE: Origin: 14b | Chain: [14b -> 15a] | Original item: PRESUMPTION-1285 | Item type: PRESUMPTION (unstated - surfaced by inference) | Transform: Searched for supporting literature | Current status: NO-SUPPORT-FOUND
+
+RETURN-TO-14b:
+  Date: 2026-12-26
+  Original item: PRESUMPTION-1285
+  Search direction: AGAINST (disconfirmatory)
+  Result: CHALLENGED
+  Strength: Strong
+  Key source: OneUptime 2026; Prometheus "Instrumentation"; Gilbert et al. 2022
+  Specific risk: A new job that never succeeds may produce no signal at all.
+  Summary: "Never succeeded" is a known blind spot with a cheap repair, and the incident shows it happened here.
+  Full results: wiki/architecture/lit_search_results/against/PRESUMPTION-1285_against.md
+  PROVENANCE: Origin: 14b | Chain: [14b -> 15b] | Original item: PRESUMPTION-1285 | Item type: PRESUMPTION (unstated - surfaced by inference) | Transform: Searched for challenging literature | Current status: CHALLENGED
+
+RETURN-TO-14b:
+  Date: 2026-12-26
+  Original item: PRESUMPTION-1286
+  Search direction: FOR (supportive)
+  Result: PARTIALLY-SUPPORTED
+  Strength: Weak-to-Moderate
+  Key source: restic manual (exit codes)
+  Summary: Exit 0 shows that a snapshot was written and every source file was read, but only at the time of upload.
+  Full results: wiki/architecture/lit_search_results/for/PRESUMPTION-1286_for.md
+  PROVENANCE: Origin: 14b | Chain: [14b -> 15a] | Original item: PRESUMPTION-1286 | Item type: PRESUMPTION (unstated - surfaced by inference) | Transform: Searched for supporting literature | Current status: PARTIALLY-SUPPORTED
+
+RETURN-TO-14b:
+  Date: 2026-12-26
+  Original item: PRESUMPTION-1286
+  Search direction: AGAINST (disconfirmatory)
+  Result: CHALLENGED
+  Strength: Strong
+  Key source: Google SRE "Data Integrity"; CIS Control 11.5; restic-check manual
+  Specific risk: Left-out folders, later damage or a lost password would all leave the row green.
+  Summary: Official and engineering sources agree that only a restore shows restorability. No sound figure was found for how often green backups fail.
+  Full results: wiki/architecture/lit_search_results/against/PRESUMPTION-1286_against.md
+  PROVENANCE: Origin: 14b | Chain: [14b -> 15b] | Original item: PRESUMPTION-1286 | Item type: PRESUMPTION (unstated - surfaced by inference) | Transform: Searched for challenging literature | Current status: CHALLENGED
+
+DISPOSITION-1175: [DISPOSITIONED-15c: 2026-12-26]
+  Date: 2026-12-26
+  Item: ASSUMPTION-2192
+  Item type: ASSUMPTION (stated)
+  15a result: SUPPORTED  15a strength: Strong
+  15b result: PARTIALLY-CHALLENGED  15b strength: Weak
+  Net assessment: The claim is confirmed by the documentation of the tool in use, and the challenge only limits its wording and the check built on it.
+  Disposition: INCORPORATE (PREMISE-240, High)
+  Reasoning: Strong support with a weak challenge -> INCORPORATE with the caveats written into the statement. The premise is narrow and technical, and the switch is still ahead, so it is useful now.
+  Consistency check: No existing premise concerns client IDs or drive.file; PREMISE-100 (a check that cannot run must not read as passing) agrees with the caveat about the preflight. No contradiction found (keyword check, not a full reading of the register).
+  PROVENANCE: Origin: 14a | Chain: [14a -> 15a, 15b -> 15c] | Original item: ASSUMPTION-2192 | Item type: ASSUMPTION (stated) | Transform at this step: Net evaluation and disposition | Current status: INCORPORATED
+  Results: wiki/architecture/lit_search_results/for/ASSUMPTION-2192_for.md ; wiki/architecture/lit_search_results/against/ASSUMPTION-2192_against.md
+
+DISPOSITION-1176: [DISPOSITIONED-15c: 2026-12-26]
+  Date: 2026-12-26
+  Item: PRESUMPTION-1285
+  Item type: PRESUMPTION (unstated - surfaced by inference)
+  15a result: NO-SUPPORT-FOUND  15a strength: Weak
+  15b result: CHALLENGED  15b strength: Strong
+  Net assessment: Nothing supports the presumption, and the in-house incident is a direct counterexample.
+  Disposition: REVISE (REVISE-561, High)
+  Reasoning: PRESUMPTION with a strong challenge -> REVISE, High. The new alert already covers most of the gap; the missing-status-file case is the open part.
+  Consistency check: PREMISE-086 (alarm on the age of the last success) agrees but assumes that a first success exists; this item supplies the missing case. PREMISE-100 agrees. No conflict with REVISE.
+  PROVENANCE: Origin: 14b | Chain: [14b -> 15a, 15b -> 15c] | Original item: PRESUMPTION-1285 | Item type: PRESUMPTION (unstated - surfaced by inference) | Transform at this step: Net evaluation and disposition | Current status: REVISION-FLAGGED
+  Results: wiki/architecture/lit_search_results/for/PRESUMPTION-1285_for.md ; wiki/architecture/lit_search_results/against/PRESUMPTION-1285_against.md
+
+DISPOSITION-1177: [DISPOSITIONED-15c: 2026-12-26]
+  Date: 2026-12-26
+  Item: PRESUMPTION-1286
+  Item type: PRESUMPTION (unstated - surfaced by inference)
+  15a result: PARTIALLY-SUPPORTED  15a strength: Weak-to-Moderate
+  15b result: CHALLENGED  15b strength: Strong
+  Net assessment: A green row carries some information about the run and none about the restore.
+  Disposition: REVISE (REVISE-562, Medium)
+  Reasoning: PRESUMPTION with a strong challenge -> lean REVISE, High. Lowered to Medium because the register records no saved snapshot yet and the switch plan already includes one test restore. The gap is repetition afterwards.
+  Consistency check: PREMISE-100 and -239 agree with the 15b reading. No conflict with REVISE.
+  PROVENANCE: Origin: 14b | Chain: [14b -> 15a, 15b -> 15c] | Original item: PRESUMPTION-1286 | Item type: PRESUMPTION (unstated - surfaced by inference) | Transform at this step: Net evaluation and disposition | Current status: REVISION-FLAGGED
+  Results: wiki/architecture/lit_search_results/for/PRESUMPTION-1286_for.md ; wiki/architecture/lit_search_results/against/PRESUMPTION-1286_against.md
+
+SYSTEMIC-RISK-FLAG (2026-12-26, 15b):
+  Affected items: PRESUMPTION-1285, PRESUMPTION-1286, ASSUMPTION-2192 (related: ASSUMPTION-2193, -2194; PRESUMPTION-1287, -1288)
+  Common vulnerability: An indirect sign is read as the thing itself: "started" as working, "exit 0" as restorable, "cannot see the old folder" as the new key in use. In each case a missing or failed observation can pass as good news.
+  Literature basis: Google SRE "Data Integrity"; Prometheus "Instrumentation"; restic-check manual; PREMISE-086, -100, -239.
+  Risk level: High
+  Recommendation: Use three states for the backup, "proven", "failed" and "not yet shown", and let only a confirmed snapshot (later, a tested restore) count as proven. Same repair as REVISE-556.
+EVIDENCE-QUALITY NOTE (2026-12-26): all searches PRELIMINARY. Mostly documentation and practitioner guidance; one review article (fetched in part); one vendor survey, flagged. The backup tool is inferred to be restic. The session, scripts, logs and Google settings were not opened; facts about them come from the 14a/14b records. FOR files were on disk before the 15b searches began, but the same orchestrator did both. No NOVELTY flag.

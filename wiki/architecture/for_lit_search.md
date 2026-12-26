@@ -30668,3 +30668,55 @@ Weekly: no new re-trigger filed. Every MONITOR item due on or before 2026-12-20 
 *2026-12-24 (14a/14b cloud pass): 12 items queued: 5 literature-lane (ASSUMPTION-2185; PRESUMPTION-1279, -1280, -1282, -1284), 7 [IN-HOUSE]. Not queued: ASSUMPTION-2183 (framework commitment).*
 
 *2026-12-25 (cloud-lit-2026-12-25): 5 literature-lane items from the 12-24 14a/14b pass processed. ASSUMPTION-2185 and PRESUMPTION-1279, -1280, -1282, -1284 searched 15a/15b (preliminary: 13 web searches, 13 pages fetched). DISPOSITION-1170 -> MONITOR-734 (Medium); DISPOSITION-1171 -> REVISE-558 (High); DISPOSITION-1172 -> REVISE-559 (Medium); DISPOSITION-1173 -> REVISE-560 (High); DISPOSITION-1174 -> MONITOR-735 (Medium). No PREMISE minted; validated_premises.md unchanged. SYSTEMIC-RISK 2026-12-25 (formal results read as saying more than they do). NOT done (fail loud): the 7 [IN-HOUSE] items of 12-24 and the 10 from 12-21/12-22, which are not literature work; the re-queued backlog and 15d cohorts (163 bare literature-lane items and 78 [RE-CHECK by 15d: 2026-12-06] premise blocks as last counted 12-24, not recounted), left alone while OPEN-296 is unanswered. So "all queued items searched" is met for new intake only. Backups *.md.bak.20261225-pre-15pipeline. Lock taken and released this run. Budget: over the 4k/30k guideline. Prompt WIKI path ".../Wiki" resolved to mounted ".../wiki".*
+
+[QUEUED] [IN-HOUSE] [ASSUMPTION] ASSUMPTION-2190
+  Statement: [stated, Claude] The offsite backup fails because rclone users share one Google access key and its per-minute limit, so "Your own Google client ID now" is "the real fix".
+  Claim to test: After the key switch, count rate-limit refusals and check that a snapshot is saved. If throttling alone succeeds first, the shared key was a sufficient but not a necessary target.
+  PROVENANCE: Origin: 14a | Chain: [14a] | Original item: ASSUMPTION-2190 | Item type: ASSUMPTION (stated) | Current status: UNTESTED
+
+[QUEUED] [IN-HOUSE] [ASSUMPTION] ASSUMPTION-2191
+  Statement: [stated, Claude] Slower uploads (2 connections, 4 requests a second) and a longer connection timeout should let a nightly run finish, but this is "Not verified": "Tonight's run on the old shared key will be the first real test."
+  Claim to test: Read the result of the 12-26 01:30 run: exit code, refusal count, and whether a snapshot exists.
+  PROVENANCE: Origin: 14a | Chain: [14a] | Original item: ASSUMPTION-2191 | Item type: ASSUMPTION (stated) | Current status: UNTESTED
+
+[QUEUED] [SEARCHED-15a: 2026-12-26] [SEARCHED-15b: 2026-12-26] [DISPOSITIONED-15c: 2026-12-26] [ASSUMPTION] ASSUMPTION-2192
+  Statement: [stated, user turn, paraphrased] Under the narrow Drive permission in use, a new key cannot see files made with the old key, so the backup must start again in a new folder with a new repository. This corrected the session's plan, which had not mentioned it.
+  Claim to test: Documentation: is access under the Google drive.file scope tied to the OAuth client ID that created the files? Any exception that would let a new client see old files, or make the preflight check misfire?
+  Result (2026-12-26): 15a SUPPORTED (Strong); 15b PARTIALLY-CHALLENGED (Weak); DISPOSITION-1175 -> PREMISE-240 (High)
+  PROVENANCE: Origin: 14a | Chain: [14a -> 15a, 15b -> 15c] | Original item: ASSUMPTION-2192 | Item type: ASSUMPTION (stated) | Current status: INCORPORATED
+
+[QUEUED] [IN-HOUSE] [ASSUMPTION] ASSUMPTION-2193
+  Statement: [stated, Claude] The backup may be called fixed only once a snapshot is confirmed to exist; the staged switch goes further and requires a test restore and compare before the large folders are copied.
+  Claim to test: When the switch is run, record whether each stage was completed in order and whether the restore matched.
+  PROVENANCE: Origin: 14a | Chain: [14a] | Original item: ASSUMPTION-2193 | Item type: ASSUMPTION (stated) | Current status: UNTESTED
+
+[QUEUED] [IN-HOUSE] [ASSUMPTION] ASSUMPTION-2194
+  Statement: [stated] The backup is unhealthy if its status file is more than 26 hours old or its exit code is not 0; that rule can run inside the 05:45 health job with no model. An exit of 3 now means a finding to report, not a broken job.
+  Claim to test: After the merge, compare the row with the backup log for 14 days: any failed night shown green, or good night shown red?
+  PROVENANCE: Origin: 14a | Chain: [14a] | Original item: ASSUMPTION-2194 | Item type: ASSUMPTION (stated) | Current status: UNTESTED
+
+[QUEUED] [SEARCHED-15a: 2026-12-26] [SEARCHED-15b: 2026-12-26] [DISPOSITIONED-15c: 2026-12-26] [PRESUMPTION] PRESUMPTION-1285
+  Statement: [inferred] A new scheduled job was presumed to be working once it had been set up and had started. Should a job count as live only after its first confirmed success?
+  Claim to test: Literature: acceptance criteria for new scheduled or backup jobs; monitoring for "never succeeded" as distinct from "stopped succeeding"; reliability of human follow-up reminders as a control.
+  Result (2026-12-26): 15a NO-SUPPORT-FOUND (Weak); 15b CHALLENGED (Strong); DISPOSITION-1176 -> REVISE-561 (High)
+  PROVENANCE: Origin: 14b | Chain: [14b -> 15a, 15b -> 15c] | Original item: PRESUMPTION-1285 | Item type: PRESUMPTION (unstated — surfaced by inference) | Current status: REVISION-FLAGGED
+
+[QUEUED] [SEARCHED-15a: 2026-12-26] [SEARCHED-15b: 2026-12-26] [DISPOSITIONED-15c: 2026-12-26] [PRESUMPTION] PRESUMPTION-1286
+  Statement: [inferred] A recent run that exits 0 is presumed to mean the backup can be restored. Does a green row say anything about restorability?
+  Claim to test: Literature: how often backups that report success fail on restore; recommended frequency of restore tests; integrity checking in deduplicating backup tools.
+  Result (2026-12-26): 15a PARTIALLY-SUPPORTED (Weak-to-Moderate); 15b CHALLENGED (Strong); DISPOSITION-1177 -> REVISE-562 (Medium)
+  PROVENANCE: Origin: 14b | Chain: [14b -> 15a, 15b -> 15c] | Original item: PRESUMPTION-1286 | Item type: PRESUMPTION (unstated — surfaced by inference) | Current status: REVISION-FLAGGED
+
+[QUEUED] [IN-HOUSE] [PRESUMPTION] PRESUMPTION-1287
+  Statement: [inferred] A repair to monitoring is presumed able to wait for the same approval as any other change. Should the alert for a known silent failure wait in a queue that itself makes no noise?
+  Claim to test: Measure the time from "fix ready, awaiting yes" to merge for monitoring changes since 11-01, and count failures that fell inside those windows.
+  PROVENANCE: Origin: 14b | Chain: [14b] | Original item: PRESUMPTION-1287 | Item type: PRESUMPTION (unstated — surfaced by inference) | Current status: UNTESTED
+
+[QUEUED] [IN-HOUSE] [PRESUMPTION] PRESUMPTION-1288
+  Statement: [inferred] It is presumed that whatever is needed to open the offsite copy would survive the loss of the Mini. Could the copy be restored on a different machine?
+  Claim to test: Ask Tom (OPEN-322); then restore one small folder on another computer using only what is kept off the Mini.
+  PROVENANCE: Origin: 14b | Chain: [14b] | Original item: PRESUMPTION-1288 | Item type: PRESUMPTION (unstated — surfaced by inference) | Current status: UNTESTED
+
+*2026-12-25 (14a/14b cloud pass): 9 items queued: 3 literature-lane (ASSUMPTION-2192; PRESUMPTION-1285, -1286), 6 [IN-HOUSE].*
+
+*2026-12-26 (cloud-lit-2026-12-26): 3 literature-lane items from the 12-25 14a/14b pass processed. ASSUMPTION-2192 and PRESUMPTION-1285, -1286 searched 15a/15b (preliminary: 12 web searches, 13 pages fetched). DISPOSITION-1175 -> PREMISE-240 (High); DISPOSITION-1176 -> REVISE-561 (High); DISPOSITION-1177 -> REVISE-562 (Medium). monitor_queue.md unchanged. SYSTEMIC-RISK 2026-12-26 (an indirect sign read as the thing itself). NOT done (fail loud): the 6 [IN-HOUSE] items of 12-25 and the earlier in-house items, which are not literature work; the re-queued backlog and 15d cohorts (163 bare literature-lane items and 78 [RE-CHECK by 15d: 2026-12-06] premise blocks as last counted 12-24, not recounted), left alone while OPEN-296 is unanswered. So "all queued items searched" is met for new intake only. Backups *.md.bak.20261226-pre-15pipeline. Lock logged in review/lit_pipeline.lock (the 12-25 cloud run had used architecture/lit_pipeline.lock by mistake); it is a manual append and does not exclude a second copy. Budget: over the 4k/30k guideline. Prompt WIKI path ".../Wiki" resolved to mounted ".../wiki".*
