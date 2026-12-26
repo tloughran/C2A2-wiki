@@ -16,15 +16,15 @@ fetch_path: youtube-transcript-api (bash sandbox)
 synthesis: "[[Day-206 - The Gift of Tongues and Words - Contemporary]]"
 fidelity_checked: true
 tags: [summa, day/206, pars/II, q/176 q/177]
-last_qc_at: "2026-12-24T16:17:28"
-last_qc_outcome: "rewrote"
+last_qc_at: "2026-12-25T20:17:30"
+last_qc_outcome: "pass"
 ---
 
 # Day 206 — The Gift of Tongues and Words
 
 > Typo cleanup (audit trail added at QC 2026-12-24 against a fresh ASR refetch): Habish → Habash (×2); Sumanir → Summa in a Year (×2); Aquinus → Aquinas (×3); suma theologia → Summa Theologiae; Suma → Summa; sukunda sukund / secunda secund → Secunda Secundae; a Maria Press → Ave Maria Press (×2); sumat 10 → Summa 10; tonesues → tongues; fantasms → phantasms; question 117 → 177; Sierak → Sirach; Dewey Res → Douay-Rheims; multiplyth → multiplieth; aerodite → erudite; homaly → homily (×2). Quotation restored: Sirach 6:5 (Douay-Rheims), "a gracious tongue in a good man aboundeth" (ASR: "and a good man"). Further fixes at QC 2026-12-24: stray 'day' after Secunda Secundae removed.
 
-Context: Day 206 covers II-II Q.176 (the grace of tongues) and Q.177 (the gratuitous grace consisting in words) — two of the gratuitous graces (gratiae gratis datae) ordered to the instruction and unification of others. Austin Habash frames the gift of tongues as the reversal of Babel: a re-gathering of scattered humankind under one name. He distinguishes tongues (knowledge of words) from prophecy (knowledge of things, the more excellent), describes the gift as content rendered into each hearer's own language, and turns to the grace of the word as an above-natural aptitude for instruction in which the Holy Spirit works within the hearer.
+Context: Day 206 covers II-II Q.176 (the grace of tongues) and Q.177 (the gratuitous grace consisting in words) — two of the gratuitous graces (gratiae gratis datae) ordered to the instruction and unification of others. Austin Habash frames the gift of tongues as the reversal of Babel: a re-gathering of scattered humankind under one name. He distinguishes tongues (knowledge of words) from prophecy (knowledge of things, the more excellent), describes the gift as lying more in the speaker than in the hearer, and turns to the grace of the word as an above-natural aptitude for instruction in which the Holy Spirit works within the hearer.
 
 [00:05] Hello, my name is Austin Habash, the founder of Think Catholic, and you're listening to the Summa in a Year podcast, where we study St. Thomas Aquinas's Summa
 

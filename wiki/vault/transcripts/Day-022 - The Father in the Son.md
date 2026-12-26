@@ -15,8 +15,8 @@ fetched_at: 2026-05-02
 fetch_path: chrome-mcp via tactiq.io
 synthesis: "[[Day-022 - The Father in the Son - Contemporary]]"
 fidelity_checked: true
-last_qc_at: "2026-12-11T04:16:54"
-last_qc_outcome: "pass"
+last_qc_at: "2026-12-25T12:17:50"
+last_qc_outcome: "rewrote"
 render_pass: structural-pass-2026-05-11  # article-block headers, Q.N section dividers, and Notes added; prose preserved verbatim from auto-render
 tags: [summa, day/022, pars/I, q/41, q/42, theme/trinity, theme/notional-acts, theme/equality, theme/mutual-indwelling]
 ---
@@ -29,6 +29,8 @@ tags: [summa, day/022, pars/I, q/41, q/42, theme/trinity, theme/notional-acts, t
 > Auto-generated captions, automatic typo cleanup applied: \bSuma\b -> Summa; \baanus\b -> Aquinas; \bainus\b -> Aquinas; \baquanus\b -> Aquinas; \baquinus\b -> Aquinas; \bhabish\b -> Habash; \btheologia\b -> Theologiae. This is an auto-rendered initial pass — the QC agent or a human editor must add proper `### Q.N — title` and `**Article M — title**` section headers, polish prose, and write the `## Notes` section. Punctuation and paragraph breaks are heuristic.
 
 > QC sweep 2026-08-11, residues the auto-pass left standing: *Suma near podcast* (×2) → the *Summa in a Year* podcast (the auto-regex `\bSuma\b -> Summa` half-corrected the series title); *aquanus of Suma theologia* → Aquinas's *Summa Theologiae*; *Hillary* (×2) → Hilary (St Hilary of Poitiers, the authority quoted at Q.42); *L Grange*, *L gr* and *the gr* (×3) → Lagrange (four ASR renderings of one name; the fuller form Garrigou-Lagrange is likely but is not recoverable from the ASR, so the minimal surname is used); *Aquin* and *aquatus* → Aquinas; *gilby* → Gilby (Thomas Gilby, the Blackfriars translator — this file's own italic editorial header already spelled it correctly).
+
+> QC sweep 2026-12-25: a header for a skipped 'Article 6 — Whether the act of begetting can refer to several persons' was removed; Q.41 has no such article (New Advent lists six). The section headed Article 7 is now headed Article 6. Kept as heard: the episode calls it 'article 7'. Also fixed, against a fresh ASR refetch: sun → Son (homophone); a qu → Aquinas.
 
 ## Transcript
 
@@ -72,7 +74,7 @@ article two whether the notional acts are voluntary when the father generates th
 
 article three whether the notional acts proceed from something in a sentence does the son proceed from the father or does he proceed out of nothing or out of pre-existing matter that's our question we know that the son cannot proceed from nothing nor from anything else besides the father or else he would be a created thing a creature which is contrary to the faith the son proceeds from the father and in such a way as Lagrange says here the entire indivisible
 
-[00:05:25] divine nature is communicated to the sun without multiplication of the nature in this way the son is equal to the father and refer to previous episodes on the Trinity on how that procession saf guards God's Simplicity as well as the real distinction of the persons also within this article is a noteworthy excerp on what it means for the son to be born of the father Aquinas writes when we say that the son was born of the Father the preposition of designates a consubstantial generating principle not
+[00:05:25] divine nature is communicated to the Son without multiplication of the nature in this way the son is equal to the father and refer to previous episodes on the Trinity on how that procession saf guards God's Simplicity as well as the real distinction of the persons also within this article is a noteworthy excerp on what it means for the son to be born of the father Aquinas writes when we say that the son was born of the Father the preposition of designates a consubstantial generating principle not
 
 [00:05:57] a material principle for that which is produced from matter is made by a change of form and whence it is produced but the Divine Essence is unchangeable and is not susceptive of another form
 
@@ -80,7 +82,7 @@ article three whether the notional acts proceed from something in a sentence doe
 
 **Article 4 — Whether in God there is a power in respect of the notional acts**
 
-moving to article four whether in God there is a power in respect of the notional acts is there in God the power of generating the Sun inspirating the Holy Spirit yes but in such a way that God's power is not distinct from his Essence for All Is One in God in a word from Aquinas as the notional acts exist in God so must there be also a power in God regarding these acts since power only means the principle of act so as we
+moving to article four whether in God there is a power in respect of the notional acts is there in God the power of generating the Son inspirating the Holy Spirit yes but in such a way that God's power is not distinct from his Essence for All Is One in God in a word from Aquinas as the notional acts exist in God so must there be also a power in God regarding these acts since power only means the principle of act so as we
 
 [00:06:41] understand the father to be the principle of generation and the father and the son to be the principle of expiration we must attribute the power of generating to the father and the power of aspiration to the father and the son for the power of generation means that whereby the generator
 
@@ -88,15 +90,13 @@ moving to article four whether in God there is a power in respect of the notiona
 
 **Article 5 — Whether the power of begetting signifies a relation and not the essence**
 
-article five whether the power of begetting signifies a relation and not the Essence no because the powers of the godhead the essence of the godhead is identical to all the persons or all the relations in the godhead as a qu says regarding the person of the father he says but that by which the father begets is the divine nature in which the son is like to him so the power to beget is not the relation of the father but
+article five whether the power of begetting signifies a relation and not the Essence no because the powers of the godhead the essence of the godhead is identical to all the persons or all the relations in the godhead as Aquinas says regarding the person of the father he says but that by which the father begets is the divine nature in which the son is like to him so the power to beget is not the relation of the father but
 
 [00:07:28] the Divine ESS Essence common to all the persons we see an analogy of that in regarding a human father begetting his son my dad does not beget me via his person or I would be identical in person my dad begat me via his human nature which is why I am identical to his human nature in short the father of the Trinity does not beget via a personal power but via the Divine Essence which he is identical to Aquinas concludes so
 
 [00:07:59] neither can paternity be understood as that by which the father begets but as constituting the person of the father otherwise the father would beget the father but that by which the father begets is the divine nature in which the son is like to him therefore the power of begetting signifies the divine nature directly but the relation indirectly
 
-**Article 6 — Whether the act of begetting can refer to several persons** *(skipped by Habash; he proceeds directly to Article 7)*
-
-**Article 7 — Whether several persons can be the term of one notional act**
+**Article 6 — Whether several persons can be the term of one notional act**
 
 [00:08:20] article 7 whether several persons can be the term of one notional act can the father beget any number of sons instead of only the one son whom he does beget the answer to this question is not surprisingly no the reason is because the relations are distinct by origin and that can either be a to be without an origin B to be from the origin alone or C from the origin through another those options are jointly exhaustive for any other notion of origin would have to be
 
@@ -168,8 +168,8 @@ Article Five whether the son is in the father and conversely on this article the
 
 - Q.41 a.1 is the relation/notional-act identity argument: *clearly the reality expressed is one; the differences are exclusively in the way of signifying between the relations and the notional acts.* The Gilby translation Habash quotes flags the medieval *modus significandi* distinction. Bridge: Kastrup on substrate's-self-presentation-under-multiple-aspects without ontological multiplication.
 - Q.41 a.2 — *the Father begot the Son not by will but by nature; not by necessity either* — the Faith of Damasus formulation. The synthesis should preserve Habash's careful gloss: *just as we naturally will our happiness, God Wills by his nature to be God and to be Father, Son, and Holy Spirit*. The voluntary-by-nature shape is the medieval form of Levin's *agency-as-pattern-following-form*.
-- Habash skips Q.41 a.6 ("whether the act of begetting can refer to several persons") — proceeds directly from a.5 to a.7. The transcript marks the skip; the synthesis can engage a.6 if a contemporary frame has something to say, but must mark the skip.
-- Q.41 a.7's *three possibilities exhaustively cover the relations of origin* — *to be without origin / to be from the origin alone / to be from the origin through another.* This is a tight logical argument for *exactly three* persons. Bridge: Wolfram on graph-theoretic-completeness of three-node-types; Friston on three-positions arising from two operations.
+- Q.41 has six articles, and Habash covers all of them. He calls the last one "article 7"; it is a.6, whether several persons can be the term of one notional act.
+- Q.41 a.6's *three possibilities exhaustively cover the relations of origin* — *to be without origin / to be from the origin alone / to be from the origin through another.* This is a tight logical argument for *exactly three* persons. Bridge: Wolfram on graph-theoretic-completeness of three-node-types; Friston on three-positions arising from two operations.
 - Q.42 a.2 — *eternity excludes the principle of duration but not the principle of origin.* A precise distinction: origin-without-time-priority is the shape of substrate-internal relations.
 - Q.42 a.5 (*the Son is in the Father and conversely*) is *circumincession / perichoresis* — mutual indwelling. Habash carefully sets aside spatial imagination. Bridge: Rohr on *The Universal Christ* perichoretic-cosmology; Kastrup on dissociation-within-monism without spatial separation.
 - Q.42 a.6 — Hilary's formula *the Son so acts of himself that he does not act by himself* — the one operation of the one nature. Important for the synthesis: the medieval one-operation-per-nature rule sets a constraint on any *substrate-acts-through-distinct-aspects* mind-monist reading.

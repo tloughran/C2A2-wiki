@@ -16,15 +16,15 @@ fetch_path: sandbox youtube-transcript-api (re-fetch; egress restored)
 synthesis: "[[Day-297 - Returning Flesh - Contemporary]]"
 fidelity_checked: true
 tags: [summa, day/297, pars/suppl, q/79-80]
-last_qc_at: "2026-12-18T00:17:12"
-last_qc_outcome: "pass"
+last_qc_at: "2026-12-25T16:17:29"
+last_qc_outcome: "rewrote"
 ---
 
 # Day 297 — Returning Flesh
 
 *Supplement to the Tertia Pars, Suppl. Q.79-80. Verbatim ASR (lightly cleaned) from the Think Catholic "Summa in a Year" podcast, Austin Habash.*
 
-> Cleanup note: the episode intro's name-garble ("Sumanir / Summenier" etc.) is the ASR mishearing "Summa in a Year"; rendered correctly here. Common ASR fixes applied (Suma->Summa, Aquinus->Aquinas, theologia->Theologiae, conflagration, beatific). Text is otherwise verbatim.
+> Cleanup note: the episode intro's name-garble ("Sumanir / Summenier" etc.) is the ASR mishearing "Summa in a Year"; rendered correctly here. Common ASR fixes applied (Suma->Summa, Aquinus->Aquinas, theologia->Theologiae, conflagration, beatific). *A Maria Press → Ave Maria Press* ×2 (QC 2026-12-25). Text is otherwise verbatim.
 
 ## Transcript
 
@@ -36,9 +36,9 @@ last_qc_outcome: "pass"
 
 [00:30] We're covering today questions 79 and 80 of the supplement to the Summa that is of the conditions of those who rise again in first of their identity and of the
 
-[00:38] integrity of the bodies in the resurrection. The translation that I always use in these podcasts is the one generously provided to me by a Maria
+[00:38] integrity of the bodies in the resurrection. The translation that I always use in these podcasts is the one generously provided to me by Ave Maria
 
-[00:45] Press. The five volume set translated by the fathers of the English Dominican province which you can now get at a discounted price from a Maria Press's
+[00:45] Press. The five volume set translated by the fathers of the English Dominican province which you can now get at a discounted price from Ave Maria Press's
 
 [00:53] site by typing in the code sumit 10. And so here we go. Article one, whether in the resurrection the soul will be returned to the same identical body. Job
 
@@ -153,7 +153,7 @@ last_qc_outcome: "pass"
 ## Notes
 
 - Q.79: the soul returns to the *same identical body* — else it is 'not resurrection but the assuming of a new body'; identity of the person requires numerical identity of the body (Job 19 'in my flesh I shall see God').
-- Decisive move (a.3, a.5): sameness is by 'totality of species' (quantity, shape, position, order of parts) — NOT 'totality of matter'. Not every past cell returns; the *form/organization* secures identity.
+- Decisive move (Q.80 a.5): what rises whole is the 'totality of the species' (quantity, shape, position, order of parts), not the 'totality of matter', so not every past cell returns. This limits how much matter returns; it does not make matter dispensable. The body must be the same material 'in some part' (Q.79 a.1), and matter returns to the same kind of part (Q.79 a.3).
 - Aquinas openly lacks the biology (Austin notes this) to adjudicate which matter returns — an explicit invitation to re-map the question onto modern accounts of bodily continuity.
 - Q.80: all members, hair, nails, needful humors rise for the body's 'perfection'; no generative/nutritive fluids (no procreation/eating in the risen state, per Luke 20).
-- Flag: 'same body = same form, not same matter' is almost exactly Levin's pattern-persists-through-turnover and the ship-of-Theseus answer — the central bridge for this day.
+- Flag: Levin's pattern-persists-through-turnover, the ship-of-Theseus answer, is the central bridge for this day. It is close to the 'totality of the species' in Q.80 a.5, but 'same form, not same matter' is not Aquinas's view: he also requires the same matter in part.

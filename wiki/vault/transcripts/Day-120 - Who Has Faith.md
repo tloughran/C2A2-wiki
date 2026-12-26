@@ -16,8 +16,8 @@ fetch_path: youtube-transcript-api via bash sandbox
 synthesis: "[[Day-120 - Who Has Faith - Contemporary]]"
 fidelity_checked: true
 tags: [summa, day/120, pars/2, q/4-5]
-last_qc_at: "2026-12-24T16:17:27"
-last_qc_outcome: "rewrote"
+last_qc_at: "2026-12-25T20:17:29"
+last_qc_outcome: "pass"
 ---
 
 # Day 120 — Who Has Faith

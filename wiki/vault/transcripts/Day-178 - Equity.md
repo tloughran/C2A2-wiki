@@ -16,15 +16,15 @@ fetched_at: 2026-05-31
 fetch_path: youtube-transcript-api (bash sandbox)
 synthesis: "[[Day-178 - Equity - Contemporary]]"
 tags: [summa, day/178, pars/II-II, q/120-121]
-last_qc_at: "2026-12-24T16:17:28"
-last_qc_outcome: "rewrote"
+last_qc_at: "2026-12-25T20:17:29"
+last_qc_outcome: "pass"
 ---
 
 # Day 178 — Equity
 
 > Austin Habash, *Think Catholic* — Summa Theologiae in a Year, Secunda Secundae, Q.120-121.
 >
-> Typo cleanup (audit trail added at QC 2026-12-24, against the cached ASR): Habish → Habash (×2); Sumanir → Summa in a Year (×2); suma → Summa; theologia → Theologiae; Aquinus → Aquinas; Sukunda Sukund (day) → Secunda Secundae; Bet Maria Press / a Maria Press → Ave Maria Press; epi / epicia / epiia → epikeia (the etymology's epi, 'above', is kept); daikion → dikaion; etmology → etymology; injurous → injurious; these unlike cases → these and like cases; communive → commutative (×2); father land → fatherland; amiable → amenable; felial → filial; aba → Abba.
+> Typo cleanup (audit trail added at QC 2026-12-24, against the cached ASR): Habish → Habash (×2); Sumanir → Summa in a Year (×2); suma → Summa; theologia → Theologiae; Aquinus → Aquinas; Sukunda Sukund (day) → Secunda Secundae; Bet Maria Press / a Maria Press → Ave Maria Press; epi / epicia / epiia → epikeia (the etymology's epi, 'above', is kept); daikion → dikaion; etmology → etymology; injurous → injurious; these unlike cases → these and like cases; communive → commutative (×2); father land → fatherland; amiable → amenable; felial → filial; aba → Abba. Further fix at QC 2026-12-25: reigns in → reins in.
 
 [00:05] Hello, my name is Austin Habash, the founder of Think Catholic, and you're listening to the Summa in a Year podcast, where we study St. Thomas Aquinas's Summa
 
@@ -84,7 +84,7 @@ towards God according to Romans 8:15. You have received the spirit of adoption o
 
 duty to God as our father is a gift of the Holy Ghost. Article two in our last article whether the second beatitude blessed are the meek corresponds to the
 
-gift of piety. The meek man reigns in the passion of anger under the rule of reason habitually. And all of us probably know that it's quite easy,
+gift of piety. The meek man reins in the passion of anger under the rule of reason habitually. And all of us probably know that it's quite easy,
 
 [04:56] unfortunately, to be irritated with one's family members, one's government, and thus it is fitting that meekness should correspond to the gift whereby we
 

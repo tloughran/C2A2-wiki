@@ -15,14 +15,16 @@ fetched_at: 2026-06-22
 fetch_path: sandbox youtube-transcript-api (innertube playlist id resolve)
 synthesis: "[[Day-288 - Adulterous Consequences - Contemporary]]"
 fidelity_checked: true
-last_qc_at: "2026-12-17T16:18:14"
-last_qc_outcome: "pass"
+last_qc_at: "2026-12-25T16:17:30"
+last_qc_outcome: "rewrote"
 tags: [summa, day/288, pars/suppl, q/61-62]
 ---
 
 # Day 288 — Adulterous Consequences
 
 *Supplement to the Tertia Pars, Suppl. Q.61-62. Verbatim ASR (lightly cleaned) from the Think Catholic “Summa in a Year” podcast, Austin Habash.*
+
+> **Typo cleanup (QC pass 2026-12-25).** This file had no cleanup list. Fixed against the ASR (video 9pNIOFh6fqE): *Habish → Habash*; *Sumanir / Sumeir → Summa in a Year*; *Suma → Summa*; *Aquinus → Aquinas*; *a Maria Press → Ave Maria Press* ×2; *benedicted → Benedictine*; *frier → friar*; *continenance, continenence, countenance → continence*; *disillusion → dissolution*; *can law 1141 → canon law 1141*; *ratum at consumatum → ratum et consummatum*; *subvenes → supervenes*. Left as heard: the discount code "sumatan".
 
 [00:04] Hello, my name is Austin Habash, the founder of Think Catholic, and you're listening to the Summa in a Year podcast, where we study St. Thomas Aquinas's Summa
 
@@ -32,19 +34,19 @@ Summa a day will seek to summarize St. Thomas's responses, discovering the brill
 
 We're covering today questions 61 and 62 of the supplement to the Summa. That is of the impediment to marriage rising from a solemn vow and of the impediment
 
-[00:39] that subvenes to marriage after its consummation, namely fornication. The translation that I always use in these podcasts is the one generously provided
+[00:39] that supervenes to marriage after its consummation, namely fornication. The translation that I always use in these podcasts is the one generously provided
 
-to me by a Maria Press. five volume set translated by the fathers of the English Dominican province which you can now get at a discounted price from a Maria
+to me by Ave Maria Press. five volume set translated by the fathers of the English Dominican province which you can now get at a discounted price from Ave Maria
 
 Press's site by typing in the code sumatan. And so here we go. Article one. Whether one party after the marriage has been consummated can enter religion
 
 without the other's consent. After a husband, for example, has consented to marriage and consummated that marriage through the marital embrace. The
 
-[01:15] question here is can he then become a benedicted monk or Dominican frier? And the answer is in the negative. As St. Thomas puts it, no one can make an
+[01:15] question here is can he then become a Benedictine monk or Dominican friar? And the answer is in the negative. As St. Thomas puts it, no one can make an
 
 offering to God of what belongs to another. Wherefore, since by a consummated marriage, the husband's body already belongs to his wife. He cannot
 
-by a vow of continenance offer it to God without her consent. Article two. Whether before the marriage has been consummated, one consort can enter
+by a vow of continence offer it to God without her consent. Article two. Whether before the marriage has been consummated, one consort can enter
 
 religion without the other's consent. We begin with St. Thomas's answer on this and then we can explain. Aquinas says before marital intercourse there is only
 
@@ -60,15 +62,15 @@ how the stronger bond looses the lesser bond. And therefore, since the vows of t
 
 the marital act following the marital consent then a husband or wife can be received into religious life and at the same time be loosed from the marital
 
-consent as canon law puts it on the possibility of this disillusion for a just cause the Roman pontiff can dissolve a non-consummated marriage
+consent as canon law puts it on the possibility of this dissolution for a just cause the Roman pontiff can dissolve a non-consummated marriage
 
 [02:57] between baptized persons or between a baptized party and a non-baptized party at the request of both parties or of one of them even if the other party is
 
 unwilling. Article three, whether the wife may take another husband if her husband has entered religion before the consummation of the marriage. And a
 
-sense from our article, no one can bind another to those things which belong to perfection. Now, countenance is of those things that belong to perfection.
+sense from our article, no one can bind another to those things which belong to perfection. Now, continence is of those things that belong to perfection.
 
-Therefore, a wife is not bound to continenence on account of her husband entering religion, and consequently, she can marry. We then turn to question 62
+Therefore, a wife is not bound to continence on account of her husband entering religion, and consequently, she can marry. We then turn to question 62
 
 [03:33] of the impediment that supervenes to marriage after its consummation, namely fornication. Article one, whether it is lawful for a husband to put away his
 
@@ -78,7 +80,7 @@ punishment of the unfaithful party and in favor of the faithful party, so that t
 
 again, and these are my words now moving away from the article or not quoting St. Thomas directly. Yet again, this does not dissolve the bond especially for the
 
-[04:10] baptized after marital consent and consummation of that marriage. As canon law says on this topic, can law 1141, a marriage that is ratum at consumatum,
+[04:10] baptized after marital consent and consummation of that marriage. As canon law says on this topic, canon law 1141, a marriage that is ratum et consummatum,
 
 ratified and consummated can be dissolved by no human power and by no cause except death. Article two, whether the husband is bound by precept to put
 
@@ -140,7 +142,7 @@ consummation namely fornication. My name is Austin Habash with Think Catholic an
 
 ## Notes
 
-- Adultery and its consequences as impediments (crimen) — the bond of fidelity broken.
-- Adultery, especially with promise of marriage or machination of death, can bar remarriage.
+- Q.61: the solemn vow. Entering religion without the other's consent is barred after consummation (a.1) but dissolves the bond before it (a.2-3). Q.62: separation on account of fornication, the bond of fidelity broken.
+- Adultery permits separation but does not dissolve the marriage: neither spouse may remarry while the other lives (Q.62 a.5), and they may be reconciled (a.6).
 - Hook: fidelity as the integrity condition of the dyadic model; betrayal as model corruption.
 - Rohr embodied love; Levin defection-from-the-collective parallel (cancer-as-defection, PRS-02/11) used analogically only.

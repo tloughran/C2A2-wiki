@@ -5,7 +5,7 @@ url: https://www.youtube.com/watch?v=unri7bkszL8
 title: The Supplement
 summa_ref: Supplement, Suppl. Q.1-2
 duration_seconds: 782
-word_count: 2241
+word_count: 2244
 raw_asr_word_count: 2234
 length_tier: medium
 fidelity_checked: true
@@ -16,13 +16,13 @@ fetched_at: 2026-06-16
 fetch_path: youtube-transcript-api (bash sandbox)
 synthesis: "[[Day-258 - The Supplement - Contemporary]]"
 tags: [summa, day/258, pars/suppl, q/1]
-last_qc_at: "2026-12-24T16:17:28"
-last_qc_outcome: "rewrote"
+last_qc_at: "2026-12-25T20:17:30"
+last_qc_outcome: "pass"
 ---
 
 # Day 258 — The Supplement
 
-> Aquinas's *Summa Theologiae*, Supplement, Suppl. Q.1-2. Verbatim ASR captured 2026-06-16; light cleanup of common transcription errors (Summa, Aquinas, Theologiae, Damascene, narrator "Austin Habash"). Episode-intro name garble ("Summa in a Year") normalized. Residual intro garbles fixed at QC 2026-07-09: Sumeir (×2) → Summa in a Year; Theologia → Theologiae. Quote restored at QC 2026-12-23, Psalm 51:17 (ESV, the translation Habash names): "contrite heart of God" → "contrite heart, O God,". Proper nouns fixed at QC 2026-12-24: a Maria Press → Ave Maria Press; suma → Summa; Terrell → Torrell; Frier → Friar; Renald → Reginald; Lumbard → Lombard. Further fixes at QC 2026-12-24: an heir → in error; survile → servile; felial → filial; penitant → penitent; for and other sins → for another's sins.
+> Aquinas's *Summa Theologiae*, Supplement, Suppl. Q.1-2. Verbatim ASR captured 2026-06-16; light cleanup of common transcription errors (Summa, Aquinas, Theologiae, Damascene, narrator "Austin Habash"). Episode-intro name garble ("Summa in a Year") normalized. Residual intro garbles fixed at QC 2026-07-09: Sumeir (×2) → Summa in a Year; Theologia → Theologiae. Quote restored at QC 2026-12-23, Psalm 51:17 (ESV, the translation Habash names): "contrite heart of God" → "contrite heart, O God,". Proper nouns fixed at QC 2026-12-24: a Maria Press → Ave Maria Press; suma → Summa; Terrell → Torrell; Frier → Friar; Renald → Reginald; Lumbard → Lombard. Further fixes at QC 2026-12-24: an heir → in error; survile → servile; felial → filial; penitant → penitent; for and other sins → for another's sins. Quotations restored at QC 2026-12-25: Luke 23:43, comma moved to 'I say to you, today you will be' (standard English punctuation); CCC 1453, 'forgiveness and the sacrament' → 'forgiveness in the sacrament'; CCC 1456, 'failed' → 'fail'; Suppl. Q.1 a.2, 'the act to penance' → 'the act, to wit, of penance'; Suppl. Q.2 a.1, 'that which he is sorry' → 'that for which he is sorry'.
 
 [00:05] Hello, my name is Austin Habash, the founder of Think Catholic, and you're listening to the Summa in a Year podcast, where we study St. Thomas Aquinas's Summa
 
@@ -86,7 +86,7 @@ satisfaction are a matter of precept, so command. Wherefore he becomes a transgr
 
 contrition is an act of virtue. In a sentence from our article, wherefore contrition which signifies this implies [04:48] rectitude of the will, and so it is the
 
-act of that virtue to which it belongs to detest and destroy past sins, the act to penance. Article three, whether attrition can become contrition is an
+act of that virtue to which it belongs to detest and destroy past sins, the act, to wit, of penance. Article three, whether attrition can become contrition is an
 
 important distinction to make. Sometimes it is made in the words contrition versus attrition. Other times it's made in the words perfect contrition versus
 
@@ -118,7 +118,7 @@ Therefore I tell you her sins which are many are forgiven for she loved much. Bu
 
 [07:26] all this with a grain of salt as coming from personal speculation. We move then on to question two of the object of contrition. Article one, whether man
 
-should be contrite on account of the punishment and not only on account of his sin. And a word from Aquinas, no one holds to that which he is sorry, but a
+should be contrite on account of the punishment and not only on account of his sin. And a word from Aquinas, no one holds to that for which he is sorry, but a
 
 penitent by the very signification of the word is one who holds to his punishment. Therefore, he is not sorry on account of his punishment. So that
 
@@ -134,7 +134,7 @@ you not fear God since you are under the same sentence of condemnation and we in
 
 speaking about Jesus Christ, this man has done nothing wrong. And he said, Jesus, remember me when you come into your kingly power. And Jesus said to
 
-him, truly I say to you today, you will [09:00] be with me in paradise. Article two, whether contrition should be on account of original sin. Very briefly by St.
+him, truly I say to you, today you will [09:00] be with me in paradise. Article two, whether contrition should be on account of original sin. Very briefly by St.
 
 Thomas, he tells us, the medicine should be proportionate to the disease. Now, we contracted original sin without willing to do so. Therefore, it is not necessary
 
@@ -170,7 +170,7 @@ catechism states is paragraph 1453, the contrition called imperfect or attrition
 
 interior process which under the prompting of grace will be brought to completion by sacramental absolution. By itself, however, imperfect contrition
 
-cannot obtain the forgiveness of grave sins. But it disposes one to obtain [11:38] forgiveness and the sacrament of penance. And because every mortal sin is
+cannot obtain the forgiveness of grave sins. But it disposes one to obtain [11:38] forgiveness in the sacrament of penance. And because every mortal sin is
 
 distinct, a man must be specifically sorry for them as he confesses them and calls them to mind for his repentance and the rest of the sacrament of penance
 
@@ -178,7 +178,7 @@ to avail for himself the forgiveness of sins. But as a final note, if a man thro
 
 not bar his forgiveness of mortal sin in the sacrament and restoration into grace. As the catechism continues, when [12:10] Christ's faithful strive to confess all
 
-the sins that they can remember, they undoubtedly place all of them before the divine mercy for pardon. But those who failed to do so and knowingly withhold
+the sins that they can remember, they undoubtedly place all of them before the divine mercy for pardon. But those who fail to do so and knowingly withhold
 
 some place nothing before the divine goodness for remission through the mediation of the priest. For if the sick person is too ashamed to show his wound
 
@@ -189,6 +189,6 @@ finished covering questions one and two of the supplement to the Summa that is o
 contrition. My name is Austin Habash with Think Catholic and I cannot wait to see you tomorrow. [music]
 
 ## Notes
-- Transition into the Supplement (Aquinas died mid-III; the Supplement was compiled from earlier work) — note the finite, perspective-limited authorship of the Summa itself.
+- Transition into the Supplement (Aquinas stopped writing mid-III in 1273, after a mystical experience at Mass; the Supplement was compiled from earlier work) — note the finite, perspective-limited authorship of the Summa itself.
 - Meta-theme: an unfinished whole completed by other hands — distributed authorship under finitude.
 - Theme hook: no single perspective completes the whole; collaboration across limited agents.

@@ -5,7 +5,7 @@ url: https://www.youtube.com/watch?v=RtHuBeK1AoQ
 title: Beauty & Disgrace
 summa_ref: Secunda Secundae, Q.144-145
 duration_seconds: 727
-word_count: 1963
+word_count: 1962
 raw_asr_word_count: 1950
 length_tier: short
 segment_count: 289
@@ -15,14 +15,14 @@ fetched_at: 2026-06-02
 fetch_path: youtube-transcript-api via bash sandbox
 synthesis: "[[Day-190 - Beauty and Disgrace - Contemporary]]"
 fidelity_checked: true
-last_qc_at: "2026-12-24T16:17:28"
-last_qc_outcome: "rewrote"
+last_qc_at: "2026-12-25T20:17:30"
+last_qc_outcome: "pass"
 tags: [summa, day/190, pars/II, q/144]
 ---
 
 # Day 190 — Beauty & Disgrace
 
-> Typo cleanup (QC sweep 2026-06-12): Theologia → Theologiae (episode intro). Verified against raw ASR refetched 2026-06-12. Audit trail completed at QC 2026-12-23 against a fresh ASR refetch: Habish → Habash; Sumanir → Summa in a Year (×2); suma → Summa; Sukunda Sukund day → Secunda Secundae; a Maria Press → Ave Maria Press; Aquinus → Aquinas; Dionius → Dionysius; inmperance → intemperance. Further fixes at QC 2026-12-24: inmperate → intemperate; ignomy → ignominy; onest → onestum; Isidor → Isidore; So two evil → So too evil.
+> Typo cleanup (QC sweep 2026-06-12): Theologia → Theologiae (episode intro). Verified against raw ASR refetched 2026-06-12. Audit trail completed at QC 2026-12-23 against a fresh ASR refetch: Habish → Habash; Sumanir → Summa in a Year (×2); suma → Summa; Sukunda Sukund day → Secunda Secundae; a Maria Press → Ave Maria Press; Aquinus → Aquinas; Dionius → Dionysius; inmperance → intemperance. Further fixes at QC 2026-12-24: inmperate → intemperate; ignomy → ignominy; onest → onestum; Isidor → Isidore; So two evil → So too evil. Quotation restored at QC 2026-12-25, Q.144 a.4: 'found and in so far as' → 'found in so far as'.
 
 *Aquinas treats the two integral parts of temperance: shamefacedness (Q.144), the fear of disgrace, and onestum (Q.145) — honorableness, decency, the spiritual beauty of a life ordered to reason. Shame is the recoil from the disgraceful; onestum is the love of the beautiful that draws the soul forward.*
 
@@ -86,7 +86,7 @@ better sort make us ashamed for the same reason as those who are more closely co
 
 whom we live is more cogent since they know more about our concerns in detail. Article four, whether even virtuous men can be ashamed. In a sentence which we
 
-can then explain, Aquinas writes, "A lack of shame occurs in the best and the worst men through different causes. In the average men, it is found and in so
+can then explain, Aquinas writes, "A lack of shame occurs in the best and the worst men through different causes. In the average men, it is found in so
 
 [05:17] far as they have a certain love of good and yet are not altogether free from evil." In other words, totally depraved people do not fear disgrace because they
 
