@@ -1,200 +1,196 @@
 {
   "seed": false,
-  "generated": "2026-12-25",
-  "generated_at": "2026-12-25T17:25:49Z",
+  "generated": "2026-12-26",
+  "generated_at": "2026-12-26T16:42:00Z",
   "window": "weekly",
   "metrics": {
     "sources_reached": 19,
-    "items_checked": 174,
-    "high_relevance": 0,
+    "items_checked": 206,
+    "high_relevance": 4,
     "primary_themes": "Capability Jump + Governance Policy"
   },
   "signals": [
     {
-      "title": "OpenAI is pushing for a federal agency to oversee the world's most powerful AI",
-      "source": "The Decoder",
-      "url": "https://the-decoder.com/openai-is-pushing-for-a-federal-agency-to-oversee-the-worlds-most-powerful-ai/",
-      "relevance": 1,
-      "tags": [],
-      "summary": "OpenAI CEO Sam Altman is calling for a federal agency to oversee powerful AI systems and require companies to demonstrate that their models are safe. The agency would regulate only the handful of companies whose models could cause catastrophic harm.",
-      "implication": "Track for context; no immediate governance action required.",
-      "published_at": "Thu, 24 Dec 2026 09:55:58 +0000",
-      "first_seen_at": "2026-12-25T17:25:35.954988+00:00",
-      "long_summary": "OpenAI CEO Sam Altman is advocating for the establishment of a federal agency aimed at overseeing powerful AI systems, asserting that companies should be mandated to prove the safety of their models. This proposed agency would focus on regulating only a select few companies whose AI models possess the potential to cause catastrophic harm. This development is significant for the community, as it highlights ongoing discussions around safety and accountability in AI deployment, critical for informed engagement in the technology.",
-      "summary_provenance": {
-        "model": "openai/gpt-4o-mini",
-        "generated": "2026-12-25",
-        "kind": "machine-generated"
-      }
-    },
-    {
-      "title": "Anthropic requires Claude grant applicants to waive claims over similar independent research",
-      "source": "The Decoder",
-      "url": "https://the-decoder.com/anthropic-requires-claude-grant-applicants-to-waive-claims-over-similar-independent-research/",
-      "relevance": 1,
-      "tags": [],
-      "summary": "Anthropic's Exploration Grant Program requires applicants to waive any claim arising from similarities with research the company pursues independently. Nothing in the terms obliges Anthropic to hold back from independent work in any field.",
-      "implication": "Track for context; no immediate governance action required.",
-      "published_at": "Thu, 24 Dec 2026 11:23:16 +0000",
-      "first_seen_at": "2026-12-25T17:25:35.951486+00:00",
-      "long_summary": "Anthropic's Exploration Grant Program mandates that applicants waive any claims related to overlapping research that the company conducts on its own. The terms stipulate that Anthropic is under no obligation to restrict its independent work across various fields. This development highlights the complexities of collaboration and ownership in AI research and underscores the importance of understanding the implications of grant agreements for those involved in the AI community. Staying informed about such conditions is essential for navigating partnerships and funding opportunities in AI.",
-      "summary_provenance": {
-        "model": "openai/gpt-4o-mini",
-        "generated": "2026-12-25",
-        "kind": "machine-generated"
-      }
-    },
-    {
-      "title": "Even top AI agents still miss nearly a third of everyday tasks, new Google Deepmind benchmark finds",
-      "source": "The Decoder",
-      "url": "https://the-decoder.com/even-top-ai-agents-still-miss-nearly-a-third-of-everyday-tasks-new-google-deepmind-benchmark-finds/",
-      "relevance": 1,
-      "tags": [
-        "capability_jump"
-      ],
-      "summary": "Google Deepmind's new MultiVerse benchmark tests 12 AI models on everyday tasks in replicas of Gmail, Slack, and 33 other services. GPT-6 Astra leads with a success rate of about 70 percent.",
-      "implication": "Reassess role boundaries and human override for community deployments.",
-      "published_at": "Fri, 25 Dec 2026 08:00:10 +0000",
-      "first_seen_at": "2026-12-25T17:25:35.941985+00:00",
-      "long_summary": "Google Deepmind's new MultiVerse benchmark evaluates 12 AI models on a variety of everyday tasks performed in simulations of platforms like Gmail and Slack, among others. The leading model, GPT-6 Astra, achieves a success rate of approximately 70 percent, indicating that even top AI agents still fail to complete nearly a third of these tasks. This benchmarking highlights both the progress in AI capabilities and the challenges that remain in achieving consistent performance across practical applications. Understanding these limitations is crucial for the community as it navigates the evolving landscape of AI technology.",
-      "summary_provenance": {
-        "model": "openai/gpt-4o-mini",
-        "generated": "2026-12-25",
-        "kind": "machine-generated"
-      }
-    },
-    {
-      "title": "Capabilities of Gemini 4 in Medicine",
+      "title": "Agentic AI in Project Management",
       "source": "arXiv cs.AI",
-      "url": "https://arxiv.org/abs/2612.38225",
-      "relevance": 1,
+      "url": "https://arxiv.org/abs/2612.40131",
+      "relevance": 2,
       "tags": [
         "capability_jump",
-        "governance_policy"
-      ],
-      "summary": "Medical AI has moved from research pilots into routine clinical use, yet evidence on real-world workflow performance, clinical safety, and scalable efficiency lags behind. Evaluation must move beyond static, text-only benchmarks to test retrieval and synthesis from electronic health records (EHRs), multimodal and agentic reasoning, patient and care-team interactions, and clinical software operation.",
-      "implication": "Reassess role boundaries and human override for community deployments. Update constitutional clauses and compliance mappings for community operators.",
-      "published_at": "Fri, 25 Dec 2026 00:00:00 -0500",
-      "first_seen_at": "2026-12-25T17:25:34.780123+00:00",
-      "long_summary": "Medical AI is transitioning from experimental phases to regular clinical applications, but there is a notable gap in evidence regarding its performance in real-world workflows, clinical safety, and scalable efficiency. The evaluation of these systems needs to progress beyond traditional, static metrics that rely solely on text; it should encompass dynamic testing that includes retrieving and synthesizing data from electronic health records (EHRs), engaging in multimodal reasoning, understanding interactions among patients and healthcare teams, and evaluating the functionality of clinical software. This shift in evaluation strategies is crucial for ensuring that medical AI can effectively support real-world clinical environments. Understanding these developments is important for the community as it seeks to comprehend the advancements and implications of AI in healthcare.",
-      "summary_provenance": {
-        "model": "openai/gpt-4o-mini",
-        "generated": "2026-12-25",
-        "kind": "machine-generated"
-      }
-    },
-    {
-      "title": "Massively Collaborative Mathematics in the AI Era: Open Communities as a Path to the Frontier",
-      "source": "arXiv cs.AI",
-      "url": "https://arxiv.org/abs/2612.38135",
-      "relevance": 1,
-      "tags": [
-        "capability_jump",
+        "governance_policy",
         "market_platform"
       ],
-      "summary": "AI now writes formal proofs, and laboratories and single experts have proved major theorems with it. What can people prove together with AI?",
-      "implication": "Reassess role boundaries and human override for community deployments. Monitor adoption pressure and revise formation cadence for tool onboarding.",
-      "published_at": "Fri, 25 Dec 2026 00:00:00 -0500",
-      "first_seen_at": "2026-12-25T17:25:34.770147+00:00",
-      "long_summary": "AI has reached a stage where it can write formal proofs, and both research laboratories and individual experts have successfully utilized it to prove significant mathematical theorems. This raises the question of the potential outcomes when people collaborate with AI in proving mathematical concepts. The exploration of massively collaborative environments involving AI could lead to new frontiers in mathematics, as teams leverage AI's capabilities to tackle problems that may have previously been insurmountable. This matters for a community keeping up with AI because understanding how collaborative efforts with AI can enhance mathematical research can inspire innovative approaches and solutions in various domains.",
+      "summary": "The rapid integration of Artificial Intelligence (AI) into organizational workflows is inducing a structural transformation in Project Management (PM), shifting operational paradigms from statistical forecasting and prompt-driven content synthesis toward bounded autonomous execution. However, the extant literature frequently mixes commercial product nomenclature with underlying computational architectures, obscuring critical distinctions in autonomy, system design, and governance risk.",
+      "implication": "Reassess role boundaries and human override for community deployments. Update constitutional clauses and compliance mappings for community operators. Monitor adoption pressure and revise formation cadence for tool onboarding. High relevance to C2A2 operations; include in next leadership brief.",
+      "published_at": "Sat, 26 Dec 2026 00:00:00 -0500",
+      "first_seen_at": "2026-12-26T16:41:54.634536+00:00",
+      "long_summary": "The integration of Artificial Intelligence (AI) into organizational workflows is prompting significant changes in Project Management (PM), moving away from traditional methods such as statistical forecasting and content generation to more autonomous execution approaches. This evolution raises important challenges, particularly in distinguishing between commercial product names and their foundational computational structures, which can lead to misunderstandings regarding autonomy, system design, and governance risks. The evolving landscape underscores the importance of clarity in the terminology used in the field. For the community, staying informed about these dynamics is crucial as businesses navigate the complexities of AI integration, which will impact how projects are managed and executed.",
       "summary_provenance": {
         "model": "openai/gpt-4o-mini",
-        "generated": "2026-12-25",
+        "generated": "2026-12-26",
         "kind": "machine-generated"
       }
     },
     {
-      "title": "Where Does the Error Live? A Three-Level Framework for Evaluating Multi-Agent Workflows in Production",
+      "title": "OOCO: Objective-Oriented Content Optimization on Discrete Symbolic Manifolds",
       "source": "arXiv cs.AI",
-      "url": "https://arxiv.org/abs/2612.38007",
-      "relevance": 1,
+      "url": "https://arxiv.org/abs/2612.39938",
+      "relevance": 2,
+      "tags": [],
+      "summary": "We reframe controllable text revision as Objective-Oriented Content Optimization, a constrained stochastic optimization problem over a discrete sequence space. Given a source text and context, we maximize expected reader behavioral utility subject to semantic fidelity and perplexity constraints.",
+      "implication": "High relevance to C2A2 operations; include in next leadership brief.",
+      "published_at": "Sat, 26 Dec 2026 00:00:00 -0500",
+      "first_seen_at": "2026-12-26T16:41:54.624874+00:00",
+      "long_summary": "The study presents a new approach to controllable text revision, termed Objective-Oriented Content Optimization, which positions the issue as a constrained stochastic optimization problem operating within a discrete sequence space. The process aims to enhance the expected behavioral utility of readers based on a given source text and its context, while adhering to constraints related to semantic fidelity and perplexity. This reframing could provide new methods for improving how content is tailored to meet specific reader needs and expectations. Understanding developments like this is essential for our community, as it highlights innovative strategies in AI that enhance text generation and user engagement.",
+      "summary_provenance": {
+        "model": "openai/gpt-4o-mini",
+        "generated": "2026-12-26",
+        "kind": "machine-generated"
+      }
+    },
+    {
+      "title": "MateriAl: A virtual characterization engineer for short fiber-reinforced composites",
+      "source": "arXiv cs.AI",
+      "url": "https://arxiv.org/abs/2612.39837",
+      "relevance": 2,
       "tags": [
-        "capability_jump",
-        "misuse_security"
+        "capability_jump"
       ],
-      "summary": "Agents that recommend under uncertainty, in medical triage, incident response, security operations, produce outputs whose correctness is revealed only when a human resolves the case. We present a three-level evaluation framework that exploits this structure: resolution records, generated as a byproduct of normal operations, serve as free ground truth requiring no labeling effort.",
-      "implication": "Reassess role boundaries and human override for community deployments. Prioritize provenance checks and misinformation/abuse response protocols.",
-      "published_at": "Fri, 25 Dec 2026 00:00:00 -0500",
-      "first_seen_at": "2026-12-25T17:25:34.740345+00:00",
-      "long_summary": "The paper introduces a three-level evaluation framework designed for multi-agent workflows that function under uncertainty, such as in medical triage, incident response, and security operations. These agents produce outputs where the accuracy can only be confirmed once a human resolves the case. The proposed framework utilizes resolution records—created as a byproduct of standard operations—as a source of free ground truth, eliminating the need for additional labeling efforts. This methodological approach aims to enhance the evaluation of these systems by providing a systematic way to assess their performance in real-world applications. Understanding such frameworks is essential for communities focused on AI, as they present new ways to measure effectiveness and improve AI reliability in critical decision-making scenarios.",
+      "summary": "The composites community is increasingly exploring large language model-assisted knowledge retrieval and agentic simulations, yet much of its data is subject to ITAR/EAR, limiting the use of cloud-based models. We hypothesize that the community can derive most of its agentic value from physics rather than from model scale, and we test this by presenting MateriAl, a virtual characterization engineer for short fiber-reinforced composites.",
+      "implication": "Reassess role boundaries and human override for community deployments. High relevance to C2A2 operations; include in next leadership brief.",
+      "published_at": "Sat, 26 Dec 2026 00:00:00 -0500",
+      "first_seen_at": "2026-12-26T16:41:54.616680+00:00",
+      "long_summary": "MateriAl is introduced as a virtual characterization engineer specifically designed for short fiber-reinforced composites, addressing the limitations faced by the composites community due to ITAR/EAR restrictions on data that hinder cloud-based model utilization. The authors propose that the community can optimize agentic applications by focusing on physics rather than solely on model scale, thus testing this hypothesis through their development of MateriAl. This is relevant for the community as it highlights an innovative approach to overcoming data access challenges in AI applications related to material science.",
       "summary_provenance": {
         "model": "openai/gpt-4o-mini",
-        "generated": "2026-12-25",
+        "generated": "2026-12-26",
         "kind": "machine-generated"
       }
     },
     {
-      "title": "Glass-Box Your Compaction: Explaining and Controlling AgentWorking Memory with Graph Edits",
+      "title": "Safe Automated Research",
       "source": "arXiv cs.AI",
-      "url": "https://arxiv.org/abs/2612.37982",
-      "relevance": 1,
+      "url": "https://arxiv.org/abs/2612.39815",
+      "relevance": 2,
       "tags": [
-        "capability_jump",
-        "governance_policy"
+        "capability_jump"
       ],
-      "summary": "Existing context compaction methods for agents remove or reorganize interaction histories to reduce computational cost while preserving task success as far as possible. However, these methods are primarily evaluated by context length and task success rates, without explicitly describing information retention, removal, and merging.",
-      "implication": "Reassess role boundaries and human override for community deployments. Update constitutional clauses and compliance mappings for community operators.",
-      "published_at": "Fri, 25 Dec 2026 00:00:00 -0500",
-      "first_seen_at": "2026-12-25T17:25:34.737059+00:00",
-      "long_summary": "Existing context compaction methods for AI agents focus on reducing computational costs by altering interaction histories while striving to maintain task success. However, current evaluations of these methods mainly consider context length and task success rates, lacking a detailed explanation of how information is retained, removed, or combined. This highlights a gap in understanding the effectiveness of context management in AI systems. Recognizing and addressing this gap is crucial as communities engage with AI to ensure that agents develop robust mechanisms for managing memory, which can directly influence their overall performance and reliability.",
+      "summary": "As AI systems approach human-level capabilities in reasoning and problem-solving, we face an unprecedented opportunity: the automation of alignment research. This thesis reframes the superalignment problem from controlling superintelligence to creating trustworthy automated research assistants who can work thousands of hours on alignment problems.",
+      "implication": "Reassess role boundaries and human override for community deployments. High relevance to C2A2 operations; include in next leadership brief.",
+      "published_at": "Sat, 26 Dec 2026 00:00:00 -0500",
+      "first_seen_at": "2026-12-26T16:41:54.609811+00:00",
+      "long_summary": "As AI systems near human-level reasoning and problem-solving capabilities, there is a unique opportunity to automate alignment research. This work redefines the superalignment challenge from the context of managing superintelligent systems to developing reliable automated research assistants capable of dedicating extensive time to tackling alignment issues. This shift in focus suggests a potential path for enhancing the reliability and effectiveness of AI systems in alignment-related tasks. Understanding these developments is essential for a community engaging with AI, as it highlights new methods for addressing complex ethical and safety considerations in AI deployment.",
       "summary_provenance": {
         "model": "openai/gpt-4o-mini",
-        "generated": "2026-12-25",
+        "generated": "2026-12-26",
         "kind": "machine-generated"
       }
     },
     {
-      "title": "From Open-World Ontologies to Runtime Assurance Contracts: An Event-Sourced Knowledge Graph Architecture",
-      "source": "arXiv cs.AI",
-      "url": "https://arxiv.org/abs/2612.37956",
+      "title": "What Really Changes When a Language Model Unlearns a Skill?",
+      "source": "arXiv cs.CL",
+      "url": "https://arxiv.org/abs/2612.40214",
+      "relevance": 1,
+      "tags": [],
+      "summary": "When a language model unlearns a skill, an incorrect answer may reflect three distinct mechanisms: a failure to activate the skill's underlying computation in response to its name, suppression of the computation itself, or inhibition of the output of retained information. We ask which parts existing unlearning methods suppress.",
+      "implication": "Track for context; no immediate governance action required.",
+      "published_at": "Sat, 26 Dec 2026 00:00:00 -0500",
+      "first_seen_at": "2026-12-26T16:41:55.021659+00:00",
+      "long_summary": "When a language model unlearns a skill, an incorrect answer can stem from three mechanisms: a failure to activate the necessary computation, suppression of that computation, or inhibition of the output from the retained information. This study investigates the specific aspects that current unlearning methods target in the language model. Understanding these mechanisms is crucial for refining unlearning processes in AI, helping to enhance models' accuracy and efficiency. This matters for the community as it highlights the importance of effective unlearning methods in the ongoing development and application of AI technologies.",
+      "summary_provenance": {
+        "model": "openai/gpt-4o-mini",
+        "generated": "2026-12-26",
+        "kind": "machine-generated"
+      }
+    },
+    {
+      "title": "State in Plain Words: How Language Reshapes Work Across LLM Agent Handoffs",
+      "source": "arXiv cs.CL",
+      "url": "https://arxiv.org/abs/2612.40097",
       "relevance": 1,
       "tags": [
         "capability_jump"
       ],
-      "summary": "Moving from file exchange at BIM Stage 2 to Digital Twin Construction at ISO 19650 Stage 3 requires machine-interpretable schemas and enforceable decision rules. Modular construction ontologies rarely reach live site control due to four mismatches: monolithic ifcOWL reasoning latency; OWL's Open-World Assumption (OWA), which treats missing BIM properties and uninspected hidden works as non-violations; in-place updates that erase 4D history and push payment trust toward blockchains; and missing version-bound revocation after engineering design changes.",
+      "summary": "LLM agents build on prior work, whether resuming their own tasks or collaborating with others. Natural language offers a flexible way to carry working state across stages.",
       "implication": "Reassess role boundaries and human override for community deployments.",
-      "published_at": "Fri, 25 Dec 2026 00:00:00 -0500",
-      "first_seen_at": "2026-12-25T17:25:34.733753+00:00",
-      "long_summary": "The development from file exchanges at BIM Stage 2 to Digital Twin Construction at ISO 19650 Stage 3 necessitates machine-interpretable schemas and enforceable decision rules. Current modular construction ontologies often fail to support live site control due to four significant mismatches: the latency involved in monolithic ifcOWL reasoning, the Open-World Assumption (OWA) of OWL that does not recognize missing BIM properties or uninspected works as violations, in-place updates that erase historical data and shift payment trust towards blockchains, and a lack of version-bound revocation mechanisms following engineering design changes. Understanding these challenges is essential for communities engaged in AI, as they highlight the complexities and necessary advancements in ontology and knowledge graph architectures, which are crucial for effective digital construction practices.",
+      "published_at": "Sat, 26 Dec 2026 00:00:00 -0500",
+      "first_seen_at": "2026-12-26T16:41:55.006212+00:00",
+      "long_summary": "LLM agents rely on previous work when continuing their tasks or collaborating with others, demonstrating how they function in a series of handoffs. The use of natural language is highlighted as a flexible means to transfer and maintain the working state throughout these stages. Understanding this aspect of LLMs emphasizes the importance of effective communication in coordinating tasks among multiple agents. This insight is crucial for a community aiming to grasp the intricacies of AI collaboration and the role language plays in enhancing efficiency in workflows.",
       "summary_provenance": {
         "model": "openai/gpt-4o-mini",
-        "generated": "2026-12-25",
+        "generated": "2026-12-26",
         "kind": "machine-generated"
       }
     },
     {
-      "title": "Reveal Policies in Diffusion Language Models",
-      "source": "arXiv cs.AI",
-      "url": "https://arxiv.org/abs/2612.37904",
+      "title": "A Good Hunch: Search Agents Write Part of the Answer Before They See a Result",
+      "source": "arXiv cs.CL",
+      "url": "https://arxiv.org/abs/2612.40000",
+      "relevance": 1,
+      "tags": [
+        "capability_jump"
+      ],
+      "summary": "A search agent is expected to look up what it does not know. Often it arrives with a good hunch: a number from the answer.",
+      "implication": "Reassess role boundaries and human override for community deployments.",
+      "published_at": "Sat, 26 Dec 2026 00:00:00 -0500",
+      "first_seen_at": "2026-12-26T16:41:55.000189+00:00",
+      "long_summary": "A search agent is designed to seek information that it lacks. However, it frequently starts with a strong intuition, such as a numerical estimate of the answer it is looking for, before seeking further information. This highlights an interesting aspect of search functionality, suggesting that these agents can have an initial conjecture or hypothesis prior to accessing results. Understanding this behavior can be important in improving how search agents operate, potentially leading to more efficient information retrieval methods. This development matters for our community as it emphasizes the evolving capabilities of AI in generating informed guesses, making them more effective in assisting users.",
+      "summary_provenance": {
+        "model": "openai/gpt-4o-mini",
+        "generated": "2026-12-26",
+        "kind": "machine-generated"
+      }
+    },
+    {
+      "title": "Look It Up: A Static Token Table Carries Most of a Routed FFN's Gain",
+      "source": "arXiv cs.CL",
+      "url": "https://arxiv.org/abs/2612.39962",
+      "relevance": 1,
+      "tags": [],
+      "summary": "A language model can use context to choose how many and which groups of feed-forward units process each token. How much of the benefit can a new model recover if it knows only which groups each token type usually uses?",
+      "implication": "Track for context; no immediate governance action required.",
+      "published_at": "Sat, 26 Dec 2026 00:00:00 -0500",
+      "first_seen_at": "2026-12-26T16:41:54.991664+00:00",
+      "long_summary": "A language model can leverage context to determine the number of feed-forward units that should process each token and which specific groups of these units to use. The focus is on the potential benefits of a new model that has access only to information about the typical group usage for each token type. This research explores the extent to which a model can recover performance gains with limited knowledge, specifically through a static token table that indicates common usage patterns. Understanding these dynamics is significant for a community keeping up with AI, as it highlights strategies for enhancing model efficiency and effectiveness in processing language.",
+      "summary_provenance": {
+        "model": "openai/gpt-4o-mini",
+        "generated": "2026-12-26",
+        "kind": "machine-generated"
+      }
+    },
+    {
+      "title": "What Does Another Question Add? Speech Scores, Follow-up Items, and Interview Text at PHQ-9 Thresholds",
+      "source": "arXiv cs.CL",
+      "url": "https://arxiv.org/abs/2612.39864",
       "relevance": 1,
       "tags": [
         "governance_policy"
       ],
-      "summary": "Masked diffusion language models (DLMs) generate text by repeatedly predicting masked tokens and choosing which position to reveal next. We show that this reveal policy is part of the decoder specification.",
+      "summary": "When several people give the same answers on a short questionnaire, what additional information helps recover their full PHQ-9 score category? We examined a published speech score and follow-up questions in a retrospective replay of completed questionnaires from DAM.",
       "implication": "Update constitutional clauses and compliance mappings for community operators.",
-      "published_at": "Fri, 25 Dec 2026 00:00:00 -0500",
-      "first_seen_at": "2026-12-25T17:25:34.727605+00:00",
-      "long_summary": "Masked diffusion language models (DLMs) function by generating text through a process that involves predicting masked tokens and making decisions about which position to reveal next. This process, referred to as the reveal policy, is an integral component of the decoder's design. Understanding how this policy operates is important for creating more effective text generation models. This matters for a community keeping up with AI as it highlights the importance of decoder specifications in the development and governance of AI text generation technologies.",
+      "published_at": "Sat, 26 Dec 2026 00:00:00 -0500",
+      "first_seen_at": "2026-12-26T16:41:54.984912+00:00",
+      "long_summary": "The study investigates how additional information from speech scores and follow-up questions can help clarify the full PHQ-9 score category when multiple respondents provide identical answers on a brief questionnaire. By retrospectively analyzing completed questionnaires from a specific dataset, the research aims to determine the effectiveness of these supplementary inputs in enhancing the understanding of individuals' mental health status as indicated by their PHQ-9 scores. This research is particularly significant for the AI community as it highlights the importance of nuanced data interpretation in mental health assessments, potentially leading to improved AI models that better support mental health diagnostics and interventions.",
       "summary_provenance": {
         "model": "openai/gpt-4o-mini",
-        "generated": "2026-12-25",
+        "generated": "2026-12-26",
         "kind": "machine-generated"
       }
     },
     {
-      "title": "Coordinate-Free Hidden-State Diagnostics Measure In-Context Meaning Override",
-      "source": "arXiv cs.AI",
-      "url": "https://arxiv.org/abs/2612.37899",
+      "title": "Product Error Networks: A Deep Learning Framework for Probabilistic Bias Correction of Radar Rainfall Errors across CONUS",
+      "source": "arXiv cs.LG",
+      "url": "https://arxiv.org/abs/2612.40160",
       "relevance": 1,
       "tags": [],
-      "summary": "A language model must sometimes follow a local convention that conflicts with a familiar meaning. The same flexibility can let misleading examples re-anchor the meaning of an unchanged literal prompt: a driving assistant told ``turn left'' to avoid an obstacle may then read it as ``turn right'', and no check of the text would catch it.",
+      "summary": "Ground radar networks supply near-real-time precipitation observations over large areas, providing essential decision support to transportation managers, aviators, hydrologists, and meteorologists across the contiguous United States (CONUS). For practical reasons, raw radar observations are processed into gridded datasets that enable additional applications to hydrologic modeling, water balance studies, and forecast validation.",
       "implication": "Track for context; no immediate governance action required.",
-      "published_at": "Fri, 25 Dec 2026 00:00:00 -0500",
-      "first_seen_at": "2026-12-25T17:25:34.723982+00:00",
-      "long_summary": "A language model can encounter situations where it needs to adhere to a local convention that contradicts a well-known meaning, indicating a potential failure in understanding context. This flexibility allows for misleading examples to shift the perceived meaning of a prompt without altering the words, creating a risk for misinterpretation. For instance, a driving assistant might interpret the command \"turn left\" as \"turn right\" to navigate around an obstacle, and such a shift could go unnoticed through text analysis. Understanding these dynamics is crucial for developers and users of AI systems, as it highlights the challenges in ensuring accurate and reliable communication with language models. This awareness is vital for a community committed to effectively engaging with and advancing in AI technology.",
+      "published_at": "Sat, 26 Dec 2026 00:00:00 -0500",
+      "first_seen_at": "2026-12-26T16:41:54.824532+00:00",
+      "long_summary": "The paper discusses the role of ground radar networks in providing near-real-time precipitation data over extensive regions in the contiguous United States (CONUS). These observations are crucial for various decision-makers, including transportation managers, aviators, hydrologists, and meteorologists. To facilitate broader applications such as hydrologic modeling, water balance assessments, and forecast validation, raw radar data undergo processing into gridded datasets. Understanding how these systems work and their implications on weather-related decision support is essential for engaging with AI developments in meteorological contexts.",
       "summary_provenance": {
         "model": "openai/gpt-4o-mini",
-        "generated": "2026-12-25",
+        "generated": "2026-12-26",
         "kind": "machine-generated"
       }
     }
