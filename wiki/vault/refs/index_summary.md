@@ -1,5 +1,5 @@
 ---
-generated: 2026-12-26
+generated: 2026-12-27
 ---
 
 # Summa Index — Summary
@@ -7,14 +7,14 @@ generated: 2026-12-26
 ## Coverage
 
 - **Total articles indexed:** 2,747
-- **Articles with vault content:** 2656  (96.7%)
-- **Articles pending:** 91
+- **Articles with vault content:** 2664  (97.0%)
+- **Articles pending:** 83
 
 ## Breakdown by Part
 
 | Part | Full name | Questions | Articles | Available |
 |---|---|---:|---:|---:|
-| `I` | Prima Pars | 119 | 584 | 572 |
+| `I` | Prima Pars | 119 | 584 | 580 |
 | `I-II` | Prima Secundae | 114 | 616 | 616 |
 | `II-II` | Secunda Secundae | 189 | 908 | 898 |
 | `III` | Tertia Pars | 90 | 540 | 472 |
