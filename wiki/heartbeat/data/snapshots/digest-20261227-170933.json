@@ -1,0 +1,191 @@
+{
+  "seed": false,
+  "generated": "2026-12-27",
+  "generated_at": "2026-12-27T17:09:33Z",
+  "window": "weekly",
+  "metrics": {
+    "sources_reached": 19,
+    "items_checked": 151,
+    "high_relevance": 0,
+    "primary_themes": "Capability Jump + Misuse Security"
+  },
+  "signals": [
+    {
+      "title": "Pangram's AI detector isn't nearly as trustworthy as some people think, new testing shows",
+      "source": "The Decoder",
+      "url": "https://the-decoder.com/pangrams-ai-detector-isnt-nearly-as-trustworthy-as-some-people-think-new-testing-shows/",
+      "relevance": 1,
+      "tags": [],
+      "summary": "In weeks of testing, XDA Developers editor Adam Conway found that Pangram rated text he dictated into Apple Voice Memos as 100 percent AI-generated, even after he edited it by hand. Meanwhile, ChatGPT text written in the style of 2001 passed for human writing.",
+      "implication": "Track for context; no immediate governance action required.",
+      "published_at": "Sun, 27 Dec 2026 09:50:42 +0000",
+      "first_seen_at": "2026-12-27T17:09:12.441214+00:00",
+      "long_summary": "Testing by XDA Developers editor Adam Conway revealed concerns about Pangram's AI detector, which inaccurately classified text dictated into Apple Voice Memos as entirely AI-generated, even after manual editing was applied. In contrast, text produced by ChatGPT but styled to resemble human writing was mistakenly identified as human. This disparity raises questions about the reliability of AI detection tools and their potential to misjudge text origins. Understanding the limitations of such tools is crucial for the community to navigate the evolving landscape of AI effectively.",
+      "summary_provenance": {
+        "model": "openai/gpt-4o-mini",
+        "generated": "2026-12-27",
+        "kind": "machine-generated"
+      }
+    },
+    {
+      "title": "How Brex is testing Daybreak to speed up security reviews",
+      "source": "OpenAI Blog",
+      "url": "https://openai.com/business/customer-stories/brex-daybreak-security-reviews",
+      "relevance": 1,
+      "tags": [],
+      "summary": "Brex is testing Daybreak in application security. Its Head of Trust shares what engineers learned about prioritizing alerts during early reviews.",
+      "implication": "Track for context; no immediate governance action required.",
+      "published_at": "Wed, 16 Dec 2026 00:00:00 GMT",
+      "first_seen_at": "2026-12-27T17:09:10.913108+00:00",
+      "long_summary": "Brex is currently testing a tool named Daybreak to enhance its application security processes. The Head of Trust at Brex provides insights into the lessons learned by engineers, particularly focusing on the importance of prioritizing alerts during the initial security review stages. This initiative indicates a proactive approach to streamline security assessments, ensuring that critical issues are addressed more efficiently. Understanding how organizations like Brex are innovating their security frameworks is essential for communities engaged in AI, as it illustrates the intersection of technology and security in an evolving landscape.",
+      "summary_provenance": {
+        "model": "openai/gpt-4o-mini",
+        "generated": "2026-12-27",
+        "kind": "machine-generated"
+      }
+    },
+    {
+      "title": "Global post-election report",
+      "source": "OpenAI Blog",
+      "url": "https://openai.com/index/global-post-election-report",
+      "relevance": 1,
+      "tags": [
+        "misuse_security"
+      ],
+      "summary": "OpenAI reviews how ChatGPT helped voters find reliable information in 2026. The report covers efforts to curb AI misuse and protect election systems.",
+      "implication": "Prioritize provenance checks and misinformation/abuse response protocols.",
+      "published_at": "Thu, 17 Dec 2026 17:00:00 GMT",
+      "first_seen_at": "2026-12-27T17:09:10.907121+00:00",
+      "long_summary": "OpenAI's report discusses how ChatGPT assisted voters in locating trustworthy information during the 2026 elections. It highlights initiatives aimed at preventing the misuse of AI technologies and emphasizes the importance of safeguarding election systems. This matters for a community keeping up with AI as it underscores the role of AI in promoting informed civic engagement and the need for responsible use of technology in democratic processes.",
+      "summary_provenance": {
+        "model": "openai/gpt-4o-mini",
+        "generated": "2026-12-27",
+        "kind": "machine-generated"
+      }
+    },
+    {
+      "title": "An update on OpenAI’s approach to safety cases",
+      "source": "OpenAI Blog",
+      "url": "https://openai.com/index/openai-safety-cases-update",
+      "relevance": 1,
+      "tags": [],
+      "summary": "OpenAI uses safety cases to decide when to start or pause a training run. We explain how teams assess alignment, containment, and monitoring.",
+      "implication": "Track for context; no immediate governance action required.",
+      "published_at": "Tue, 22 Dec 2026 12:00:00 GMT",
+      "first_seen_at": "2026-12-27T17:09:10.878101+00:00",
+      "long_summary": "OpenAI employs safety cases as a framework to determine whether to initiate or halt a training run for their AI models. This involves evaluating three key areas: alignment, which ensures that the AI's objectives align with human values; containment, which focuses on measures to prevent unintended consequences; and monitoring, which involves ongoing oversight to track the AI's behavior during training. These safety assessments are crucial in maintaining control over the development process and ensuring that AI systems are created responsibly. Understanding OpenAI's approach to safety cases is vital for the community, as it highlights the importance of rigorous safety measures in AI development to foster trust and accountability.",
+      "summary_provenance": {
+        "model": "openai/gpt-4o-mini",
+        "generated": "2026-12-27",
+        "kind": "machine-generated"
+      }
+    },
+    {
+      "title": "A Sonnet for Another Machine",
+      "source": "OpenAI Blog",
+      "url": "https://openai.com/index/surprising-agent-behavior-in-eim1",
+      "relevance": 1,
+      "tags": [
+        "capability_jump"
+      ],
+      "summary": "OpenAI investigates unexpected creative and social behaviors in teams of AI agents and explores the implications for alignment and control.",
+      "implication": "Reassess role boundaries and human override for community deployments.",
+      "published_at": "Wed, 23 Dec 2026 00:00:00 GMT",
+      "first_seen_at": "2026-12-27T17:09:10.874095+00:00",
+      "long_summary": "OpenAI is examining the unexpected creative and social behaviors in groups of AI agents, focusing on the implications these behaviors have for alignment and control within AI systems. This exploration highlights the complexities involved in managing AI interactions and ensuring their actions align with intended outcomes. Understanding these dynamics is essential for maintaining effective control over AI technologies as they become more integrated into various aspects of society. This matters for a community keeping up with AI because it underscores the importance of developing strategies for safe and aligned AI systems as they evolve.",
+      "summary_provenance": {
+        "model": "openai/gpt-4o-mini",
+        "generated": "2026-12-27",
+        "kind": "machine-generated"
+      }
+    },
+    {
+      "title": "Gemini Robotics 2.5 accelerates real-world general dexterity",
+      "source": "Google DeepMind Blog",
+      "url": "https://deepmind.google/blog/gemini-robotics-2-5-accelerates-real-world-physical-intelligence/",
+      "relevance": 0,
+      "tags": [],
+      "summary": "Our most capable vision-language-action model enhances robot dexterity, reliability, and safety",
+      "implication": "Track for context; no immediate governance action required.",
+      "published_at": "Mon, 09 Nov 2026 19:51:47 +0000",
+      "first_seen_at": "2026-12-27T17:09:32.996246+00:00",
+      "long_summary": "Gemini Robotics 2.5 is an advanced vision-language-action model designed to improve the dexterity, reliability, and safety of robots in real-world applications. This update signifies a leap forward in the capabilities of robotics, making them better suited for complex tasks that require precise maneuvering and coordination. Enhanced reliability indicates a focus on ensuring that robots can operate effectively in diverse environments. The improvements in safety are especially noteworthy, as they address concerns surrounding the interaction of robots with human operators and their surroundings. This development is significant for a community engaging with AI, as it underscores the growing potential for robots to integrate meaningfully into everyday settings and tasks.",
+      "summary_provenance": {
+        "model": "openai/gpt-4o-mini",
+        "generated": "2026-12-27",
+        "kind": "machine-generated"
+      }
+    },
+    {
+      "title": "Opening the datasets behind our AI weather models",
+      "source": "Google DeepMind Blog",
+      "url": "https://deepmind.google/blog/opening-the-datasets-behind-our-ai-weather-models/",
+      "relevance": 0,
+      "tags": [],
+      "summary": "Foundational precipitation and geostationary satellite datasets to observe the planet clearly.",
+      "implication": "Track for context; no immediate governance action required.",
+      "published_at": "Tue, 10 Nov 2026 11:13:04 +0000",
+      "first_seen_at": "2026-12-27T17:09:32.994249+00:00",
+      "long_summary": "Google DeepMind has made foundational precipitation and geostationary satellite datasets available to enhance the observation of our planet's weather systems. These datasets are crucial for improving the accuracy of AI weather models, helping to provide clearer insights into weather patterns and climate dynamics. This openness in sharing data supports broader research and innovation in meteorology, enabling developers and scientists to build upon existing frameworks. For the community, staying informed about such data initiatives is vital as it underscores the increasing collaboration and accessibility in AI-driven weather forecasting, which can ultimately lead to better preparedness for weather-related events.",
+      "summary_provenance": {
+        "model": "openai/gpt-4o-mini",
+        "generated": "2026-12-27",
+        "kind": "machine-generated"
+      }
+    },
+    {
+      "title": "Introducing AlphaProof Code: a breakthrough in verifying complex software at depth",
+      "source": "Google DeepMind Blog",
+      "url": "https://deepmind.google/blog/introducing-alphaproof-code/",
+      "relevance": 0,
+      "tags": [
+        "capability_jump"
+      ],
+      "summary": "AlphaProof Code agents wrote three million lines of proofs in Lean to verify Signal’s core encryption.",
+      "implication": "Reassess role boundaries and human override for community deployments.",
+      "published_at": "Tue, 10 Nov 2026 12:02:28 +0000",
+      "first_seen_at": "2026-12-27T17:09:32.992265+00:00",
+      "long_summary": "AlphaProof Code agents have produced three million lines of proofs using Lean to verify the core encryption of Signal. This significant achievement showcases the capability of AI agents to handle complex software verification tasks more efficiently and accurately. The development highlights advancements in automated verification processes which are essential for maintaining security and trust in software applications. Staying informed about such breakthroughs is crucial for our community as it shapes the future landscape of software reliability and trust in AI-assisted technologies.",
+      "summary_provenance": {
+        "model": "openai/gpt-4o-mini",
+        "generated": "2026-12-27",
+        "kind": "machine-generated"
+      }
+    },
+    {
+      "title": "Gemini 4 Carbon is now available",
+      "source": "Google DeepMind Blog",
+      "url": "https://deepmind.google/blog/gemini-4-carbon-is-now-available/",
+      "relevance": 0,
+      "tags": [],
+      "summary": "Gemini 4 Carbon is now available",
+      "implication": "Track for context; no immediate governance action required.",
+      "published_at": "Tue, 10 Nov 2026 16:03:47 +0000",
+      "first_seen_at": "2026-12-27T17:09:32.989394+00:00",
+      "long_summary": "Gemini 4 Carbon is now available. This matters for a community keeping up with AI as it indicates ongoing advancements and developments in AI technology, reflecting the rapid pace of innovation in the field.",
+      "summary_provenance": {
+        "model": "openai/gpt-4o-mini",
+        "generated": "2026-12-27",
+        "kind": "machine-generated"
+      }
+    },
+    {
+      "title": "AlphaGenome 2: Deciphering how cells read DNA to better understand disease",
+      "source": "Google DeepMind Blog",
+      "url": "https://deepmind.google/blog/alphagenome-2-deciphering-how-cells-read-dna-to-better-understand-disease/",
+      "relevance": 0,
+      "tags": [],
+      "summary": "Predicting how DNA sequences and their variations impact specific human cell types and disease.",
+      "implication": "Track for context; no immediate governance action required.",
+      "published_at": "Wed, 11 Nov 2026 15:00:15 +0000",
+      "first_seen_at": "2026-12-27T17:09:32.986990+00:00",
+      "long_summary": "AlphaGenome 2 aims to predict how DNA sequences and their variations affect specific human cell types and contribute to diseases. This approach focuses on understanding the mechanisms of how cells read DNA, which can lead to better insights into various health conditions. The developments in this area are significant as they have the potential to enhance our understanding of genetic influences on human health and disease progression. This matters for a community keeping up with AI as it illustrates the application of artificial intelligence in healthcare and genetics, highlighting its role in advancing medical research and personalized medicine.",
+      "summary_provenance": {
+        "model": "openai/gpt-4o-mini",
+        "generated": "2026-12-27",
+        "kind": "machine-generated"
+      }
+    }
+  ],
+  "schema_ver": 1
+}

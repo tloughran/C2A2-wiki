@@ -1,196 +1,188 @@
 {
   "seed": false,
-  "generated": "2026-12-26",
-  "generated_at": "2026-12-26T16:42:00Z",
+  "generated": "2026-12-27",
+  "generated_at": "2026-12-27T17:09:33Z",
   "window": "weekly",
   "metrics": {
     "sources_reached": 19,
-    "items_checked": 206,
-    "high_relevance": 4,
-    "primary_themes": "Capability Jump + Governance Policy"
+    "items_checked": 151,
+    "high_relevance": 0,
+    "primary_themes": "Capability Jump + Misuse Security"
   },
   "signals": [
     {
-      "title": "Agentic AI in Project Management",
-      "source": "arXiv cs.AI",
-      "url": "https://arxiv.org/abs/2612.40131",
-      "relevance": 2,
-      "tags": [
-        "capability_jump",
-        "governance_policy",
-        "market_platform"
-      ],
-      "summary": "The rapid integration of Artificial Intelligence (AI) into organizational workflows is inducing a structural transformation in Project Management (PM), shifting operational paradigms from statistical forecasting and prompt-driven content synthesis toward bounded autonomous execution. However, the extant literature frequently mixes commercial product nomenclature with underlying computational architectures, obscuring critical distinctions in autonomy, system design, and governance risk.",
-      "implication": "Reassess role boundaries and human override for community deployments. Update constitutional clauses and compliance mappings for community operators. Monitor adoption pressure and revise formation cadence for tool onboarding. High relevance to C2A2 operations; include in next leadership brief.",
-      "published_at": "Sat, 26 Dec 2026 00:00:00 -0500",
-      "first_seen_at": "2026-12-26T16:41:54.634536+00:00",
-      "long_summary": "The integration of Artificial Intelligence (AI) into organizational workflows is prompting significant changes in Project Management (PM), moving away from traditional methods such as statistical forecasting and content generation to more autonomous execution approaches. This evolution raises important challenges, particularly in distinguishing between commercial product names and their foundational computational structures, which can lead to misunderstandings regarding autonomy, system design, and governance risks. The evolving landscape underscores the importance of clarity in the terminology used in the field. For the community, staying informed about these dynamics is crucial as businesses navigate the complexities of AI integration, which will impact how projects are managed and executed.",
-      "summary_provenance": {
-        "model": "openai/gpt-4o-mini",
-        "generated": "2026-12-26",
-        "kind": "machine-generated"
-      }
-    },
-    {
-      "title": "OOCO: Objective-Oriented Content Optimization on Discrete Symbolic Manifolds",
-      "source": "arXiv cs.AI",
-      "url": "https://arxiv.org/abs/2612.39938",
-      "relevance": 2,
-      "tags": [],
-      "summary": "We reframe controllable text revision as Objective-Oriented Content Optimization, a constrained stochastic optimization problem over a discrete sequence space. Given a source text and context, we maximize expected reader behavioral utility subject to semantic fidelity and perplexity constraints.",
-      "implication": "High relevance to C2A2 operations; include in next leadership brief.",
-      "published_at": "Sat, 26 Dec 2026 00:00:00 -0500",
-      "first_seen_at": "2026-12-26T16:41:54.624874+00:00",
-      "long_summary": "The study presents a new approach to controllable text revision, termed Objective-Oriented Content Optimization, which positions the issue as a constrained stochastic optimization problem operating within a discrete sequence space. The process aims to enhance the expected behavioral utility of readers based on a given source text and its context, while adhering to constraints related to semantic fidelity and perplexity. This reframing could provide new methods for improving how content is tailored to meet specific reader needs and expectations. Understanding developments like this is essential for our community, as it highlights innovative strategies in AI that enhance text generation and user engagement.",
-      "summary_provenance": {
-        "model": "openai/gpt-4o-mini",
-        "generated": "2026-12-26",
-        "kind": "machine-generated"
-      }
-    },
-    {
-      "title": "MateriAl: A virtual characterization engineer for short fiber-reinforced composites",
-      "source": "arXiv cs.AI",
-      "url": "https://arxiv.org/abs/2612.39837",
-      "relevance": 2,
-      "tags": [
-        "capability_jump"
-      ],
-      "summary": "The composites community is increasingly exploring large language model-assisted knowledge retrieval and agentic simulations, yet much of its data is subject to ITAR/EAR, limiting the use of cloud-based models. We hypothesize that the community can derive most of its agentic value from physics rather than from model scale, and we test this by presenting MateriAl, a virtual characterization engineer for short fiber-reinforced composites.",
-      "implication": "Reassess role boundaries and human override for community deployments. High relevance to C2A2 operations; include in next leadership brief.",
-      "published_at": "Sat, 26 Dec 2026 00:00:00 -0500",
-      "first_seen_at": "2026-12-26T16:41:54.616680+00:00",
-      "long_summary": "MateriAl is introduced as a virtual characterization engineer specifically designed for short fiber-reinforced composites, addressing the limitations faced by the composites community due to ITAR/EAR restrictions on data that hinder cloud-based model utilization. The authors propose that the community can optimize agentic applications by focusing on physics rather than solely on model scale, thus testing this hypothesis through their development of MateriAl. This is relevant for the community as it highlights an innovative approach to overcoming data access challenges in AI applications related to material science.",
-      "summary_provenance": {
-        "model": "openai/gpt-4o-mini",
-        "generated": "2026-12-26",
-        "kind": "machine-generated"
-      }
-    },
-    {
-      "title": "Safe Automated Research",
-      "source": "arXiv cs.AI",
-      "url": "https://arxiv.org/abs/2612.39815",
-      "relevance": 2,
-      "tags": [
-        "capability_jump"
-      ],
-      "summary": "As AI systems approach human-level capabilities in reasoning and problem-solving, we face an unprecedented opportunity: the automation of alignment research. This thesis reframes the superalignment problem from controlling superintelligence to creating trustworthy automated research assistants who can work thousands of hours on alignment problems.",
-      "implication": "Reassess role boundaries and human override for community deployments. High relevance to C2A2 operations; include in next leadership brief.",
-      "published_at": "Sat, 26 Dec 2026 00:00:00 -0500",
-      "first_seen_at": "2026-12-26T16:41:54.609811+00:00",
-      "long_summary": "As AI systems near human-level reasoning and problem-solving capabilities, there is a unique opportunity to automate alignment research. This work redefines the superalignment challenge from the context of managing superintelligent systems to developing reliable automated research assistants capable of dedicating extensive time to tackling alignment issues. This shift in focus suggests a potential path for enhancing the reliability and effectiveness of AI systems in alignment-related tasks. Understanding these developments is essential for a community engaging with AI, as it highlights new methods for addressing complex ethical and safety considerations in AI deployment.",
-      "summary_provenance": {
-        "model": "openai/gpt-4o-mini",
-        "generated": "2026-12-26",
-        "kind": "machine-generated"
-      }
-    },
-    {
-      "title": "What Really Changes When a Language Model Unlearns a Skill?",
-      "source": "arXiv cs.CL",
-      "url": "https://arxiv.org/abs/2612.40214",
+      "title": "Pangram's AI detector isn't nearly as trustworthy as some people think, new testing shows",
+      "source": "The Decoder",
+      "url": "https://the-decoder.com/pangrams-ai-detector-isnt-nearly-as-trustworthy-as-some-people-think-new-testing-shows/",
       "relevance": 1,
       "tags": [],
-      "summary": "When a language model unlearns a skill, an incorrect answer may reflect three distinct mechanisms: a failure to activate the skill's underlying computation in response to its name, suppression of the computation itself, or inhibition of the output of retained information. We ask which parts existing unlearning methods suppress.",
+      "summary": "In weeks of testing, XDA Developers editor Adam Conway found that Pangram rated text he dictated into Apple Voice Memos as 100 percent AI-generated, even after he edited it by hand. Meanwhile, ChatGPT text written in the style of 2001 passed for human writing.",
       "implication": "Track for context; no immediate governance action required.",
-      "published_at": "Sat, 26 Dec 2026 00:00:00 -0500",
-      "first_seen_at": "2026-12-26T16:41:55.021659+00:00",
-      "long_summary": "When a language model unlearns a skill, an incorrect answer can stem from three mechanisms: a failure to activate the necessary computation, suppression of that computation, or inhibition of the output from the retained information. This study investigates the specific aspects that current unlearning methods target in the language model. Understanding these mechanisms is crucial for refining unlearning processes in AI, helping to enhance models' accuracy and efficiency. This matters for the community as it highlights the importance of effective unlearning methods in the ongoing development and application of AI technologies.",
+      "published_at": "Sun, 27 Dec 2026 09:50:42 +0000",
+      "first_seen_at": "2026-12-27T17:09:12.441214+00:00",
+      "long_summary": "Testing by XDA Developers editor Adam Conway revealed concerns about Pangram's AI detector, which inaccurately classified text dictated into Apple Voice Memos as entirely AI-generated, even after manual editing was applied. In contrast, text produced by ChatGPT but styled to resemble human writing was mistakenly identified as human. This disparity raises questions about the reliability of AI detection tools and their potential to misjudge text origins. Understanding the limitations of such tools is crucial for the community to navigate the evolving landscape of AI effectively.",
       "summary_provenance": {
         "model": "openai/gpt-4o-mini",
-        "generated": "2026-12-26",
+        "generated": "2026-12-27",
         "kind": "machine-generated"
       }
     },
     {
-      "title": "State in Plain Words: How Language Reshapes Work Across LLM Agent Handoffs",
-      "source": "arXiv cs.CL",
-      "url": "https://arxiv.org/abs/2612.40097",
+      "title": "How Brex is testing Daybreak to speed up security reviews",
+      "source": "OpenAI Blog",
+      "url": "https://openai.com/business/customer-stories/brex-daybreak-security-reviews",
+      "relevance": 1,
+      "tags": [],
+      "summary": "Brex is testing Daybreak in application security. Its Head of Trust shares what engineers learned about prioritizing alerts during early reviews.",
+      "implication": "Track for context; no immediate governance action required.",
+      "published_at": "Wed, 16 Dec 2026 00:00:00 GMT",
+      "first_seen_at": "2026-12-27T17:09:10.913108+00:00",
+      "long_summary": "Brex is currently testing a tool named Daybreak to enhance its application security processes. The Head of Trust at Brex provides insights into the lessons learned by engineers, particularly focusing on the importance of prioritizing alerts during the initial security review stages. This initiative indicates a proactive approach to streamline security assessments, ensuring that critical issues are addressed more efficiently. Understanding how organizations like Brex are innovating their security frameworks is essential for communities engaged in AI, as it illustrates the intersection of technology and security in an evolving landscape.",
+      "summary_provenance": {
+        "model": "openai/gpt-4o-mini",
+        "generated": "2026-12-27",
+        "kind": "machine-generated"
+      }
+    },
+    {
+      "title": "Global post-election report",
+      "source": "OpenAI Blog",
+      "url": "https://openai.com/index/global-post-election-report",
+      "relevance": 1,
+      "tags": [
+        "misuse_security"
+      ],
+      "summary": "OpenAI reviews how ChatGPT helped voters find reliable information in 2026. The report covers efforts to curb AI misuse and protect election systems.",
+      "implication": "Prioritize provenance checks and misinformation/abuse response protocols.",
+      "published_at": "Thu, 17 Dec 2026 17:00:00 GMT",
+      "first_seen_at": "2026-12-27T17:09:10.907121+00:00",
+      "long_summary": "OpenAI's report discusses how ChatGPT assisted voters in locating trustworthy information during the 2026 elections. It highlights initiatives aimed at preventing the misuse of AI technologies and emphasizes the importance of safeguarding election systems. This matters for a community keeping up with AI as it underscores the role of AI in promoting informed civic engagement and the need for responsible use of technology in democratic processes.",
+      "summary_provenance": {
+        "model": "openai/gpt-4o-mini",
+        "generated": "2026-12-27",
+        "kind": "machine-generated"
+      }
+    },
+    {
+      "title": "An update on OpenAI’s approach to safety cases",
+      "source": "OpenAI Blog",
+      "url": "https://openai.com/index/openai-safety-cases-update",
+      "relevance": 1,
+      "tags": [],
+      "summary": "OpenAI uses safety cases to decide when to start or pause a training run. We explain how teams assess alignment, containment, and monitoring.",
+      "implication": "Track for context; no immediate governance action required.",
+      "published_at": "Tue, 22 Dec 2026 12:00:00 GMT",
+      "first_seen_at": "2026-12-27T17:09:10.878101+00:00",
+      "long_summary": "OpenAI employs safety cases as a framework to determine whether to initiate or halt a training run for their AI models. This involves evaluating three key areas: alignment, which ensures that the AI's objectives align with human values; containment, which focuses on measures to prevent unintended consequences; and monitoring, which involves ongoing oversight to track the AI's behavior during training. These safety assessments are crucial in maintaining control over the development process and ensuring that AI systems are created responsibly. Understanding OpenAI's approach to safety cases is vital for the community, as it highlights the importance of rigorous safety measures in AI development to foster trust and accountability.",
+      "summary_provenance": {
+        "model": "openai/gpt-4o-mini",
+        "generated": "2026-12-27",
+        "kind": "machine-generated"
+      }
+    },
+    {
+      "title": "A Sonnet for Another Machine",
+      "source": "OpenAI Blog",
+      "url": "https://openai.com/index/surprising-agent-behavior-in-eim1",
       "relevance": 1,
       "tags": [
         "capability_jump"
       ],
-      "summary": "LLM agents build on prior work, whether resuming their own tasks or collaborating with others. Natural language offers a flexible way to carry working state across stages.",
+      "summary": "OpenAI investigates unexpected creative and social behaviors in teams of AI agents and explores the implications for alignment and control.",
       "implication": "Reassess role boundaries and human override for community deployments.",
-      "published_at": "Sat, 26 Dec 2026 00:00:00 -0500",
-      "first_seen_at": "2026-12-26T16:41:55.006212+00:00",
-      "long_summary": "LLM agents rely on previous work when continuing their tasks or collaborating with others, demonstrating how they function in a series of handoffs. The use of natural language is highlighted as a flexible means to transfer and maintain the working state throughout these stages. Understanding this aspect of LLMs emphasizes the importance of effective communication in coordinating tasks among multiple agents. This insight is crucial for a community aiming to grasp the intricacies of AI collaboration and the role language plays in enhancing efficiency in workflows.",
+      "published_at": "Wed, 23 Dec 2026 00:00:00 GMT",
+      "first_seen_at": "2026-12-27T17:09:10.874095+00:00",
+      "long_summary": "OpenAI is examining the unexpected creative and social behaviors in groups of AI agents, focusing on the implications these behaviors have for alignment and control within AI systems. This exploration highlights the complexities involved in managing AI interactions and ensuring their actions align with intended outcomes. Understanding these dynamics is essential for maintaining effective control over AI technologies as they become more integrated into various aspects of society. This matters for a community keeping up with AI because it underscores the importance of developing strategies for safe and aligned AI systems as they evolve.",
       "summary_provenance": {
         "model": "openai/gpt-4o-mini",
-        "generated": "2026-12-26",
+        "generated": "2026-12-27",
         "kind": "machine-generated"
       }
     },
     {
-      "title": "A Good Hunch: Search Agents Write Part of the Answer Before They See a Result",
-      "source": "arXiv cs.CL",
-      "url": "https://arxiv.org/abs/2612.40000",
-      "relevance": 1,
+      "title": "Gemini Robotics 2.5 accelerates real-world general dexterity",
+      "source": "Google DeepMind Blog",
+      "url": "https://deepmind.google/blog/gemini-robotics-2-5-accelerates-real-world-physical-intelligence/",
+      "relevance": 0,
+      "tags": [],
+      "summary": "Our most capable vision-language-action model enhances robot dexterity, reliability, and safety",
+      "implication": "Track for context; no immediate governance action required.",
+      "published_at": "Mon, 09 Nov 2026 19:51:47 +0000",
+      "first_seen_at": "2026-12-27T17:09:32.996246+00:00",
+      "long_summary": "Gemini Robotics 2.5 is an advanced vision-language-action model designed to improve the dexterity, reliability, and safety of robots in real-world applications. This update signifies a leap forward in the capabilities of robotics, making them better suited for complex tasks that require precise maneuvering and coordination. Enhanced reliability indicates a focus on ensuring that robots can operate effectively in diverse environments. The improvements in safety are especially noteworthy, as they address concerns surrounding the interaction of robots with human operators and their surroundings. This development is significant for a community engaging with AI, as it underscores the growing potential for robots to integrate meaningfully into everyday settings and tasks.",
+      "summary_provenance": {
+        "model": "openai/gpt-4o-mini",
+        "generated": "2026-12-27",
+        "kind": "machine-generated"
+      }
+    },
+    {
+      "title": "Opening the datasets behind our AI weather models",
+      "source": "Google DeepMind Blog",
+      "url": "https://deepmind.google/blog/opening-the-datasets-behind-our-ai-weather-models/",
+      "relevance": 0,
+      "tags": [],
+      "summary": "Foundational precipitation and geostationary satellite datasets to observe the planet clearly.",
+      "implication": "Track for context; no immediate governance action required.",
+      "published_at": "Tue, 10 Nov 2026 11:13:04 +0000",
+      "first_seen_at": "2026-12-27T17:09:32.994249+00:00",
+      "long_summary": "Google DeepMind has made foundational precipitation and geostationary satellite datasets available to enhance the observation of our planet's weather systems. These datasets are crucial for improving the accuracy of AI weather models, helping to provide clearer insights into weather patterns and climate dynamics. This openness in sharing data supports broader research and innovation in meteorology, enabling developers and scientists to build upon existing frameworks. For the community, staying informed about such data initiatives is vital as it underscores the increasing collaboration and accessibility in AI-driven weather forecasting, which can ultimately lead to better preparedness for weather-related events.",
+      "summary_provenance": {
+        "model": "openai/gpt-4o-mini",
+        "generated": "2026-12-27",
+        "kind": "machine-generated"
+      }
+    },
+    {
+      "title": "Introducing AlphaProof Code: a breakthrough in verifying complex software at depth",
+      "source": "Google DeepMind Blog",
+      "url": "https://deepmind.google/blog/introducing-alphaproof-code/",
+      "relevance": 0,
       "tags": [
         "capability_jump"
       ],
-      "summary": "A search agent is expected to look up what it does not know. Often it arrives with a good hunch: a number from the answer.",
+      "summary": "AlphaProof Code agents wrote three million lines of proofs in Lean to verify Signal’s core encryption.",
       "implication": "Reassess role boundaries and human override for community deployments.",
-      "published_at": "Sat, 26 Dec 2026 00:00:00 -0500",
-      "first_seen_at": "2026-12-26T16:41:55.000189+00:00",
-      "long_summary": "A search agent is designed to seek information that it lacks. However, it frequently starts with a strong intuition, such as a numerical estimate of the answer it is looking for, before seeking further information. This highlights an interesting aspect of search functionality, suggesting that these agents can have an initial conjecture or hypothesis prior to accessing results. Understanding this behavior can be important in improving how search agents operate, potentially leading to more efficient information retrieval methods. This development matters for our community as it emphasizes the evolving capabilities of AI in generating informed guesses, making them more effective in assisting users.",
+      "published_at": "Tue, 10 Nov 2026 12:02:28 +0000",
+      "first_seen_at": "2026-12-27T17:09:32.992265+00:00",
+      "long_summary": "AlphaProof Code agents have produced three million lines of proofs using Lean to verify the core encryption of Signal. This significant achievement showcases the capability of AI agents to handle complex software verification tasks more efficiently and accurately. The development highlights advancements in automated verification processes which are essential for maintaining security and trust in software applications. Staying informed about such breakthroughs is crucial for our community as it shapes the future landscape of software reliability and trust in AI-assisted technologies.",
       "summary_provenance": {
         "model": "openai/gpt-4o-mini",
-        "generated": "2026-12-26",
+        "generated": "2026-12-27",
         "kind": "machine-generated"
       }
     },
     {
-      "title": "Look It Up: A Static Token Table Carries Most of a Routed FFN's Gain",
-      "source": "arXiv cs.CL",
-      "url": "https://arxiv.org/abs/2612.39962",
-      "relevance": 1,
+      "title": "Gemini 4 Carbon is now available",
+      "source": "Google DeepMind Blog",
+      "url": "https://deepmind.google/blog/gemini-4-carbon-is-now-available/",
+      "relevance": 0,
       "tags": [],
-      "summary": "A language model can use context to choose how many and which groups of feed-forward units process each token. How much of the benefit can a new model recover if it knows only which groups each token type usually uses?",
+      "summary": "Gemini 4 Carbon is now available",
       "implication": "Track for context; no immediate governance action required.",
-      "published_at": "Sat, 26 Dec 2026 00:00:00 -0500",
-      "first_seen_at": "2026-12-26T16:41:54.991664+00:00",
-      "long_summary": "A language model can leverage context to determine the number of feed-forward units that should process each token and which specific groups of these units to use. The focus is on the potential benefits of a new model that has access only to information about the typical group usage for each token type. This research explores the extent to which a model can recover performance gains with limited knowledge, specifically through a static token table that indicates common usage patterns. Understanding these dynamics is significant for a community keeping up with AI, as it highlights strategies for enhancing model efficiency and effectiveness in processing language.",
+      "published_at": "Tue, 10 Nov 2026 16:03:47 +0000",
+      "first_seen_at": "2026-12-27T17:09:32.989394+00:00",
+      "long_summary": "Gemini 4 Carbon is now available. This matters for a community keeping up with AI as it indicates ongoing advancements and developments in AI technology, reflecting the rapid pace of innovation in the field.",
       "summary_provenance": {
         "model": "openai/gpt-4o-mini",
-        "generated": "2026-12-26",
+        "generated": "2026-12-27",
         "kind": "machine-generated"
       }
     },
     {
-      "title": "What Does Another Question Add? Speech Scores, Follow-up Items, and Interview Text at PHQ-9 Thresholds",
-      "source": "arXiv cs.CL",
-      "url": "https://arxiv.org/abs/2612.39864",
-      "relevance": 1,
-      "tags": [
-        "governance_policy"
-      ],
-      "summary": "When several people give the same answers on a short questionnaire, what additional information helps recover their full PHQ-9 score category? We examined a published speech score and follow-up questions in a retrospective replay of completed questionnaires from DAM.",
-      "implication": "Update constitutional clauses and compliance mappings for community operators.",
-      "published_at": "Sat, 26 Dec 2026 00:00:00 -0500",
-      "first_seen_at": "2026-12-26T16:41:54.984912+00:00",
-      "long_summary": "The study investigates how additional information from speech scores and follow-up questions can help clarify the full PHQ-9 score category when multiple respondents provide identical answers on a brief questionnaire. By retrospectively analyzing completed questionnaires from a specific dataset, the research aims to determine the effectiveness of these supplementary inputs in enhancing the understanding of individuals' mental health status as indicated by their PHQ-9 scores. This research is particularly significant for the AI community as it highlights the importance of nuanced data interpretation in mental health assessments, potentially leading to improved AI models that better support mental health diagnostics and interventions.",
-      "summary_provenance": {
-        "model": "openai/gpt-4o-mini",
-        "generated": "2026-12-26",
-        "kind": "machine-generated"
-      }
-    },
-    {
-      "title": "Product Error Networks: A Deep Learning Framework for Probabilistic Bias Correction of Radar Rainfall Errors across CONUS",
-      "source": "arXiv cs.LG",
-      "url": "https://arxiv.org/abs/2612.40160",
-      "relevance": 1,
+      "title": "AlphaGenome 2: Deciphering how cells read DNA to better understand disease",
+      "source": "Google DeepMind Blog",
+      "url": "https://deepmind.google/blog/alphagenome-2-deciphering-how-cells-read-dna-to-better-understand-disease/",
+      "relevance": 0,
       "tags": [],
-      "summary": "Ground radar networks supply near-real-time precipitation observations over large areas, providing essential decision support to transportation managers, aviators, hydrologists, and meteorologists across the contiguous United States (CONUS). For practical reasons, raw radar observations are processed into gridded datasets that enable additional applications to hydrologic modeling, water balance studies, and forecast validation.",
+      "summary": "Predicting how DNA sequences and their variations impact specific human cell types and disease.",
       "implication": "Track for context; no immediate governance action required.",
-      "published_at": "Sat, 26 Dec 2026 00:00:00 -0500",
-      "first_seen_at": "2026-12-26T16:41:54.824532+00:00",
-      "long_summary": "The paper discusses the role of ground radar networks in providing near-real-time precipitation data over extensive regions in the contiguous United States (CONUS). These observations are crucial for various decision-makers, including transportation managers, aviators, hydrologists, and meteorologists. To facilitate broader applications such as hydrologic modeling, water balance assessments, and forecast validation, raw radar data undergo processing into gridded datasets. Understanding how these systems work and their implications on weather-related decision support is essential for engaging with AI developments in meteorological contexts.",
+      "published_at": "Wed, 11 Nov 2026 15:00:15 +0000",
+      "first_seen_at": "2026-12-27T17:09:32.986990+00:00",
+      "long_summary": "AlphaGenome 2 aims to predict how DNA sequences and their variations affect specific human cell types and contribute to diseases. This approach focuses on understanding the mechanisms of how cells read DNA, which can lead to better insights into various health conditions. The developments in this area are significant as they have the potential to enhance our understanding of genetic influences on human health and disease progression. This matters for a community keeping up with AI as it illustrates the application of artificial intelligence in healthcare and genetics, highlighting its role in advancing medical research and personalized medicine.",
       "summary_provenance": {
         "model": "openai/gpt-4o-mini",
-        "generated": "2026-12-26",
+        "generated": "2026-12-27",
         "kind": "machine-generated"
       }
     }
