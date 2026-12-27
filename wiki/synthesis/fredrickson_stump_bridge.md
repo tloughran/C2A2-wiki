@@ -82,3 +82,19 @@ The untested premise, and it is load-bearing: **are they talking about the same 
 **Open question the wiki cannot yet answer:** Is there an empirical signature of forgiveness that does not involve reconnection? If not, is broaden-and-build missing half of love as Stump defines it?
 
 **Wikilinks (sewing, 2026-12-13):** [[2026-12-10_stump_sunflower-forgiveness-without-reconciliation]]
+
+
+---
+
+## Is the glance on the bus love?
+*Sewing Agent, 2026-12-27*
+
+**Orphaned page at the intersection:** `inbox/proposals/pending/2026-12-24_stump_omnipresence-indwelling-second-personal.md` (0 backlinks).
+
+**Why it sits here:** Both describe mutual presence between strangers. Fredrickson calls the shared micro-moment love; Stump treats it as the lowest degree of presence and keeps union in love for the far end.
+
+**Synthesis claim.** Shared attention is the common ingredient and the dispute is over what must be added. For Stump, love also requires willing the other's good, which a micro-moment may express but need not contain.
+
+**Open question the wiki cannot yet answer:** Would repeated micro-moments with the same person add up to Stump's union, or is something different in kind required?
+
+**Wikilinks (sewing, 2026-12-27):** [[2026-12-24_stump_omnipresence-indwelling-second-personal]]

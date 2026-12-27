@@ -87,3 +87,19 @@
 **Open question the wiki cannot yet answer:** What in the hypergraph model plays the role of the identification map from surface variables to momenta?
 
 **Wikilinks (sewing, 2026-12-20):** [[2026-12-18_arkanihamed_surface-kinematics-yang-mills-integrand]]
+
+
+---
+
+## A law for joining
+*Sewing Agent, 2026-12-27*
+
+**Orphaned page at the intersection:** `inbox/proposals/pending/2026-12-25_arkanihamed_all-order-splits.md` (0 backlinks).
+
+**Why it sits here:** Arkani-Hamed and Figueiredo derive a product rule for amplitudes from the way surfaces are joined; Wolfram builds physics from rewriting hypergraphs.
+
+**Synthesis claim.** A combinatorial foundation earns physical content when composing its objects fixes a relation between observables. Surfaces have such a law on split kinematics; the wiki records none for hypergraphs.
+
+**Open question the wiki cannot yet answer:** Is there a condition on joining two hypergraphs under which an observable of the whole is determined by those of the parts?
+
+**Wikilinks (sewing, 2026-12-27):** [[2026-12-25_arkanihamed_all-order-splits]]

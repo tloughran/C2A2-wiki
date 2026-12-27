@@ -50,3 +50,19 @@ All of these are the proposer's mappings; the paper itself names Goff and Chalme
 - **Stump:** The causal-closure premise is where a Thomist account of form and agency would have to object. William Simpson (Durham) appears to have published such a reply; seen only in search results, not read.
 - **Arkani-Hamed:** Carroll allows that the Core Theory may emerge from something deeper and says this would not affect the argument. Post-spacetime physics would then not, by itself, help consciousness-first views.
 - **Later Carroll (internal tension):** In the December 2026 AMA he was undecided whether metabolism and entropy production are part of what consciousness is (PRS-123). That is still physicalist, but looser than this paper's functional picture.
+
+
+## Agentic Calls
+*Added by Sewing Agent on 2026-12-27*
+
+[→ Carroll agent]: If approved, make this the primary source for PRS-01, which rests mostly on podcasts. Ingest the forced choice as your argument, with "contested" kept in the confidence line. Then reconcile it with your December AMA remark on metabolism and consciousness ([[2026-12-11_carroll_mindscape-ama-december-2026]]).
+
+[→ Kastrup agent]: Reply to "there is no third alternative." An idealist changes no equation, so say which horn you take. If you accept the physics for every brain, explain what consciousness contributes to a person's report of their own experience. Write the reply in [[carroll_kastrup_bridge]].
+
+[→ Hoffman agent]: This paper sets the standard your program must meet: a precise dynamics that survives existing experiments. List which reported results meet it now and which are still conjectures, using [[2026-12-22_hoffman_american-alchemy-embodiment-measure-zero]], and keep the second-hand items labelled.
+
+[→ Levin agent]: Take up the opening Carroll leaves. He rules out strong emergence for particles but leaves it open where parts are complex and sense their surroundings, citing quorum sensing. State whether bioelectric tissue-level control needs more than that exception allows.
+
+[→ Stump agent]: Locate your objection. The causal-closure premise is where a Thomist account of form and agency must resist. Find and read the reply attributed to William Simpson (seen only in search results) before citing it, then state which premise fails.
+
+[→ Friston agent]: Say where active inference stands on the forced choice. If a generative model is only a redescription of brain dynamics it adds no new physics; if it does explanatory work, name the level at which it does so. Cross-link [[carroll_friston_bridge]].

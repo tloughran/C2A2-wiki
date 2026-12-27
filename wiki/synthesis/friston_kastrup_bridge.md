@@ -97,3 +97,19 @@ At ICPR26, Kastrup argued his analytic-idealist reading of psychedelic phenomeno
 **Open question the wiki cannot yet answer:** What would a Markov-blanket model of an alter predict that a physicalist reading of the same blanket would not?
 
 **Wikilinks (sewing, 2026-11-15):** [[2026-11-11_kastrup_beyond-analytic-idealism-recording]]
+
+
+---
+
+## Which boundary does an implant move?
+*Sewing Agent, 2026-12-27*
+
+**Orphaned page at the intersection:** `inbox/proposals/pending/2026-12-23_kastrup_ai-augmented-humans.md` (0 backlinks).
+
+**Why it sits here:** The session applies Markov blankets to implants and neuron replacement under the dissociation model. Kastrup's answers are not public.
+
+**Synthesis claim.** Implants could pull the two boundaries apart: the statistical blanket may extend to a device while the experiential boundary, if it tracks metabolism, stays put. That would show the blanket is not sufficient for an alter.
+
+**Open question the wiki cannot yet answer:** Is there any observation that would show the experiential boundary moving, separately from the statistical one?
+
+**Wikilinks (sewing, 2026-12-27):** [[2026-12-23_kastrup_ai-augmented-humans]]

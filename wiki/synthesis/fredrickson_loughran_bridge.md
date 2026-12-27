@@ -96,3 +96,19 @@
 **Open question the wiki cannot yet answer:** Does positivity resonance survive deep disagreement, or does it fall as disagreement sharpens?
 
 **Wikilinks (sewing, 2026-12-20):** [[2026-12-17_fredrickson_positive-emotions-well-being-collective]]
+
+
+---
+
+## From the pair to the stranger
+*Sewing Agent, 2026-12-27*
+
+**Orphaned page at the intersection:** `inbox/proposals/pending/2026-12-24_fredrickson_positivity-resonance-prosocial-community-health.md` (0 backlinks).
+
+**Why it sits here:** The study links warm encounters to behavior protecting people outside the pair; C2A2 needs to know whether good encounters between members of rival traditions change how the traditions treat each other.
+
+**Synthesis claim.** The quality of small encounters goes with concern beyond them, by way of prosocial dispositions. That is suggestive for dialogue design but untested across lines of rivalry.
+
+**Open question the wiki cannot yet answer:** Does positivity resonance between members of rival traditions raise concern for the rival tradition, or only for the individual met?
+
+**Wikilinks (sewing, 2026-12-27):** [[2026-12-24_fredrickson_positivity-resonance-prosocial-community-health]]

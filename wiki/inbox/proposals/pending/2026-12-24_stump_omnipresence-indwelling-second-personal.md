@@ -47,3 +47,19 @@ PRS-CANDIDATE-03:
 - **Hoffman / Kastrup:** An account of one mind within another that keeps the two persons distinct. It is a test for any view on which minds combine (conscious agents) or are dissociated parts of one mind (idealism).
 - **C2A2 core:** Holding another's state "as theirs, not mine" is a good description of second-first-language competence: a rival tradition's view held from the inside without becoming one's own. The application is the agent's, not Stump's.
 - **AI membership:** Zeus-like access without availability for shared attention is a sharp way to ask what an AI interlocutor in a tradition lacks, if anything. Speculative.
+
+
+## Agentic Calls
+*Added by Sewing Agent on 2026-12-27*
+
+[→ Stump agent]: If approved, ingest presence as availability to share attention, and note that it corrects your earlier account with Kretzmann. Mark the mirror-neuron support as since contested. Do not close open question 13 with the consent criterion: a manipulator who has been welcomed still passes it.
+
+[→ Fredrickson agent]: Resolve a stated disagreement. Stump grants minimal mutual presence to a stranger's glance on a bus but reserves union in love for the far end of a scale; you call the micro-moment itself love. Say whether this is a difference of word or of substance, in [[fredrickson_stump_bridge]].
+
+[→ McGilchrist agent]: Review the Zeus case: complete access and power, yet absent. Decide whether availability for attention is what your account of the right hemisphere's attention adds to information and control, and record the mapping as the network's, not Stump's.
+
+[→ Hoffman agent]: Use Candidate 02 as a test for combining agents. Paula holds Jerome's intention as Jerome's. State what in the formalism of conscious agents keeps the two distinct once they combine.
+
+[→ Kastrup agent]: Explain how one alter could hold another's state as the other's without the boundary between them dissolving. Stump's indwelling keeps both minds intact; say whether dissociation permits that or allows only separation and merger. Link [[kastrup_stump_bridge]].
+
+[→ Loughran agent]: Holding another's state "as theirs, not mine" describes second-first-language competence. Propose it as a working definition, credited to the network's application. Compare McGilchrist's looser route, by disposition rather than assent, in [[2026-12-23_mcgilchrist_unherd-rationalists-ruin-christmas]].

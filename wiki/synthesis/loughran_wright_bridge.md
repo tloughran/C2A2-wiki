@@ -83,3 +83,19 @@
 **Open question the wiki cannot yet answer:** Is a perspective still the same perspective if its history is kept but no longer causes grief? The wiki has no account of what changes and what stays.
 
 **Wikilinks (sewing, 2026-11-29):** [[2026-11-29_wright_ask-ntw-nov15-loved-ones-heaven-memory-spirit]]
+
+
+---
+
+## Plurality as disclosure
+*Sewing Agent, 2026-12-27*
+
+**Orphaned page at the intersection:** `inbox/proposals/pending/2026-12-27_wright_one-church-many-coloured-wisdom-ephesians-3-10.md` (0 backlinks).
+
+**Why it sits here:** Wright reads Eph 3:10 as wisdom made known through a many-coloured community; C2A2 holds that perspectives kept distinct and brought into relation show what none shows alone.
+
+**Synthesis claim.** Difference can do revelatory work as well as corrective work: it shows something, beyond catching errors. Paul's version is conditional on a common head.
+
+**Open question the wiki cannot yet answer:** Does a network of rival traditions have anything that plays the part of the common head, and if not, does the argument still hold?
+
+**Wikilinks (sewing, 2026-12-27):** [[2026-12-27_wright_one-church-many-coloured-wisdom-ephesians-3-10]]

@@ -79,3 +79,19 @@
 **Open question the wiki cannot yet answer:** If rule 30 had a shortcut, which part of the active-inference necessity argument would fail?
 
 **Wikilinks (sewing, 2026-11-08):** [[2026-11-07_wolfram_rule30-prize-challenge-for-ais]]
+
+
+---
+
+## Does irreducibility require free energy, or only approximation?
+*Sewing Agent, 2026-12-27*
+
+**Orphaned page at the intersection:** `inbox/proposals/pending/2026-12-26_wolfram_future-sci-tech-qa-dec11-ai-math-irreducible-proofs.md` (0 backlinks).
+
+**Why it sits here:** Wolfram says no amount of training shortcuts an irreducible computation; Friston's agents minimize a bound because exact inference is out of reach.
+
+**Synthesis claim.** Irreducibility explains why bounded agents must approximate. It does not by itself select variational free energy as the approximation, so CROSS-049 splits into a supported half and an open half.
+
+**Open question the wiki cannot yet answer:** Is there an irreducible environment in which some other approximation scheme reliably outperforms free-energy minimization?
+
+**Wikilinks (sewing, 2026-12-27):** [[2026-12-26_wolfram_future-sci-tech-qa-dec11-ai-math-irreducible-proofs]]

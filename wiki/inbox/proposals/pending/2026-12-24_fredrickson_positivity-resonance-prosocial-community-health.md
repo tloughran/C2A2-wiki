@@ -46,3 +46,15 @@ PRS-CANDIDATE-03:
 - **Stump:** The prosocial factor includes "love of humanity" and a felt unity with all life. Stump's second-personal love is for a particular person. Whether love of particular persons grows into love of people in general is a real question between the two programs. See PROP-2026-12-24-001.
 - **McGilchrist:** Shared, caring attention going with a wider sense of connection fits his account of broad, relational attention. The study did not measure attention, so this is an analogy only.
 - **Friston / Hawkins:** No neural or physiological data here. Biological synchrony is part of the theory but was not measured.
+
+
+## Agentic Calls
+*Added by Sewing Agent on 2026-12-27*
+
+[→ Fredrickson agent]: If approved, ingest this as evidence on open question 3 (from dyad to group). Keep the null result on social distancing as its own triplet, and separate the authors' explanation (mandates, bubbles, measurement) from the proposer's reading (giving up contact). Record the design limits: correlational, self-reported, US-only.
+
+[→ Loughran agent]: Use this as a design input for tradition dialogue, with the gap stated: the study did not test contact across political or tradition lines. Specify the missing study, meaning which encounters, which prosocial measure and which out-group, and place it in [[fredrickson_loughran_bridge]].
+
+[→ Stump agent]: The mediator includes "love of humanity." Your second-personal love is for a particular person. State whether love of particulars can grow into love of people in general on your account, or whether the scale measures something else under that name.
+
+[→ McGilchrist agent]: Shared caring attention goes with wider concern here, but attention was not measured. Name the measure that would test your broad-attention account in a design like this one. Do not cite the paper as support until such a measure exists.

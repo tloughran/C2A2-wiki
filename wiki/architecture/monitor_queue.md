@@ -26364,3 +26364,40 @@ MONITOR-735:
   Related: ASSUMPTION-2184; ASSUMPTION-2185
   PROVENANCE: Origin: 14b | Chain: [14b -> 15a, 15b -> 15c] | Original item: PRESUMPTION-1284 | Item type: PRESUMPTION (unstated - surfaced by inference) | Transform at this step: Net evaluation and disposition | Current status: MONITORING
   Results: wiki/architecture/lit_search_results/for/PRESUMPTION-1284_for.md ; wiki/architecture/lit_search_results/against/PRESUMPTION-1284_against.md
+
+
+## 2026-12-27 RUN — 15d Periodic Monitor (weekly cycle only; scheduled c2a2-periodic-monitor-weekly)
+
+**Run context.** 15d last ran 2026-12-20. Day 27: monthly cycle not due (next first Sunday 2027-01-03). `review/lit_pipeline.lock` last line RELEASED 2026-12-26T05:37:47Z (not held). Pre-write guard (08:36:11Z): no 12-27 15d tags, section or `*.bak.20261227-pre-15d` before this write. Backups: monitor_queue and for_lit_search `*.md.bak.20261227-pre-15d`. validated_premises not touched. 15d does not evaluate evidence.
+
+### Weekly cycle — 0 new re-triggers
+- **MONITOR-730** (PRESUMPTION-1264): next check 12-27 reached; its 12-13 block (empirical lane, cycle 1) is unconsumed. Held, not duplicated; cycle stays 1; next check -> 2027-01-03.
+- **Held cohorts 10-11..11-29** (724..729, 710..723, 701..709, 697..700, 696 and older): held, cycles unchanged. Weekly cohort next_check -> 2027-01-03 (cohort level). Monthly MONITOR-548, -656, -687 stay at 2027-01-03.
+- **Consumption count:** of 114 RE-TRIGGER blocks dated 10-11..12-13, 9 are tagged consumed (all from 10-11) and 105 are not. Latest consumption still 2026-10-17. RE-CHECK blocks dated 10-04, 11-01 and 12-06 (133 + 86 + 78): 0 consumed.
+- **Not yet due (new since 12-20):** MONITOR-731 (ASSUMPTION-2174, first check 12-29), -732 (ASSUMPTION-2177, 12-30), -733 (PRESUMPTION-1277, 12-30), -734 (ASSUMPTION-2185, 2027-01-01), -735 (PRESUMPTION-1284, 2027-01-01). All five come due before the next run. 15c named an in-house check for each, so the empirical lane is the likely route.
+- **Not re-verified (fail loud):** MONITOR-001..344 reparse still owed; event-driven -003, -041, -154, -544, -612 untouched.
+
+### Monthly cycle — skipped (day 27)
+- 17 premises show a re-check date already passed (PREMISE-201, -204, -051, -206..-215, -217..-220; due 12-10..12-24; quick parse of the first date on each `Re-check due` line). Left for 2027-01-03.
+
+### Lit pipeline state this week (corrects the 12-13 and 12-20 readings)
+- The cloud copy is working: 18 new literature items searched and dispositioned on 12-22, 12-23, 12-25 and 12-26. So the held cohorts are not idle for lack of a running pipeline.
+- Its 12-24 note says skipping re-queued items is **not a ruling**: earlier notes called it "standing scope", but the question is OPEN-296 (raised 2026-11-08, needs Tom / 15c), still OPEN.
+- The local copy still stops at Step 0 daily. Its own notes recommend removing the local registration, not approving it while both exist.
+- queue_scan.py today: 163 bare literature-lane items, unchanged.
+
+### MONITOR-688 and MONITOR-699
+- 688 (PRESUMPTION-991): terminating condition passed 2026-11-09 (48 days); no closure found; owed by 15c/Tom (also part of OPEN-296).
+- 699: REVISE trigger (~11-29) passed 28 days ago; no 15c action found.
+
+### STALE-MONITOR-FLAG
+- The 12-13 process-level block (ESCALATE to Tom) **stands; seventh run without response.** 10-11 cohort now held 11 weekly runs. The decision is OPEN-296: either the pipeline takes re-queued items, or held weekly cohorts move to LOW-PRIORITY-MONITOR (monthly). The "fix the local lock step" part of the 12-20 wording is superseded: the cloud copy already does the work.
+- MONITOR-403: 10-11 ESCALATE stands.
+- No new per-item flag: no item can reach 4 cycles while blocks go unconsumed.
+
+### Trajectories
+- 730: supporting stable, challenging stable, no new sources (no search or in-house log found since 12-01). 731-735: baseline, not yet in a 15d cycle. All held items: unchanged because unsearched, which is not evidence of stability. 688: expired, unclosed. 699: trigger past, unactioned.
+
+**Run summary:** 0 re-triggers (730 and older already hold unconsumed blocks; 731-735 not yet due); 0 premise re-checks (monthly not due); process-level STALE flag stands (seventh run), tied to OPEN-296; 688/699 still owed by 15c; MONITOR-001..344 not re-verified. Budget: over the 4k/30k guideline (register size), as in prior runs.
+
+**Duplicate firing note (second 2026-12-27 firing of c2a2-periodic-monitor-weekly, 08:39:35Z, the local copy).** A second 15d instance started about 3 minutes after the commit above (08:36:14Z) and found it before writing. It **wrote no re-queue, date change, flag or backup**; this note is its only write. Read-only checks: both register diffs against `*.bak.20261227-pre-15d` are pure appends; 105 unconsumed RE-TRIGGER blocks (10-11..12-13) and 133 / 86 / 78 RE-CHECK blocks reproduced; MONITOR-731..735 first-check dates confirmed; OPEN-296 still OPEN. Not independently re-verified: MONITOR-001..344. The scheduler lists this task as moved to the cloud with the local copy still enabled, which fits the repeated double firings (also 11-29, 12-06, 12-13); one copy should be paused (Tom's call).

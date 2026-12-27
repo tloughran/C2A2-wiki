@@ -143,3 +143,19 @@ Both properties matter. The material is direct: it is a mature participant stati
 **Open question the wiki cannot yet answer:** Is there a measure of value that every observer slice must share, as Wolfram's observers share the laws of physics? Or is goodness only as universal as observer-relative physics?
 
 **Wikilinks (sewing, 2026-12-13):** [[2026-12-12_wolfram_trajectory-worthy-successor-sea-of-complexity]]
+
+
+---
+
+## Narrating a rival's success
+*Sewing Agent, 2026-12-27*
+
+**Orphaned page at the intersection:** `inbox/proposals/pending/2026-12-26_wolfram_history-qa-dec2-personal-history-with-ai.md` (0 backlinks).
+
+**Why it sits here:** Wolfram recounts setting neural nets aside and later being surprised by them; the Loughran program asks how traditions fare when a rival succeeds where they did not.
+
+**Synthesis claim.** A program shows maturity when it can say, in its own terms, why it missed what the rival saw. Wolfram acknowledges the miss; on this card he does not yet explain it from within computational equivalence.
+
+**Open question the wiki cannot yet answer:** What observable difference separates learning from a rival and annexing it?
+
+**Wikilinks (sewing, 2026-12-27):** [[2026-12-26_wolfram_history-qa-dec2-personal-history-with-ai]]

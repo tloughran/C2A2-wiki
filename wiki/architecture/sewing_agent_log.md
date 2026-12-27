@@ -2284,3 +2284,59 @@ By thinker: Loughran 7, Friston 6, Hoffman 6, Wolfram 5, Carroll 5, Stump 4, Wri
 Before writing, I checked that each target existed and had no Agentic Calls heading, and that every wikilink resolved. The dry run found 0 unresolved links among 54 calls and 10 bridges. After writing, I rebuilt the backlink map: all 10 pages have at least 1 backlink. I only appended content; nothing was deleted or overwritten.
 
 *Logged by Sewing Agent on 2026-12-20.*
+
+
+## Run: 2026-12-27 (Sunday, scheduled weekly sewing run, fired 04:33 local ≈ 09:33 UTC)
+
+**Shell:** Desktop Commander for every write. The first four calls (all read-only on the vault) went through `device_bash`, against the CLAUDE.md three-tier rule, before I read that rule. They succeeded. This also happened on 12-20: the routine's stored prompt does not state the rule. **Resolver:** same as recent runs (stem, case-insensitive, self-links excluded). Scratch scripts are in the Mac's `/tmp/sew27/`.
+
+### Connectivity snapshot
+
+Pre-run: orphan 5,481 / sparse 925 / connected 255 / total 6,661. Post-run: 5,456 / 945 / 260 / 6,661 (no files created). The CSV row `2026-12-27,5481,925,255,6661` holds the pre-run figures. No bootstrap census for 12-27 existed when this run finished writing (04:36), so this run wrote the row. Orphans rose 190 and total pages rose 217 since the 12-20 row.
+
+### Pages processed (backlinks before → after)
+
+All in `inbox/proposals/pending/`. None had a prior Agentic Calls section.
+
+| Page | Before | After | Calls to |
+|---|---|---|---|
+| `2026-12-27_rohr_not-only-a-childrens-story-love-by-attraction` | 0 | 1 | Rohr, Stump, Wright, McGilchrist, Loughran |
+| `2026-12-27_wright_one-church-many-coloured-wisdom-ephesians-3-10` | 0 | 1 | Wright, Loughran, Stump, Rohr |
+| `2026-12-26_wolfram_future-sci-tech-qa-dec11-ai-math-irreducible-proofs` | 0 | 1 | Wolfram, Friston, Hawkins, Loughran |
+| `2026-12-26_wolfram_history-qa-dec2-personal-history-with-ai` | 0 | 1 | Wolfram, Hawkins, Loughran, Levin |
+| `2026-12-25_carroll_consciousness-and-the-laws-of-physics` | 0 | 1 | Carroll, Kastrup, Hoffman, Levin, Stump, Friston |
+| `2026-12-25_arkanihamed_all-order-splits` | 0 | 1 | Arkani-Hamed, Wolfram, Carroll |
+| `2026-12-24_fredrickson_positivity-resonance-prosocial-community-health` | 0 | 1 | Fredrickson, Loughran, Stump, McGilchrist |
+| `2026-12-24_stump_omnipresence-indwelling-second-personal` | 0 | 3 | Stump, Fredrickson, McGilchrist, Hoffman, Kastrup, Loughran |
+| `2026-12-23_mcgilchrist_unherd-rationalists-ruin-christmas` | 0 | 3 | McGilchrist, Loughran, Stump, Rohr, Kastrup |
+| `2026-12-23_kastrup_ai-augmented-humans` | 0 | 1 | Kastrup, Friston, Levin, Hoffman, Loughran |
+
+**Selection:** I chose cards still awaiting review, where a call can still shape ingest. Cards already ingested in the 12-22/12-23 batches were linked from the calls instead.
+
+**Relevance scores:** these are my reading of each page against the 14 vocabularies, not a computed metric. Every thinker listed was judged above 0.4 and each bridge pair above 0.5. No numeric table was kept.
+
+**Other orphans linked from the calls:** `2026-12-22_hoffman_american-alchemy-embodiment-measure-zero`, `2026-12-22_hawkins_feature-propagation-model-based-policies-attention`, `2026-12-21_friston_really-dark-room-cult-of-one`, `2026-12-21_levin_it-doesnt-take-much-latent-computation-minimal-systems`, `2026-10-23_kastrup_claude-dialogue-ai-consciousness`, `2026-05-24_wright_vision-of-ephesians` (each 0 → 1), `2026-12-21_loughran_wager-full-exchange-outcomes` (0 → 2), and `synthesis/friston_kastrup_bridge` (0 → 1).
+
+### Agentic calls injected: 46
+
+Loughran 8, Stump 6, McGilchrist 4, Kastrup 4, Rohr 3, Wolfram 3, Friston 3, Levin 3, Hoffman 3, Wright 2, Hawkins 2, Carroll 2, Fredrickson 2, Arkani-Hamed 1.
+
+### Bridge notes written (10 sections appended, 0 files created)
+
+`rohr_stump` (drawing without coercing), `loughran_wright` (plurality as disclosure), `friston_wolfram` (does irreducibility require free energy, or only approximation?), `loughran_wolfram` (narrating a rival's success), `carroll_kastrup` (does the forced choice reach idealism?), `arkanihamed_wolfram` (a law for joining), `fredrickson_loughran` (from the pair to the stranger), `fredrickson_stump` (is the glance on the bus love?), `loughran_mcgilchrist` (is entering the story enough?), `friston_kastrup` (which boundary does an implant move?). One bridge per page (strongest pair).
+
+### Worth Tom's attention
+
+1. **Possible error in the wiki, Arkani-Hamed PRS-35.** The all-order-splits card, whose author had the full text of arXiv:2611.41424, says "Time(s)" means vertex time and a dual edge time. PRS-35 still says one interaction time per vertex, labelled as the agent's own gloss. I did not check the paper and did not edit PRS-35; the Arkani-Hamed call asks for the correction.
+2. **CROSS-053 is assigned twice** in `master/cross_program_index.md` (Stump's edited volume, and the Carroll × Arkani-Hamed × Wolfram time convergence). Several Wolfram signals cite CROSS-053 when they mean CROSS-049. Confirmed in the index; needs cleanup by the Master agent.
+3. **Method question for C2A2:** the Kastrup card asks whether Claude agreed with him only to flatter him. If AI agents lean toward agreement, convergence between AI-run traditions is weak evidence. The Loughran call asks for a control (the same exchange with the opposing thesis).
+4. **Two of the strongest cards are backfill:** Carroll's 2021 paper and Stump's 2013 paper were read in full or near full, which makes them better grounded than most recent-news cards.
+5. **Unverified sources:** Wright's Ephesians lecture (search extracts only), Kastrup's session (chapter titles, answers not public), McGilchrist at UnHerd (extract through a fetch tool), both Wolfram transcripts (paraphrasing reader). The calls tell the agents to verify before ingest.
+6. **Not processed (cap of 10):** Wright Third Temple (description only, its own card advises holding), McGilchrist See See (description only), Carroll holiday message, Hawkins Berkeley talk, the remaining Loughran 12-21/12-22 cards, `needs_review/2026-10-13_macintyre_prs-candidates-3rv`, and earlier carry-over from the 12-20 list.
+7. **Carry-overs:** Fields is still outside this prompt's 14 thinkers; `wright` is N.T. Wright while the prompt's vocabulary is Robert Wright's (scored against N.T. Wright); `rohr_wright_bridge.md` and `wright_rohr_bridge.md` both still exist. The Rule 6 token budget was exceeded again.
+
+### Verification (fail-loud)
+
+Before writing, I checked that each target existed and had no Agentic Calls heading, and that every wikilink resolved (dry run: 0 unresolved among 46 calls and 10 bridges). Each write was read back and compared with the original text plus the addition. After writing, I rebuilt the backlink map: all 10 pages have at least 1 backlink. I only appended content; nothing was deleted or overwritten.
+
+*Logged by Sewing Agent on 2026-12-27.*

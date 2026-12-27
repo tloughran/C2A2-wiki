@@ -60,3 +60,19 @@ Note the second-order effect the McGilchrist card demonstrates and the Kastrup c
 **Open question the wiki cannot yet answer:** How small and how committed must a community be to carry right-hemisphere attention, and can C2A2 measure it?
 
 **Wikilinks (sewing, 2026-11-22):** [[2026-11-18_mcgilchrist_vrucht-bare-aarde-beauty-right-hemisphere]]
+
+
+---
+
+## Is entering the story enough?
+*Sewing Agent, 2026-12-27*
+
+**Orphaned page at the intersection:** `inbox/proposals/pending/2026-12-23_mcgilchrist_unherd-rationalists-ruin-christmas.md` (0 backlinks).
+
+**Why it sits here:** McGilchrist holds that one can take part in a tradition by disposition, without first affirming its propositions; the Loughran program needs people who are mature in two traditions at once.
+
+**Synthesis claim.** Suspended disbelief may open a tradition from the inside, which makes it a plausible first stage of second-first-language competence. Whether it suffices for maturity is a separate claim.
+
+**Open question the wiki cannot yet answer:** Can someone who only suspends disbelief in a tradition detect that tradition's own errors as its mature members do?
+
+**Wikilinks (sewing, 2026-12-27):** [[2026-12-23_mcgilchrist_unherd-rationalists-ruin-christmas]]

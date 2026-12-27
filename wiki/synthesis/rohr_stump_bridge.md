@@ -242,3 +242,19 @@ The second card sharpens this into a decidable question. Rohr grounds human dign
 **Open question the wiki cannot yet answer:** Can reality itself be the object of forgiveness on Stump's two-desires account, given there is no wrongdoer whose good is desired?
 
 **Wikilinks (sewing, 2026-12-20):** [[2026-12-20_rohr_2027-theme-forgiving-reality]]
+
+
+---
+
+## Drawing without coercing
+*Sewing Agent, 2026-12-27*
+
+**Orphaned page at the intersection:** `inbox/proposals/pending/2026-12-27_rohr_not-only-a-childrens-story-love-by-attraction.md` (0 backlinks).
+
+**Why it sits here:** Rohr gives an image of divine power that invites and cannot compel; Stump works on how God can move a will without violating it.
+
+**Synthesis claim.** Attraction respects freedom only where the one drawn can see what draws them and could refuse it. On this reading Rohr's vulnerability supplies the visibility and Stump's consent supplies the refusal.
+
+**Open question the wiki cannot yet answer:** What separates attraction from skilled manipulation when both feel like invitation to the person being drawn?
+
+**Wikilinks (sewing, 2026-12-27):** [[2026-12-27_rohr_not-only-a-childrens-story-love-by-attraction]]
