@@ -5,7 +5,7 @@ url: https://www.youtube.com/watch?v=oGAILxE8En8
 title: Habits
 summa_ref: "Prima Secundae, Q.48-49"
 duration_seconds: 898
-word_count: 1081
+word_count: 1076
 raw_asr_word_count: 2366
 length_tier: short
 segment_count: 342
@@ -16,13 +16,15 @@ fetch_path: yt-dlp (auto-captions)
 synthesis: "[[Day-085 - Habits - Contemporary]]"
 fidelity_checked: true
 tags: [summa, day/085, pars/I-II, q/48, q/49]
-last_qc_at: "2026-12-04T10:18:22"
-last_qc_outcome: "pass"
+last_qc_at: "2026-12-27T20:23:51"
+last_qc_outcome: "rewrote"
 ---
 
 # Day 85 — Habits
 
 *Aquinas, Summa Theologiae, Prima Secundae, Q.48 (effects of anger — closing the passions tract) and Q.49 (habits in general — opening the habits tract).*
+
+> Note: this transcript is a condensed editorial rendering, not a verbatim one. It keeps Habash's article order and argument and compresses his spoken delivery (disclosed in QC, 2026-12-27).
 
 ## Transcript
 
@@ -40,7 +42,7 @@ last_qc_outcome: "pass"
 
 [04:54] **Article 1 (Q.49): Whether habit is a quality.** Existing things fall within categories: substance (being human), quantity (being five foot tall), quality (being wise, being temperate), action and passion (running, being sunburned), and various relations. A *habit* is a *quality* — specifically a quality of disposition. The host suggests: substitute the word *disposition* for *habit*, or think of *habit* like a religious habit. As a Carthusian he wore an ivory-white robe — a habit on him. Habits or dispositions are *on* us, affecting how we are and how we act: knowledge of English makes you an English-speaker; the virtue of temperance makes you temperate. Aquinas's definition: "A disposition whereby that which is disposed is disposed well or ill, and this either in regard to itself or in regard to another; thus health is a habit." Health, temperance, knowledge — qualities of you. Habits don't constitute substance, aren't quantitative, aren't action or passion or relation — they must fall in the category of *quality*.
 
-[07:10] **Article 2: Whether habit is a distinct species of quality.** Yes — distinct from the *powers* (faculties) of the soul. The powers (intellect, will) are themselves a kind of quality, but they are *proper qualities* — flowing naturally from our substance. Habits flow not from substance but from repeated act, and are *changeable* (easy or difficult). Aquinas: "In habit and disposition we consider both evil and good and also changeableness, whether easy or difficult. And so the philosopher defines habit: 'a disposition whereby someone is disposed well or ill,' and he says that 'by habits we are directed well or ill in reference to the passions.'" Distinguishing habit from disposition simpliciter: "It is clear that the word habit implies a certain lastingness, while the word disposition does not."
+[07:10] **Article 2: Whether habit is a distinct species of quality.** Yes — distinct from the *powers* (faculties) of the soul. The powers (intellect, will) are themselves a kind of quality, but they are *proper qualities* — flowing naturally from our substance. Habits do not flow from our substance in that way. Aquinas: "In habit and disposition we consider both evil and good and also changeableness, whether easy or difficult. And so the philosopher defines habit: 'a disposition whereby someone is disposed well or ill,' and he says that 'by habits we are directed well or ill in reference to the passions.'" Distinguishing habit from disposition simpliciter: "It is clear that the word habit implies a certain lastingness, while the word disposition does not."
 
 [09:27] (The Gilby Summa, as a synopsis: "If one has a habit to X, then it is easier to X than if one has not — examples are being generous and speaking French. If one has a habit of Xing, then it is harder not to X than if one has not — examples are smoking and saying *I say* before each sentence.")
 
@@ -56,6 +58,6 @@ last_qc_outcome: "pass"
 - **Q.48 a.3 (anger hinders reason via bodily disturbance)**: classic embodied-cognition / autonomic-arousal-degrades-cognition finding. Behavioral and neuroimaging literatures are clear on the executive-function decrement under sympathetic activation. Anger is structurally the worst because it produces high arousal *with* engagement of vengeance-policy — the policy is active while the deliberative resources to evaluate it are degraded.
 - **Q.49 is the structural pivot** of the entire Prima Secundae. Aquinas leaves transient affective states (passions) and enters stable dispositions (habits). The synthesis must mark this transition as a major architectural move in the treatise.
 - **Q.49 a.1 — habit as quality, not substance**: the medieval categorial machinery places habits as an *accidental* feature of the agent that nevertheless shapes how the agent operates. The contemporary translation: habits are the *learned parameters* of the agent's generative model — not the agent itself, but a feature *of* the agent that determines how the agent computes. Hawkins's cortical reference frames, Friston's deep generative models, Levin's bioelectric memory of pattern — all are contemporary articulations of "quality-on-substance."
-- **Q.49 a.2 (habit distinguished from disposition by lastingness)** is the critical distinction. A disposition becomes a *habit* by stabilization through repeated act. Active inference: a transient affective state becomes a habit when the prior is shifted by accumulated evidence. Levin's bioelectric memory: a passing pattern becomes morphogenetic when stabilized in the bioelectric field. McGilchrist's hemispheric specializations: a hemispheric tendency becomes characterological by long use.
+- **Q.49 a.2 (habit distinguished from disposition by lastingness)** is the critical distinction. Aquinas's text gives two readings (a.2 ad 3) and prefers the one on which habit and disposition differ in kind, by the nature of their causes. On the other reading a disposition becomes a *habit* by stabilization. Active inference: a transient affective state becomes a habit when the prior is shifted by accumulated evidence. Levin's bioelectric memory: a passing pattern becomes morphogenetic when stabilized in the bioelectric field. McGilchrist's hemispheric specializations: a hemispheric tendency becomes characterological by long use.
 - **Q.49 a.4 (habits are *necessary* to explain action)**: this is the keystone medieval claim. Without appeal to stable internal dispositions, human action is *underdetermined* by external circumstances and faculties. The argument is structurally an early dispositional-realism argument — habits are the explanation-needed entities. Modern parallels: dispositional accounts of personality (Funder, Roberts); habit-based models in cognitive science (Wood & Rünger).
 - **Aquinas's etymology of habit**: from *habere* (to have). A habit is something one *has* — but as a quality, not a possession. The contemporary frame can articulate: a habit is a learned-and-stabilized parameter, not an object.

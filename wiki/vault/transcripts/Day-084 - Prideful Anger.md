@@ -5,7 +5,7 @@ url: https://www.youtube.com/watch?v=x8YfRtizOSQ
 title: Prideful Anger
 summa_ref: "Prima Secundae, Q.46-47"
 duration_seconds: 910
-word_count: 1325
+word_count: 1342
 raw_asr_word_count: 2505
 length_tier: short
 segment_count: 353
@@ -17,13 +17,13 @@ synthesis: "[[Day-084 - Prideful Anger - Contemporary]]"
 # Note: passes with advisory warnings only; editorial-paraphrase style flagged for Tom in 2026-05-15T04:29 QC log
 fidelity_checked: true
 tags: [summa, day/084, pars/I-II, q/46, q/47]
-last_qc_at: "2026-12-04T10:18:22"
-last_qc_outcome: "pass"
+last_qc_at: "2026-12-27T20:23:51"
+last_qc_outcome: "rewrote"
 ---
 
 # Day 84 — Prideful Anger
 
-*Aquinas, Summa Theologiae, Prima Secundae, Q.46 (anger in itself) and Q.47 (the cause that provokes anger).*
+*Aquinas, Summa Theologiae, Prima Secundae, Q.46 (anger in itself) and Q.47 (the cause that provokes anger, and the remedies of anger).*
 
 > Note: this transcript was authored as a polished editorial paraphrase rather than a verbatim ASR rendering — Aquinas's direct quotes are reproduced exactly, but the connective prose compresses Habash's spoken delivery. The substance, article-order, and quote-fidelity match the cached ASR at `/tmp/day084_segments.json`; the prose style is editorial. QC sweep 2026-05-15 flagged this as a project-wide style question for Tom (see QC log).
 
@@ -49,7 +49,7 @@ last_qc_outcome: "pass"
 
 [10:03] **Question 47 — The cause that provokes anger. Article 1: Whether the motive of anger is always something done against the one who is angry.** Mostly yes, but with extension. Anger requires offense against the one angered. *However*, we take our friends as *alter suus* (another self); their sorrows and slights become ours. We can be angry with those who despise things we love — love itself is a kind of union. Aquinas: "When we take a very great interest in a thing, we look upon it as our own good; so that if anyone despise it, it seems as though we ourselves were despised and injured."
 
-[11:18] **Article 2: Whether the sole motive of anger is slight or contempt.** Yes — all motives of anger reduce to slight. Aquinas: "Whatever injury is inflicted on us, in so far as it is derogatory to our excellence, seems to savor of a slight; since nothing elicits anger in a man save that which is seen as an injustice to us — as not giving us what is our due." **Practical takeaway**: the greater one is in one's own eyes, the more readily one perceives others' treatment as derogatory and gets angry. This is why the Lord's burden is light: it is the burden of the humble. We are all sinners deserving hell, and so any treatment short of hell should be seen as a lesser evil than we deserve. (Even irrational animals: "Although a dumb animal does not seek honor as such, yet it naturally seeks a certain superiority and is angry with anything derogatory thereto.")
+[11:18] **Article 2: Whether the sole motive of anger is slight or contempt.** Yes. Aquinas: "All the causes of anger are reduced to slight." And what is slight? "Whatever injury is inflicted on us, in so far as it is derogatory to our excellence, seems to savor of a slight." Since nothing elicits anger in us save that which is seen as an injustice to us, as not giving us what is our due, it is clear that all anger is the result of being slighted. **Practical takeaway**: the greater one is in one's own eyes, the more readily one perceives others' treatment as derogatory and gets angry. This is why the Lord's burden is light: it is the burden of the humble. We are all sinners deserving hell, and so any treatment short of hell should be seen as a lesser evil than we deserve. (Even irrational animals: "Although a dumb animal does not seek honor as such, yet it naturally seeks a certain superiority and is angry with anything derogatory thereto.")
 
 [12:55] **Article 3: Whether a man's excellence is the cause of his being angry.** Yes — and Aquinas separates it from a.2 for emphasis. "The more excellent a man is, the more unjust is a slight offered to him in the matter in which he excels; consequently those who excel in any matter are most of all angry if they be slighted in that matter — for instance a wealthy man in his riches, or an orator in his eloquence, and so forth." Not only is the great-in-own-eyes man more susceptible to anger, he is *angriest in the very matters in which he sees himself as excellent*.
 
@@ -61,7 +61,7 @@ last_qc_outcome: "pass"
 
 - **Q.46 a.4 (anger requires an act of reason)** is the keystone for the synthesis. Anger involves the *comparison* of received evil and proportionate punishment — an inferential act. This is exactly what Friston's predictive-processing account requires: anger is a model-based passion, not a model-free one. Distinct from rage as undifferentiated arousal, anger is structurally cognitive.
 - **Q.46 a.6 (anger vs. hatred)** is crucial. The angry man wishes evil *as means of justice*; the hater wishes evil *as evil*. This is the structural distinction between corrective and destructive aggression. The synthesis must hold this: anger has a moral structure (justice-oriented) that hatred does not.
-- **Q.47 a.2-3 (anger reduces to slight; excellence amplifies it)** is the day's psychological dynamite. Aquinas's claim — that the greatness of one's self-estimation is the proportionate driver of anger's intensity — is *precisely* the modern social psychology of narcissistic rage. Twenge's narcissism epidemic literature, Baumeister on threatened-ego aggression, Bushman's narcissism-aggression correlations — all in the empirical literature. "Prideful anger" (the episode title) is exactly the contemporary clinical pattern.
+- **Q.47 a.2-3 (anger reduces to slight; excellence amplifies it)** is the day's psychological dynamite. Habash's takeaway — that the greater one is in one's own eyes, the more readily one is angered — is close to the modern social psychology of narcissistic rage. Aquinas's a.3 speaks of excellence itself, and adds that weakness too makes a person easily angered. Twenge's narcissism epidemic literature, Baumeister on threatened-ego aggression, Bushman's narcissism-aggression correlations — all in the empirical literature. "Prideful anger" (the episode title) is exactly the contemporary clinical pattern.
 - **Q.47 a.4 (defect in the offender amplifies anger)**: the king-and-peasant case. Asymmetric status amplifies the offense. Modern parallels in workplace and family literatures on perceived insubordination.
 - **Q.47 a.1 (alter suus — friend as another self)**: the empathic-anger structure. Anger on behalf of those we love is well-documented (e.g., parental anger on behalf of injured children; communal anger over injustice). The synthesis can map this onto positivity-resonance / co-regulation findings — emotional contagion runs in both directions.
 - **Q.46 a.8 (wrath, ill will, rancor)**: three species, three temporal/processural profiles. *Wrath* = high-precision fast trigger (low irritability threshold). *Ill will* = enduring grief seeking outlet. *Rancor* = goal-fixation refusing satisfaction. The synthesis can map these onto specific clinical phenotypes (irritable mood, depressive-aggressive comorbidity, obsessive-grudge formation).

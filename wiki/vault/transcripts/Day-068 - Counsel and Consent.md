@@ -16,14 +16,16 @@ fetch_path: chrome-mcp via tactiq.io
 synthesis: "[[Day-068 - Counsel and Consent - Contemporary]]"
 fidelity_checked: true
 tags: [summa, day/068, pars/I-II, q/14, q/15]
-last_qc_at: "2026-12-12T04:17:02"
-last_qc_outcome: "pass"
+last_qc_at: "2026-12-27T12:21:03"
+last_qc_outcome: "rewrote"
 ---
 # Day 68 — Counsel and Consent
 
 > Episode: <https://www.youtube.com/watch?v=sGdzNVURWDM>
 
 Today's episode covers Prima Secundae Q.14 (counsel, which precedes choice — 6 articles) and Q.15 (consent, an act of the will with regard to the means — 4 articles). The "ballroom dance" between intellect and will continues: counsel is the intellect's *investigation* of means; consent is the will's *approval* of those means.
+
+> **Rendering note.** This is a condensed, article-by-article rendering, not a full transcript: the captions run to 1987 words. Checked against refetched captions 2026-12-27; no article is missing. Fixes to quotations: *proceeds in knowledge* → *precedes in knowledge* (Q.14 a.5) and the wording of Augustine (Q.15 a.4), both restored from the English Dominican text.
 
 ## Transcript
 
@@ -37,7 +39,7 @@ Today's episode covers Prima Secundae Q.14 (counsel, which precedes choice — 6
 
 **a.4 — Whether counsel is about all the things that we do.** No — not about fixed or insignificant things. *A writer does not take counsel how to form his letters... for this is determined.* Reason looks upon small things as mere nothings.
 
-**a.5 — Whether the process of counsel is one of analysis.** Yes. *To proceed from cause to effect is to proceed synthetically; but if that which proceeds in knowledge is later in the order of being, the process is one of analysis, as when our judgment deals with effects which by analysis we trace to their simple causes.* Counsel takes the intended end as principle and works backward from it. *It begins, that is to say, from that which is intended in the future, and continues until it arrives at that which is to be done at once.*
+**a.5 — Whether the process of counsel is one of analysis.** Yes. *To proceed from cause to effect is to proceed synthetically; but if that which precedes in knowledge is later in the order of being, the process is one of analysis, as when our judgment deals with effects which by analysis we trace to their simple causes.* Counsel takes the intended end as principle and works backward from it. *It begins, that is to say, from that which is intended in the future, and continues until it arrives at that which is to be done at once.*
 
 **a.6 — Whether the process of counsel is indefinite.** No. From either end of the process — the end-goal or the reasoner — counsel is bounded. The chandelier needs a definite ceiling; the chain of reasoning needs a definite terminus. *Just as a chandelier cannot be held off the ground by an endless series of chain lengths above it without some definite singular ultimate ceiling, so too counsel cannot even begin without a very definite singular end-goal.*
 
@@ -49,13 +51,13 @@ Today's episode covers Prima Secundae Q.14 (counsel, which precedes choice — 6
 
 **a.3 — Whether consent is directed to the end or to the means.** To the means. *First there is the apprehension of the end, then the desire of the end, then the counsel about the means, then the desire of the means.* Since counsel is only about the means, consent — coming after counsel — is properly speaking of nothing else but the means.
 
-**a.4 — Whether the act of consent belongs only to the higher part of the soul.** Yes. Moral blameworthiness or praise has its root in the will; consent must take its root in that part of the soul which allows for culpability — the intellectual faculties. Augustine: *it is impossible for man to make up his mind to commit a sin unless that mental faculty which has the sovereign power of urging his members to act or restraining them from act yields to the evil deed and becomes its slave.*
+**a.4 — Whether the act of consent belongs only to the higher part of the soul.** Yes. Moral blameworthiness or praise has its root in the will; consent must take its root in that part of the soul which allows for culpability — the intellectual faculties. Augustine: *it is impossible for man to make up his mind to commit a sin unless that mental faculty which has the sovereign power of urging his members to, or restraining them from, act, yield to the evil deed and become its slave.*
 
 ## Notes
 
 - The pipeline now reads end-side: apprehension of end → volition → intention → enjoyment; means-side: counsel → consent → choice → use. Counsel (Q.14) and consent (Q.15) are the *deliberation pair*: intellect investigates, will approves.
 - Counsel as *analytic* reasoning (Q.14 a.5) — working backward from the intended end through the means — is precisely the pattern of model-based planning in active inference and reinforcement learning. Friston's expected-free-energy framework formalizes this.
-- The "definite ceiling" argument against indefinite counsel (Q.14 a.6) is the bounded-rationality argument: real agents reason within finite resource budgets. This is the central-theme link — *limited resources* are constitutive of perspectival agency.
+- The "definite ceiling" argument against indefinite counsel (Q.14 a.6) reaches the same conclusion as bounded rationality by another route: Aquinas argues from the fixed starting point and first step of any inquiry, not from finite resources. The *definite reasoner* is Habash's addition; Aquinas's two sides are the principle (the end, with facts taken for granted) and the term (what can be done at once).
 - The consent–choice distinction (Q.15 a.1) is subtle but important: consent approves *each viable option*; choice picks *one* by preference. This maps onto the multi-arm-bandit structure of decision-making — entertaining multiple feasible policies before committing.
-- Friendship-and-instrumentality account of counsel-about-others' actions (Q.14 a.3) is a beautiful early articulation of *extended cognition*: deliberation properly extends across the affective and instrumental boundaries of self.
+- Friendship-and-instrumentality account of counsel-about-others' actions (Q.14 a.3) (ad 4) says whose affairs can be the matter of my counsel. That others help us deliberate is a separate point, in the body of the article, which Habash does not read: *consilium* is a sitting together, because what one notes escapes another.
 - Both counsel and consent require freedom — and freedom requires the partial-good situation. Animals don't deliberate because their goods are determinate.

@@ -16,14 +16,16 @@ fetch_path: chrome-mcp via tactiq.io
 synthesis: "[[Day-069 - Use and Command - Contemporary]]"
 fidelity_checked: true
 tags: [summa, day/069, pars/I-II, q/16, q/17]
-last_qc_at: "2026-12-12T04:17:02"
-last_qc_outcome: "pass"
+last_qc_at: "2026-12-27T12:21:03"
+last_qc_outcome: "rewrote"
 ---
 # Day 69 — Use and Command
 
 > Episode: <https://www.youtube.com/watch?v=x_-9Slwv_3s>
 
 This episode closes the Summa's intricate breakdown of human action by treating *use* (Q.16, the will applying chosen means to execution — 4 articles) and *command* (Q.17, the act of reason that directs the executing power — 9 articles). Habash follows the Gilby translation in rendering the Latin *usus* as **application** when the meaning is "applying the will to execute the means."
+
+> **Rendering note.** This is a condensed, article-by-article rendering, not a full transcript: the captions run to 2045 words. Checked against refetched captions 2026-12-27; no article is missing. In Q.17 a.7 the italic sentence is Habash's own, not a quotation from Aquinas. The words given to Gregory of Nyssa in Q.17 a.8 are from Nemesius, *De natura hominis*.
 
 ## Transcript
 
@@ -60,7 +62,7 @@ This episode closes the Summa's intricate breakdown of human action by treating 
 ## Notes
 
 - The complete pipeline: **end-side** (apprehension → volition → intention → enjoyment) and **means-side** (counsel → consent → choice → command → use → execution). Today closes the means-side by separating the *commanding* (reason) from the *applying* (will) from the *executing* (the powers themselves).
-- The substrate-of-command map: will commands itself; reason can be commanded only on uncertain matters; sensitive appetite is influenced only via apprehension; vegetative powers are not commanded; external members obey directly. This is a beautiful early *layered control architecture* — direct control over voluntary motor, gated control over imagination, indirect control over passion, no control over autonomic.
+- The substrate-of-command map: reason commands the will (a.5); reason's assent can be commanded only on uncertain matters, though Aquinas adds that its exercise can always be commanded (a.6); sensitive appetite is influenced via apprehension, not wholly (a.7); vegetative powers are not commanded; external members obey directly. This is a beautiful early *layered control architecture* — direct control over voluntary motor, gated control over imagination, indirect control over passion, no control over autonomic.
 - Bridges: this is McGilchrist's hemispheric account of attention and willed action; Friston's hierarchical active-inference architecture; Levin's multi-scale agency layered hierarchy. The Aquinas account anticipates the contemporary computational picture of nested control loops.
 - Q.17 a.4 (command and the commanded act are one act) is the *form/matter* analysis applied to action: the higher-power act formally informs the lower-power act, the two together one human act. Cf. Levin on form-as-bioelectric-pattern providing top-down control over cellular substrate.
 - The "stick" example (Q.17 a.3) is wonderful — command precedes use because command is *about-to* while use is *now*. Bridges to Friston's expected-free-energy framework: the prior is established before the policy is enacted.

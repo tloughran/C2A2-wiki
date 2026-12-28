@@ -5,7 +5,7 @@ url: https://www.youtube.com/watch?v=zLqOyOvTh_I
 title: The Order of Demons
 summa_ref: Prima Pars, Q.109 + Q.110
 duration_seconds: 622
-word_count: 1668
+word_count: 1664
 raw_asr_word_count: 1669
 length_tier: short
 segment_count: 244
@@ -15,8 +15,8 @@ fetched_at: 2026-05-02
 fetch_path: youtube-transcript-api (egress allowlist permits youtube.com)
 synthesis: "[[Day-056 - The Order of Demons - Contemporary]]"
 fidelity_checked: true
-last_qc_at: "2026-12-03T22:18:34"
-last_qc_outcome: "pass"
+last_qc_at: "2026-12-27T00:20:14"
+last_qc_outcome: "rewrote"
 render_pass: auto-initial-2026-05-02  # auto-rendered; needs human/QC pass for article-block headers, prose smoothing, and Notes section
 tags: [summa, day/056, pars/I]
 ---
@@ -26,7 +26,7 @@ tags: [summa, day/056, pars/I]
 > Series: *Summa in a Year* by Austin Habash. Day 56 of 308.
 > Summa reference: *Prima Pars, Q.109 + Q.110*
 
-> Auto-generated captions, automatic typo cleanup applied: \bSuma\b -> Summa; \baanus\b -> Aquinas; \baquanus\b -> Aquinas; \baquinas\b -> Aquinas; \baquinus\b -> Aquinas; \bhabish\b -> Habash; \bquanus\b -> Aquinas; \btheologia\b -> Theologiae. QC sweep 2026-06-10 additional fixes: suir -> Summa; Aquinas ass -> Aquinas's; Su podcast -> Summa podcast; covering to -> covering today; a Maria press / a Maria Pressa -> Ave Maria Press / Ave Maria Press's; aquinin -> Aquinas; the pelet -> the prelate. QC sweep 2026-09-28 additional fixes: we corpor orial matter -> whether corporeal matter; aqu qu -> Aquinas; Dr Thomas mlin Dr John Brungard -> Dr. Thomas McLaughlin, Dr. John Brungardt; soall -> so-called. This is an auto-rendered initial pass — the QC agent or a human editor must add proper `### Q.N — title` and `**Article M — title**` section headers, polish prose, and write the `## Notes` section. Punctuation and paragraph breaks are heuristic.
+> Auto-generated captions, automatic typo cleanup applied: \bSuma\b -> Summa; \baanus\b -> Aquinas; \baquanus\b -> Aquinas; \baquinas\b -> Aquinas; \baquinus\b -> Aquinas; \bhabish\b -> Habash; \bquanus\b -> Aquinas; \btheologia\b -> Theologiae. QC sweep 2026-06-10 additional fixes: suir -> Summa; Aquinas ass -> Aquinas's; Su podcast -> Summa podcast; covering to -> covering today; a Maria press / a Maria Pressa -> Ave Maria Press / Ave Maria Press's; aquinin -> Aquinas; the pelet -> the prelate. QC sweep 2026-09-28 additional fixes: we corpor orial matter -> whether corporeal matter; aqu qu -> Aquinas; Dr Thomas mlin Dr John Brungard -> Dr. Thomas McLaughlin, Dr. John Brungardt; soall -> so-called. QC sweep 2026-12-27: aqu qu -> Aquinas (listed on 2026-09-28 but still in the body); a Aquinas -> Aquinas; preceden -> precedence (Q.109 a.4); doubled words dropped (belong belongs, spirit spiritual). Inferred from sense, not heard: and his words -> in his words; in quote -> end quote; excellence and their -> excellence in their. This is an auto-rendered initial pass — the QC agent or a human editor must add proper `### Q.N — title` and `**Article M — title**` section headers, polish prose, and write the `## Notes` section. Punctuation and paragraph breaks are heuristic.
 
 ## Transcript
 
@@ -42,21 +42,21 @@ tags: [summa, day/056, pars/I]
 
 [00:01:55] remained in Grace St Thomas explains the name seraphim is given from the order of Charity and the name Thrones from the Divine indwelling and the name dominations or dominions Imports a certain Liberty all of which are opposed to sin and therefore these names are not given to the angels who sinned article two whether among the demons there is precedence what Aquinas means by precedence is that the action of the subject should be under the action of
 
-[00:02:25] the prelate and he responds this article writing briefly the very natural disposition of the Demons requires that there should be Authority among them this agrees too with Divine wisdom which leaves nothing inordinate which quote reacheth from end to end mightily and ordereth all things sweetly in quote that's wisdom 8:1 so just as there is a hierarchy among the natures of the demons and since action follows from or flows from the being of a thing then it
+[00:02:25] the prelate and he responds this article writing briefly the very natural disposition of the Demons requires that there should be Authority among them this agrees too with Divine wisdom which leaves nothing inordinate which quote reacheth from end to end mightily and ordereth all things sweetly end quote that's wisdom 8:1 so just as there is a hierarchy among the natures of the demons and since action follows from or flows from the being of a thing then it
 
 [00:02:56] is fitting that there should be a hierarchy of action as well which is Aquinas's definition of Precedence
 
-[00:03:03] article three whether there is Enlightenment in the demons since demons can speak to one another in the manner we discussed in the previous episode and since they have differing degrees of excellence and their natural knowledge as received from the beginning by God they are able to instruct one another but Aquinas does not call this process Enlightenment because he sees Enlightenment as a form of instruction directing one to God which the demons do
+[00:03:03] article three whether there is Enlightenment in the demons since demons can speak to one another in the manner we discussed in the previous episode and since they have differing degrees of excellence in their natural knowledge as received from the beginning by God they are able to instruct one another but Aquinas does not call this process Enlightenment because he sees Enlightenment as a form of instruction directing one to God which the demons do
 
-[00:03:30] not do for one another article 4 whether the good angels have precedence over the bad Angels St Thomas's response here is brief and comprehensive so we will simply quote him he says the whole order of preceden is first and originally in God and it is shared by creatures accordingly as they are the nearer to God for those creatures which are more perfect and nearer to God have the power to act on others now the greatest Perfection and that which brings them nearest to God belong belongs to the creatures who enjoy God as the Holy
+[00:03:30] not do for one another article 4 whether the good angels have precedence over the bad Angels St Thomas's response here is brief and comprehensive so we will simply quote him he says the whole order of precedence is first and originally in God and it is shared by creatures accordingly as they are the nearer to God for those creatures which are more perfect and nearer to God have the power to act on others now the greatest Perfection and that which brings them nearest to God belongs to the creatures who enjoy God as the Holy
 
 [00:04:02] Angels of which Perfection the demons are deprived and therefore the good angels have precedence over the bad and these are ruled by them and with that we move on to question 110 how Angels act
 
 [00:04:16] on bodies article one whether the corporeal creature is governed by the angels are physical things governed by immaterial Spirits St Thomas quotes Gregory the Great who writes in this visible world nothing takes place without the agency of the invisible creature and then it seems that Aquinas alludes to his first way or first proof for the existence of God which we covered in episode two as kind of evidence for this position if you remember what we showed there that for
 
-[00:04:48] anything to change there must be something at the beginning of that series or change which is totally changeless so when my hand goes from potentially moving to actually moving although it is for sure me who is moving my hand it is also at the same time being made possible by a series which must terminate in God the changeless actualizer of all things who is giving actuality to that entire chain which ends with me moving my hand in this article it seems a Aquinas is saying that this chain in regard to physical things
+[00:04:48] anything to change there must be something at the beginning of that series or change which is totally changeless so when my hand goes from potentially moving to actually moving although it is for sure me who is moving my hand it is also at the same time being made possible by a series which must terminate in God the changeless actualizer of all things who is giving actuality to that entire chain which ends with me moving my hand in this article it seems Aquinas is saying that this chain in regard to physical things
 
-[00:05:20] goes through the hierarchy of angels and his words corporeal things have determinate actions but they exercise such actions only according as they are moved because it belongs to a body not to act unless moved hence a corporeal creature must be moved by a spiritual creature now when it comes to us since we ourselves are a kind of spiritual creature although we can be affected bodily By Angels our intellect and Will
+[00:05:20] goes through the hierarchy of angels in his words corporeal things have determinate actions but they exercise such actions only according as they are moved because it belongs to a body not to act unless moved hence a corporeal creature must be moved by a spiritual creature now when it comes to us since we ourselves are a kind of spiritual creature although we can be affected bodily By Angels our intellect and Will
 
 [00:05:51] are only open to God himself directly
 
@@ -66,7 +66,7 @@ tags: [summa, day/056, pars/I]
 
 [00:06:57] effect taking place by power this however is not to obey an angel's will as neither does matter obey the mere will of a cook when by regulating the fire according to the prescription of his art he produces a dish that the fire could not have produced by itself
 
-[00:07:18] article three whether bodies obey the angels as regards local motion here aqu qu says that angels can move bodies similar to how my intellect and will which are entirely spirit spiritual faculties they're not on or in my body are able to move my body my hands and my feet but the human soul being the form of the body my ability to move the corporeal in this way is limited to my body angels are not limited in this way and so they could push chairs or move
+[00:07:18] article three whether bodies obey the angels as regards local motion here Aquinas says that angels can move bodies similar to how my intellect and will which are entirely spiritual faculties they're not on or in my body are able to move my body my hands and my feet but the human soul being the form of the body my ability to move the corporeal in this way is limited to my body angels are not limited in this way and so they could push chairs or move
 
 [00:07:49] other local bodies across the universe as well Aquinas then delineates how this works according to different kinds of local movement so there's the kind of local movement which follows from the nature of a thing like the stone gravitating towards the center of the earth once I let it go we would call that natural motion but there was also other kinds of local movement St Thomas says what do not follow from the nature of a thing but come to the thing by means of some external agent like the moon's influence on the waves of the sea
 
