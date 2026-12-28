@@ -191,7 +191,7 @@ WATCH-006:
   Check method: File check — pending/ for PROP-2026-10-13-001 revised copy; macintyre PRS triplet files for the overlap passages (pp.116, 124-126, 202-205, 229, 233, 134, 33). No sewing-agent definition exists in agents/ (only 01-20), so ownership is unclear.
   Check cadence: Weekly
 
-  Last checked: 2026-12-26
+  Last checked: 2026-12-28
   Check count: 16
   Result history:
     - 2026-10-17: Intake. Classified as agent action / possibly human. No revised copy in pending/. Condition NOT met. Flag: no "sewing agent" in agents/; Tom to confirm which agent/session owns this. Also PROP-2026-10-13-001/-002 ID collision still open.
@@ -219,6 +219,7 @@ WATCH-006:
       **Not re-queued, not archived.** The scripted action (re-queue to `pending/`) conflicts with the card's note "Do not ingest this card again"; following it would risk duplicate triplets. Closing without the re-queue changes the resolution terms, which is Tom's call. Provenance also open: the 12-24 cowork summary (item 2) asks whether Tom approved this write and found no session where he said so.
       **Ask to Tom: (1) did you approve the 12-24 MacIntyre write? (2) If so, may WATCH-006 close with no re-queue?** On yes to both: archive to `resolved/` and mark the card superseded.
     - 2026-12-26: On-cadence check; count now **16**. No change since 12-25: MacIntyre `prs_triplets.md`, `wiki.md` and the card are all unchanged since 2026-12-24 09:50 UTC; no revised copy of PROP-2026-10-13-001 in `pending/` (the one ID match in `approved/` is the Hoffman card, the known ID collision). No confirmation from Tom found. The question is now registered as OPEN-318; the 12-25 cowork summary (item 2) adds that the write went in as PR #26, merged under Tom's GitHub account about 12:08 AM on 12-24, and says this does not show who gave the go-ahead (reported there; not checked by Agent 16). Not re-queued, not archived. Next on-cadence check 2027-01-02. Ask to Tom unchanged: (1) did you approve the write? (2) if so, may WATCH-006 close with no re-queue?
+    - 2026-12-28: Off-cadence event check (not counted, following the 11-30 convention; count stays 16; next on-cadence check 2027-01-02). Trigger: `architecture/sewing_agent_log.md` updated 2026-12-27 09:36 UTC with `## Run: 2026-12-27`. That run processed 10 `pending/` cards, injected 46 calls and extended 10 bridge notes; it lists this card by name under "Not processed (cap of 10)". So the Sewing Agent has the card on its carry-over list, and a later run may add calls to it; that would not meet this condition. MacIntyre `prs_triplets.md`, `wiki.md` and the card unchanged since 2026-12-24; no revised copy of PROP-2026-10-13-001 in `pending/`. No confirmation from Tom found (OPEN-318 still listed as open in the 12-27 cowork summary). Not re-queued, not archived. Ask to Tom unchanged.
 
   On resolution:
     Action: re-queue proposal to pending/ with note
@@ -8414,4 +8415,21 @@ A second Agent 16 instance started at ~02:37, while the first was still writing.
 
   Duplicate firing (OPEN-299 pattern): the full 2026-12-27 run above wrote at 02:34. Re-verified before acting: `needs_review/` 5 files, all [TRACKED-16], none modified since 12-24; `review/archive/` 49 files, newest still `2026-12-26_decisions.md` (no proposals moved); `pending/` 12 cards, none new since 12-26; `resolved/` unchanged (2 files); `sewing_agent_log.md` unchanged since 12-20, so the WATCH-006 trigger has not fired. WATCH-006: `[DONE 2026-12-24]` note present on the card, awaiting Tom. Only vault `.md` outside deferred/ newer than 02:20 is `review/2026-12-27_lit-pipeline_skipped-lock-unavailable.md`, which names no watched item.
   Items checked: 0 (none due) · Resolved: 0 · Watching: 5 · Stale: 5 (flags stand) · New: 0.
+  *No files moved or routed; Gmail not re-queried; no notification sent. Paired daily firings still await Tom's ruling (OPEN-299).*
+
+## AGENT 16 RUN SUMMARY — 2026-12-28
+
+  Intake: all 5 `needs_review/` files carry [TRACKED-16]; none modified since 12-24. New items added: 0.
+  Event sweep: no new `[C2A2-review-decision]` email since 12-22 (thread 1a29f6cc0dc9cfbe, already counted), so no WATCH-003/-007 trigger. `review/archive/2026-12-27_decisions.md` records no decisions. `pending/` 15 cards (new: Rohr, Wright ×2 12-27), none watched. The 12-27 Sewing run has logged, which triggered WATCH-006. WATCH-004 flagged sentence still present (spot check, not counted). The 12-27 daily syncs and changelog were read: no Tom ruling on a watched item. Other vault `.md` newer than the last write: listed by name only, except a pattern search of five key logs.
+  Items checked: 1 off-cadence (WATCH-006, not counted, count stays 16). NOT met: the Sewing run lists the card as not processed. None due on cadence.
+  Resolved: 0 · Watching: 5 (WATCH-003..007) · Stale: 5 flags on file (existing flags stand; no new STALE-WATCH-FLAG).
+  Next scheduled checks: WATCH-007 12-31 · WATCH-003/-004 2027-01-01 · WATCH-005/-006 2027-01-02 · WATCH-006 event trigger Sewing run Sun 2027-01-03 · any new decision email triggers WATCH-003/-007.
+  Waiting on Tom (unchanged): WATCH-003 INTEGRITY ruling · WATCH-004 Fredrickson CT-Signals edit · WATCH-005 YouTube "Show transcript" text (xZcB-tmvJaU) · WATCH-006 confirm the 12-24 MacIntyre write and closure without re-queue (OPEN-318) · WATCH-007 what the CHECK is for.
+
+*Nothing routed to pending/, resolved/, or incoming_dispatches.md. No web checks run (none due). No notification sent (no state change). Standing advisories: watch_list.md over 1 MiB (split recommended); paired daily firings (OPEN-299) await Tom; off-cadence counting rule awaits Tom.*
+
+## AGENT 16 RUN SUMMARY — 2026-12-28 (second firing, 02:37)
+
+  Duplicate firing (OPEN-299 pattern): the full 2026-12-28 run above wrote at 02:34. Re-verified before acting: `needs_review/` 5 files, all [TRACKED-16], none modified since 12-24; `review/archive/` newest still `2026-12-27_decisions.md` (no proposals moved); `pending/` 15 cards, none watched; `resolved/` unchanged (2 files); `sewing_agent_log.md` unchanged since the 12-27 run already checked above. WATCH-004: flagged sentence still present. WATCH-006: `[DONE 2026-12-24]` note present on the card, awaiting Tom. Only vault `.md` outside deferred/ newer than 02:15 is `review/2026-12-28_lit-pipeline_skipped-lock-unavailable.md`, which names no watched item.
+  Items checked: 0 (none due; WATCH-006 event check already done above) · Resolved: 0 · Watching: 5 · Stale: 5 (flags stand) · New: 0.
   *No files moved or routed; Gmail not re-queried; no notification sent. Paired daily firings still await Tom's ruling (OPEN-299).*
