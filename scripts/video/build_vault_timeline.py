@@ -101,6 +101,22 @@ for fn in sorted(glob.glob("wiki/heartbeat/data/snapshots/*.json")):
     except Exception: continue
     _take(d.get("signals", []), d.get("generated_at"))
 d = json.load(open("wiki/heartbeat/data/digest.json")); _take(d.get("signals", []), d.get("generated_at"))
+# every committed version of the digest (the heartbeat cron commits daily since 2026-06-17) -- the
+# kept snapshots only begin in September, so git history is the honest first-seen source
+revs = subprocess.run(["git", "log", "--reverse", "--format=%H %ad", "--date=short", "--",
+                       "wiki/heartbeat/data/digest.json"], capture_output=True, text=True).stdout.split("\n")
+for line in revs:
+    if not line.strip(): continue
+    h, dte = line.split()
+    try:
+        dd = json.loads(subprocess.run(["git", "show", f"{h}:wiki/heartbeat/data/digest.json"],
+                                       capture_output=True, text=True, check=True).stdout)
+    except Exception:
+        continue
+    for x in dd.get("signals", []):
+        u = x.get("url") or x.get("title"); t = (x.get("first_seen_at") or dte)[:10]
+        t = t if t <= dte else dte
+        if u and (u not in hb or t < hb[u]): hb[u] = t
 heartbeat = sorted(hb.values())
 
 # 7. Summa coverage per day number (articles + questions), so the shelf can count articles
@@ -111,7 +127,12 @@ for k, v in sidx.items():
 summa_totals = {"articles": len(sidx), "questions": len({k.rsplit(".A", 1)[0] for k in sidx}),
                 "articles_done": sum(len(x) for x in day_articles.values()),
                 "questions_done": len(set().union(*day_questions.values())) if day_questions else 0}
+day_part = {}
+for k, v in sidx.items():
+    if v.get("day") and str(v.get("available")) == "True":
+        day_part.setdefault(int(v["day"]), collections.Counter())[v.get("part_code", "")] += 1
 for e in summa_days:
+    e["part"] = day_part[e["day"]].most_common(1)[0][0] if e["day"] in day_part else ""
     e["articles"] = len(day_articles.get(e["day"], ())) if e["day"] else 0
     e["questions"] = sorted(day_questions.get(e["day"], ())) if e["day"] else []
 
@@ -142,7 +163,7 @@ print("groups:", collections.Counter(f["g"] for f in files).most_common(25))
 # ---------------------------------------------------------------------------
 TEMPLATE = "wiki/metabolism/scripts/vault_life_template.html"
 PAGE = "wiki/metabolism/vault_life.html"
-FILM_URL = ""
+FILM_URL = "https://www.youtube.com/watch?v=dtWaBf8GrTw"
 
 def _n(x): return f"{x:,}"
 

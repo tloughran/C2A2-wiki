@@ -18,7 +18,8 @@
 #   0 = pushed, or nothing to do (regen produced no change)
 #   1 = a gate or the regen failed, or the push was rejected. On regen failure the
 #       artifact and build_meta.json are restored from HEAD. On push reject the
-#       commit stays LOCAL; `git pull --rebase` on the Mac, then re-run.
+#       commit stays LOCAL; `git pull --no-rebase --autostash origin main` on the Mac
+#       (merge, never rebase -- CLAUDE.md), then re-run.
 #
 # Safety properties (same as the connectome job):
 #   - Single instance via an atomic mkdir lock.
@@ -140,6 +141,6 @@ esac
 
 # --- Push. Never force. -------------------------------------------------------
 if ! git push origin "$DEPLOY_BRANCH" >>"$LOG" 2>&1; then
-  fail "push rejected (likely non-fast-forward; origin moved). Commit is LOCAL. Run 'git pull --rebase' on the Mac, then re-run. NOT force-pushing."
+  fail "push rejected (likely non-fast-forward; origin moved). Commit is LOCAL. Run 'git pull --no-rebase --autostash origin main' on the Mac (merge, never rebase), then re-run. NOT force-pushing."
 fi
 done_ok "PUBLISHED: ${before_n} -> ${after_n} nodes, newest node ${after_end}, pushed to origin/$DEPLOY_BRANCH."
