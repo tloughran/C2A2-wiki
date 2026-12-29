@@ -176,3 +176,16 @@ wiki/inbox/*.xlsx
 formal/c2a2_formal.html
 formal/_shots/
 formal/_check.html
+
+# Film workshop (video/): finished films go to YouTube and the site links to them there.
+# Media and Python environments stay on the Mac; scripts and notes are still visible to git.
+# Anchored to the top-level folder, so wiki/video/ (served by the site) is not affected.
+/video/.venv*/
+/video/**/*.mp4
+/video/**/*.wav
+/video/**/*.mp3
+/video/**/*.png
+/video/**/*.jpg
+/video/**/*.JPG
+/video/**/*.jpeg
+/video/**/*.JPEG
