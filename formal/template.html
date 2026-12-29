@@ -24,7 +24,7 @@ h2{font-size:16px;margin:0 0 8px}h3{font-size:14px;margin:18px 0 6px;color:var(-
 p{margin:6px 0}.mu{color:var(--mu)}.sm{font-size:12px}
 .two{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:20px;align-items:start}
 .stick{position:sticky;top:96px;max-height:calc(100vh - 110px);overflow:auto}
-@media(max-width:900px){.two{grid-template-columns:1fr}.stick{position:static;max-height:none}}
+@media(max-width:900px){.two{grid-template-columns:minmax(0,1fr)}.stick{position:static;max-height:none}}
 svg{width:100%;height:auto;display:block}svg text{fill:var(--tx);font-size:12px}
 .e{fill:none}.e.br{stroke:var(--gold)}.e.co{stroke:var(--red)}.e.as{stroke:#77778c;stroke-dasharray:3 4}.e.re{stroke:var(--teal);stroke-width:1.2}
 .hit{fill:none;stroke:transparent;stroke-width:14}.pe.dim{opacity:.15}.pe:hover .e{filter:brightness(1.5)}
@@ -49,12 +49,14 @@ code{font:12px ui-monospace,Menlo,monospace;background:#1c1c28;padding:0 3px;bor
 .bip .ln{fill:none;stroke:#6a6a80;stroke-width:1;opacity:.55}.bip .ln.q{stroke-dasharray:3 3}
 .bip.hl .ln{opacity:.07}.bip.hl .nd{opacity:.3}.bip.hl .ln.on{opacity:1;stroke:var(--gold);stroke-width:1.6}.bip.hl .nd.on{opacity:1}
 .bip text{font-size:11px}.bip circle{fill:var(--gold)}
-.row{display:grid;grid-template-columns:120px 1fr 250px;gap:10px;align-items:center;margin:5px 0}
+.tw{overflow-x:auto}.srt{border-collapse:collapse;width:100%;font-size:13px}.srt th,.srt td{padding:5px 8px;text-align:left;vertical-align:top;border-bottom:1px solid var(--ln)}
+.srt th{color:var(--mu);font-weight:500;font-size:12px;vertical-align:bottom}.srt .n{text-align:right;font-variant-numeric:tabular-nums}.srt .z{color:var(--mu)}.srt .nw{white-space:nowrap}.srt .w{width:45%;min-width:140px}
+th[data-c]{cursor:pointer;user-select:none}th[data-c]:hover,th[aria-sort]{color:var(--tx)}
+th[aria-sort=ascending]::after{content:" \25B2";color:var(--gold)}th[aria-sort=descending]::after{content:" \25BC";color:var(--gold)}
 .bar{display:flex;height:16px;border-radius:3px;overflow:hidden;background:transparent}
 .bar i{display:block;height:100%}.lg i{display:inline-block;width:11px;height:11px;border-radius:2px;margin:0 4px 0 12px;vertical-align:-1px}
 .tb rect{stroke:var(--ln);rx:4}.tb.sel rect{stroke:#fff;stroke-width:2}.tb text{font-size:11px}
 .te{fill:none;stroke:#3c3c50;stroke-width:1}.te.on{stroke:var(--gold);stroke-width:1.8}
-.cm{display:grid;grid-template-columns:118px 64px 1fr;gap:10px;padding:5px 0;border-bottom:1px solid var(--ln);font-size:13px}
 .dot{display:inline-block;width:9px;height:9px;border-radius:50%;margin-right:3px}
 #ledger table{border-collapse:collapse;margin:8px 0;font-size:12px;width:100%}#ledger td,#ledger th{border:1px solid var(--ln);padding:4px 7px;vertical-align:top;text-align:left}
 #ledger th{background:var(--pn)}#ledger h2{margin-top:6px}#ledger h3{scroll-margin-top:100px}
@@ -110,6 +112,39 @@ function card(p,link){
    +'<div class="chips">'+p.src.map(r=>chip(r)).join('')+p.qual.map(r=>chip(r,1)).join('')
    +(!p.src.length&&!p.qual.length?'<span class="none">no PRS triplet linked yet</span>':'')+'</div></div>';
 }
+// Tables: click a heading to sort, again to reverse, a third time for the original order.
+const SORT={};
+const numCell=(n,s)=>'<td class="n'+(n?'':' z')+'"'+(s===undefined?'':' data-s="'+s+'"')+'>'+n+'</td>';
+const tbl=(heads,rows)=>'<div class="tw"><table class="srt"><tr>'+heads.map(h=>'<th'+(h[1]?' class="'+h[1]+'"':'')+'>'+h[0]+'</th>').join('')+'</tr>'+rows.map(r=>'<tr>'+r+'</tr>').join('')+'</table></div>';
+const cellKey=(r,c)=>{const x=r.cells[c];return !x?'':x.dataset.s!==undefined?x.dataset.s:x.textContent.trim();};
+const isNum=k=>k!==''&&!isNaN(k);
+function applySort(t){
+  const o=SORT[t.dataset.sid],rows=[].slice.call(t.rows,1);
+  [].forEach.call(t.rows[0].cells,(th,c)=>{if(o&&o.c===c)th.setAttribute('aria-sort',o.d>0?'ascending':'descending');else th.removeAttribute('aria-sort');});
+  rows.sort((a,b)=>{
+    if(o){
+      const x=cellKey(a,o.c),y=cellKey(b,o.c);
+      if((x==='')!==(y===''))return x===''?1:-1;
+      const d=isNum(x)&&isNum(y)?x-y:x.localeCompare(y,undefined,{numeric:true,sensitivity:'base'});
+      if(d)return d*o.d;
+    }
+    return a.dataset.i-b.dataset.i;
+  }).forEach(r=>r.parentNode.appendChild(r));
+}
+function clickSort(th){
+  const t=th.closest('table'),id=t.dataset.sid,c=+th.dataset.c,o=SORT[id];
+  const ks=[].slice.call(t.rows,1).map(r=>cellKey(r,c)).filter(k=>k!==''),first=ks.length&&ks.every(isNum)?-1:1;
+  if(!o||o.c!==c)SORT[id]={c:c,d:first};else if(o.d===first)o.d=-first;else delete SORT[id];
+  applySort(t);
+}
+function sortable(v){
+  document.querySelectorAll('#main table').forEach((t,n)=>{
+    t.dataset.sid=v+n;
+    [].slice.call(t.rows,1).forEach((r,i)=>r.dataset.i=i);
+    [].forEach.call(t.rows[0].cells,(th,c)=>{if(th.textContent.trim()){th.dataset.c=c;th.tabIndex=0;th.title='Click to sort; again to reverse; a third time for the original order';}});
+    if(SORT[t.dataset.sid])applySort(t);
+  });
+}
 const pairKey=(a,b)=>[a,b].sort().join('|');
 const pairBadges=p=>[['bridge','bridges'],['collision','collisions'],['result','other results'],['assumption','named assumptions']].filter(x=>p[x[0]]).map(x=>p[x[0]]+' '+x[1]).join(', ');
 
@@ -144,7 +179,7 @@ function vMap(s){
      +'<p class="lg sm"><i style="background:var(--gold);margin-left:0"></i>bridge (asserted)<i style="background:var(--red)"></i>collision (proved)<i style="background:#77778c"></i>named assumption (dashed)</p>'
      +'<p class="sm mu">Thinkers with no line (McGilchrist, Fredrickson, Hawkins, Rohr, Wright) are built and checked alone; no integration theory touches them yet. Pair membership is read from the names in each item\u2019s plain-words line, so an item naming three thinkers appears under three pairs.</p>'
      +(D.absent.length?'<p class="sm" style="color:var(--red)">Not drawn: '+D.absent.map(x=>esc(x[0])+' ('+thy(x[1])+')').join(', ')+'. These bridges are asserted in the theory files but have no row in the links map yet, so the lines they would add (Fields among them) are missing.</p>':'')
-     +'<h3>Pairs</h3>'+ps.map(p=>'<div class="sm" style="margin:4px 0"><a href="'+href({v:'map',a:p.a,b:p.b})+'">'+esc(T[p.a].name)+' and '+esc(T[p.b].name)+'</a> <span class="mu">'+pairBadges(p)+'</span></div>').join('');
+     +'<h3>Pairs</h3>'+tbl([['Pair'],['Bridges','n'],['Collisions','n'],['Other results','n'],['Named assumptions','n']],ps.map(p=>'<td class="nw"><a href="'+href({v:'map',a:p.a,b:p.b})+'">'+esc(T[p.a].name)+' and '+esc(T[p.b].name)+'</a></td>'+numCell(p.bridge)+numCell(p.collision)+numCell(p.result)+numCell(p.assumption)));
   }
   return '<div class="two"><div class="stick"><svg viewBox="0 0 660 660">'+g+'</svg></div><div>'+panel+'</div></div>';
 }
@@ -182,9 +217,10 @@ function vCoverage(){
   const seg=(n,m,c)=>'<i style="width:'+(100*n/m).toFixed(2)+'%;background:'+c+'" title="'+n+'"></i>';
   let h='<h2>How much of each tradition\u2019s narrative the formal theory has compressed</h2><p class="mu sm">A proposition \u201ccompresses\u201d a PRS triplet when it states exactly what the triplet narrates. Counts are from the PRS-Formal links map, the one hand-written file. For McGilchrist, Fredrickson, Hawkins, Rohr, Wright and Fields the rows were transcribed from citations in the theory files and not matched triplet by triplet, so their numbers are a floor.</p>';
   h+='<h3>Vault triplets</h3><p class="lg sm"><i style="background:var(--gold);margin-left:0"></i>compressed<i style="background:#77778c"></i>only qualifies<i style="background:#26263a"></i>untouched</p>';
-  D.thinkers.forEach(t=>{const x=t.st;h+='<div class="row">'+tl(t.key)+'<div class="bar">'+seg(x.compressed,mx,'var(--gold)')+seg(x.qual_only,mx,'#77778c')+seg(x.none,mx,'#26263a')+'</div><span class="sm mu">'+x.compressed+' + '+x.qual_only+' of '+x.triplets+' ('+Math.round(100*(x.compressed+x.qual_only)/Math.max(1,x.triplets))+'%)</span></div>';});
+  const pct=(n,m)=>numCell(Math.round(100*n/Math.max(1,m))+'%',(n/Math.max(1,m)).toFixed(4));
+  h+=tbl([['Thinker'],['','w'],['Compressed','n'],['Only qualifies','n'],['Untouched','n'],['Triplets','n'],['Touched','n']],D.thinkers.map(t=>{const x=t.st;return '<td class="nw">'+tl(t.key)+'</td><td class="w"><div class="bar">'+seg(x.compressed,mx,'var(--gold)')+seg(x.qual_only,mx,'#77778c')+seg(x.none,mx,'#26263a')+'</div></td>'+numCell(x.compressed)+numCell(x.qual_only)+numCell(x.none)+numCell(x.triplets)+pct(x.compressed+x.qual_only,x.triplets);}));
   h+='<h3>Propositions</h3><p class="lg sm"><i style="background:var(--teal);margin-left:0"></i>cites at least one triplet<i style="background:#5a3a3a"></i>cites none</p>';
-  D.thinkers.forEach(t=>{const x=t.st,u=x.unsourced.length;h+='<div class="row">'+tl(t.key)+'<div class="bar">'+seg(x.props-u,mp,'var(--teal)')+seg(u,mp,'#5a3a3a')+'</div><span class="sm mu">'+(x.props-u)+' of '+x.props+' sourced</span></div>';});
+  h+=tbl([['Thinker'],['','w'],['Cites a triplet','n'],['Cites none','n'],['Propositions','n'],['Sourced','n']],D.thinkers.map(t=>{const x=t.st,u=x.unsourced.length;return '<td class="nw">'+tl(t.key)+'</td><td class="w"><div class="bar">'+seg(x.props-u,mp,'var(--teal)')+seg(u,mp,'#5a3a3a')+'</div></td>'+numCell(x.props-u)+numCell(u)+numCell(x.props)+pct(x.props-u,x.props);}));
   return h;
 }
 
@@ -210,7 +246,7 @@ function vHistory(){
   const ks=Object.keys(days).sort(),mx=Math.max.apply(null,Object.values(days));
   let h='<h2>Build history</h2><p class="mu sm">From the git log of the theory folder, which began on '+esc(ks[0]||'')+'; the work itself began 2026-12-09 and earlier days are recorded in the handoff file, not here. '+(D.ahead&&D.ahead!=='0'?D.ahead+' commits are not yet pushed, so their links open only after the next push.':'')+'</p>';
   h+='<div style="display:flex;gap:10px;align-items:flex-end;height:90px;margin:12px 0">'+ks.map(d=>'<div style="text-align:center"><div class="sm">'+days[d]+'</div><div style="width:54px;height:'+(60*days[d]/mx).toFixed(0)+'px;background:var(--gold);border-radius:3px 3px 0 0"></div><div class="sm mu">'+d.slice(5)+'</div></div>').join('')+'</div>';
-  h+=D.commits.map(c=>'<div class="cm"><span class="mu">'+c.date+'</span><a href="'+D.formalRepo+'/commit/'+c.h+'"'+ext+'><code>'+c.h+'</code></a><span>'+c.tags.map(k=>'<a href="'+href({v:'thinker',t:k})+'" title="'+esc(T[k].name)+'"><i class="dot" style="background:'+T[k].color+'"></i></a>').join('')+(c.integ?'<i class="dot" style="background:var(--gold)" title="integration theory"></i>':'')+' '+esc(c.s)+'</span></div>').join('');
+  h+=tbl([['When'],['Commit'],['Theories touched'],['Files','n'],['Message']],D.commits.map(c=>'<td class="mu nw">'+c.date+'</td><td><a href="'+D.formalRepo+'/commit/'+c.h+'"'+ext+'><code>'+c.h+'</code></a></td><td data-s="'+esc(c.tags.map(k=>T[k].name).concat(c.integ?['~integration']:[]).join(' '))+'">'+c.tags.map(k=>'<a href="'+href({v:'thinker',t:k})+'" title="'+esc(T[k].name)+'"><i class="dot" style="background:'+T[k].color+'"></i></a>').join('')+(c.integ?'<i class="dot" style="background:var(--gold)" title="integration theory"></i>':'')+'</td>'+numCell(c.n)+'<td>'+esc(c.s)+'</td>'));
   return h;
 }
 function vRulings(){
@@ -232,12 +268,14 @@ function render(){
   const f={map:vMap,cylinder:vCylinder,thinker:vThinker,coverage:vCoverage,theories:vTheories,history:vHistory,rulings:vRulings}[s.v]||vMap;
   $('#main').innerHTML=f(s);
   if(s.v==='rulings'){let i=0;$('#toc').innerHTML=[].map.call(document.querySelectorAll('#ledger h3'),x=>{x.id='r'+(i++);return '<a data-go="'+x.id+'">'+esc(x.textContent)+'</a>';}).join('');}
+  sortable(s.v);
   const el=s.p&&document.getElementById('p-'+s.p);
   if(el){el.classList.add('hot');const d=el.querySelector('details');if(d)d.open=true;el.scrollIntoView({block:'center'});}
   else if(lastV!==s.v)window.scrollTo(0,0);
   lastV=s.v;
 }
-document.addEventListener('click',e=>{const a=e.target.closest('[data-go]');if(a)document.getElementById(a.dataset.go).scrollIntoView();});
+document.addEventListener('click',e=>{const a=e.target.closest('[data-go]');if(a)document.getElementById(a.dataset.go).scrollIntoView();const th=e.target.closest('th[data-c]');if(th)clickSort(th);});
+document.addEventListener('keydown',e=>{const th=(e.key==='Enter'||e.key===' ')&&e.target.closest('th[data-c]');if(th){e.preventDefault();clickSort(th);}});
 document.addEventListener('mouseover',e=>{
   const svg=e.target.closest&&e.target.closest('.bip');if(!svg)return;
   svg.querySelectorAll('.on').forEach(x=>x.classList.remove('on'));
