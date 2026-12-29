@@ -1,17 +1,18 @@
 ---
 title: Works Cited — Summa 2026 Commentary
 generated: 2026-07-17
+corrected: 2026-10-30
 source: commentary-apparatus/works_cited.json (DERIVED — do not hand-edit)
-status: all entries confirmed by Tom 2026-07-17
+status: 43 of 46 entries match an authoritative record (QC 2026-10-30); 1 confirmed by its author; 2 unverified
 ---
 
 # Works Cited — Summa 2026 Commentary
 
-_Chicago notes-bibliography style. **Generated from** `works_cited.json` — never hand-edit this file (edit the JSON, re-run `build_works_cited.py`). All entries **confirmed by Tom 2026-07-17**; per-entry `note` fields are retained as provenance._
+_Chicago notes-bibliography style. **Generated from** `works_cited.json` — never hand-edit this file (edit the JSON, re-run `build_works_cited.py`). Per-entry `note` fields are retained as provenance._
 
 **46** works across **15** roster thinkers + **3** shared reference sources. `canonical` marks the designated primary work per thinker.
 
-> All 15 tradition wikis cross-checked and all entries confirmed by Tom 2026-07-17. Grounding: `wiki/ACPA_2026_references.md` + `wiki/master/prs_pub_years.json` + the 15 `wiki/traditions/<tag>/wiki.md`.
+> **Correction (2026-10-30).** This file used to say every entry had been confirmed by Tom on 2026-07-17. That was not so: the July `verified` flags were set in bulk without checking. On 2026-10-30 each entry was checked against an authoritative record (report: `ACPA-2026-print/works_cited/qc/qc_report.md`). 43 now match one, after correction where needed; 1 unpublished work (loughran-2021-computational-natural-law) is verified on the author's own confirmation, not a catalogue; the 2 marked _unverified_ are not matched to any record: undetermined, or an internal working document rather than a publication (hoffman-2026-multiscale-logic-collective-intelligence, loughran-2026-prs-synergistic-coil-form). Cite-keys are unchanged for now; some no longer match their entry's year or first author (see `_meta.cite_key_renames_deferred` in the JSON). Grounding: `wiki/ACPA_2026_references.md` + `wiki/master/prs_pub_years.json` + the 15 `wiki/traditions/<tag>/wiki.md`.
 
 ## Roster thinkers
 
@@ -20,10 +21,10 @@ _Chicago notes-bibliography style. **Generated from** `works_cited.json` — nev
 
 - Levin, Michael, and Christopher J. Martyniuk. "The Bioelectric Code: An Ancient Computational Medium for Dynamic Control of Growth and Form." *BioSystems* 164 (2018): 76-93.  
   `levin-2018-bioelectric-code`
-- Levin, Michael, et al. "Xenobots: Implementing a Primitive yet Multicellular Developmental Program Using Computational Design." *PNAS* 117, no. 4 (2020): 1853-1859.  
-  `levin-2020-xenobots` — _ACPA lists 'et al.'; confirm full author list vs source_
-- Levin, Michael. "Cognitive Light Cones as a Framework for Defining the Scope of Cognitive Science." *Topics in Cognitive Science* 14 (2022): 3-14.  
-  `levin-2022-cognitive-light-cones` — **canonical** — _canonical pick (scope-of-cognition framework); confirm vs source_
+- Kriegman, Sam, Douglas Blackiston, Michael Levin, and Josh Bongard. "A Scalable Pipeline for Designing Reconfigurable Organisms." *Proceedings of the National Academy of Sciences* 117, no. 4 (2020): 1853-1859. https://doi.org/10.1073/pnas.1910837117.  
+  `levin-2020-xenobots` — _Kriegman et al. 2020, the first xenobot paper (QC 2026-10-30). Cite-key kept until after ACPA; printed as kriegman-2020-scalable-pipeline._
+- Levin, Michael. "Technological Approach to Mind Everywhere: An Experimentally-Grounded Framework for Understanding Diverse Bodies and Minds." *Frontiers in Systems Neuroscience* 16 (2022): 768201. https://doi.org/10.3389/fnsys.2022.768201.  
+  `levin-2022-cognitive-light-cones` — **canonical** — _canonical pick: TAME (Tom's ruling 2026-10-30). The July entry was a non-existent paper (QC 2026-10-30). Cite-key kept until after ACPA; printed as levin-2022-tame._
 
 ### Karl Friston  
 `friston`
@@ -45,7 +46,7 @@ _Chicago notes-bibliography style. **Generated from** `works_cited.json` — nev
 - Hoffman, Donald D. *The Case Against Reality: Why Evolution Hid the Truth from Our Eyes*. New York: W. W. Norton, 2019.  
   `hoffman-2019-case-against-reality` — **canonical** — _canonical pick; matches foundation §2 example cite-key_
 - Hoffman, Donald D., and Chetan Prakash. "A Multiscale Logic of Collective Intelligence." *Thoughtforms Life*, April 2026.  
-  `hoffman-2026-multiscale-logic-collective-intelligence` — _recent piece named in the wiki (Thoughtforms Life = Levin's platform); confirm exact title/venue/date vs source_
+  `hoffman-2026-multiscale-logic-collective-intelligence` — unverified — _recent piece named in the wiki (Thoughtforms Life = Levin's platform); confirm exact title/venue/date vs source_
 
 ### Jeff Hawkins  
 `hawkins`
@@ -66,12 +67,12 @@ _Chicago notes-bibliography style. **Generated from** `works_cited.json` — nev
 ### Barbara Fredrickson  
 `fredrickson`
 
-- Fredrickson, Barbara L. "What Good Are Positive Emotions?" *Review of General Psychology* (1998).  
-  `fredrickson-1998-what-good-positive-emotions` — _broaden-and-build classic; not in ACPA; add vol/issue/pages -- verify vs source_
-- Fredrickson, Barbara L. *Love 2.0: Finding Happiness and Health in Moments of Connection*. New York: Hudson Street Press, 2013.  
-  `fredrickson-2013-love-2-0` — **canonical** — _canonical pick (positivity resonance)_
-- Fredrickson, Barbara L., and Taylor West. "Why Loving Moments With Strangers Carry Lasting Benefits." *Greater Good Magazine*, December 2025.  
-  `fredrickson-2025-loving-moments-strangers` — _RCT reported in a magazine; confirm underlying peer-reviewed source if cited in print_
+- Fredrickson, Barbara L. "What Good Are Positive Emotions?" *Review of General Psychology* 2, no. 3 (1998): 300-319. https://doi.org/10.1037/1089-2680.2.3.300.  
+  `fredrickson-1998-what-good-positive-emotions` — _broaden-and-build classic; locator from the DOI record (QC 2026-10-30)_
+- Fredrickson, Barbara L. *Love 2.0: How Our Supreme Emotion Affects Everything We Think, Do, Feel, and Become*. New York: Hudson Street Press, 2013.  
+  `fredrickson-2013-love-2-0` — **canonical** — _canonical pick (positivity resonance); first edition, per Tom 2026-10-30_
+- West, Taylor N., and Barbara L. Fredrickson. "Why Loving Moments With Strangers Carry Lasting Benefits." *Greater Good Magazine*, December 10, 2025. https://greatergood.berkeley.edu/article/item/why_loving_moments_with_strangers_carry_lasting_benefits.  
+  `fredrickson-2025-loving-moments-strangers` — _magazine article reporting early, unpublished findings; not a published RCT (QC 2026-10-30). Cite-key kept until after ACPA; printed as west-2025-loving-moments-strangers._
 
 ### Sean Carroll  
 `carroll`
@@ -84,8 +85,8 @@ _Chicago notes-bibliography style. **Generated from** `works_cited.json` — nev
 ### Nima Arkani-Hamed  
 `arkanihamed`
 
-- Arkani-Hamed, Nima, Savas Dimopoulos, and Gia Dvali. "The Hierarchy Problem and New Dimensions at a Millimeter." *Physics Letters B* (1998).  
-  `arkanihamed-1998-hierarchy-problem-new-dimensions` — _not in ACPA; large-extra-dimensions paper from domain knowledge -- verify vol/pages vs source_
+- Arkani-Hamed, Nima, Savas Dimopoulos, and Gia Dvali. "The Hierarchy Problem and New Dimensions at a Millimeter." *Physics Letters B* 429, no. 3-4 (1998): 263-272. https://doi.org/10.1016/S0370-2693(98)00466-3.  
+  `arkanihamed-1998-hierarchy-problem-new-dimensions` — _large-extra-dimensions paper; locator from the DOI record (QC 2026-10-30)_
 - Arkani-Hamed, Nima, and Jaroslav Trnka. "The Amplituhedron." *Journal of High Energy Physics* 2014, no. 10 (2014): 30.  
   `arkanihamed-2014-amplituhedron` — **canonical** — _canonical pick; ACPA dates JHEP publication 2014 (preprint 2013)_
 
@@ -96,10 +97,10 @@ _Chicago notes-bibliography style. **Generated from** `works_cited.json` — nev
   `wolfram-2002-new-kind-of-science` — _not in ACPA; from domain knowledge -- verify vs source_
 - Wolfram, Stephen. *A Project to Find the Fundamental Theory of Physics*. Wolfram Media, 2020. https://www.wolframphysics.org.  
   `wolfram-2020-project-fundamental-theory` — **canonical** — _canonical pick_
-- Wolfram, Stephen. "Observer Theory." *Complex Systems* 31, no. 4 (2022).  
-  `wolfram-2022-observer-theory`
-- Wolfram, Stephen. "Metaphysics and the Ruliad." *Stephen Wolfram Writings*, February 2026.  
-  `wolfram-2026-metaphysics-and-the-ruliad` — _essay named in the wiki (a.k.a. the 'Computational Metaphysics'/Templeton project); confirm exact title/venue/date + URL vs source_
+- Wolfram, Stephen. "Observer Theory." *Stephen Wolfram Writings*, December 11, 2023. https://doi.org/10.31855/afd076b9-7b8.  
+  `wolfram-2022-observer-theory` — _web essay (QC 2026-10-30). Cite-key kept until after ACPA; printed as wolfram-2023-observer-theory._
+- Wolfram, Stephen. "What Ultimately Is There? Metaphysics and the Ruliad." *Stephen Wolfram Writings*, February 2026. https://writings.stephenwolfram.com/2026/02/what-ultimately-is-there-metaphysics-and-the-ruliad/.  
+  `wolfram-2026-metaphysics-and-the-ruliad` — _web essay; the commentary's short title is 'Metaphysics and the Ruliad' (QC 2026-10-30)_
 
 ### Bernardo Kastrup  
 `kastrup`
@@ -108,8 +109,8 @@ _Chicago notes-bibliography style. **Generated from** `works_cited.json` — nev
   `kastrup-2014-why-materialism-is-baloney` — _not in ACPA; from domain knowledge -- verify subtitle vs source_
 - Kastrup, Bernardo. *The Idea of the World: A Multi-Disciplinary Argument for the Mental Nature of Reality*. Winchester: Iff Books, 2019.  
   `kastrup-2019-idea-of-the-world` — **canonical** — _canonical pick; matches foundation §2 example cite-key_
-- Kastrup, Bernardo. *Decoding Schopenhauer's Metaphysics*. Winchester: Iff Books, 2020.  
-  `kastrup-2020-decoding-schopenhauer`
+- Kastrup, Bernardo. *Decoding Schopenhauer's Metaphysics: The Key to Understanding How It Solves the Hard Problem of Consciousness and the Paradoxes of Quantum Mechanics*. Winchester, UK: Iff Books, 2020.  
+  `kastrup-2020-decoding-schopenhauer` — _subtitle from the HHU catalogue record (QC 2026-10-30)_
 
 ### Eleonore Stump  
 `stump`
@@ -143,31 +144,31 @@ _Chicago notes-bibliography style. **Generated from** `works_cited.json` — nev
 `loughran`
 
 - Loughran, Thomas. "Toward a Computational Natural Law Defense of the Sanctity of Human Life." de Nicola Center for Ethics and Culture, University of Notre Dame (2021).  
-  `loughran-2021-computational-natural-law` — _unpublished submitted paper_
+  `loughran-2021-computational-natural-law` — _unpublished submitted paper; title and year confirmed by Tom Loughran, 2026-10-30 (author's confirmation, not a catalogue check)_
 - Loughran, Thomas. "The Problem-Resource-Solution (PRS) Triplet and Synergistic Coil Method." C2A2 / Resurrecting Civility (Karpathy wiki) (2026).  
-  `loughran-2026-prs-synergistic-coil-form` — **canonical** — _the FORM itself: a PRS-id endnote resolves to Loughran as author of the form, distinct from the underlying thinker work_
+  `loughran-2026-prs-synergistic-coil-form` — **canonical**, unverified — _the FORM itself: a PRS-id endnote resolves to Loughran as author of the form, distinct from the underlying thinker work_
 
 ### Alasdair MacIntyre  
 `macintyre`
 
-- MacIntyre, Alasdair. "Epistemological Crises, Dramatic Narrative and the Philosophy of Science." *The Monist* (1977).  
-  `macintyre-1977-epistemological-crises` — _not in ACPA; classic epistemological-crisis paper -- verify vol/issue/pages vs source_
+- MacIntyre, Alasdair. "Epistemological Crises, Dramatic Narrative and the Philosophy of Science." *The Monist* 60, no. 4 (1977): 453-472. https://doi.org/10.5840/monist197760427.  
+  `macintyre-1977-epistemological-crises` — _classic epistemological-crisis paper; locator from the DOI record (QC 2026-10-30)_
 - MacIntyre, Alasdair. *After Virtue: A Study in Moral Theory*. Notre Dame: University of Notre Dame Press, 1981. 3rd ed. 2007.  
   `macintyre-1981-after-virtue` — **canonical** — _canonical pick; living-tradition definition, practice-virtue-institution triad_
 - MacIntyre, Alasdair. *Whose Justice? Which Rationality?*. Notre Dame: University of Notre Dame Press, 1988.  
   `macintyre-1988-whose-justice` — _second-first-language; tradition-constituted rationality_
 - MacIntyre, Alasdair. *Three Rival Versions of Moral Enquiry: Encyclopaedia, Genealogy, and Tradition*. Notre Dame: University of Notre Dame Press, 1990.  
   `macintyre-1990-three-rival-versions` — _3RV; print date = 1990 (Tom's call 2026-07-17; delivered as 1988 Gifford Lectures, in print 1990)_
-- MacIntyre, Alasdair. "Response in symposium on natural law intractability." *American Catholic Philosophical Quarterly* 90, no. 2 (2016).  
-  `macintyre-2016-natural-law-response` — _ACPA general note: vol/issue/pages NEED VERIFICATION before print_
+- MacIntyre, Alasdair. "From Answers to Questions: A Response to the Responses." In *Intractable Disputes about the Natural Law: Alasdair MacIntyre and Critics*, edited by Lawrence S. Cunningham, 313-351. Notre Dame, IN: University of Notre Dame Press, 2009.  
+  `macintyre-2016-natural-law-response` — _MacIntyre's reply in Cunningham, ed., 2009 (QC 2026-10-30). Cite-key kept until after ACPA; printed as macintyre-2009-answers-to-questions._
 
 ## Shared reference sources (non-roster)
 
 ### Thomas Aquinas  
 `aquinas`
 
-- Aquinas, Thomas. *Summa Theologiae*. Translated by the Fathers of the English Dominican Province. Westminster, MD: Christian Classics, 1981.  
-  `aquinas-summa-theologiae` — **canonical** — _PRIMARY TEXT the whole corpus comments on; cite in text by Part, Question, Article; cited translation/edition per ACPA -- confirm the edition actually quoted_
+- Aquinas, Thomas. *Summa Theologica*. Translated by the Fathers of the English Dominican Province. Westminster, MD: Christian Classics, 1981. 5 vols. Reprint of the Benziger Bros. edition, New York, 1947.  
+  `aquinas-summa-theologiae` — **canonical** — _PRIMARY TEXT the whole corpus comments on; cite in text by Part, Question, Article. Tom believes this English Dominican translation is the one the commentary quotes, but is not certain (2026-10-30): to be confirmed._
 
 ### Thomas S. Kuhn  
 `kuhn`
@@ -178,8 +179,8 @@ _Chicago notes-bibliography style. **Generated from** `works_cited.json` — nev
 ### Lawrence S. Cunningham  
 `cunningham`
 
-- Cunningham, Lawrence S. "The Intractable Disputes Concerning the Natural Law." *American Catholic Philosophical Quarterly* 81, no. 1 (2007): 1-12.  
-  `cunningham-2007-intractable-disputes` — **canonical** — _non-roster; paired with macintyre-2016-natural-law-response_
+- Cunningham, Lawrence S., ed. *Intractable Disputes about the Natural Law: Alasdair MacIntyre and Critics*. Notre Dame, IN: University of Notre Dame Press, 2009.  
+  `cunningham-2007-intractable-disputes` — **canonical** — _edited volume: MacIntyre's lead essay 'Intractable Moral Disagreements' (pp. 1-52), eight responses, his reply (pp. 313-351). ISBN 978-0-268-02300-3 (MUSE). Paired with macintyre-2016-natural-law-response. Cite-key kept until after ACPA; printed as cunningham-2009-intractable-disputes._
 
 ---
 
