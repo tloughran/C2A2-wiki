@@ -16,8 +16,8 @@ fetch_path: chrome-mcp via tactiq.io
 synthesis: "[[Day-099 - Lusts of the World - Contemporary]]"
 tags: [summa, day/099, pars/I-II, q/76, q/77]
 fidelity_checked: true
-last_qc_at: "2026-10-24T20:16:56"
-last_qc_outcome: "pass"
+last_qc_at: "2026-12-28T08:23:55"
+last_qc_outcome: "rewrote"
 ---
 
 # Day 99 — Lusts of the World
@@ -46,7 +46,7 @@ Day 99 covers I-II Q.76 (*the causes of sin in particular* — specifically igno
 
 [09:41] **Article 4 — whether self-love is the source of every sin.** Yes. "The proper and direct cause of sin is to be considered on the part of the adherence to a mutable good, in which respect every sinful act proceeds from inordinate desire for some temporal good. Now the fact that anyone desires a temporal good inordinately is due to the fact that he loves himself inordinately... therefore it is evident that inordinate love of self is the cause of every sin." Even when willing a disordered good *for* a friend — the friend as *alter ego* — the loop runs through inordinate self-love.
 
-[10:44] **Article 5 — whether concupiscence of the flesh, concupiscence of the eyes, and pride of life are fittingly described as causes of sin.** 1 John 2:16. Pride defined here, worth memorizing: *the inordinate appetite for excellence*. Concupiscence of the flesh: inordinate appetite for easily-attained goods, especially those of our animal nature (food, drink, sleep, sex). Concupiscence of the eyes: inordinate appetite for goods spiritually delectable that go beyond animal lust (wealth, prestige). Pride of life: inordinate appetite for *arduous* spiritual goods — not called *concupiscence* because the irascible appetite is the proper home of arduous-good-desire. All sin reduces to one of these three, since all sin arises from disordered self-love.
+[10:44] **Article 5 — whether concupiscence of the flesh, concupiscence of the eyes, and pride of life are fittingly described as causes of sin.** 1 John 2:16. Pride defined here, worth memorizing: *the inordinate appetite for excellence*. Concupiscence of the flesh: inordinate appetite for easily-attained goods, especially those of our animal nature (food, drink, sleep, sex). Concupiscence of the eyes: inordinate appetite for goods spiritually delectable that go beyond animal lust (wealth, prestigious apparel). Pride of life: inordinate appetite for *arduous* spiritual goods — not called *concupiscence* because the irascible appetite is the proper home of arduous-good-desire. All sin reduces to one of these three, since all sin arises from disordered self-love.
 
 [12:53] **Article 6 — whether sin is alleviated on account of a passion.** Both ways. Passion *before* the act (diluting focus, fixating attention) *diminishes* gravity by reducing deliberateness. Passion *following* the will — passion as expression of voluntary choice — *increases* gravity: "the greater the pleasure or the concupiscence with which anyone sins, the greater the sin."
 

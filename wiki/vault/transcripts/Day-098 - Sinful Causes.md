@@ -16,8 +16,8 @@ fetch_path: chrome-mcp via tactiq.io
 synthesis: "[[Day-098 - Sinful Causes - Contemporary]]"
 tags: [summa, day/098, pars/I-II, q/74, q/75]
 fidelity_checked: true
-last_qc_at: "2026-12-12T16:17:35"
-last_qc_outcome: "pass"
+last_qc_at: "2026-12-28T08:23:55"
+last_qc_outcome: "rewrote"
 ---
 
 # Day 98 — Sinful Causes
@@ -46,13 +46,13 @@ Day 98 covers I-II Q.74 (*the subject of sin* — which faculty/power is the sea
 
 [06:37] **Article 8 — whether consent to delectation is a mortal sin.** Yes when the act delighted in is itself mortal. Matthew 5: "everyone who looks at a woman lustfully has already committed adultery with her in his heart." Dismissing the thought is no sin; entertaining it for didactic/protective reasons is no sin; deliberately consenting to the delight is tantamount to consenting to the act.
 
-[10:00] **Article 9 — whether there can be venial sin in the higher reason as directing the lower powers.** Yes, when higher reason consents to a disordered means without turning away from God as last end (eating a little too much, speaking a little too much).
+[08:06] **Article 9 — whether there can be venial sin in the higher reason as directing the lower powers.** Yes, when higher reason consents to a disordered means without turning away from God as last end (eating a little too much, speaking a little too much).
 
 [08:42] **Article 10 — whether venial sin can be in the higher reason as such.** Yes — a sudden movement of unbelief in an article of faith that arises before the eternal law is consulted, and is then immediately rejected, is venial. If the movement *remains after deliberation*, it becomes mortal.
 
 ### Q.75 — Causes of sin in general
 
-[10:00] **Article 1 — whether sin has a cause.** Yes — even though evil itself is privation (Q.18 / Day 25), there must be a *reason* for the absence of right order. "The will lacking the direction of the rule of reason and of the Divine Law, and intent on some mutable good, causes the act of sin directly and the inordinate of the act indirectly and beside the intention; for the lack of order in the act results from the lack of direction in the will." The act has a positive cause; the disorder is a privation traceable to the will's failure to direct.
+[10:00] **Article 1 — whether sin has a cause.** Yes — even though evil itself is privation (as shown in episode 25), there must be a *reason* for the absence of right order. "The will lacking the direction of the rule of reason and of the Divine Law, and intent on some mutable good, causes the act of sin directly and the inordinateness of the act, indirectly, and beside the intention; for the lack of order in the act results from the lack of direction in the will." The act has a positive cause; the disorder is a privation traceable to the will's failure to direct.
 
 [11:31] **Article 2 — whether sin has an internal cause.** Yes — *two* internal causes: *proximate* on the part of reason and will, *remote* on the part of imagination and sensitive appetite. Knowledge from senses (external) and from imagination (interior), plus passions arising from sensitive apprehension, feed in. Reason and will are the ultimate seat of culpability.
 

@@ -16,8 +16,8 @@ fetch_path: youtube-transcript-api via bash sandbox
 synthesis: "[[Day-116 - Grace - Contemporary]]"
 fidelity_checked: true
 tags: [summa, day/116, pars/I-II, q/110-111]
-last_qc_at: "2026-12-20T16:17:20"
-last_qc_outcome: "pass"
+last_qc_at: "2026-12-28T16:21:05"
+last_qc_outcome: "rewrote"
 ---
 
 # Day 116 — Grace (Q.110–111: the grace of God — its essence and its divisions)
@@ -79,5 +79,5 @@ last_qc_outcome: "pass"
 - Aquinas uses hylomorphism explicitly: grace is an *accidental form* of the soul (not a substantial form, not a power/faculty, not the same as virtue). The argument turns on the rule that grace perfects nature rather than destroys it — so the change must be qualitative.
 - The metaphysical category work here is unusually clean — grace is located "in the essence of the soul as in a subject," and from there it is the *principle* and *root* of the infused theological virtues. Good seam for Levin/hylomorphism bridge.
 - Distinctions: *sanctifying* (habitual) grace vs *actual* grace (the divine motion); *operating* vs *cooperating* grace; grace *gratum faciens* (makes-pleasing) vs *gratis data* (given for others' benefit). Each is a different functional role of the same divine causal influx.
-- Aquinas explicitly cross-references the episode on form/matter/energy and Heisenberg (episode 34) — the host already reads the medieval categories through a modern physics lens. The synthesis can pick that thread up without forcing.
+- Habash explicitly cross-references his episode on form/matter/energy and Heisenberg (episode 34) — the host already reads the medieval categories through a modern physics lens. The synthesis can pick that thread up without forcing.
 - Central-theme hook: grace is described as God's "drawing the rational creature above the condition of its nature to a participation of the Divine good." This is exactly the perspective-limitation framing — grace expands the agent's perspective beyond what its natural resources can compute.

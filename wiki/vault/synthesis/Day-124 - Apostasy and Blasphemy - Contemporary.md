@@ -7,6 +7,7 @@ length_actual_words: 1660
 length_ratio_to_target: 1.107
 length_count_note: "Recounted 2026-09-09, layout-aware: 1461 pre-edit (the 2026-09-01 figure was exact), 1660 post-repair against a 1500 short-tier target, ratio 1.107 — just outside +/-10pct, well inside +/-25pct, so no tier escalation is owed. Both figures stated so this note cannot self-certify from a superseded count. The whole +199 is citation apparatus, not argument: four Bridges bullets that carried evidence-KIND words and no register grade now state the grades separately, and the Wright/Rohr bullet that bundled a High record with a Medium one is split. Prior history retained: the 2026-09-01 recount corrected a 1370 that had understated the body by ~57 words."
 length_tier: short
+length_note: "QC 2026-12-28: body 1683 to 1820 words, true ratio 1.213. The growth is corrections against the text of the articles and labels for what is superseded, which the length policy says not to trim. The stored numeric length fields are left as they were under the open 2026-08-15 decision."
 karpathy_wiki_sources:
   - "traditions/friston/prs_triplets.md (PRS-04 generative model; PRS-08 target morphology as prior belief)"
   - "traditions/hoffman/prs_triplets.md (PRS-03 interface; PRS-04 agent-constructed reality)"
@@ -17,15 +18,15 @@ evidence_strength_summary: "Will-as-orientation (the object of the will is a cla
 mind_first_reframe: "An agent's deepest valuation is a truth-apt commitment about what is fundamental, because under monism valuing and representing are one operation (Friston: the set-point is part of the generative model); so 'interior blasphemy of the heart' (Q.13 a.4) is a model whose highest-precision set-point is fixed on something that is not the ground — false as lived, not merely as spoken — and apostasy is the complete loss of the target set-point (Levin), distinct from local divergence within the basin."
 central_theme_thread: "This is the will-as-orientation face of the central theme: the deepest fact about a perspective is the target toward which it computes, so to set the will on something-other-than-the-whole is to render, in the only currency that finally counts, a false verdict about what the whole is; 'the damned blaspheme' is the central theme's shadow — a perspective so fixed away from the whole that even its silence testifies against the good — while the saints' praise is the computation toward loving unity completed."
 tags: [synthesis, day/124, theme/will-as-orientation]
-last_qc_at: "2026-12-20T18:17:11"
-last_qc_outcome: "pass"
+last_qc_at: "2026-12-28T18:20:57"
+last_qc_outcome: "rewrote"
 ---
 
 # Day 124 — Contemporary Parallel: The Object of the Will Is a Claim About the Whole
 
 ## Frame
 
-Apostasy (Q.12) and blasphemy in general (Q.13) look like a catalogue of sins; underneath they are a single thesis about what an agent's orientation *is*. Apostasy is "standing away from" (apo-stasis) — a withdrawal complete enough to involve not just the will but the intellect, "a turning away from the faith itself." Blasphemy is "disparagement of some surpassing goodness, especially that of God": denying what befits God or affirming what does not, literally (from the Greek) "harming the reputation of." And the article that makes the whole question land is Q.13 a.4: the damned blaspheme even without words, because "this detestation of the divine justice is in them the interior blasphemy of the heart" — the very *object of their will* testifies that God is not their greatest good.
+Apostasy (Q.12) and blasphemy in general (Q.13) look like a catalogue of sins; underneath they are a single thesis about what an agent's orientation *is*. Apostasy is "standing away from" (apo-stasis) — a withdrawal complete enough to involve not just the will but the intellect, "a turning away from the faith itself." Blasphemy is "disparagement of some surpassing goodness, especially that of God": denying what befits God or affirming what does not, literally (from the Greek) "harming the reputation of." And the article that makes the whole question land is Q.13 a.4: the damned blaspheme even without words, because "this detestation of the divine justice is in them the interior blasphemy of the heart" — the very *object of their will* testifies that God is not their greatest good (that last clause is the episode's gloss; Aquinas speaks of a will that hates God's justice).
 
 The contemporary version: what does an agent's set-point — what it actually values most — encode about its model of reality? Mind / conscious-realist monism answers that the object of the will is not a private preference riding on top of a neutral world-model; it *is* a claim about what is fundamental.
 
@@ -33,7 +34,7 @@ The contemporary version: what does an agent's set-point — what it actually va
 
 The inquiry-problem is the relation between valuing and representing. Aquinas treats blasphemy as opposed to the *confession of faith* — that is, as a kind of false statement about God, "a lie, an untruth." But a.4 pushes further: there can be blasphemy with no statement at all, lodged purely in the orientation of the will. So the problem is: how can a non-propositional act (setting the will on something) be true or false about anything? In what sense does what you love commit you to a claim about the whole?
 
-A second, smaller problem is political: Aquinas's a.2 of Q.12, that an apostate prince forfeits his subjects' allegiance. This belongs to the dissolved world of excommunication-as-civil-act and, like yesterday's death-penalty article, is named as a departure rather than reframed.
+A second, smaller problem is political: Aquinas's a.2 of Q.12, that a prince excommunicated for apostasy loses his subjects' allegiance (unbelief alone, he says, does not cancel dominion). This belongs to the dissolved world of excommunication-as-civil-act and, like yesterday's death-penalty article, is named as a departure rather than reframed.
 
 ## Resource
 
@@ -47,7 +48,9 @@ Levin frames apostasy. Complete withdrawal — intellect and will turning from t
 
 The proposed parallel: an agent's deepest valuation is a truth-apt commitment about what is fundamental, because under monism valuing and representing are one operation. This shares Aquinas's core claim — blasphemy is a falsehood about the supreme good, and it can live in the will as truly as on the tongue — and gives it a mechanism. The "interior blasphemy of the heart" is a generative model whose highest-precision set-point is fixed on something that is not the ground; such a model is false about reality at its most load-bearing point, and it is false *as lived*, not merely as spoken. Where it reframes Aquinas: he reaches this through faculty-psychology (a disordered will detesting divine justice); the parallel reads will and intellect as aspects of one model, so that "what you ultimately love" and "what you take to be ultimately real" are not two facts but one. The reframe makes a.4 more intelligible, not less: of course the orientation can blaspheme, because the orientation is a claim.
 
-The apostate-prince article (Q.12 a.2) is set aside. The decoupling of civil authority from ecclesial sanction is a fixed contemporary commitment, continuous with yesterday's rejection of coerced belief; Wright's critical realism (no view-from-nowhere licensing one party's dominion-stripping of another) and Rohr's Universal Christ (the pattern at work even in the one who has turned away) reorient the response from forfeiture toward engagement.
+That step supersedes something in Aquinas. He keeps two powers. In a.1 a false opinion in the intellect is one thing and a detestation in the affections another, and it is the two together that make "perfect blasphemy" (ad 1). In a.4 the damned hate the justice that punishes them, and he does not say they are mistaken about it. A will that hates what the mind rightly knows has no direct place in a one-model account. The parallel has to redescribe it as a model divided against itself, whose stated beliefs and working priorities have come apart. What survives is his conclusion: the heart can blaspheme without words.
+
+The apostate-prince article (Q.12 a.2) is set aside as superseded. The decoupling of civil authority from ecclesial sanction is a fixed contemporary commitment, continuous with yesterday's rejection of coerced belief; Wright's critical realism (no view-from-nowhere licensing one party's dominion-stripping of another) and Rohr's Universal Christ (the pattern at work even in the one who has turned away) reorient the response from forfeiture toward engagement.
 
 Evidence strength: the identity of valuing and representing is formally motivated within active inference (the set-point is part of the model; the Friston records carrying it are Medium) and philosophically defensible but contested (the belief/desire separation remains a live majority position); its theological application — that the will's object blasphemes — is a reframe offered as illumination, not proof. The "maximally-wrong model of the fundamental" reading is metaphysical and speculative. The apostasy-as-lost-set-point analogy is exactly that, an analogy.
 

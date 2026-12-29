@@ -16,8 +16,8 @@ fetch_path: chrome-mcp via tactiq.io
 synthesis: "[[Day-102 - Original Sin - Contemporary]]"
 tags: [summa, day/102, pars/I-II, q/82-83]
 fidelity_checked: true
-last_qc_at: "2026-12-05T00:16:56"
-last_qc_outcome: "pass"
+last_qc_at: "2026-12-28T20:19:09"
+last_qc_outcome: "rewrote"
 ---
 # Day 102 — Original Sin
 
@@ -136,7 +136,7 @@ with think Catholic and I cannot wait to see you tomorrow [Music]
 ## Notes
 
 - Q.82 (essence): original sin is a habitual disorder of the soul, not an actual sin. It is the privation of original justice -- the disorder of the soul's powers (will, intellect, passions, body) once the rectifying gift is lost.
-- Habash emphasizes Augustine's framing: original sin is concupiscence under the formal aspect of disorder; not lust simpliciter, but the soul's powers no longer ordered by the higher power.
+- Q.82 a.3: Habash says the essence of original sin is *not* concupiscence, by which he means inordinate desire. That is a result of it; the essence is the loss of original justice, the habitual subordination of man's will to God.
 - Q.83 (subject): original sin's primary subject is the essence of the soul (the form), not its powers, because it is transmitted through generation -- the soul receives the form already disordered.
-- Critical move: 'one in essence and many in person' -- Habash on the Adam-as-one-nature transmission. Treats the human race as a hylomorphic unity, with Adam as the principle.
+- Transmission from Adam: Habash says grace was lost through one fault, 'not only to himself but also to all those which would come forth from him' (Q.82 a.2), and that original sin is 'the sin of nature', equally in all (a.4). Reading the human race here as a hylomorphic unity, with Adam as its principle, is the editor's step, not the episode's.
 - Flag for synthesis: this is exactly the territory of PRS-14/15 in the Stump-tradition wiki (hylomorphic metaphysics of corporate substance) -- Aquinas's account of original sin already presupposes that humanity is a real composite entity, not just an aggregate.

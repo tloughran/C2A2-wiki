@@ -16,8 +16,8 @@ fetch_path: chrome-mcp via tactiq.io
 synthesis: "[[Day-104 - Punishment - Contemporary]]"
 tags: [summa, day/104, pars/I-II, q/86-87]
 fidelity_checked: true
-last_qc_at: "2026-12-04T18:18:50"
-last_qc_outcome: "pass"
+last_qc_at: "2026-12-28T12:22:40"
+last_qc_outcome: "rewrote"
 ---
 # Day 104 — Punishment
 
@@ -248,5 +248,5 @@ of sin and of the debt of punishment my name is Austin Habash with think Catholi
 - Q.86 (stain of sin -- macula): the stain is the privation of the soul's beauty (its proper order to God) that remains after the act of sin is past. Not a physical residue but a real metaphysical disordering that persists until restored by grace.
 - Habash emphasizes that the stain is in the soul's relation to grace, not in any property the soul has 'in itself' apart from God. It's relational, not substantive.
 - Q.87 (debt of punishment): every sin involves a disturbance of order; restoration of order requires punishment (poena). Aquinas distinguishes punishment as restoration of justice vs as medicinal correction vs as deterrent.
-- Habash flags the merit/punishment economy: just as merits can be drawn on (treasury of merit), so the debt of punishment can be remitted, transferred, or compensated through participation in the body of Christ. Anticipates indulgence theology.
+- Habash closes on Q.87 a.7-8: satisfaction can be voluntarily borne for another where the two are one in love, and baptism makes us one with Christ so that his merits count for us. He does not mention a treasury of merit or indulgences; that link is an editor's extension (note corrected 2026-12-28).
 - Flag for synthesis: this is Stump PRS-05 territory (suffering and divine permission) -- the question of how persistent disorder in the generative model is restored, and whether the work of restoration can be communal (Stump PRS-14 corporate substance).

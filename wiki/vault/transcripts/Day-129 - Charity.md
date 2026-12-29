@@ -16,8 +16,8 @@ fetch_path: youtube-transcript-api via bash sandbox
 synthesis: "[[Day-129 - Charity - Contemporary]]"
 fidelity_checked: true
 tags: [summa, day/129, pars/2, q/22-23]
-last_qc_at: "2026-12-05T08:18:46"
-last_qc_outcome: "pass"
+last_qc_at: "2026-12-28T20:19:11"
+last_qc_outcome: "rewrote"
 ---
 
 # Day 129 — Charity
@@ -172,6 +172,6 @@ sukunda secund that is of the precepts relating to hope and fear and of charity 
 
 - Q.23 a.1 — charity is friendship: a mutual, benevolent love founded on a shared communication — here, God's sharing of his own beatitude with us. Not love of a good merely wanted but a reciprocal union of persons. Stump's signature reframe (charity as second-person, mutual indwelling); Friston PRS-06 (mutual modeling makes a coherent collective agent); Fredrickson PRS-02 (love as measurable coupling).
 - Q.23 a.2 — charity is something created and infused in the soul, not the Holy Spirit moving us without any act of our own; we are genuine secondary causes who really love. Stump PRS-09 — grace perfects the natural power so the loving act is authentically the agent's own.
-- Q.23 a.5 — charity is one virtue, one habit, though it loves both God and neighbor, because the neighbor is loved for God's sake: one formal motive unifies the many objects.
+- Q.23 a.5 — charity is one virtue, one habit, though it loves both God and neighbor, because its end is one, the goodness of God, and the fellowship it rests on, that of everlasting happiness, is also one.
 - Q.23 a.8 (the keystone) — charity is the form of the virtues: it directs the acts of all the other virtues to the last end, and so gives them their character as virtues. Reframe with the central theme: charity is the ordering principle that binds many limited powers into one teleologically-unified agent directed at loving union. Stump PRS-14/PRS-15 (hylomorphic corporate form — the form that makes the many one).
 - Q.22 — the precepts of hope and fear are given not to command an impossible interior act on demand but to forbid what destroys hope (despair) and presumption, and to require the reverence that keeps the orientation alive. Law here protects the goal-prior rather than manufacturing it.

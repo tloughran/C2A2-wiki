@@ -15,8 +15,8 @@ fetched_at: 2026-05-15
 fetch_path: chrome-mcp via tactiq.io
 synthesis: "[[Day-097 - Grave Sin - Contemporary]]"
 fidelity_checked: true
-last_qc_at: "2026-12-12T16:17:35"
-last_qc_outcome: "pass"
+last_qc_at: "2026-12-28T08:23:54"
+last_qc_outcome: "rewrote"
 tags: [summa, day/097, pars/I-II, q/72, q/73]
 ---
 
@@ -60,7 +60,7 @@ Day 97 covers I-II Q.72 (*the distinction of sins*) and Q.73 (*the comparison of
 
 [11:26] **Article 5 — whether carnal sins are of less guilt than spiritual sins.** Yes. Spiritual sins (blasphemy) are graver: the dignity of their subject (intellect, which alone knows God) is higher; they entail turning *away* from the spiritual good, where carnal sins turn *toward* a sensible good; and they are colder — more diabolical — less swayed by bodily passion.
 
-[12:09] **Article 6 — whether the gravity of a sin depends on its cause.** Yes. The more *willful*, the graver. "Causes which weaken the judgment of reason (ignorance) or the free movement of the will (weakness, violence, fear) diminish the gravity of sin even as they diminish its voluntariness; so much so that if the act be altogether involuntary, it is no longer sinful."
+[12:09] **Article 6 — whether the gravity of a sin depends on its cause.** Yes. The more *willful*, the graver. "Those causes which weaken the judgment of reason (e.g. ignorance), or which weaken the free movement of the will (e.g. weakness, violence, fear, or the like), diminish the gravity of sin, even as they diminish its voluntariness; and so much so, that if the act be altogether involuntary, it is no longer sinful."
 
 [12:51] **Article 7 — whether a circumstance aggravates a sin.** Yes. A circumstance can change the *kind* of sin (fornication → adultery via the spouse-circumstance), or aggravate within a kind (murder of one's parents within murder), or aggravate by quantity (stealing $100 vs. $1).
 
@@ -75,7 +75,7 @@ Day 97 covers I-II Q.72 (*the distinction of sins*) and Q.73 (*the comparison of
 ## Notes
 
 - **Sin as species-by-end, not species-by-matter** (Q.72 a.3) is the deepest analytic move in the question — and it lands hard in the contemporary frame: action is individuated by *what it is for*, not by surface motion. Active-inference-native: an act is the policy that drives it, and the policy is fixed by its preferred outcomes.
-- **"Vices fragment a man into Legion; virtues unify him under reason"** (Q.73 a.1) is the perspective-limitation theme stated in 13th-century Latin. Multiple competing appetites = multiple perspective-bound goal-states without coordinator; the unified rational order under loving unity = the coordinated agent. This is one of the densest hits to the central theme so far.
+- **"Vices fragment a man into Legion; virtues unify him under reason"** (Q.73 a.1) is the perspective-limitation theme in medieval form. (The Legion image is Habash's; the article itself says that sin consists "in forsaking the one for the many.") Multiple competing appetites = multiple perspective-bound goal-states without coordinator; the unified rational order under loving unity = the coordinated agent. This is one of the densest hits to the central theme so far.
 - The order God / self / neighbor in Q.72 a.4 — refined in Q.73 a.9 to God / own soul / neighbor's physical wellbeing / own physical wellbeing — encodes a *priority queue* over moral targets. Worth surfacing the cross-program-index entry on "agency at multiple scales" — Levin/Friston/Stump.
 - Q.73 a.6 — voluntariness as the *gravity-scaling* parameter — fits cleanly with free-energy / precision-weighting accounts: an action is "more willed" precisely when the higher-level model retains high precision over the lower-level priors that produced it. Ignorance, fear, violence reduce that precision; involuntariness drops it to zero.
 - The carnal-vs-spiritual asymmetry (Q.73 a.5) — *spiritual sins are graver because colder and more diabolical* — is the inverse of the usual modern intuition. Worth pausing on: Aquinas thinks impassioned sin is closer to animal-error (reasoning hijacked by appetite), unimpassioned sin is closer to demonic-error (reasoning hijacking itself). McGilchrist's pathology-of-left-hemisphere argument is the natural bridge.

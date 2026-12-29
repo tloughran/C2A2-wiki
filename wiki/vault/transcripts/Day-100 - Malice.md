@@ -16,8 +16,8 @@ fetch_path: chrome-mcp via tactiq.io
 synthesis: "[[Day-100 - Malice - Contemporary]]"
 tags: [summa, day/100, pars/I-II, q/78, q/79]
 fidelity_checked: true
-last_qc_at: "2026-10-24T20:16:56"
-last_qc_outcome: "pass"
+last_qc_at: "2026-12-28T08:23:56"
+last_qc_outcome: "rewrote"
 ---
 
 # Day 100 — Malice
@@ -42,7 +42,7 @@ Day 100 covers I-II Q.78 (*the cause of sin which is malice*) and Q.79 (*the ext
 
 [07:39] **Article 1 — whether God is a cause of sin.** No — neither directly nor indirectly. God inclines all things to their proper good and to himself. He cannot indirectly cause sin by withholding grace except *justly*, in response to a creature's having forfeited its claim by its own prior evil. (Treated more in subsequent articles.)
 
-[08:49] **Article 2 — whether the act of sin is from God.** Nuanced — best to quote: "Sin denotes a being and an action with a defect; and this defect is from the created cause, the free will, as falling away from the order of the first agent, which is God. Consequently this defect is not reduced to God as its cause, but to the free will: even as the defect of limping is reduced to a crooked leg as its cause, but not to the moving power, which nevertheless causes whatever there is of movement in the limping. Accordingly God is the cause of the act of sin: and yet he is not the cause of sin, because he does not cause the act to have a defect." The structure: *act* (positive being, traced to God as first cause); *defect in the act* (privation, traced to the will).
+[08:49] **Article 2 — whether the act of sin is from God.** Nuanced — best to quote: "Sin denotes a being and an action with a defect; and this defect is from the created cause, viz. the free-will, as falling away from the order of the First Agent, viz. God. Consequently this defect is not reduced to God as its cause, but to the free will: even as the defect of limping is reduced to a crooked leg as its cause, but not to the motive power, which nevertheless causes whatever there is of movement in the limping. Accordingly God is the cause of the act of sin: and yet he is not the cause of sin, because he does not cause the act to have a defect." The structure: *act* (positive being, traced to God as first cause); *defect in the act* (privation, traced to the will).
 
 [10:54] **Article 3 — whether God is the cause of spiritual blindness and hardness of heart.** Two senses. (a) As the *movement of the mind* cleaving to evil and turning from divine light — God is *not* the cause. (b) As the *withdrawal of grace* such that the mind is not enlightened and the heart not softened — God *is* the cause. The withdrawal must be just. Then in that just withdrawal, God is rightly said to cause blindness and hardness.
 

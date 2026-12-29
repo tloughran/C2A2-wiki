@@ -16,8 +16,8 @@ fetch_path: youtube-transcript-api via bash sandbox
 synthesis: "[[Day-128 - Presumption - Contemporary]]"
 fidelity_checked: true
 tags: [summa, day/128, pars/2, q/20-21]
-last_qc_at: "2026-12-13T08:17:13"
-last_qc_outcome: "pass"
+last_qc_at: "2026-12-28T20:19:10"
+last_qc_outcome: "rewrote"
 ---
 
 # Day 128 — Presumption
@@ -129,7 +129,7 @@ and of presumption. My name is Austin Habash with Think Catholic and I cannot wa
 ## Notes
 
 - Q.20 a.1 — despair is a sin: a movement away from God, refusing the divine good as impossible-for-me, severing the appetite from its proper object. Reframe: despair is the collapse of the goal-prior — the system ceases to treat the preferred state as reachable and so stops seeking it (Friston PRS-03 loss of the target-prior; PRS-14 collapse into a rigid, low-hope attractor that resists update).
-- Q.20 a.3 — despair, in its genus, is more dangerous than unbelief or hatred of God, because it removes the very hope that restrains a man from evil and draws him toward the good; once hope is gone he plunges into vice with no holds barred. Directly echoes Day 125 (despair removes hope as a restraint).
+- Q.20 a.3 — despair is *less* grievous, strictly speaking, than unbelief or hatred of God: those are against God as he is in himself, despair against him as his good is partaken of by us. Not in the episode: the same article adds that despair is the more dangerous for us, because hope is what withdraws us from evils. That echoes Day 125 (despair removes hope as a restraint).
 - Q.20 a.4 — despair arises chiefly from sloth (acedia) and from lust: the sluggish or carnally-absorbed appetite stops valuing the spiritual good as attainable. Embodied/affective gating of cognition again (Fredrickson, McGilchrist).
 - Q.21 a.1-2 — presumption: an inordinate trust, either in one's own power or (worse) in the divine mercy or power — hoping for glory without merit or pardon without repentance. Reframe: presumption is a pathological down-weighting of the error signal, a false certainty that the target is already secured, muting the very correction that fear would supply (Friston PRS-16, mis-set precision).
 - Q.21 a.4 — presumption arises from pride and vainglory: a man thinks so much of himself that he supposes God will not punish him. The self-model overweights its own estimate against the evidence — the structural mirror of despair (over-confidence vs. under-confidence in the reachable good).
