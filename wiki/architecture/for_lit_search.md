@@ -30731,3 +30731,75 @@ Weekly: no new re-trigger filed. Every MONITOR item due on or before 2026-12-20 
 Weekly: no new re-trigger filed. Every MONITOR item due on or before 2026-12-27 already has an unconsumed 15d block: MONITOR-730 (12-13 block, cycle 1; empirical lane) and cohorts 10-11..11-29. Not duplicated; cycles held; weekly cohort next check -> 2027-01-03. MONITOR-731..735 first due 12-29..2027-01-01, so they fall to the next run. Monthly cycle not due (next 2027-01-03). Whether this pipeline should take 15d blocks is OPEN-296, unanswered. See monitor_queue.md run log.
 
 *2026-12-28 (cloud-lit-2026-12-28): null run, queue empty for new intake. Nothing registered for 12-27: both the cloud and local 14a/14b passes ran and found no attended C2A2 session (changelog 2026-12-27_changes.md, which lists what was not checked). Maxima unchanged: ASSUMPTION-2194, PRESUMPTION-1288. Direct check of "[QUEUED] [TYPE] ID" headers: 0 literature-lane items unsearched, 0 searched-but-undispositioned. NOT done (fail loud): queue_scan.py, rerun today, still shows 163 bare literature-lane items (2026-07: 120, 2026-08: 6, 2026-10: 11, 2026-11: 26); 15d's premise re-check blocks and weekly re-search requests also wait (297 and 105 per the 12-27 evening sync, not recounted here). All left alone while OPEN-296 (raised 2026-11-08) is unanswered, so "all queued items searched" is met for new intake only. [IN-HOUSE] items remain UNTESTED and are not literature work. ASSUMPTION-2109 is the known parser artifact (DISPOSITION-1141). Lock not taken; no searches, result files, dispositions or backup.*
+
+[QUEUED] [SEARCHED-15a: 2026-12-29] [SEARCHED-15b: 2026-12-29] [DISPOSITIONED-15c: 2026-12-29] [ASSUMPTION] ASSUMPTION-2195
+  Statement: [stated, Claude] Consistency works as a gate and not as a factor in a score: a set of axioms holds together or it does not. Clashes left out to keep it consistent should be counted as untested assumptions.
+  Claim to test: Search for whether an all-or-nothing criterion should be a threshold or a multiplier in composite scores, and for graded measures of inconsistency that would challenge "holds or does not".
+  Result (2026-12-29): 15a PARTIALLY-SUPPORTED (Moderate); 15b PARTIALLY-CHALLENGED (Weak-to-Moderate); DISPOSITION-1178 -> MONITOR-736 (Low)
+  PROVENANCE: Origin: 14a | Chain: [14a -> 15a, 15b -> 15c] | Original item: ASSUMPTION-2195 | Item type: ASSUMPTION (stated) | Current status: MONITORING
+
+[QUEUED] [SEARCHED-15a: 2026-12-29] [SEARCHED-15b: 2026-12-29] [DISPOSITIONED-15c: 2026-12-29] [ASSUMPTION] ASSUMPTION-2196
+  Statement: [stated, Claude] A single number suits one tradition measured over time. Used between rival traditions it could read as declaring a winner.
+  Claim to test: Search for work on composite indicators and rankings across incommensurable frameworks, for and against using one number between rivals.
+  Result (2026-12-29): 15a SUPPORTED (Moderate); 15b PARTIALLY-CHALLENGED (Moderate); DISPOSITION-1179 -> MONITOR-737 (Medium)
+  PROVENANCE: Origin: 14a | Chain: [14a -> 15a, 15b -> 15c] | Original item: ASSUMPTION-2196 | Item type: ASSUMPTION (stated) | Current status: MONITORING
+
+[QUEUED] [SEARCHED-15a: 2026-12-29] [SEARCHED-15b: 2026-12-29] [DISPOSITIONED-15c: 2026-12-29] [ASSUMPTION] ASSUMPTION-2197
+  Statement: [stated, Claude] The one model that satisfies all 200 axioms may hide rivalry: the clashes sit in untested assumptions, and filtering for consistency may have made the rival thinker too agreeable. The remedy offered is to state the rival from its own published work, as strongly as its members would, without filtering for agreement.
+  Claim to test: Search for evidence that selecting for mutual consistency understates disagreement, and that strongest-form statements of a rival position correct for it.
+  Result (2026-12-29): 15a PARTIALLY-SUPPORTED (Moderate); 15b PARTIALLY-CHALLENGED (Moderate); DISPOSITION-1180 -> MONITOR-738 (Medium)
+  PROVENANCE: Origin: 14a | Chain: [14a -> 15a, 15b -> 15c] | Original item: ASSUMPTION-2197 | Item type: ASSUMPTION (stated) | Current status: MONITORING
+
+[QUEUED] [IN-HOUSE] [ASSUMPTION] ASSUMPTION-2198
+  Statement: [stated, Claude] A formal result is trustworthy when each assumption it uses is shown to be needed and a deliberately planted contradiction fails: "Both assumptions are needed, and the deliberate contradiction fails as it should."
+  Claim to test: Drop each of the four alignment assumptions in turn, then run the full check with all 200 axioms.
+  PROVENANCE: Origin: 14a | Chain: [14a] | Original item: ASSUMPTION-2198 | Item type: ASSUMPTION (stated) | Current status: UNTESTED
+
+[QUEUED] [IN-HOUSE] [ASSUMPTION] ASSUMPTION-2199
+  Statement: [stated, Claude] A tradition should be drafted from "the members' own published words, not our wiki's paraphrases of them".
+  Claim to test: For each axiom in the physicalist draft, record whether its source is primary or second hand, and re-check the second-hand ones.
+  PROVENANCE: Origin: 14a | Chain: [14a] | Original item: ASSUMPTION-2199 | Item type: ASSUMPTION (stated) | Current status: UNTESTED
+
+[QUEUED] [SEARCHED-15a: 2026-12-29] [SEARCHED-15b: 2026-12-29] [DISPOSITIONED-15c: 2026-12-29] [ASSUMPTION] ASSUMPTION-2200
+  Statement: [stated, Claude] To show a proclivity rather than a mechanism, "you'd block the usual route and see whether they find another way to the same end".
+  Claim to test: Search for tests that separate goal-directedness from redundancy or degeneracy in biology, including equifinality, and for challenges to "same end by other means" as a criterion.
+  Result (2026-12-29): 15a SUPPORTED (Moderate); 15b CHALLENGED (Strong); DISPOSITION-1181 -> REVISE-563 (Medium)
+  PROVENANCE: Origin: 14a | Chain: [14a -> 15a, 15b -> 15c] | Original item: ASSUMPTION-2200 | Item type: ASSUMPTION (stated) | Current status: REVISION-FLAGGED
+
+[QUEUED] [SEARCHED-15a: 2026-12-29] [SEARCHED-15b: 2026-12-29] [DISPOSITIONED-15c: 2026-12-29] [ASSUMPTION] ASSUMPTION-2201
+  Statement: [stated, Claude] Trained practitioners' reports deserve more weight than novices' reports, but stability gained by training does not settle whether what is reported is real, since training can sharpen perception or teach people to build the same vision.
+  Claim to test: Search for evidence on expert versus novice introspective or perceptual reports, and on trained agreement without accuracy.
+  Result (2026-12-29): 15a SUPPORTED (Moderate); 15b PARTIALLY-CHALLENGED (Weak-to-Moderate); DISPOSITION-1182 -> MONITOR-739 (Low)
+  PROVENANCE: Origin: 14a | Chain: [14a -> 15a, 15b -> 15c] | Original item: ASSUMPTION-2201 | Item type: ASSUMPTION (stated) | Current status: MONITORING
+
+[QUEUED] [SEARCHED-15a: 2026-12-29] [SEARCHED-15b: 2026-12-29] [DISPOSITIONED-15c: 2026-12-29] [PRESUMPTION] PRESUMPTION-1289
+  Statement: [inferred] An AI working inside one tradition's project is presumed able to state the rival tradition at full strength, and then to report how the two compare. Who, on the rival's side, would recognise the statement as theirs?
+  Claim to test: Search for whether language models state opposing positions as their holders would (for example ideological Turing tests), for and against.
+  Result (2026-12-29): 15a PARTIALLY-SUPPORTED (Weak-to-Moderate); 15b CHALLENGED (Moderate); DISPOSITION-1183 -> REVISE-564 (High)
+  PROVENANCE: Origin: 14b | Chain: [14b -> 15a, 15b -> 15c] | Original item: PRESUMPTION-1289 | Item type: PRESUMPTION (unstated — surfaced by inference) | Current status: REVISION-FLAGGED
+
+[QUEUED] [IN-HOUSE] [PRESUMPTION] PRESUMPTION-1290
+  Statement: [inferred] A clash proved between two formal models is presumed to be a clash between the thinkers themselves. Does the proof reach that far, or only as far as the assumptions that line the two views up?
+  Claim to test: Have each alignment assumption checked against both authors' texts, with a quotation or "none found" for each.
+  PROVENANCE: Origin: 14b | Chain: [14b] | Original item: PRESUMPTION-1290 | Item type: PRESUMPTION (unstated — surfaced by inference) | Current status: UNTESTED
+
+[QUEUED] [SEARCHED-15a: 2026-12-29] [SEARCHED-15b: 2026-12-29] [DISPOSITIONED-15c: 2026-12-29] [PRESUMPTION] PRESUMPTION-1291
+  Statement: [inferred] Answers given on a page that shows Claude's own leans beside the questions are presumed to be independent rulings. Would the same answers come without the leans?
+  Claim to test: Search for anchoring and automation-bias effects when a recommendation is shown before an expert's judgement, and for whether delaying it reduces them.
+  Result (2026-12-29): 15a PARTIALLY-SUPPORTED (Weak); 15b CHALLENGED (Strong); DISPOSITION-1184 -> REVISE-565 (High)
+  PROVENANCE: Origin: 14b | Chain: [14b -> 15a, 15b -> 15c] | Original item: PRESUMPTION-1291 | Item type: PRESUMPTION (unstated — surfaced by inference) | Current status: REVISION-FLAGGED
+
+[QUEUED] [IN-HOUSE] [PRESUMPTION] PRESUMPTION-1292
+  Statement: [inferred] A handoff written by Claude is presumed to be a good enough record of what was agreed in another conversation. When positions pass from speech to transcript to summary to a second session, what guards the wording?
+  Claim to test: Compare the handoff's summary with its attached transcript, statement by statement, and count differences in meaning.
+  PROVENANCE: Origin: 14b | Chain: [14b] | Original item: PRESUMPTION-1292 | Item type: PRESUMPTION (unstated — surfaced by inference) | Current status: UNTESTED
+
+[QUEUED] [SEARCHED-15a: 2026-12-29] [SEARCHED-15b: 2026-12-29] [DISPOSITIONED-15c: 2026-12-29] [PRESUMPTION] PRESUMPTION-1293
+  Statement: [inferred] Being fruitful for research is presumed enough to keep a hypothesis open, without saying what would close it. What result would retire the claim of agency at the molecular level?
+  Claim to test: Search for criteria for when a fruitful research programme should be abandoned (for example Lakatos and his critics), and for stated failure conditions in the basal cognition literature.
+  Result (2026-12-29): 15a PARTIALLY-SUPPORTED (Moderate); 15b CHALLENGED (Moderate); DISPOSITION-1185 -> REVISE-566 (Medium)
+  PROVENANCE: Origin: 14b | Chain: [14b -> 15a, 15b -> 15c] | Original item: PRESUMPTION-1293 | Item type: PRESUMPTION (unstated — surfaced by inference) | Current status: REVISION-FLAGGED
+
+*2026-12-28 (14a/14b cloud pass): 12 items queued: 8 literature-lane, 4 [IN-HOUSE].*
+
+*2026-12-29 (cloud-lit-2026-12-29): 8 literature-lane items from the 12-28 14a/14b pass processed. ASSUMPTION-2195, -2196, -2197, -2200, -2201 and PRESUMPTION-1289, -1291, -1293 searched 15a/15b (preliminary: 25 web searches, 18 pages fetched). DISPOSITION-1178 -> MONITOR-736 (Low), DISPOSITION-1179 -> MONITOR-737 (Medium), DISPOSITION-1180 -> MONITOR-738 (Medium), DISPOSITION-1181 -> REVISE-563 (Medium), DISPOSITION-1182 -> MONITOR-739 (Low), DISPOSITION-1183 -> REVISE-564 (High), DISPOSITION-1184 -> REVISE-565 (High), DISPOSITION-1185 -> REVISE-566 (Medium). No PREMISE minted; validated_premises.md unchanged. SYSTEMIC-RISK 2026-12-29 (one model in several seats). NOT done (fail loud): the 4 [IN-HOUSE] items of 12-28 and earlier in-house items, which are not literature work; the re-queued backlog and 15d blocks (163 bare literature-lane items by queue_scan.py on 12-28, not recounted), left alone while OPEN-296 (raised 2026-11-08) is unanswered. So "all queued items searched" is met for new intake only. Backups *.md.bak.20261229-pre-15pipeline. Lock logged in review/lit_pipeline.lock; it is a manual append and does not exclude a second copy. Budget: over the 4k/30k guideline. Prompt WIKI path ".../Wiki" resolved to mounted ".../wiki".*

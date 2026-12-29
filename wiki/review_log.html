@@ -98,8 +98,8 @@ main{padding:6px 26px 60px}
 </style></head><body>
 <header>
 <h1>C2A2 Review Log — Historical Preservation Archive</h1>
-<div class="sub">Every proposal card and every decision response, chronological, rendered in full. Generated 2026-12-28 04:36.</div>
-<div class="stats"><span>Cards: <b>720</b></span><span>Review dates: <b>214</b></span><span>Decision emails: <b>42</b></span><span>PRS triples: <b>1408</b></span><span>Bridges: <b>54</b></span><span>Findings: <b>79</b></span><span>Span: <b>0000-00-00 → 2026-12-28</b></span></div>
+<div class="sub">Every proposal card and every decision response, chronological, rendered in full. Generated 2026-12-29 04:36.</div>
+<div class="stats"><span>Cards: <b>725</b></span><span>Review dates: <b>215</b></span><span>Decision emails: <b>42</b></span><span>PRS triples: <b>1408</b></span><span>Bridges: <b>54</b></span><span>Findings: <b>79</b></span><span>Span: <b>0000-00-00 → 2026-12-29</b></span></div>
 </header>
 <div class="note"><b>Preservation note.</b> Review pages were ephemeral local files (never emailed), so this archive is assembled from the durable sources: each <b>card</b> from its proposal file, each <b>response</b> from the verbatim decision email (and the processed decisions.md where one exists). <b>Zero card is dropped</b> — every proposal file is rendered in full below. One page-snapshot (2026-06-16) was overwritten before archiving and its original layout is not retained; its 13 cards survive intact as proposal files and appear in the Cards stream under their original proposal dates.</div>
 <div class="tabs"><div class="tab on" data-v="cards" onclick="sw(this)">Cards (chronological)</div><div class="tab" data-v="resp" onclick="sw(this)">Your Responses</div><div class="tab" data-v="trip" onclick="sw(this)">PRS Triples</div><div class="tab" data-v="bridge" onclick="sw(this)">Bridges</div><div class="tab" data-v="find" onclick="sw(this)">Findings</div></div>
@@ -26782,7 +26782,188 @@ main{padding:6px 26px 60px}
 <div class="ln">- **C2A2:** a possible model of how a tradition improves: connections yield a little under criticism, and occasional disruption keeps it from settling too early. MacIntyre would add that a tradition can give *reasons* for its changes, which this mechanism does not. (My inference, speculative.)</div>
 <div class="sp"></div>
 <h4 class="sec">Reviewer Note</h4>
-<div class="ln">Recency: this is about a year old, outside the 30-day window. It is proposed as a significant work not yet captured; a search of the Levin wiki and all proposal folders for &quot;natural induction&quot; found nothing. It surfaced from the Levin Lab publications page.</div></div></details></details></div>
+<div class="ln">Recency: this is about a year old, outside the 30-day window. It is proposed as a significant work not yet captured; a search of the Levin wiki and all proposal folders for &quot;natural induction&quot; found nothing. It surfaced from the Levin Lab publications page.</div></div></details></details>
+<details class="daygrp" open><summary class="dayhdr">2026-12-29 <span class="cnt">5 cards</span></summary><details class="card"><summary><span class="pid">PROP-2026-12-29-001</span> <span class="trad t-hawkins">Jeff Hawkins</span> <span class="chip wait">pending</span><span class="ctitle">2026/10 - COCO Part 3</span></summary><div class="meta">Jeff Hawkins · talk · source date 2026-12-23 · folder <code>pending</code></div><div class="src"><a href="https://forum.thousandbrains.org/t/2026-10-coco-part-3/1290" target="_blank" rel="noopener">2026/10 - COCO Part 3</a></div><div class="prov gap">→ not visualized as a distinct triplet</div><div class="body"><div class="ln">&gt; **Provenance caveat.** TBP team meeting (presenter: @hlee) implementing Hawkins&#x27;s theory. The forum page does not mention Hawkins. Strictly this does not meet the &quot;from Hawkins himself&quot; filter. It is included on the same precedent as COCO parts one and two (PROP-2026-11-24-002 and PROP-2026-12-15-001, both approved), and the reviewer may reject on provenance alone. Content is drawn from the forum description and chapter titles only; I did not watch the video or read a transcript.</div>
+<div class="sp"></div>
+<h4 class="sec">Summary</h4>
+<div class="ln">Third recorded meeting on COCO (Consistent Orientation of Child Objects), posted 2026-12-23. It continues the problem left open in part two: a 2D child object&#x27;s pose is reported in a local tangent frame, but the parent needs it in the world frame. Two fixes are compared, one that corrects the rotation matrices mathematically and one that updates rotation hypotheses as the sensor moves across the object. The forum reports that both give the expected orientations, then covers tradeoffs and next steps.</div>
+<div class="sp"></div>
+<div class="ln">Links: main video https://www.youtube.com/watch?v=ezl4j-djQ3o ; summary video https://www.youtube.com/watch?v=6YNH4hiTqJo</div>
+<div class="sp"></div>
+<h4 class="sec">Why This Matters for This Tradition</h4>
+<div class="ln">PRS-100 records the tangent-to-world transform as &quot;proposed, not yet prototyped&quot;. This source reports a working result, so PRS-100 needs a status update. It also gives two competing mechanisms where the wiki has one.</div>
+<div class="sp"></div>
+<h4 class="sec">Candidate PRS Triplets</h4>
+<div class="sp"></div>
+<div class="cand-h">PRS-CANDIDATE-01:</div>
+<div class="kv"><span class="k">Problem:</span> A child object&#x27;s 2D pose in the tangent frame does not give a consistent orientation relative to its parent in the world frame (&quot;Problem with the current 2D child pose: tangent vs. world frames&quot;; the open problem in PRS-100).</div>
+<div class="kv"><span class="k">Resource:</span> Two fixes: Idea 1, adding a sensor-to-world transform to the Cortical Messaging Protocol (CMP); Idea 4, world-frame outputs with rotation hypotheses updated as the sensor moves.</div>
+<div class="kv"><span class="k">Solution:</span> Both are reported to produce correct orientations (&quot;Results: Ideas 1 and 4 produce correct orientations&quot;, 15:16). Suggest recording this as an update to PRS-100, not a separate advance.</div>
+<div class="kv"><span class="k">Confidence:</span> Medium that the result was reported; Speculative on its generality (no metrics or test conditions on the page)</div>
+<div class="kv"><span class="k">Evidence:</span> Forum description and chapter list, 1:03-7:23 and 15:16.</div>
+<div class="sp"></div>
+<div class="cand-h">PRS-CANDIDATE-02:</div>
+<div class="kv"><span class="k">Problem:</span> When two mechanisms both give the right answer, which one could cortex use?</div>
+<div class="kv"><span class="k">Resource:</span> Biological plausibility and the CMP&#x27;s own constraint as selection criteria (&quot;Biological plausibility issues with Idea 1&quot;, 5:54; &quot;CMP constraint&quot;, 6:33).</div>
+<div class="kv"><span class="k">Solution:</span> Open on the page. Plausibility issues are raised by name against Idea 1; the page does not say which idea was chosen. Compatibility with consistent pose and voting is listed as next steps (15:53).</div>
+<div class="kv"><span class="k">Confidence:</span> Speculative (chapter titles only)</div>
+<div class="kv"><span class="k">Evidence:</span> Chapter list, 5:54-7:23 and 15:53.</div>
+<div class="sp"></div>
+<h4 class="sec">Cross-Tradition Signals</h4>
+<div class="ln">The links below are my inferences, not claims in the source.</div>
+<div class="ln">- **Friston:** Idea 4 revises a pose hypothesis through movement, where Idea 1 sends an explicit transform. The first is closer in kind to active inference. This bears on Hawkins Question 9 (thalamus as coordinate transformer or as precision-weighting), but the page does not mention thalamus.</div>
+<div class="ln">- **Levin / Hoffman:** no connection found.</div>
+<div class="ln">- **Hawkins internal:** read after PROP-2026-11-24-002 and PROP-2026-12-15-001.</div></div></details>
+<details class="card"><summary><span class="pid">PROP-2026-12-29-002</span> <span class="trad t-hoffman">Donald Hoffman</span> <span class="chip wait">pending</span><span class="ctitle">The Basement: Donald Hoffman | Consciousness, Math, and the Case for Letting Go</span></summary><div class="meta">Donald Hoffman · podcast · source date 2026-09-14 · folder <code>pending</code></div><div class="src"><a href="https://www.youtube.com/watch?v=rixgnuou78Y" target="_blank" rel="noopener">The Basement: Donald Hoffman | Consciousness, Math, and the Case for Letting Go</a></div><div class="prov gap">→ not visualized as a distinct triplet</div><div class="body"><div class="ln">&gt; **BACKFILL, NOT NEW.** Released 2026-09-14, outside the 30-day window. I found no new Hoffman material from 2026-11-29 to 2026-12-29 that the wiki lacks. This is proposed because it changes the reported status of a claim the wiki tracks.</div>
+<div class="ln">&gt;</div>
+<div class="ln">&gt; **What I read.** Part of a machine transcript (https://podcasttranscript.ai/library/the-basement-donald-hoffman-consciousness-math-2), read through a page-extraction tool. That transcript stops before the interview ends. I also read an episode summary (https://egleze.com/episodes/2515-the-basement-donald-hoffman-math-that-says-nothing-you-see-is-real), which quotes the relativity statement and places it at 1:36:29. I did not watch the video. The show is a Why Files podcast (alternate title &quot;Math That Says Nothing You See Is Real&quot;); its UAP and hospital-bed material is not proposed.</div>
+<div class="sp"></div>
+<h4 class="sec">Summary</h4>
+<div class="ln">A roughly 2 h 27 min interview. Hoffman says he has given two colleagues (apparently Chetan Prakash and one other; the transcript garbles the names) tentative proofs that special and general relativity follow from his framework, and that he is working on the Born rule. He stresses that none of it counts until his colleagues accept it and it passes peer review.</div>
+<div class="sp"></div>
+<h4 class="sec">Why This Matters for This Tradition</h4>
+<div class="ln">Special and general relativity are the first two of the programme&#x27;s conjectures, and PRS-64 records the relativity items as proposals with no derivation. This is Hoffman reporting draft proofs. It is a change in reported status, not in evidence: no proof was located.</div>
+<div class="sp"></div>
+<h4 class="sec">Candidate PRS Triplets</h4>
+<div class="sp"></div>
+<div class="cand-h">PRS-CANDIDATE-01:</div>
+<div class="kv"><span class="k">Problem:</span> Can special and general relativity be derived from conscious-agent dynamics rather than assumed?</div>
+<div class="kv"><span class="k">Resource:</span> Enhanced Markov chains (chains with a counter) and the trace order, with draft proofs circulated to colleagues.</div>
+<div class="kv"><span class="k">Solution:</span> Claimed, not shown: tentative proofs exist and look &quot;very very plausible&quot; to him. Suggest adding this as a dated status note on PRS-64 and the first two conjectures, without raising their confidence.</div>
+<div class="kv"><span class="k">Confidence:</span> Speculative (unpublished; Hoffman himself withholds acceptance)</div>
+<div class="kv"><span class="k">Evidence:</span> &quot;it&#x27;s not real until it&#x27;s published&quot; (machine transcript).</div>
+<div class="sp"></div>
+<div class="cand-h">PRS-CANDIDATE-02:</div>
+<div class="kv"><span class="k">Problem:</span> How would time dilation arise without a background time?</div>
+<div class="kv"><span class="k">Resource:</span> Counters on observer windows. An observer that sees only some states registers only some of the changes.</div>
+<div class="kv"><span class="k">Solution:</span> An informal picture of PRS-64(a): in his example a three-state window on a ten-state system registers about 30% of the counts, so its clock runs slow. He describes the effect as symmetric. The portion I read does not mention the Lorentz factor.</div>
+<div class="kv"><span class="k">Confidence:</span> Speculative (illustration, not derivation). Overlaps PRS-64; ingest only if the worked example is wanted.</div>
+<div class="kv"><span class="k">Evidence:</span> &quot;it&#x27;s only getting 30% roughly of the counts&quot; (machine transcript).</div>
+<div class="sp"></div>
+<h4 class="sec">Cross-Tradition Signals</h4>
+<div class="ln">The links below are my inferences, except where marked.</div>
+<div class="ln">- **Carroll / Arkani-Hamed (FLAG):** spacetime as derived, not fundamental. If a proof is published, Carroll is the natural critic. The test question is whether the Lorentz factor and the invariance of c are derived or put in by the choice of chain.</div>
+<div class="ln">- **Kastrup (FLAG):** shared consciousness-first starting point. Hoffman stakes his version on recovering known physics, which gives it a way to fail that is worth comparing with Kastrup&#x27;s idealism.</div>
+<div class="ln">- **Levin:** the transcript has Hoffman describing policies and meta-policies as a theory of agency. This restates PRS-63 and PRS-70 and adds nothing new on goal-directedness.</div>
+<div class="sp"></div>
+<h4 class="sec">Follow-up</h4>
+<div class="ln">Watch https://traceinstitute.org/publications/ for a relativity paper. As of the copy I read (stored 2026-12-28), none was listed.</div></div></details>
+<details class="card"><summary><span class="pid">PROP-2026-12-29-003</span> <span class="trad t-hawkins">Jeff Hawkins</span> <span class="chip wait">pending</span><span class="ctitle">Hawkins, Brains and Robots - Oh My!</span></summary><div class="meta">Jeff Hawkins · interview · source date 2026-09-02 · folder <code>pending</code></div><div class="src"><a href="https://kevinmaney.substack.com/p/hawkins-brains-and-robots-oh-my" target="_blank" rel="noopener">Hawkins, Brains and Robots - Oh My!</a></div><div class="prov gap">→ not visualized as a distinct triplet</div><div class="body"><div class="ln">&gt; **BACKFILL, NOT NEW.** Published 2026-09-02, outside the 30-day window. Proposed because it is Hawkins at length in his own words and the vault has no trace of it. Full text read, along with part one (2026-08-10, https://kevinmaney.substack.com/p/jeff-hawkins-human-brains-and-the). Maney is a long-time admirer, and the quotations are his edit of a summer 2026 Zoom call.</div>
+<div class="sp"></div>
+<h4 class="sec">Summary</h4>
+<div class="ln">Journalist Kevin Maney prints extended quotations from Hawkins on &quot;world models,&quot; the current industry term for AI that models the physical world. Hawkins says his work has always been about building world models, criticises learning them by passing large datasets through deep networks, and estimates that about a third of the theory is implemented. A closing section reprints **2016** remarks on why he does not think intelligent machines threaten humanity.</div>
+<div class="sp"></div>
+<h4 class="sec">Why This Matters for This Tradition</h4>
+<div class="ln">Most recent Hawkins cards are team meetings; this is his own voice. It places the program against a new rival, data-trained world models, where the wiki has mainly recorded his case against language models. It also gives his own estimate of how much of the theory has been built.</div>
+<div class="sp"></div>
+<h4 class="sec">Candidate PRS Triplets</h4>
+<div class="sp"></div>
+<div class="cand-h">PRS-CANDIDATE-01:</div>
+<div class="kv"><span class="k">Problem:</span> Now that much of the AI industry also says it wants &quot;world models,&quot; what separates the Thousand Brains approach?</div>
+<div class="kv"><span class="k">Resource:</span> Hawkins&#x27;s distinction between a model learned by moving and sensing and one learned by passing collected data through a deep network.</div>
+<div class="kv"><span class="k">Solution:</span> He holds that the data-trained version will be &quot;very impoverished,&quot; limited to what it was exposed to and weak at generalising. His example: a robot shown a thousand T-shirt folds still cannot pick up a coffee pot.</div>
+<div class="kv"><span class="k">Confidence:</span> High (that he holds this) / Medium (the claim itself; no comparison with a current world-model system is offered)</div>
+<div class="kv"><span class="k">Evidence:</span> &quot;it&#x27;s going to be a very impoverished model of the world, and it can only learn what you can expose it to.&quot;</div>
+<div class="sp"></div>
+<div class="cand-h">PRS-CANDIDATE-02:</div>
+<div class="kv"><span class="k">Problem:</span> Does machine intelligence built on cortical principles carry an existential threat?</div>
+<div class="kv"><span class="k">Resource:</span> The old brain / new brain distinction: drives and emotions belong to older structures, while neocortex is a repeated, largely uniform unit.</div>
+<div class="kv"><span class="k">Solution:</span> Build only the neocortical part and the feared motives are absent. He adds that the older parts would be harder to reverse engineer, being many specific, interacting structures.</div>
+<div class="kv"><span class="k">Confidence:</span> Medium (**said in 2016**, reprinted in 2026; date it so). It addresses motives arising inside the machine, not misuse by people or goals supplied from outside.</div>
+<div class="kv"><span class="k">Evidence:</span> &quot;if you&#x27;re just building an intelligent machine, it&#x27;s not dangerous at all.&quot;</div>
+<div class="sp"></div>
+<div class="ln">**Status fact, not a triplet:** &quot;We&#x27;ve only implemented maybe like a third, or maybe a little bit more than a third of the theory so far,&quot; with &quot;a couple more years&quot; before it becomes mainstream, a guess he hedges. Useful as a dated check on Monty&#x27;s progress.</div>
+<div class="sp"></div>
+<div class="ln">**Naming:** Maney says Numenta is now Apical Intelligence (the company), with the Thousand Brains Project as the separate research body. I did not confirm this with a second source.</div>
+<div class="sp"></div>
+<h4 class="sec">Cross-Tradition Signals</h4>
+<div class="ln">- **Hawkins Question 10 and PRS-102:** Maney reports that world models and language models &quot;will likely exist side-by-side.&quot; That is Maney&#x27;s paraphrase, but it fits the division of labour Hawkins stated in December.</div>
+<div class="ln">- **Friston:** both root intelligence in prediction tested by action. Friston ties agency to self-maintenance, whereas Hawkins here says intelligence can be had without drives. That looks like a real disagreement; it is my reading.</div>
+<div class="ln">- **Levin:** the same pressure from another side. If goal-directedness goes all the way down in living systems, can a goal-free cortex be intelligent? Also my inference.</div>
+<div class="ln">- **C2A2:** in his account, understanding needs embodiment. This restates the challenge to text-only tradition agents already logged in the Hawkins wiki.</div></div></details>
+<details class="card"><summary><span class="pid">PROP-2026-12-29-004</span> <span class="trad t-hoffman">Donald Hoffman</span> <span class="chip wait">pending</span><span class="ctitle">Consciousness And Its Spacetime Headset (Berggruen Prize Essay) - full text</span></summary><div class="meta">Donald Hoffman · paper · source date 2025 (exact date not given; unpublished essay) · folder <code>pending</code></div><div class="src"><a href="https://traceinstitute.org/papers/foundational/2025-hoffman-consciousness-and-its-spacetime-headset.pdf" target="_blank" rel="noopener">Consciousness And Its Spacetime Headset (Berggruen Prize Essay) - full text</a></div><div class="prov gap">→ not visualized as a distinct triplet</div><div class="body"><div class="ln">&gt; **This closes acquisition item 18.** Earlier cards on this essay (PROP-2026-07-28-002, refused three times; PROP-2026-09-08-003, ingested as PRS-41 and PRS-42) were written from a one-sentence blurb because no text could be found. The Trace Institute publications page now links the PDF. **I read all 22 pages.** The essay is not new; its availability to this project is. It is not peer reviewed.</div>
+<div class="sp"></div>
+<h4 class="sec">Summary</h4>
+<div class="ln">Hoffman&#x27;s single-author essay makes one continuous case: physicalist theories explain zero specific conscious experiences; physics and evolutionary game theory each imply spacetime is not fundamental; so start from observers modelled as Markov matrices (tables of probabilities for moving from one experience to the next). It then sketches how clocks, rulers, mass and quantum wavefunctions might come out of the &quot;trace,&quot; the dynamics an observer sees when some states are hidden. An epilogue lists eight mathematical conjectures and says that proofs or disproofs of them are critical tests.</div>
+<div class="sp"></div>
+<h4 class="sec">Why This Matters for This Tradition</h4>
+<div class="ln">It gives the reasoning behind claims the wiki holds only as abstracts or chapter titles, especially PRS-64 (relativity) and PRS-67 (what would count as failure). It also lets two placeholder triplets be checked against the text.</div>
+<div class="sp"></div>
+<h4 class="sec">Checks on existing entries</h4>
+<div class="ln">- **PRS-41 (convergence argument):** supported in outline. Physics and evolution are both presented as showing spacetime is not fundamental, with trace logic as the constructive replacement. The essay does not argue that independent failure modes make the convergence evidential; that part is the earlier agent&#x27;s.</div>
+<div class="ln">- **PRS-42 (headset better than desktop icon):** **not supported.** The essay uses the headset, the desktop file icon and *Grand Theft Auto* side by side and draws no contrast between them. Suggest marking PRS-42 as agent commentary or retiring it.</div>
+<div class="ln">- **PRS-67 (are the conjectures listed?):** yes, eight. The body text says &quot;I propose six in the epilogue,&quot; but the epilogue has eight. The ninth mentioned in interviews is not here.</div>
+<div class="sp"></div>
+<h4 class="sec">Candidate PRS Triplets</h4>
+<div class="sp"></div>
+<div class="cand-h">PRS-CANDIDATE-01:</div>
+<div class="kv"><span class="k">Problem:</span> By what mechanism could time dilation and length contraction arise from observers rather than from spacetime (the derivation PRS-64 lacks)?</div>
+<div class="kv"><span class="k">Resource:</span> A step counter on each chain, plus a distance taken from Doyle and Steiner (2017): the square root of commute time, the expected number of steps to go from one state to another and back.</div>
+<div class="kv"><span class="k">Solution:</span> Clock time is proposed to be the square root of counter time, and length the square root of commute time. For n-cycles (chains that run through n states in fixed order) the two shrink by the same factor under a trace, which he says matches special relativity. n-cycles are therefore proposed as the analogue of light.</div>
+<div class="kv"><span class="k">Confidence:</span> Speculative. No Lorentz factor is derived as a function of velocity in the essay, and convergence to Minkowski space is Conjecture 1, not a result.</div>
+<div class="kv"><span class="k">Evidence:</span> pp. 11-13 and Conjecture 1, p. 21. Read with PROP-2026-12-29-002, which reports Hoffman saying in September 2026 that draft relativity proofs exist, unpublished.</div>
+<div class="sp"></div>
+<div class="cand-h">PRS-CANDIDATE-02:</div>
+<div class="kv"><span class="k">Problem:</span> What could correspond to mass, and to light&#x27;s masslessness, in a theory without spacetime?</div>
+<div class="kv"><span class="k">Resource:</span> Entropy rate, an information-theory measure of how unpredictable a chain&#x27;s next step is.</div>
+<div class="kv"><span class="k">Solution:</span> Entropy rate is proposed to project to mass. An n-cycle is fully predictable, so its entropy rate and projected mass are zero. It also has the shortest average commute time, offered as why nothing outruns light.</div>
+<div class="kv"><span class="k">Confidence:</span> Speculative (&quot;let&#x27;s propose&quot;). He also notes that any matrix with a 1 in every row has zero entropy rate, so zero mass is not unique to n-cycles.</div>
+<div class="kv"><span class="k">Evidence:</span> p. 13.</div>
+<div class="sp"></div>
+<div class="cand-h">PRS-CANDIDATE-03:</div>
+<div class="kv"><span class="k">Problem:</span> When can separate subjects of experience combine into one (the combination problem William James pressed)?</div>
+<div class="kv"><span class="k">Resource:</span> The join in the trace order: the least larger observer of which both are traces.</div>
+<div class="kv"><span class="k">Solution:</span> Two observers can combine exactly when their join exists, and the combination is that join. Joins do not exist in general, so some pairs cannot combine.</div>
+<div class="kv"><span class="k">Confidence:</span> Medium (follows from his definitions; that a join is a combined *subject* is an interpretation)</div>
+<div class="kv"><span class="k">Evidence:</span> p. 10: &quot;Two conscious observers can combine if their join in the trace logic exists.&quot; Overlaps PRS-36, which records non-existence of joins but not this use of it.</div>
+<div class="sp"></div>
+<div class="cand-h">PRS-CANDIDATE-04:</div>
+<div class="kv"><span class="k">Problem:</span> If quantum theory is only the long-run behaviour of a deeper dynamics, is that not a hidden-variables theory of the kind Bell&#x27;s theorem excludes?</div>
+<div class="kv"><span class="k">Resource:</span> Bell&#x27;s theorem read as ruling out only theories that are local and measurement independent.</div>
+<div class="kv"><span class="k">Solution:</span> Accept the label. Conscious observers are said to be nonlocal and measurement dependent, so the theorem does not exclude them.</div>
+<div class="kv"><span class="k">Confidence:</span> Medium (nonlocality is a recognised way out). He adds that Bell targets only deterministic variables; that is contestable, since later versions of the theorem also cover probabilistic local theories.</div>
+<div class="kv"><span class="k">Evidence:</span> p. 14.</div>
+<div class="sp"></div>
+<h4 class="sec">Reviewer cautions (mine, not the essay&#x27;s)</h4>
+<div class="ln">- I recomputed the traffic-light example (trace 44/56 and 54/46 percent, and the long-run shares). The numbers are right. In 20,000 random six-state chains, none had a shorter average commute time than the 6-cycle.</div>
+<div class="ln">- In an n-cycle every pair of states has the same commute time, n. All states are then equally far apart, which is not how points along a ruler behave. How this converges to flat spacetime is exactly what Conjecture 1 must show.</div>
+<div class="sp"></div>
+<h4 class="sec">Cross-Tradition Signals</h4>
+<div class="ln">- **Arkani-Hamed (FLAG, Question 19):** this was the question waiting for this text. The essay calls positive geometries &quot;static objects outside spacetime&quot; whose origin is still puzzling, and says only that there &quot;may be connections&quot; to Markov chains. It does not say whether restriction adds structure, so it does **not** settle FINDING-061.</div>
+<div class="ln">- **Kastrup (FLAG):** the closing pages posit a timeless &quot;Source&quot; that is not itself an experience, with separation &quot;an illusion of a trace.&quot; This is close to Kastrup&#x27;s one mind appearing as many. The difference to test: Kastrup explains separation by dissociation, Hoffman by hidden states.</div>
+<div class="ln">- **Carroll (FLAG):** the essay treats &quot;spacetime is not fundamental&quot; as entailing that neurons cause nothing. Carroll accepts emergent spacetime and denies that step. This is the cleanest statement of the disagreement so far.</div>
+<div class="ln">- **Levin:** the living/nonliving line is called an artefact of our headset. Compare Levin&#x27;s view of agency as a continuum, though he grounds it in experiment.</div>
+<div class="ln">- **Friston:** trace logic is again said to minimise surprise and is linked to active inference (PRS-31, PRS-65).</div>
+<div class="ln">- **Stump:** &quot;Your neighbor is yourself&quot; grounds love of neighbour in identity. Stump&#x27;s account of love needs two distinct persons. A sharp contrast, and my inference.</div></div></details>
+<details class="card"><summary><span class="pid">PROP-2026-12-29-005</span> <span class="trad t-hoffman">Donald Hoffman</span> <span class="chip wait">pending</span><span class="ctitle">A Science of Reality: Observers, Interfaces, and Traces (Trace Institute Whitepaper, version dated October 8, 2026)</span></summary><div class="meta">Donald Hoffman · paper · source date 2026-10-08 · folder <code>pending</code></div><div class="src"><a href="https://traceinstitute.org/papers/Trace-Whitepaper.pdf" target="_blank" rel="noopener">A Science of Reality: Observers, Interfaces, and Traces (Trace Institute Whitepaper, version dated October 8, 2026)</a></div><div class="prov gap">→ not visualized as a distinct triplet</div><div class="body"><div class="ln">&gt; **A revision of a source already ingested**, not a new work. The wiki holds the 2026-06-02 version (PROP-2026-07-21-001, PRS-28 to PRS-33). I read the October version in full. I could not retrieve the June PDF, so the comparison is against what our card and triplets quote from it, **not a line-by-line diff**. The paper is institutional; the PDF names no authors.</div>
+<div class="sp"></div>
+<h4 class="sec">Summary</h4>
+<div class="ln">The Institute&#x27;s program document now carries the date October 8, 2026 and sits at a new address. The core is unchanged: the trace kernel formula, recursive trace logic with its policy levels, and eight physics conjectures. What has changed is how it says it will treat contemplative traditions.</div>
+<div class="sp"></div>
+<h4 class="sec">Why This Matters for This Tradition</h4>
+<div class="ln">PRS-32 rests on a sentence that no longer appears. The wiki called that sentence &quot;directly transferable to C2A2&#x27;s own inter-tradition method,&quot; so the change matters here as well as there.</div>
+<div class="sp"></div>
+<h4 class="sec">Candidate PRS Triplets</h4>
+<div class="sp"></div>
+<div class="cand-h">PRS-CANDIDATE-01:</div>
+<div class="kv"><span class="k">Problem:</span> What standing should testimony from contemplative traditions have in a mathematical science of consciousness?</div>
+<div class="kv"><span class="k">Resource:</span> Revised section 5.3, which cites &quot;a large and credible body of knowledge from spiritual and contemplative practice that we view as important input.&quot;</div>
+<div class="kv"><span class="k">Solution:</span> Contemplative knowledge is now an input, and trace logic is expected to resolve &quot;long-standing disagreements and overlaps between these spiritual systems.&quot; The June version, as quoted in PRS-32, said: &quot;We do not import contemplative claims as data; we use the mathematics to clarify which questions are well-posed.&quot; That sentence is absent from the October text.</div>
+<div class="kv"><span class="k">Confidence:</span> High (both wordings) / Medium (that it is a change of policy and not only of phrasing; no reason is given, and &quot;input&quot; need not mean &quot;data&quot;)</div>
+<div class="kv"><span class="k">Evidence:</span> Section 5.3, p. 10, against PRS-32 and PROP-2026-07-21-001.</div>
+<div class="sp"></div>
+<h4 class="sec">Checks on existing entries</h4>
+<div class="ln">- **PRS-28 (eight conjectures):** still eight, same domains. Hoffman has spoken of nine in interviews; this version does not explain the ninth. Conjecture 1 is qualified &quot;under certain conditions.&quot;</div>
+<div class="ln">- **PRS-32:** suggest annotating it as &quot;June 2026 version; sentence absent from the October 2026 version.&quot; Do not delete it: it records what was once committed to.</div>
+<div class="ln">- **PRS-30, 31, 33, 34, 36, 37:** the corresponding passages are still present.</div>
+<div class="ln">- **Citation:** future references should give the version date, since the Institute revises this document.</div>
+<div class="sp"></div>
+<h4 class="sec">Cross-Tradition Signals</h4>
+<div class="ln">- **C2A2 method (FLAG for the master and Loughran agents):** if the June rule was adopted as a model for this project, it should now stand on its own argument, not on the Institute&#x27;s authority.</div>
+<div class="ln">- **Kastrup:** taking contemplative testimony as evidence moves the Institute nearer to Kastrup&#x27;s practice.</div>
+<div class="ln">- **Stump:** the free-will passage still names Christian voluntarist traditions alongside Madhyamaka Buddhism. Aquinas is not usually classed as a voluntarist, so Stump would likely want a third option. My inference.</div>
+<div class="ln">- **Arkani-Hamed:** Conjecture 7 (ABHY associahedra inside the Markov polytope) and the proposed link to surfaceology both remain.</div>
+<div class="ln">- **Friston:** active inference is still the named comparison, with the claim to need no material substrate.</div></div></details></details></div>
 <div class="view" id="v-resp"><details class="card resp" open><summary><span class="pid">[C2A2-review-decision] 2026-04-07</span> <span class="emeta">2026-04-07T15:04:05Z · [email removed]</span></summary><div class="meta">thread <code>19d6878ba6095bf6</code> · labels IMPORTANT, SENT, INBOX</div><pre class="email">DECISIONS:
 PROP-2026-04-07-004: APPROVE
 PROP-2026-04-07-001: APPROVE

@@ -27966,3 +27966,105 @@ PRESUMPTION-1288:
     Current status: UNTESTED
 
 *2026-12-25 14b (cloud pass): PRESUMPTION-1285 to -1288 (4). Checked against 14a 2190-2194 and by keyword against the register. Max PRESUMPTION-1288.*
+
+PRESUMPTION-1289:
+  Date surfaced: 2026-12-28
+  Statement: [inferred] An AI working inside one tradition's project is presumed able to state the rival tradition at full strength, and then to report how the two compare. Who, on the rival's side, would recognise the statement as theirs?
+  Evidence it was operative: One session drafted the physicalists, chose their shared commitments and tested them against another thinker the same afternoon. No physicalist reader was mentioned. Counter-evidence: the draft keeps members' disagreements under their own names and lists its unread sources.
+  Why it was unstated: oversight
+  Type: methodological
+  Related decisions: ASSUMPTION-2197; ASSUMPTION-2199; DECISION-096; extends the existing entry on thinker certification
+  Testability: testable via literature
+  Risk if wrong: High: a rival that is weaker than the real one makes every later comparison favour the home tradition.
+  Confidence: high
+  Status: UNTESTED
+  Provenance:
+    Origin: 14b
+    Chain: [14b]
+    Original item: PRESUMPTION-1289
+    Item type: PRESUMPTION (unstated — surfaced by inference)
+    Transform at each step:
+      14b: Inferred from claude.ai session "Formal PRS visualization links" (chat/9d048f76), messages of 2026-12-28, read 2026-12-28 ~23:40 EST in Claude in Chrome (PRIMARY transcript; collapsed tool steps not read)
+    Current status: UNTESTED
+
+PRESUMPTION-1290:
+  Date surfaced: 2026-12-28
+  Statement: [inferred] A clash proved between two formal models is presumed to be a clash between the thinkers themselves. Does the proof reach that far, or only as far as the assumptions that line the two views up?
+  Evidence it was operative: The closing message presents a result as settled and then says it uses four stated alignment assumptions. Showing that assumptions are needed for a proof does not show that they are true of the authors.
+  Why it was unstated: culturally embedded
+  Type: epistemic
+  Related decisions: ASSUMPTION-2198; DECISION-095
+  Testability: testable empirically (in-house)
+  Risk if wrong: High: a modelling choice could be published as a finding about living authors.
+  Confidence: high
+  Status: UNTESTED
+  Provenance:
+    Origin: 14b
+    Chain: [14b]
+    Original item: PRESUMPTION-1290
+    Item type: PRESUMPTION (unstated — surfaced by inference)
+    Transform at each step:
+      14b: Inferred from claude.ai session "Formal PRS visualization links" (chat/9d048f76), messages of 2026-12-28, read 2026-12-28 ~23:40 EST in Claude in Chrome (PRIMARY transcript; collapsed tool steps not read)
+    Current status: UNTESTED
+
+PRESUMPTION-1291:
+  Date surfaced: 2026-12-28
+  Statement: [inferred] Answers given on a page that shows Claude's own leans beside the questions are presumed to be independent rulings. Would the same answers come without the leans?
+  Evidence it was operative: The session says one block of items is shown "now with my leans". Those answers then became axioms. Counter-evidence: at least one answer went against the evidence Claude held, so the leans did not decide everything. How far answers matched leans was not checked.
+  Why it was unstated: too foundational to notice
+  Type: methodological
+  Related decisions: DECISION-095; ASSUMPTION-2199
+  Testability: testable via literature
+  Risk if wrong: High: Claude's views could enter the formal library as Tom's.
+  Confidence: medium
+  Status: UNTESTED
+  Provenance:
+    Origin: 14b
+    Chain: [14b]
+    Original item: PRESUMPTION-1291
+    Item type: PRESUMPTION (unstated — surfaced by inference)
+    Transform at each step:
+      14b: Inferred from claude.ai session "Formal PRS visualization links" (chat/9d048f76), messages of 2026-12-28, read 2026-12-28 ~23:40 EST in Claude in Chrome (PRIMARY transcript; collapsed tool steps not read)
+    Current status: UNTESTED
+
+PRESUMPTION-1292:
+  Date surfaced: 2026-12-28
+  Statement: [inferred] A handoff written by Claude is presumed to be a good enough record of what was agreed in another conversation. When positions pass from speech to transcript to summary to a second session, what guards the wording?
+  Evidence it was operative: The formal session could not open the Duet conversation and worked from the handoff. The handoff itself warns that voice turns may be misheard, and lists two places where Claude had overstated what was agreed. Counter-evidence: the transcript is attached, and the answers that were built came from the rulings page.
+  Why it was unstated: oversight
+  Type: structural
+  Related decisions: ASSUMPTION-2187; DECISION-095; cf. REVISE-560
+  Testability: testable empirically (in-house)
+  Risk if wrong: Medium: an overstated agreement could be cited later as a ruling.
+  Confidence: high
+  Status: UNTESTED
+  Provenance:
+    Origin: 14b
+    Chain: [14b]
+    Original item: PRESUMPTION-1292
+    Item type: PRESUMPTION (unstated — surfaced by inference)
+    Transform at each step:
+      14b: Inferred from private handoff file attached to claude.ai session "Formal PRS visualization links" (chat/9d048f76), 2026-12-28: its summary sections 1-5 only, read 2026-12-28 ~23:40 EST in Claude in Chrome. The handoff summarises a Claude Duet conversation; its appended transcript was not read (SECOND-HAND)
+    Current status: UNTESTED
+
+PRESUMPTION-1293:
+  Date surfaced: 2026-12-28
+  Statement: [inferred] Being fruitful for research is presumed enough to keep a hypothesis open, without saying what would close it. What result would retire the claim of agency at the molecular level?
+  Evidence it was operative: The walk settled on "an open, research-productive hypothesis" and said its rival "has to be the more fruitful program". No failure condition was stated for the hypothesis as a whole; the blocked-route test covers one healing case only.
+  Why it was unstated: culturally embedded
+  Type: epistemic
+  Related decisions: ASSUMPTION-2200; cf. MacIntyre and Levin triplets
+  Testability: testable via literature
+  Risk if wrong: Medium: the hypothesis could be carried forward indefinitely as support for other claims.
+  Confidence: medium
+  Status: UNTESTED
+  Provenance:
+    Origin: 14b
+    Chain: [14b]
+    Original item: PRESUMPTION-1293
+    Item type: PRESUMPTION (unstated — surfaced by inference)
+    Transform at each step:
+      14b: Inferred from claude.ai session "Narby's The Cosmic Serpent and molecular biology" (chat/e6d849a2), messages of 2026-12-28, read 2026-12-28 ~23:40 EST in Claude in Chrome (PRIMARY transcript; collapsed tool steps not read)
+    Current status: UNTESTED
+
+*2026-12-28 14b (cloud pass): PRESUMPTION-1289 to -1293 (5). Checked against 14a 2195-2201 and by keyword against the register. Max PRESUMPTION-1293.*

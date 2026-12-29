@@ -4358,6 +4358,7 @@ OPEN-320:
   Question: Should the column sorting be pushed to the Formal page? It is built and tested on 67 columns, not at phone width or inside the Explorer.
   Needs: Tom
   Status: OPEN
+  Note 2026-12-28 (14a): the session "Formal PRS visualization links" reports that the draft linked on 12-23 predates the Cylinder view, so publishing it as it stands would delete that view. It must be merged into the current page before review.
   Provenance:
     Origin: 14a
     Chain: [14a]
@@ -4393,4 +4394,46 @@ OPEN-322:
     Item type: OPEN QUESTION
     Transform at each step:
       14b: Raised from claude.ai Code session "C2A2 Formal ROOT and ledger resume" (code/session_017aNtf6), backup messages of 2026-12-25, read 2026-12-25 ~23:33 EST in Claude in Chrome (PRIMARY transcript; collapsed tool steps not read)
+    Current status: OPEN
+
+OPEN-323:
+  Raised: 2026-12-28 by 14a
+  Question: Three answers are needed on the private rulings page: whether number 44 is your own standard or a reading of Carroll; which of two claims number 54 meant; and which of the six listed open problems to strike or add. Please answer there, not in this public file.
+  Needs: Tom
+  Status: OPEN
+  Provenance:
+    Origin: 14a
+    Chain: [14a]
+    Original item: OPEN-323
+    Item type: OPEN QUESTION
+    Transform at each step:
+      14a: Raised from claude.ai session "Formal PRS visualization links" (chat/9d048f76), messages of 2026-12-28, read 2026-12-28 ~23:40 EST in Claude in Chrome (PRIMARY transcript; collapsed tool steps not read)
+    Current status: OPEN
+
+OPEN-324:
+  Raised: 2026-12-28 by 14a
+  Question: How is the proposed comparison between bodies of work to be measured? The private handoff of 12-28 leaves its questions 2 to 8 open (section 5). Questions 1 and 9 were taken up in the same session. The text is not copied here because the file is marked private.
+  Needs: Tom
+  Status: OPEN
+  Provenance:
+    Origin: 14a
+    Chain: [14a]
+    Original item: OPEN-324
+    Item type: OPEN QUESTION
+    Transform at each step:
+      14a: Raised from private handoff file attached to claude.ai session "Formal PRS visualization links" (chat/9d048f76), 2026-12-28: its summary sections 1-5 only, read 2026-12-28 ~23:40 EST in Claude in Chrome. The handoff summarises a Claude Duet conversation; its appended transcript was not read (SECOND-HAND)
+    Current status: OPEN
+
+OPEN-325:
+  Raised: 2026-12-28 by 14a
+  Question: May this pass record your unpublished positions and rulings in paraphrase in these public registers, or should they go to a private register? Tonight they were left out, so 14a covers only what Claude stated. Related: OPEN-319.
+  Needs: Tom
+  Status: OPEN
+  Provenance:
+    Origin: 14a
+    Chain: [14a]
+    Original item: OPEN-325
+    Item type: OPEN QUESTION
+    Transform at each step:
+      14a: Raised from this run's own handling of the private handoff (changelog/2026-12-28_changes.md)
     Current status: OPEN

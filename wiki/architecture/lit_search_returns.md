@@ -54392,3 +54392,299 @@ SYSTEMIC-RISK-FLAG (2026-12-26, 15b):
   Risk level: High
   Recommendation: Use three states for the backup, "proven", "failed" and "not yet shown", and let only a confirmed snapshot (later, a tested restore) count as proven. Same repair as REVISE-556.
 EVIDENCE-QUALITY NOTE (2026-12-26): all searches PRELIMINARY. Mostly documentation and practitioner guidance; one review article (fetched in part); one vendor survey, flagged. The backup tool is inferred to be restic. The session, scripts, logs and Google settings were not opened; facts about them come from the 14a/14b records. FOR files were on disk before the 15b searches began, but the same orchestrator did both. No NOVELTY flag.
+
+RETURN-TO-14a:
+  Date: 2026-12-29
+  Original item: ASSUMPTION-2195
+  Search direction: FOR (supportive)
+  Result: PARTIALLY-SUPPORTED
+  Strength: Moderate
+  Key source: EC Joint Research Centre, composite-indicator guide, step 7 "Aggregating indicators"
+  Summary: Work on composite scores backs the distinction: a requirement that nothing may offset does not belong among terms that offset one another. Classical logic explains why consistency is such a requirement for an axiom set used in a prover.
+  Full results: wiki/architecture/lit_search_results/for/ASSUMPTION-2195_for.md
+  PROVENANCE: Origin: 14a | Chain: [14a -> 15a] | Original item: ASSUMPTION-2195 | Item type: ASSUMPTION (stated) | Transform: Searched for supporting literature | Current status: PARTIALLY-SUPPORTED
+
+RETURN-TO-14a:
+  Date: 2026-12-29
+  Original item: ASSUMPTION-2195
+  Search direction: AGAINST (disconfirmatory)
+  Result: PARTIALLY-CHALLENGED
+  Strength: Weak-to-Moderate
+  Key source: Thimm 2017, "On the Expressivity of Inconsistency Measures", IJCAI
+  Specific risk: A body of thought with one small, well-located clash would be shut out in the same way as one that contradicts itself throughout. Drafters would then be rewarded for leaving clashes out.
+  Summary: "Holds together or does not" is right about whether a contradiction exists and incomplete about how much it matters. A bare gate throws away the size and place of the clash.
+  Full results: wiki/architecture/lit_search_results/against/ASSUMPTION-2195_against.md
+  PROVENANCE: Origin: 14a | Chain: [14a -> 15b] | Original item: ASSUMPTION-2195 | Item type: ASSUMPTION (stated) | Transform: Searched for challenging literature | Current status: PARTIALLY-CHALLENGED
+
+RETURN-TO-14a:
+  Date: 2026-12-29
+  Original item: ASSUMPTION-2196
+  Search direction: FOR (supportive)
+  Result: SUPPORTED
+  Strength: Moderate
+  Key source: CWTS Leiden, "Responsible use" of university rankings, principle 1
+  Summary: The half about rivals is well supported by the closest practical case, university rankings: one number across bodies with different aims is read as a verdict, and the choice of ingredients decides it.
+  Full results: wiki/architecture/lit_search_results/for/ASSUMPTION-2196_for.md
+  PROVENANCE: Origin: 14a | Chain: [14a -> 15a] | Original item: ASSUMPTION-2196 | Item type: ASSUMPTION (stated) | Transform: Searched for supporting literature | Current status: SUPPORTED
+
+RETURN-TO-14a:
+  Date: 2026-12-29
+  Original item: ASSUMPTION-2196
+  Search direction: AGAINST (disconfirmatory)
+  Result: PARTIALLY-CHALLENGED
+  Strength: Moderate
+  Key source: Chang 1997, "Introduction" to Incommensurability, Incomparability, and Practical Reason
+  Specific risk: The number is trusted over time because it is kept away from rivals, while it drifts through changed vocabulary, added axioms or drafting to the score.
+  Summary: Both halves are too simple. Between rivals the trouble lies in an unnamed respect and not in comparison as such; within one tradition a single number has troubles of its own.
+  Full results: wiki/architecture/lit_search_results/against/ASSUMPTION-2196_against.md
+  PROVENANCE: Origin: 14a | Chain: [14a -> 15b] | Original item: ASSUMPTION-2196 | Item type: ASSUMPTION (stated) | Transform: Searched for challenging literature | Current status: PARTIALLY-CHALLENGED
+
+RETURN-TO-14a:
+  Date: 2026-12-29
+  Original item: ASSUMPTION-2197
+  Search direction: FOR (supportive)
+  Result: PARTIALLY-SUPPORTED
+  Strength: Moderate
+  Key source: Schulz-Hardt et al. 2006, J. Personality and Social Psychology 91
+  Summary: By analogy, selecting for what fits together hides what does not, and rival views do more work when their own holders state them.
+  Full results: wiki/architecture/lit_search_results/for/ASSUMPTION-2197_for.md
+  PROVENANCE: Origin: 14a | Chain: [14a -> 15a] | Original item: ASSUMPTION-2197 | Item type: ASSUMPTION (stated) | Transform: Searched for supporting literature | Current status: PARTIALLY-SUPPORTED
+
+RETURN-TO-14a:
+  Date: 2026-12-29
+  Original item: ASSUMPTION-2197
+  Search direction: AGAINST (disconfirmatory)
+  Result: PARTIALLY-CHALLENGED
+  Strength: Moderate
+  Key source: "Dangers of steelmanning / Principle of Charity", LessWrong, 2014
+  Specific risk: The new physicalist theory could be strong, consistent and unrecognisable to physicalists.
+  Summary: The diagnosis was not challenged. The remedy was: a strongest version written by an outsider can drift from the view that its holders hold, and may itself be made more agreeable.
+  Full results: wiki/architecture/lit_search_results/against/ASSUMPTION-2197_against.md
+  PROVENANCE: Origin: 14a | Chain: [14a -> 15b] | Original item: ASSUMPTION-2197 | Item type: ASSUMPTION (stated) | Transform: Searched for challenging literature | Current status: PARTIALLY-CHALLENGED
+
+RETURN-TO-14a:
+  Date: 2026-12-29
+  Original item: ASSUMPTION-2200
+  Search direction: FOR (supportive)
+  Result: SUPPORTED
+  Strength: Moderate
+  Key source: Lee and McShea 2020 (year from recall), "Operationalizing Goal Directedness", Philosophy, Theory, and Practice in Biology 12
+  Summary: Disturbing the system and looking for another way to the same end is the standard behavioural sign of goal-directedness in this literature, and it is an experimental test.
+  Full results: wiki/architecture/lit_search_results/for/ASSUMPTION-2200_for.md
+  PROVENANCE: Origin: 14a | Chain: [14a -> 15a] | Original item: ASSUMPTION-2200 | Item type: ASSUMPTION (stated) | Transform: Searched for supporting literature | Current status: SUPPORTED
+
+RETURN-TO-14a:
+  Date: 2026-12-29
+  Original item: ASSUMPTION-2200
+  Search direction: AGAINST (disconfirmatory)
+  Result: CHALLENGED
+  Strength: Strong
+  Key source: DiFrisco and Gawne 2025, "Biological agency
+  Specific risk: A blocked-route result would be read as evidence of agency when a backup pathway explains it.
+  Summary: Reaching the same end by another route is what ordinary biological degeneracy and even simple equilibrium systems do. The test as stated cannot separate proclivity from mechanism.
+  Full results: wiki/architecture/lit_search_results/against/ASSUMPTION-2200_against.md
+  PROVENANCE: Origin: 14a | Chain: [14a -> 15b] | Original item: ASSUMPTION-2200 | Item type: ASSUMPTION (stated) | Transform: Searched for challenging literature | Current status: CHALLENGED
+
+RETURN-TO-14a:
+  Date: 2026-12-29
+  Original item: ASSUMPTION-2201
+  Search direction: FOR (supportive)
+  Result: SUPPORTED
+  Strength: Moderate
+  Key source: Fox et al. 2012, "Meditation Experience Predicts Introspective Accuracy", PLoS ONE
+  Summary: Some evidence says that practice improves reports about one's own body where an outside measure exists. The mixed 2020 result fits the caution in the second half of the claim.
+  Full results: wiki/architecture/lit_search_results/for/ASSUMPTION-2201_for.md
+  PROVENANCE: Origin: 14a | Chain: [14a -> 15a] | Original item: ASSUMPTION-2201 | Item type: ASSUMPTION (stated) | Transform: Searched for supporting literature | Current status: SUPPORTED
+
+RETURN-TO-14a:
+  Date: 2026-12-29
+  Original item: ASSUMPTION-2201
+  Search direction: AGAINST (disconfirmatory)
+  Result: PARTIALLY-CHALLENGED
+  Strength: Weak-to-Moderate
+  Key source: Schwitzgebel 2004, "Introspective Training Apprehensively Defended", J. Consciousness Studies 11
+  Specific risk: Agreement among practitioners of one lineage could be counted as many witnesses.
+  Summary: The second half of the claim is confirmed and not challenged. The first half, that trained reports deserve more weight, holds only where training was corrected against something outside the report.
+  Full results: wiki/architecture/lit_search_results/against/ASSUMPTION-2201_against.md
+  PROVENANCE: Origin: 14a | Chain: [14a -> 15b] | Original item: ASSUMPTION-2201 | Item type: ASSUMPTION (stated) | Transform: Searched for challenging literature | Current status: PARTIALLY-CHALLENGED
+
+RETURN-TO-14b:
+  Date: 2026-12-29
+  Original item: PRESUMPTION-1289
+  Search direction: FOR (supportive)
+  Result: PARTIALLY-SUPPORTED
+  Strength: Weak-to-Moderate
+  Key source: Schwitzgebel, Schwitzgebel and Strasser 2023, "Creating a Large Language Model of a Philosopher", Mind and Language
+  Summary: A model can write in a named philosopher's manner well enough to mislead experts about half the time, and a recognised test exists for whether a rival's case is stated as its holders would.
+  Full results: wiki/architecture/lit_search_results/for/PRESUMPTION-1289_for.md
+  PROVENANCE: Origin: 14b | Chain: [14b -> 15a] | Original item: PRESUMPTION-1289 | Item type: PRESUMPTION (unstated - surfaced by inference) | Transform: Searched for supporting literature | Current status: PARTIALLY-SUPPORTED
+
+RETURN-TO-14b:
+  Date: 2026-12-29
+  Original item: PRESUMPTION-1289
+  Search direction: AGAINST (disconfirmatory)
+  Result: CHALLENGED
+  Strength: Moderate
+  Key source: Wang, Morgenstern and Dickerson 2025, Nature Machine Intelligence 7
+  Specific risk: Every comparison made with the draft would lean toward the home traditions without anyone seeing it.
+  Summary: When models speak for a group they drift toward the outsider's picture and flatten internal disagreement. Nothing found shows a model stating a school of philosophy to its members' satisfaction.
+  Full results: wiki/architecture/lit_search_results/against/PRESUMPTION-1289_against.md
+  PROVENANCE: Origin: 14b | Chain: [14b -> 15b] | Original item: PRESUMPTION-1289 | Item type: PRESUMPTION (unstated - surfaced by inference) | Transform: Searched for challenging literature | Current status: CHALLENGED
+
+RETURN-TO-14b:
+  Date: 2026-12-29
+  Original item: PRESUMPTION-1291
+  Search direction: FOR (supportive)
+  Result: PARTIALLY-SUPPORTED
+  Strength: Weak
+  Key source: Fogliato et al. 2022, FAccT, arXiv
+  Summary: In one small expert study the order of showing made only a small difference, least where the finding mattered most. That is some reason to think that answers can survive a visible lean.
+  Full results: wiki/architecture/lit_search_results/for/PRESUMPTION-1291_for.md
+  PROVENANCE: Origin: 14b | Chain: [14b -> 15a] | Original item: PRESUMPTION-1291 | Item type: PRESUMPTION (unstated - surfaced by inference) | Transform: Searched for supporting literature | Current status: PARTIALLY-SUPPORTED
+
+RETURN-TO-14b:
+  Date: 2026-12-29
+  Original item: PRESUMPTION-1291
+  Search direction: AGAINST (disconfirmatory)
+  Result: CHALLENGED
+  Strength: Strong
+  Key source: Herdagdelen, Joren and Tamkin, "How AI agents shape experts' judgment calls", Anthropic, 27 October 2026
+  Specific risk: Claude's leans could enter the formal library as Tom's rulings, and Tom could not tell from the inside.
+  Summary: The closest study is very close: open judgement calls, expert users, the same family of model, and a lean stated beside the question. Experts mostly went with the lean and felt that the choice was theirs.
+  Full results: wiki/architecture/lit_search_results/against/PRESUMPTION-1291_against.md
+  PROVENANCE: Origin: 14b | Chain: [14b -> 15b] | Original item: PRESUMPTION-1291 | Item type: PRESUMPTION (unstated - surfaced by inference) | Transform: Searched for challenging literature | Current status: CHALLENGED
+
+RETURN-TO-14b:
+  Date: 2026-12-29
+  Original item: PRESUMPTION-1293
+  Search direction: FOR (supportive)
+  Result: PARTIALLY-SUPPORTED
+  Strength: Moderate
+  Key source: Duerr and Fischer 2025, "Rationally warranted promise", Synthese
+  Summary: Philosophy of science does allow a fruitful hypothesis to stay open without being accepted, and warns against early closure.
+  Full results: wiki/architecture/lit_search_results/for/PRESUMPTION-1293_for.md
+  PROVENANCE: Origin: 14b | Chain: [14b -> 15a] | Original item: PRESUMPTION-1293 | Item type: PRESUMPTION (unstated - surfaced by inference) | Transform: Searched for supporting literature | Current status: PARTIALLY-SUPPORTED
+
+RETURN-TO-14b:
+  Date: 2026-12-29
+  Original item: PRESUMPTION-1293
+  Search direction: AGAINST (disconfirmatory)
+  Result: CHALLENGED
+  Strength: Moderate
+  Key source: DiFrisco and Gawne 2025, J. Evolutionary Biology 38
+  Specific risk: The hypothesis could be carried from conversation to conversation and begin to serve as support for other claims.
+  Summary: Fruitfulness earns the right to keep working and no more. The critics' main complaint is the very gap noted here, that nobody says what would count against the claim.
+  Full results: wiki/architecture/lit_search_results/against/PRESUMPTION-1293_against.md
+  PROVENANCE: Origin: 14b | Chain: [14b -> 15b] | Original item: PRESUMPTION-1293 | Item type: PRESUMPTION (unstated - surfaced by inference) | Transform: Searched for challenging literature | Current status: CHALLENGED
+
+DISPOSITION-1178: [DISPOSITIONED-15c: 2026-12-29]
+  Date: 2026-12-29
+  Item: ASSUMPTION-2195
+  Item type: ASSUMPTION (stated)
+  15a result: PARTIALLY-SUPPORTED  15a strength: Moderate
+  15b result: PARTIALLY-CHALLENGED  15b strength: Weak-to-Moderate
+  Net assessment: A gate is the right shape for a requirement that nothing may offset. Used alone it hides how large the omitted clashes are, and the rule for counting them has no source.
+  Disposition: MONITOR (MONITOR-736, Low)
+  Reasoning: Partial support with a mild challenge -> MONITOR. The measure itself is still open (OPEN-324), so there is nothing yet to ground.
+  Consistency check: PREMISE-214 (a count carries the gaps of its definition) agrees. PREMISE-080 concerns batteries of indicators and does not conflict. (Keyword check, not a full reading of the register.)
+  PROVENANCE: Origin: 14a | Chain: [14a -> 15a, 15b -> 15c] | Original item: ASSUMPTION-2195 | Item type: ASSUMPTION (stated) | Transform at this step: Net evaluation and disposition | Current status: MONITORING
+  Results: wiki/architecture/lit_search_results/for/ASSUMPTION-2195_for.md ; wiki/architecture/lit_search_results/against/ASSUMPTION-2195_against.md
+
+DISPOSITION-1179: [DISPOSITIONED-15c: 2026-12-29]
+  Date: 2026-12-29
+  Item: ASSUMPTION-2196
+  Item type: ASSUMPTION (stated)
+  15a result: SUPPORTED  15a strength: Moderate
+  15b result: PARTIALLY-CHALLENGED  15b strength: Moderate
+  Net assessment: The warning about rivals is well supported by the experience of university rankings. The approval for use over time rests on nothing found, and Chang moves the fault from comparing to not naming the respect.
+  Disposition: MONITOR (MONITOR-737, Medium)
+  Reasoning: Moderate support with a moderate challenge -> MONITOR. Only half of the claim was supported.
+  Consistency check: PREMISE-114 (instruments without a shared outside reference cannot name a winner) agrees with the half about rivals. No contradiction found. (Keyword check, not a full reading of the register.)
+  PROVENANCE: Origin: 14a | Chain: [14a -> 15a, 15b -> 15c] | Original item: ASSUMPTION-2196 | Item type: ASSUMPTION (stated) | Transform at this step: Net evaluation and disposition | Current status: MONITORING
+  Results: wiki/architecture/lit_search_results/for/ASSUMPTION-2196_for.md ; wiki/architecture/lit_search_results/against/ASSUMPTION-2196_against.md
+
+DISPOSITION-1180: [DISPOSITIONED-15c: 2026-12-29]
+  Date: 2026-12-29
+  Item: ASSUMPTION-2197
+  Item type: ASSUMPTION (stated)
+  15a result: PARTIALLY-SUPPORTED  15a strength: Moderate
+  15b result: PARTIALLY-CHALLENGED  15b strength: Moderate
+  Net assessment: The diagnosis is supported by analogy and was not challenged. The remedy is only half a remedy, since an outsider's strongest version may not be the holders' view.
+  Disposition: MONITOR (MONITOR-738, Medium)
+  Reasoning: Partial support with a moderate challenge -> MONITOR. The diagnosis can be checked in-house, and the remedy is already under way (DECISION-096).
+  Consistency check: PREMISE-058 and -197 (agreement counts for less when the sources are not independent) agree. No contradiction found. (Keyword check, not a full reading of the register.)
+  PROVENANCE: Origin: 14a | Chain: [14a -> 15a, 15b -> 15c] | Original item: ASSUMPTION-2197 | Item type: ASSUMPTION (stated) | Transform at this step: Net evaluation and disposition | Current status: MONITORING
+  Results: wiki/architecture/lit_search_results/for/ASSUMPTION-2197_for.md ; wiki/architecture/lit_search_results/against/ASSUMPTION-2197_against.md
+
+DISPOSITION-1181: [DISPOSITIONED-15c: 2026-12-29]
+  Date: 2026-12-29
+  Item: ASSUMPTION-2200
+  Item type: ASSUMPTION (stated)
+  15a result: SUPPORTED  15a strength: Moderate
+  15b result: CHALLENGED  15b strength: Strong
+  Net assessment: The test shows goal-directedness in a thin sense shared by thermostats, marbles and backup pathways. It does not separate a proclivity from a mechanism, which is the job it was given.
+  Disposition: REVISE (REVISE-563, Medium)
+  Reasoning: Moderate support with a strong challenge -> lean REVISE. Medium, because the session had already improved the wording the same day and nothing has been built on it.
+  Consistency check: PREMISE-210 (a probe checked only against controls that share its blind spot is not validated) agrees. No conflict with REVISE. (Keyword check, not a full reading of the register.)
+  PROVENANCE: Origin: 14a | Chain: [14a -> 15a, 15b -> 15c] | Original item: ASSUMPTION-2200 | Item type: ASSUMPTION (stated) | Transform at this step: Net evaluation and disposition | Current status: REVISION-FLAGGED
+  Results: wiki/architecture/lit_search_results/for/ASSUMPTION-2200_for.md ; wiki/architecture/lit_search_results/against/ASSUMPTION-2200_against.md
+
+DISPOSITION-1182: [DISPOSITIONED-15c: 2026-12-29]
+  Date: 2026-12-29
+  Item: ASSUMPTION-2201
+  Item type: ASSUMPTION (stated)
+  15a result: SUPPORTED  15a strength: Moderate
+  15b result: PARTIALLY-CHALLENGED  15b strength: Weak-to-Moderate
+  Net assessment: The caution in the second half is confirmed. The extra weight for trained reports holds where training was corrected from outside, which has not been shown for visions.
+  Disposition: MONITOR (MONITOR-739, Low)
+  Reasoning: Moderate support with a mild challenge that mostly backs the claim's own caution. MONITOR and not INCORPORATE: the support comes from one small study of body sensation, and PREMISE-058 already covers shared training.
+  Consistency check: PREMISE-058 (agreement within one formation is discounted) agrees and overlaps. Proposed, not applied: add trained perception as an example there. (Keyword check, not a full reading of the register.)
+  PROVENANCE: Origin: 14a | Chain: [14a -> 15a, 15b -> 15c] | Original item: ASSUMPTION-2201 | Item type: ASSUMPTION (stated) | Transform at this step: Net evaluation and disposition | Current status: MONITORING
+  Results: wiki/architecture/lit_search_results/for/ASSUMPTION-2201_for.md ; wiki/architecture/lit_search_results/against/ASSUMPTION-2201_against.md
+
+DISPOSITION-1183: [DISPOSITIONED-15c: 2026-12-29]
+  Date: 2026-12-29
+  Item: PRESUMPTION-1289
+  Item type: PRESUMPTION (unstated - surfaced by inference)
+  15a result: PARTIALLY-SUPPORTED  15a strength: Weak-to-Moderate
+  15b result: CHALLENGED  15b strength: Moderate
+  Net assessment: A model can imitate a philosopher well, but models speaking for a group drift toward the outsider's picture. No one on the rival's side has read this statement, as far as the register shows.
+  Disposition: REVISE (REVISE-564, High)
+  Reasoning: PRESUMPTION with weak support and a moderate challenge -> lean REVISE. High, because the register rates the risk High and comparisons have already begun. The evidence is on identity groups and politics, not schools of philosophy.
+  Consistency check: PREMISE-096 (no self-produced artifact certifies itself) and -111 agree. No conflict with REVISE. (Keyword check, not a full reading of the register.)
+  PROVENANCE: Origin: 14b | Chain: [14b -> 15a, 15b -> 15c] | Original item: PRESUMPTION-1289 | Item type: PRESUMPTION (unstated - surfaced by inference) | Transform at this step: Net evaluation and disposition | Current status: REVISION-FLAGGED
+  Results: wiki/architecture/lit_search_results/for/PRESUMPTION-1289_for.md ; wiki/architecture/lit_search_results/against/PRESUMPTION-1289_against.md
+
+DISPOSITION-1184: [DISPOSITIONED-15c: 2026-12-29]
+  Date: 2026-12-29
+  Item: PRESUMPTION-1291
+  Item type: PRESUMPTION (unstated - surfaced by inference)
+  15a result: PARTIALLY-SUPPORTED  15a strength: Weak
+  15b result: CHALLENGED  15b strength: Strong
+  Net assessment: The closest available trial found that experts mostly followed a randomly assigned lean and felt that the choice was theirs. The study that shows a small effect had images to check against; rulings do not.
+  Disposition: REVISE (REVISE-565, High)
+  Reasoning: PRESUMPTION with a strong challenge -> REVISE, High. The repair is cheap and more items are waiting to be ruled on. How far Tom's answers matched the leans is not known, so nothing here says that any ruling is wrong.
+  Consistency check: PREMISE-062 (reasons logged before views are revealed) and -234 (a checker who sees the first verdict adds less) agree. No conflict with REVISE. (Keyword check, not a full reading of the register.)
+  PROVENANCE: Origin: 14b | Chain: [14b -> 15a, 15b -> 15c] | Original item: PRESUMPTION-1291 | Item type: PRESUMPTION (unstated - surfaced by inference) | Transform at this step: Net evaluation and disposition | Current status: REVISION-FLAGGED
+  Results: wiki/architecture/lit_search_results/for/PRESUMPTION-1291_for.md ; wiki/architecture/lit_search_results/against/PRESUMPTION-1291_against.md
+
+DISPOSITION-1185: [DISPOSITIONED-15c: 2026-12-29]
+  Date: 2026-12-29
+  Item: PRESUMPTION-1293
+  Item type: PRESUMPTION (unstated - surfaced by inference)
+  15a result: PARTIALLY-SUPPORTED  15a strength: Moderate
+  15b result: CHALLENGED  15b strength: Moderate
+  Net assessment: Fruitfulness justifies pursuing the hypothesis and does not justify leaning on it. Published critics make the same complaint that 14b raises.
+  Disposition: REVISE (REVISE-566, Medium)
+  Reasoning: PRESUMPTION with partial support and a moderate challenge -> lean REVISE. Medium: Lakatos himself gives no stopping rule, so staying open is respectable, and the repair is one sentence.
+  Consistency check: PREMISE-133 (holding back judgement needs a written rule for ending it) agrees closely. No conflict with REVISE. (Keyword check, not a full reading of the register.)
+  PROVENANCE: Origin: 14b | Chain: [14b -> 15a, 15b -> 15c] | Original item: PRESUMPTION-1293 | Item type: PRESUMPTION (unstated - surfaced by inference) | Transform at this step: Net evaluation and disposition | Current status: REVISION-FLAGGED
+  Results: wiki/architecture/lit_search_results/for/PRESUMPTION-1293_for.md ; wiki/architecture/lit_search_results/against/PRESUMPTION-1293_against.md
+
+SYSTEMIC-RISK-FLAG (2026-12-29, 15b):
+  Affected items: PRESUMPTION-1289, PRESUMPTION-1291, ASSUMPTION-2197 (related: ASSUMPTION-2199; PRESUMPTION-1290, -1292)
+  Common vulnerability: One model holds several seats at once. Claude drafts the rival, shows its leans beside the questions, runs the comparison and reports the result. Nobody outside that loop has yet checked the rival's statement, and Tom's own check is made with the leans in view.
+  Literature basis: Herdagdelen, Joren and Tamkin 2026; Wang, Morgenstern and Dickerson 2025; PREMISE-096, -111, -234.
+  Risk level: High
+  Recommendation: Put one independent person into the loop at each of two points: a holder of the rival view reads its axioms, and Tom's answer is recorded before any lean is shown. This pipeline is also Claude, so its agreement with the point is not independent evidence.
+EVIDENCE-QUALITY NOTE (2026-12-29): all searches PRELIMINARY. Several sources are snippets, preprints or, for the critique of steelmanning, opinion pieces; each is marked. The key trial for PRESUMPTION-1291 was published by the maker of the model used here, with leans strengthened on purpose, one task and one field. For PRESUMPTION-1289 the evidence concerns identity groups and politics, not schools of philosophy. The sessions, the private handoff, the rulings page and the theory files were not opened; facts about them come from the 14a/14b records. FOR files were on disk before the 15b searches began, but the same orchestrator did both. No NOVELTY flag.

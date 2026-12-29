@@ -41357,3 +41357,124 @@ ASSUMPTION-2194:
     Current status: UNTESTED
 
 *2026-12-25 14a (cloud pass): ASSUMPTION-2190 to -2194 (5), from one primary claude.ai transcript. The user turn is paraphrased, not quoted: see OPEN-319. Max ASSUMPTION-2194.*
+
+ASSUMPTION-2195:
+  Date identified: 2026-12-28
+  Statement: [stated, Claude] Consistency works as a gate and not as a factor in a score: a set of axioms holds together or it does not. Clashes left out to keep it consistent should be counted as untested assumptions.
+  Context: Claude's proposal on how to measure a body of thought. Not ruled on
+  Type: methodological
+  Related decisions: ASSUMPTION-2196; PRESUMPTION-1284
+  Testability: testable via literature
+  Status: UNTESTED
+  Provenance:
+    Origin: 14a
+    Chain: [14a]
+    Original item: ASSUMPTION-2195
+    Item type: ASSUMPTION (stated)
+    Transform at each step:
+      14a: Extracted from private handoff file attached to claude.ai session "Formal PRS visualization links" (chat/9d048f76), 2026-12-28: its summary sections 1-5 only, read 2026-12-28 ~23:40 EST in Claude in Chrome. The handoff summarises a Claude Duet conversation; its appended transcript was not read (SECOND-HAND)
+    Current status: UNTESTED
+
+ASSUMPTION-2196:
+  Date identified: 2026-12-28
+  Statement: [stated, Claude] A single number suits one tradition measured over time. Used between rival traditions it could read as declaring a winner.
+  Context: Claude's reading of how a proposed comparison number meets earlier rulings, offered for correction
+  Type: epistemic
+  Related decisions: ASSUMPTION-2195; cf. MacIntyre triplets on incommensurability
+  Testability: testable via literature
+  Status: UNTESTED
+  Provenance:
+    Origin: 14a
+    Chain: [14a]
+    Original item: ASSUMPTION-2196
+    Item type: ASSUMPTION (stated)
+    Transform at each step:
+      14a: Extracted from claude.ai session "Formal PRS visualization links" (chat/9d048f76), messages of 2026-12-28, read 2026-12-28 ~23:40 EST in Claude in Chrome (PRIMARY transcript; collapsed tool steps not read)
+    Current status: UNTESTED
+
+ASSUMPTION-2197:
+  Date identified: 2026-12-28
+  Statement: [stated, Claude] The one model that satisfies all 200 axioms may hide rivalry: the clashes sit in untested assumptions, and filtering for consistency may have made the rival thinker too agreeable. The remedy offered is to state the rival from its own published work, as strongly as its members would, without filtering for agreement.
+  Context: Labelled by its author an inference, not a finding. It reaches in session the question raised by 14b on 12-24 as PRESUMPTION-1284
+  Type: epistemic
+  Related decisions: DECISION-096; PRESUMPTION-1284; PRESUMPTION-1289
+  Testability: testable via literature
+  Status: UNTESTED
+  Provenance:
+    Origin: 14a
+    Chain: [14a]
+    Original item: ASSUMPTION-2197
+    Item type: ASSUMPTION (stated)
+    Transform at each step:
+      14a: Extracted from private handoff file attached to claude.ai session "Formal PRS visualization links" (chat/9d048f76), 2026-12-28: its summary sections 1-5 only, read 2026-12-28 ~23:40 EST in Claude in Chrome. The handoff summarises a Claude Duet conversation; its appended transcript was not read (SECOND-HAND)
+    Current status: UNTESTED
+
+ASSUMPTION-2198:
+  Date identified: 2026-12-28
+  Statement: [stated, Claude] A formal result is trustworthy when each assumption it uses is shown to be needed and a deliberately planted contradiction fails: "Both assumptions are needed, and the deliberate contradiction fails as it should."
+  Context: Checks run on one result in the new private rulings theory. The session also says that result uses four stated assumptions about how two views line up, and that the full check with all 200 axioms has not been run. Content withheld
+  Type: methodological
+  Related decisions: DECISION-095; PRESUMPTION-1290
+  Testability: testable empirically (in-house)
+  Status: UNTESTED
+  Provenance:
+    Origin: 14a
+    Chain: [14a]
+    Original item: ASSUMPTION-2198
+    Item type: ASSUMPTION (stated)
+    Transform at each step:
+      14a: Extracted from claude.ai session "Formal PRS visualization links" (chat/9d048f76), messages of 2026-12-28, read 2026-12-28 ~23:40 EST in Claude in Chrome (PRIMARY transcript; collapsed tool steps not read)
+    Current status: UNTESTED
+
+ASSUMPTION-2199:
+  Date identified: 2026-12-28
+  Statement: [stated, Claude] A tradition should be drafted from "the members' own published words, not our wiki's paraphrases of them".
+  Context: Rule set for the physicalist draft. The session reports its own shortfall: The Big Picture was not read, and Kim, Papineau, Dennett, Frankish and List are second hand. One wiki page was found to cite the wrong source for an admitted problem
+  Type: methodological
+  Related decisions: DECISION-096; PRESUMPTION-1289
+  Testability: testable empirically (in-house)
+  Status: UNTESTED
+  Provenance:
+    Origin: 14a
+    Chain: [14a]
+    Original item: ASSUMPTION-2199
+    Item type: ASSUMPTION (stated)
+    Transform at each step:
+      14a: Extracted from claude.ai session "Formal PRS visualization links" (chat/9d048f76), messages of 2026-12-28, read 2026-12-28 ~23:40 EST in Claude in Chrome (PRIMARY transcript; collapsed tool steps not read)
+    Current status: UNTESTED
+
+ASSUMPTION-2200:
+  Date identified: 2026-12-28
+  Statement: [stated, Claude] To show a proclivity rather than a mechanism, "you'd block the usual route and see whether they find another way to the same end".
+  Context: Said of the anthrobot wound result. Rationale drift the same day: the later reply to the evening sync says a well-built mechanism can have backup routes too, so the telling case is an obstacle that neither evolution nor design prepared for
+  Type: empirical
+  Related decisions: PRESUMPTION-1293
+  Testability: testable via literature
+  Status: UNTESTED
+  Provenance:
+    Origin: 14a
+    Chain: [14a]
+    Original item: ASSUMPTION-2200
+    Item type: ASSUMPTION (stated)
+    Transform at each step:
+      14a: Extracted from claude.ai session "Narby's The Cosmic Serpent and molecular biology" (chat/e6d849a2), messages of 2026-12-28, read 2026-12-28 ~23:40 EST in Claude in Chrome (PRIMARY transcript; collapsed tool steps not read)
+    Current status: UNTESTED
+
+ASSUMPTION-2201:
+  Date identified: 2026-12-28
+  Statement: [stated, Claude] Trained practitioners' reports deserve more weight than novices' reports, but stability gained by training does not settle whether what is reported is real, since training can sharpen perception or teach people to build the same vision.
+  Context: On the ayahuasqueros in Narby's account. The deciding tests offered: does the knowledge work, and could it have been reached another way?
+  Type: epistemic
+  Related decisions: cf. DECISION-084 (mature members)
+  Testability: testable via literature
+  Status: UNTESTED
+  Provenance:
+    Origin: 14a
+    Chain: [14a]
+    Original item: ASSUMPTION-2201
+    Item type: ASSUMPTION (stated)
+    Transform at each step:
+      14a: Extracted from claude.ai session "Narby's The Cosmic Serpent and molecular biology" (chat/e6d849a2), messages of 2026-12-28, read 2026-12-28 ~23:40 EST in Claude in Chrome (PRIMARY transcript; collapsed tool steps not read)
+    Current status: UNTESTED
+
+*2026-12-28 14a (cloud pass): ASSUMPTION-2195 to -2201 (7), all stated by Claude in session. Tom's own positions of that day are NOT registered: they are in a private handoff and on a private page, and these registers are public (OPEN-319, OPEN-325). Max ASSUMPTION-2201.*

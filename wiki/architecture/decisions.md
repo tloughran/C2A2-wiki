@@ -1704,3 +1704,35 @@ DECISION-094:
     Transform at each step:
       14a: Recorded (paraphrased) from claude.ai Code session "C2A2 Formal ROOT and ledger resume" (code/session_017aNtf6), backup messages of 2026-12-25, read 2026-12-25 ~23:33 EST in Claude in Chrome (PRIMARY transcript; collapsed tool steps not read)
     Current status: ADOPTED
+
+
+DECISION-095:
+  Date: 2026-12-28 (attended; primary transcript)
+  Title: Thirteen rulings given: numbers 38 to 44 and 49 to 54
+  Decision: Tom answered 13 items on the private rulings page. The session reports 12 built and passing Isabelle; number 44 is held back pending his answer. Substance withheld here because it is private until he approves plain wordings.
+  Status: ADOPTED for 12; number 44 HELD. Private, nothing pushed (reported by the session). Full check with all 200 axioms not yet run
+  Related: ASSUMPTION-2198; PRESUMPTION-1290; PRESUMPTION-1291; OPEN-323; numbers 21 to 37 stay unruled
+  Provenance:
+    Origin: 14a
+    Chain: [14a]
+    Original item: DECISION-095
+    Item type: DECISION
+    Transform at each step:
+      14a: Recorded from claude.ai session "Formal PRS visualization links" (chat/9d048f76), messages of 2026-12-28, read 2026-12-28 ~23:40 EST in Claude in Chrome (PRIMARY transcript; collapsed tool steps not read)
+    Current status: ADOPTED
+
+
+DECISION-096:
+  Date: 2026-12-28 (attended; primary transcript)
+  Title: Draft the physicalists as their own theory
+  Decision: Tom said yes to the session's proposal: a private draft from the members' published words.
+  Status: ADOPTED; first draft written and passing Isabelle (reported by the session). Tested against one thinker so far
+  Related: ASSUMPTION-2197; ASSUMPTION-2199; PRESUMPTION-1289
+  Provenance:
+    Origin: 14a
+    Chain: [14a]
+    Original item: DECISION-096
+    Item type: DECISION
+    Transform at each step:
+      14a: Recorded from claude.ai session "Formal PRS visualization links" (chat/9d048f76), messages of 2026-12-28, read 2026-12-28 ~23:40 EST in Claude in Chrome (PRIMARY transcript; collapsed tool steps not read)
+    Current status: ADOPTED

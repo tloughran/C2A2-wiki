@@ -26401,3 +26401,59 @@ MONITOR-735:
 **Run summary:** 0 re-triggers (730 and older already hold unconsumed blocks; 731-735 not yet due); 0 premise re-checks (monthly not due); process-level STALE flag stands (seventh run), tied to OPEN-296; 688/699 still owed by 15c; MONITOR-001..344 not re-verified. Budget: over the 4k/30k guideline (register size), as in prior runs.
 
 **Duplicate firing note (second 2026-12-27 firing of c2a2-periodic-monitor-weekly, 08:39:35Z, the local copy).** A second 15d instance started about 3 minutes after the commit above (08:36:14Z) and found it before writing. It **wrote no re-queue, date change, flag or backup**; this note is its only write. Read-only checks: both register diffs against `*.bak.20261227-pre-15d` are pure appends; 105 unconsumed RE-TRIGGER blocks (10-11..12-13) and 133 / 86 / 78 RE-CHECK blocks reproduced; MONITOR-731..735 first-check dates confirmed; OPEN-296 still OPEN. Not independently re-verified: MONITOR-001..344. The scheduler lists this task as moved to the cloud with the local copy still enabled, which fits the repeated double firings (also 11-29, 12-06, 12-13); one copy should be paused (Tom's call).
+
+
+MONITOR-736:
+  Date: 2026-12-29
+  Source item: ASSUMPTION-2195 (DISPOSITION-1178)
+  Item type: ASSUMPTION (stated)
+  Priority: Low
+  Disposition basis: 15a PARTIALLY-SUPPORTED (Moderate, preliminary); 15b PARTIALLY-CHALLENGED (Weak-to-Moderate, preliminary). A gate is the right shape for a requirement that nothing may offset. Used alone it hides how large the omitted clashes are, and the rule for counting them has no source.
+  What would change the disposition: (-> INCORPORATE, as "consistency is a gate, reported with a list of the clashes left out") Tom adopts a measure of this form; (-> REVISE) a score is published that shows the gate alone.
+  Owed check: In-house: list the axioms left out for consistency in one theory. Tom: OPEN-324.
+  Monitoring cadence: Weekly (default); first check due 2027-01-05
+  Related: PRESUMPTION-1284 / MONITOR-735; ASSUMPTION-2196; OPEN-324
+  PROVENANCE: Origin: 14a | Chain: [14a -> 15a, 15b -> 15c] | Original item: ASSUMPTION-2195 | Item type: ASSUMPTION (stated) | Transform at this step: Net evaluation and disposition | Current status: MONITORING
+  Results: wiki/architecture/lit_search_results/for/ASSUMPTION-2195_for.md ; wiki/architecture/lit_search_results/against/ASSUMPTION-2195_against.md
+
+
+MONITOR-737:
+  Date: 2026-12-29
+  Source item: ASSUMPTION-2196 (DISPOSITION-1179)
+  Item type: ASSUMPTION (stated)
+  Priority: Medium
+  Disposition basis: 15a SUPPORTED (Moderate, preliminary); 15b PARTIALLY-CHALLENGED (Moderate, preliminary). The warning about rivals is well supported by the experience of university rankings. The approval for use over time rests on nothing found, and Chang moves the fault from comparing to not naming the respect.
+  What would change the disposition: (-> INCORPORATE, narrowed to "no single number between rivals unless the respect compared is named") Tom settles how bodies of work are compared; (-> REVISE) one number is published across rival traditions, or a time series is published after its definition has changed.
+  Owed check: In-house: score one theory at two past commits with one fixed rule. Tom: OPEN-324.
+  Monitoring cadence: Weekly (default); first check due 2027-01-05
+  Related: ASSUMPTION-2195; OPEN-324; MacIntyre triplets on incommensurability
+  PROVENANCE: Origin: 14a | Chain: [14a -> 15a, 15b -> 15c] | Original item: ASSUMPTION-2196 | Item type: ASSUMPTION (stated) | Transform at this step: Net evaluation and disposition | Current status: MONITORING
+  Results: wiki/architecture/lit_search_results/for/ASSUMPTION-2196_for.md ; wiki/architecture/lit_search_results/against/ASSUMPTION-2196_against.md
+
+
+MONITOR-738:
+  Date: 2026-12-29
+  Source item: ASSUMPTION-2197 (DISPOSITION-1180)
+  Item type: ASSUMPTION (stated)
+  Priority: Medium
+  Disposition basis: 15a PARTIALLY-SUPPORTED (Moderate, preliminary); 15b PARTIALLY-CHALLENGED (Moderate, preliminary). The diagnosis is supported by analogy and was not challenged. The remedy is only half a remedy, since an outsider's strongest version may not be the holders' view.
+  What would change the disposition: (-> INCORPORATE) the count shows clearly more clashes with the unfiltered rival than with the filtered versions, and a holder accepts the rival; (-> REVISE) the counts do not differ, or no holder recognises the rival.
+  Owed check: In-house: compare clash counts for the unfiltered physicalist draft and the filtered theories.
+  Monitoring cadence: Weekly (default); first check due 2027-01-05
+  Related: PRESUMPTION-1284 / MONITOR-735; PRESUMPTION-1289 / REVISE-564; DECISION-096
+  PROVENANCE: Origin: 14a | Chain: [14a -> 15a, 15b -> 15c] | Original item: ASSUMPTION-2197 | Item type: ASSUMPTION (stated) | Transform at this step: Net evaluation and disposition | Current status: MONITORING
+  Results: wiki/architecture/lit_search_results/for/ASSUMPTION-2197_for.md ; wiki/architecture/lit_search_results/against/ASSUMPTION-2197_against.md
+
+
+MONITOR-739:
+  Date: 2026-12-29
+  Source item: ASSUMPTION-2201 (DISPOSITION-1182)
+  Item type: ASSUMPTION (stated)
+  Priority: Low
+  Disposition basis: 15a SUPPORTED (Moderate, preliminary); 15b PARTIALLY-CHALLENGED (Weak-to-Moderate, preliminary). The caution in the second half is confirmed. The extra weight for trained reports holds where training was corrected from outside, which has not been shown for visions.
+  What would change the disposition: (-> INCORPORATE, or fold into PREMISE-058) evidence that reports from unconnected lineages agree and were later confirmed by another route; (-> REVISE) practitioners' agreement is used as evidence that the content is real.
+  Owed check: Literature: independent lineages; traditional knowledge claims later tested.
+  Monitoring cadence: Weekly (default); first check due 2027-01-05
+  Related: DECISION-084; PREMISE-058; PRESUMPTION-1293
+  PROVENANCE: Origin: 14a | Chain: [14a -> 15a, 15b -> 15c] | Original item: ASSUMPTION-2201 | Item type: ASSUMPTION (stated) | Transform at this step: Net evaluation and disposition | Current status: MONITORING
+  Results: wiki/architecture/lit_search_results/for/ASSUMPTION-2201_for.md ; wiki/architecture/lit_search_results/against/ASSUMPTION-2201_against.md

@@ -16580,3 +16580,43 @@ REVISE-562: [2026-12-26] Source item: PRESUMPTION-1286 (DISPOSITION-1177)
   Status: AWAITING TOM
   PROVENANCE: Origin: 14b | Chain: [14b -> 15a, 15b -> 15c] | Original item: PRESUMPTION-1286 | Item type: PRESUMPTION (unstated - surfaced by inference) | Transform at this step: Net evaluation and disposition | Current status: REVISION-FLAGGED
   Results: wiki/architecture/lit_search_results/for/PRESUMPTION-1286_for.md ; wiki/architecture/lit_search_results/against/PRESUMPTION-1286_against.md
+
+
+REVISE-563: [2026-12-29] Source item: ASSUMPTION-2200 (DISPOSITION-1181)
+  What is at risk: Any reading of the anthrobot wound result, or of similar results, as evidence of agency.
+  Recommended action (for Tom): (1) Replace the statement with its later form: the telling case is an obstacle that neither evolution nor design prepared for. (2) Add a condition: say beforehand which backup pathways are known and what a mechanistic account predicts. (3) Drop "rather than a mechanism"; a goal-directed system may also be a mechanism.
+  Urgency: Medium
+  Related: PRESUMPTION-1293 / REVISE-566
+  Status: AWAITING TOM
+  PROVENANCE: Origin: 14a | Chain: [14a -> 15a, 15b -> 15c] | Original item: ASSUMPTION-2200 | Item type: ASSUMPTION (stated) | Transform at this step: Net evaluation and disposition | Current status: REVISION-FLAGGED
+  Results: wiki/architecture/lit_search_results/for/ASSUMPTION-2200_for.md ; wiki/architecture/lit_search_results/against/ASSUMPTION-2200_against.md
+
+
+REVISE-564: [2026-12-29] Source item: PRESUMPTION-1289 (DISPOSITION-1183)
+  What is at risk: Every comparison that uses the physicalist theory, and the claim that C2A2 states its rivals fairly.
+  Recommended action (for Tom): (1) Label the draft "not yet recognised by any physicalist" wherever it or its results appear. (2) Before drawing conclusions from comparisons, ask one or two physicalist philosophers to read the axioms alone and say what is wrong or missing. (3) Record their changes. You would need to choose and contact the readers.
+  Urgency: High
+  Related: ASSUMPTION-2197 / MONITOR-738; ASSUMPTION-2199; DECISION-096; REVISE-555; REVISE-558; SYSTEMIC-RISK 2026-12-29
+  Status: AWAITING TOM
+  PROVENANCE: Origin: 14b | Chain: [14b -> 15a, 15b -> 15c] | Original item: PRESUMPTION-1289 | Item type: PRESUMPTION (unstated - surfaced by inference) | Transform at this step: Net evaluation and disposition | Current status: REVISION-FLAGGED
+  Results: wiki/architecture/lit_search_results/for/PRESUMPTION-1289_for.md ; wiki/architecture/lit_search_results/against/PRESUMPTION-1289_against.md
+
+
+REVISE-565: [2026-12-29] Source item: PRESUMPTION-1291 (DISPOSITION-1184)
+  What is at risk: Whether the axioms built from the 12-28 answers count as Tom's own rulings.
+  Recommended action (for Tom): (1) Hide Claude's leans until your answer is recorded, starting with the numbers not yet ruled (21 to 37). (2) Have the session count how many of the 12-28 answers matched the lean shown; keep the count private if you prefer. (3) Rule again on two or three of the matching ones in a few weeks, with no lean in sight.
+  Urgency: High
+  Related: DECISION-095; ASSUMPTION-2199; OPEN-323; PREMISE-062; SYSTEMIC-RISK 2026-12-29
+  Status: AWAITING TOM
+  PROVENANCE: Origin: 14b | Chain: [14b -> 15a, 15b -> 15c] | Original item: PRESUMPTION-1291 | Item type: PRESUMPTION (unstated - surfaced by inference) | Transform at this step: Net evaluation and disposition | Current status: REVISION-FLAGGED
+  Results: wiki/architecture/lit_search_results/for/PRESUMPTION-1291_for.md ; wiki/architecture/lit_search_results/against/PRESUMPTION-1291_against.md
+
+
+REVISE-566: [2026-12-29] Source item: PRESUMPTION-1293 (DISPOSITION-1185)
+  What is at risk: Any argument in the wiki that uses molecular-level agency as support and not as a question.
+  Recommended action (for Tom): (1) Write one sentence: "I would give up agency at the molecular level if ...". (2) Mark the hypothesis "pursued, not accepted" and do not cite it as a premise. (3) A candidate condition to react to: no case is found in which an agency account predicted something that the mechanistic and selection accounts did not.
+  Urgency: Medium
+  Related: ASSUMPTION-2200 / REVISE-563; PREMISE-133; Levin and MacIntyre triplets
+  Status: AWAITING TOM
+  PROVENANCE: Origin: 14b | Chain: [14b -> 15a, 15b -> 15c] | Original item: PRESUMPTION-1293 | Item type: PRESUMPTION (unstated - surfaced by inference) | Transform at this step: Net evaluation and disposition | Current status: REVISION-FLAGGED
+  Results: wiki/architecture/lit_search_results/for/PRESUMPTION-1293_for.md ; wiki/architecture/lit_search_results/against/PRESUMPTION-1293_against.md
