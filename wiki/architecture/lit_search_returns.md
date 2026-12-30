@@ -54688,3 +54688,155 @@ SYSTEMIC-RISK-FLAG (2026-12-29, 15b):
   Risk level: High
   Recommendation: Put one independent person into the loop at each of two points: a holder of the rival view reads its axioms, and Tom's answer is recorded before any lean is shown. This pipeline is also Claude, so its agreement with the point is not independent evidence.
 EVIDENCE-QUALITY NOTE (2026-12-29): all searches PRELIMINARY. Several sources are snippets, preprints or, for the critique of steelmanning, opinion pieces; each is marked. The key trial for PRESUMPTION-1291 was published by the maker of the model used here, with leans strengthened on purpose, one task and one field. For PRESUMPTION-1289 the evidence concerns identity groups and politics, not schools of philosophy. The sessions, the private handoff, the rulings page and the theory files were not opened; facts about them come from the 14a/14b records. FOR files were on disk before the 15b searches began, but the same orchestrator did both. No NOVELTY flag.
+
+RETURN-TO-14a:
+  Date: 2026-12-30
+  Original item: ASSUMPTION-2205
+  Search direction: FOR (supportive)
+  Result: PARTIALLY-SUPPORTED
+  Strength: Moderate
+  Key source: NIST SP 800-53 CP-9(2)
+  Summary: Guidance uses the same kinds of check: integrity of the copy and restoration of a sample.
+  Full results: wiki/architecture/lit_search_results/for/ASSUMPTION-2205_for.md
+  PROVENANCE: Origin: 14a | Chain: [14a -> 15a] | Original item: ASSUMPTION-2205 | Item type: ASSUMPTION (stated) | Transform: Searched for supporting literature | Current status: PARTIALLY-SUPPORTED
+
+RETURN-TO-14a:
+  Date: 2026-12-30
+  Original item: ASSUMPTION-2205
+  Search direction: AGAINST (disconfirmatory)
+  Result: PARTIALLY-CHALLENGED
+  Strength: Moderate
+  Key source: GitLab postmortem 2017; SQLite documentation on quick_check
+  Specific risk: A folder missing from the copy would pass every check in the rule. The four sampled files came from one archive, and the database had only the lighter check.
+  Summary: The rule tests readability and a small sample. It does not test completeness or a working restore of the database.
+  Full results: wiki/architecture/lit_search_results/against/ASSUMPTION-2205_against.md
+  PROVENANCE: Origin: 14a | Chain: [14a -> 15b] | Original item: ASSUMPTION-2205 | Item type: ASSUMPTION (stated) | Transform: Searched for challenging literature | Current status: PARTIALLY-CHALLENGED
+
+RETURN-TO-14b:
+  Date: 2026-12-30
+  Original item: PRESUMPTION-1294
+  Search direction: FOR (supportive)
+  Result: PARTIALLY-SUPPORTED
+  Strength: Moderate
+  Key source: Barr et al. 2015, IEEE TSE 41(5)
+  Summary: Comparison with an earlier version is a standard test that a rewrite changed nothing, and here it exposed one old mistake.
+  Full results: wiki/architecture/lit_search_results/for/PRESUMPTION-1294_for.md
+  PROVENANCE: Origin: 14b | Chain: [14b -> 15a] | Original item: PRESUMPTION-1294 | Item type: PRESUMPTION (unstated - surfaced by inference) | Transform: Searched for supporting literature | Current status: PARTIALLY-SUPPORTED
+
+RETURN-TO-14b:
+  Date: 2026-12-30
+  Original item: PRESUMPTION-1294
+  Search direction: AGAINST (disconfirmatory)
+  Result: CHALLENGED
+  Strength: Strong
+  Key source: Ron, Baudry and Monperrus 2026, arXiv:2606.20158
+  Specific risk: Any error in the old page that the new script repeats now has two pages behind it and looks confirmed.
+  Summary: A match cannot reveal shared mistakes, and versions written by coding agents share more of them than chance predicts.
+  Full results: wiki/architecture/lit_search_results/against/PRESUMPTION-1294_against.md
+  PROVENANCE: Origin: 14b | Chain: [14b -> 15b] | Original item: PRESUMPTION-1294 | Item type: PRESUMPTION (unstated - surfaced by inference) | Transform: Searched for challenging literature | Current status: CHALLENGED
+
+RETURN-TO-14b:
+  Date: 2026-12-30
+  Original item: PRESUMPTION-1296
+  Search direction: FOR (supportive)
+  Result: PARTIALLY-SUPPORTED
+  Strength: Weak-to-Moderate
+  Key source: Schroeder, Damouras and Gill 2010, USENIX FAST
+  Summary: A copy on the same drive helps against deletion, a prune or a few bad sectors, which was the purpose of the kept zip.
+  Full results: wiki/architecture/lit_search_results/for/PRESUMPTION-1296_for.md
+  PROVENANCE: Origin: 14b | Chain: [14b -> 15a] | Original item: PRESUMPTION-1296 | Item type: PRESUMPTION (unstated - surfaced by inference) | Transform: Searched for supporting literature | Current status: PARTIALLY-SUPPORTED
+
+RETURN-TO-14b:
+  Date: 2026-12-30
+  Original item: PRESUMPTION-1296
+  Search direction: AGAINST (disconfirmatory)
+  Result: CHALLENGED
+  Strength: Strong
+  Key source: Ruggiero and Heckathorn 2012, US-CERT
+  Specific risk: Until the upload is made, loss of H-Drive would remove the new full backup and both copies of the Oct 25 zip together. The nightly offsite job is reported to have failed on Dec 26 to 29, so it does not cover the gap.
+  Summary: Government guidance names this arrangement and warns that both copies can go at once.
+  Full results: wiki/architecture/lit_search_results/against/PRESUMPTION-1296_against.md
+  PROVENANCE: Origin: 14b | Chain: [14b -> 15b] | Original item: PRESUMPTION-1296 | Item type: PRESUMPTION (unstated - surfaced by inference) | Transform: Searched for challenging literature | Current status: CHALLENGED
+
+RETURN-TO-14b:
+  Date: 2026-12-30
+  Original item: PRESUMPTION-1297
+  Search direction: FOR (supportive)
+  Result: PARTIALLY-SUPPORTED
+  Strength: Moderate
+  Key source: Altay and Gilardi 2024, PNAS Nexus
+  Summary: AI labels do lower rated accuracy, by a small amount on average.
+  Full results: wiki/architecture/lit_search_results/for/PRESUMPTION-1297_for.md
+  PROVENANCE: Origin: 14b | Chain: [14b -> 15a] | Original item: PRESUMPTION-1297 | Item type: PRESUMPTION (unstated - surfaced by inference) | Transform: Searched for supporting literature | Current status: PARTIALLY-SUPPORTED
+
+RETURN-TO-14b:
+  Date: 2026-12-30
+  Original item: PRESUMPTION-1297
+  Search direction: AGAINST (disconfirmatory)
+  Result: CHALLENGED
+  Strength: Moderate
+  Key source: Gallegos et al. 2026, PNAS Nexus
+  Specific risk: A reader may take an unreviewed paraphrase as what a thinker holds, and quote it.
+  Summary: Labels are often missed and, even when believed, may not change what readers take from the text.
+  Full results: wiki/architecture/lit_search_results/against/PRESUMPTION-1297_against.md
+  PROVENANCE: Origin: 14b | Chain: [14b -> 15b] | Original item: PRESUMPTION-1297 | Item type: PRESUMPTION (unstated - surfaced by inference) | Transform: Searched for challenging literature | Current status: CHALLENGED
+
+DISPOSITION-1186: [DISPOSITIONED-15c: 2026-12-30]
+  Date: 2026-12-30
+  Item: ASSUMPTION-2205
+  Item type: ASSUMPTION (stated)
+  15a result: PARTIALLY-SUPPORTED  15a strength: Moderate
+  15b result: PARTIALLY-CHALLENGED  15b strength: Moderate
+  Net assessment: The kinds of check are right and match published guidance. They cover readability, not completeness or a working restore.
+  Disposition: MONITOR (MONITOR-740, Medium)
+  Reasoning: Partial support and a partial challenge of similar strength -> MONITOR. One in-house test would settle most of it.
+  Consistency check: PREMISE-100 (a signal that a job ran is not evidence of correctness) agrees. No INCORPORATE, so no conflict arises. (Keyword check, not a full reading of the register.)
+  PROVENANCE: Origin: 14a | Chain: [14a -> 15a, 15b -> 15c] | Original item: ASSUMPTION-2205 | Item type: ASSUMPTION (stated) | Transform at this step: Net evaluation and disposition | Current status: MONITORING
+  Results: wiki/architecture/lit_search_results/for/ASSUMPTION-2205_for.md ; wiki/architecture/lit_search_results/against/ASSUMPTION-2205_against.md
+
+DISPOSITION-1187: [DISPOSITIONED-15c: 2026-12-30]
+  Date: 2026-12-30
+  Item: PRESUMPTION-1294
+  Item type: PRESUMPTION (unstated - surfaced by inference)
+  15a result: PARTIALLY-SUPPORTED  15a strength: Moderate
+  15b result: CHALLENGED  15b strength: Strong
+  Net assessment: A match shows that nothing changed, apart from the one difference found. It cannot show that the old page was right.
+  Disposition: REVISE (REVISE-567, Medium)
+  Reasoning: PRESUMPTION with partial support and a strong challenge -> REVISE. Medium, because one mistake was caught, some content was reported as checked independently, and a small sample would repair the rest.
+  Consistency check: PREMISE-137 already states this rule (a comparison inherits its power from its baseline), so the finding is an application of it and no new premise is needed. PREMISE-120 agrees. (Keyword check, not a full reading of the register.)
+  PROVENANCE: Origin: 14b | Chain: [14b -> 15a, 15b -> 15c] | Original item: PRESUMPTION-1294 | Item type: PRESUMPTION (unstated - surfaced by inference) | Transform at this step: Net evaluation and disposition | Current status: REVISION-FLAGGED
+  Results: wiki/architecture/lit_search_results/for/PRESUMPTION-1294_for.md ; wiki/architecture/lit_search_results/against/PRESUMPTION-1294_against.md
+
+DISPOSITION-1188: [DISPOSITIONED-15c: 2026-12-30]
+  Date: 2026-12-30
+  Item: PRESUMPTION-1296
+  Item type: PRESUMPTION (unstated - surfaced by inference)
+  15a result: PARTIALLY-SUPPORTED  15a strength: Weak-to-Moderate
+  15b result: CHALLENGED  15b strength: Strong
+  Net assessment: The copies on H-Drive protect against deletion and the prune, and not against loss of the drive. Guidance names this case directly.
+  Disposition: REVISE (REVISE-568, High)
+  Reasoning: PRESUMPTION with weak-to-moderate support and a strong challenge -> REVISE, High. The nightly offsite job is reported as failing, so the planned upload is what closes the gap. Whether it has been made since is not known here.
+  Consistency check: PREMISE-222 (shared causes make separate parts look safer than they are) agrees. No conflict with REVISE. (Keyword check, not a full reading of the register.)
+  PROVENANCE: Origin: 14b | Chain: [14b -> 15a, 15b -> 15c] | Original item: PRESUMPTION-1296 | Item type: PRESUMPTION (unstated - surfaced by inference) | Transform at this step: Net evaluation and disposition | Current status: REVISION-FLAGGED
+  Results: wiki/architecture/lit_search_results/for/PRESUMPTION-1296_for.md ; wiki/architecture/lit_search_results/against/PRESUMPTION-1296_against.md
+
+DISPOSITION-1189: [DISPOSITIONED-15c: 2026-12-30]
+  Date: 2026-12-30
+  Item: PRESUMPTION-1297
+  Item type: PRESUMPTION (unstated - surfaced by inference)
+  15a result: PARTIALLY-SUPPORTED  15a strength: Moderate
+  15b result: CHALLENGED  15b strength: Moderate
+  Net assessment: Labels sometimes lower trust a little and sometimes change nothing, and about half of readers missed notices in one test. The label is worth keeping and is not enough.
+  Disposition: REVISE (REVISE-569, Medium)
+  Reasoning: PRESUMPTION with moderate support and a moderate challenge -> lean REVISE. Medium: the evidence is mixed and comes from news, policy messages and Wikipedia, not from line-level marks on a scholarly page.
+  Consistency check: PREMISE-131 (a warning is not a control) and PREMISE-213 (disclosure discharges only a disclosure duty) agree. No conflict with REVISE. (Keyword check, not a full reading of the register.)
+  PROVENANCE: Origin: 14b | Chain: [14b -> 15a, 15b -> 15c] | Original item: PRESUMPTION-1297 | Item type: PRESUMPTION (unstated - surfaced by inference) | Transform at this step: Net evaluation and disposition | Current status: REVISION-FLAGGED
+  Results: wiki/architecture/lit_search_results/for/PRESUMPTION-1297_for.md ; wiki/architecture/lit_search_results/against/PRESUMPTION-1297_against.md
+
+SYSTEMIC-RISK-FLAG (2026-12-30, 15b):
+  Affected items: PRESUMPTION-1294, PRESUMPTION-1296, ASSUMPTION-2205 (related: PRESUMPTION-1295; ASSUMPTION-2202)
+  Common vulnerability: Agreement and copies are counted as if they were independent. The new page is judged by the old page, the second copy shares a drive with the first, and four files from one archive speak for eight.
+  Literature basis: Baker et al. 2006; Ron, Baudry and Monperrus 2026; Barr et al. 2015; PREMISE-137, -222.
+  Risk level: High
+  Recommendation: For each check or copy, ask what single fault would defeat both sides, and record the answer beside the result. This pipeline is also Claude, so its agreement with the point is not independent evidence.
+EVIDENCE-QUALITY NOTE (2026-12-30): all searches PRELIMINARY (15 web searches, 12 pages fetched). Several sources are snippets, preprints, vendor pages or a third-party copy of a standard; each is marked. No study was found that measures how well a small sample restore predicts a full one. The sessions, the backup, the drive and the Cylinder page were not opened; facts about them come from the 14a/14b records, including whether the upload to Drive has been made. FOR files were on disk before the 15b searches began, but the same orchestrator did both. No NOVELTY flag.

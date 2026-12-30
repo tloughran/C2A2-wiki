@@ -312,6 +312,7 @@ PRS-32:
   Source: A Science of Reality: Observers, Interfaces, and Traces (Trace Institute Whitepaper); PROP-2026-07-21-001
   Confidence: Medium
   Evidence: §5.3.
+  Annotation: 2026-12-30 (PROP-2026-12-29-005): this records the June 2026 whitepaper. The quoted sentence is absent from the version dated October 8, 2026; see PRS-77. Any use of the rule in C2A2 needs its own argument.
 
 ---
 PRS-33:
@@ -402,6 +403,7 @@ PRS-41:
   Source: Consciousness And Its Spacetime Headset; PROP-2026-09-08-003
   Confidence: Medium
   Evidence: The Trace Institute publications page describes the essay as "Hoffman's long-form essay arguing that spacetime is a headset, not fundamental, and that physics, evolution, and the trace logic on conscious agents all point past it." **The essay text itself was not retrieved** — no direct link or PDF is exposed on the publications page, and the reconstruction of the argument above rests entirely on that one-sentence institutional description plus what this wiki already holds about the three component arguments. A reviewer should treat the triplet as a placeholder until the text is in hand.
+  Annotation: 2026-12-30 (PROP-2026-12-29-004, full text read): supported in outline. The essay does not itself argue that independent failure modes make the convergence evidential; that step is the earlier agent's.
 
 PRS-42:
   Problem: The Interface Theory of Perception is routinely misread as the claim that nothing is real, which makes the position look self-refuting and lets critics dismiss it without engaging the formalism.
@@ -411,6 +413,7 @@ PRS-42:
   Source: Consciousness And Its Spacetime Headset; PROP-2026-09-08-003
   Confidence: Speculative
   Evidence: The title and the institutional gloss are all that support this. The distinction drawn here between "headset" and "icon" is this agent's reading, not a claim quoted from Hoffman — flagged so a reviewer can strike it. Note also that the Essentia Foundation ran an interview under the title "Spacetime is just a headset," so the phrase is one Hoffman uses in interviews as well; whether the essay does the work attributed here is unverified.
+  Annotation: 2026-12-30 (PROP-2026-12-29-004, full text read): NOT SUPPORTED by the essay, which uses headset, desktop icon and video game side by side and draws no contrast between them. Treat this entry as agent commentary, not as Hoffman's claim. Retiring it is left to Tom.
 
 PRS-43:
   Problem: Conscious realism posits a network of conscious agents underlying spacetime, but offers no procedure by which an embedded observer could ever encounter an agent that its own interface does not render.
@@ -608,6 +611,7 @@ PRS-64:
   Source: The Recursive Trace Logic of Observers and Agents; PROP-2026-11-03-001
   Confidence: Speculative (proposals, stated as "We propose"; no derivation of the Lorentz factor or of invariance of c is given in the abstract)
   Evidence: Abstract, final four sentences.
+  Status note: 2026-12-30 (PROP-2026-12-29-002): in a September 2026 interview Hoffman says tentative proofs of special and general relativity are with colleagues, unpublished, and that "it's not real until it's published." No proof located; confidence unchanged. The proposed mechanism is in PRS-73.
 
 PRS-65:
   Problem: Can a theory of consciousness double as an AI architecture?
@@ -635,6 +639,7 @@ PRS-67:
   Source: Turning the Psychedelic Experience into a Math Problem (interview, 2026-06-11); PROP-2026-12-08-001
   Confidence: High (that he said it) / Speculative (that the theorems will be proven)
   Evidence: Direct quotes in the Q&A. The list itself is not enumerated in the article; the essay is already in the vault (PROP-2026-07-28 spacetime-headset essay), so the reviewer can check whether the essay enumerates them.
+  Annotation: 2026-12-30 (PROP-2026-12-29-004): the essay's epilogue lists eight conjectures, although its body text says six.
 
 PRS-68:
   Problem: How could the claim that DMT entities are real conscious agents (not hallucinations) be tested at all?
@@ -681,5 +686,50 @@ PRS-72:
   Confidence: Speculative (spoken claim, secondary sources; no proof or paper located, and the measure used is not specified in what I read)
   Evidence: Both summaries report it; one places it at 16:54.
 
-*Total PRS triplets: 72*
+PRS-73:
+  Problem: By what mechanism could time dilation and length contraction arise from observers rather than from spacetime (the derivation PRS-64 lacks)?
+  Resource: A step counter on each chain, plus a distance taken from Doyle and Steiner (2017): the square root of commute time, the expected number of steps to go from one state to another and back.
+  Solution: Clock time is proposed to be the square root of counter time, and length the square root of commute time. For n-cycles (chains that run through n states in fixed order) the two shrink by the same factor under a trace, which he says matches special relativity. n-cycles are therefore proposed as the analogue of light.
+  Date Added: 2026-12-30
+  Source: Consciousness And Its Spacetime Headset (Berggruen Prize Essay) - full text (paper, 2025 (exact date not given; unpublished essay)); PROP-2026-12-29-004 (CANDIDATE-01) [unpublished essay, not peer reviewed; full text read by the card's agent]
+  Confidence: Speculative. No Lorentz factor is derived as a function of velocity in the essay, and convergence to Minkowski space is Conjecture 1, not a result.
+  Evidence: pp. 11-13 and Conjecture 1, p. 21. Read with PROP-2026-12-29-002, which reports Hoffman saying in September 2026 that draft relativity proofs exist, unpublished.
+
+PRS-74:
+  Problem: What could correspond to mass, and to light's masslessness, in a theory without spacetime?
+  Resource: Entropy rate, an information-theory measure of how unpredictable a chain's next step is.
+  Solution: Entropy rate is proposed to project to mass. An n-cycle is fully predictable, so its entropy rate and projected mass are zero. It also has the shortest average commute time, offered as why nothing outruns light.
+  Date Added: 2026-12-30
+  Source: Consciousness And Its Spacetime Headset (Berggruen Prize Essay) - full text (paper, 2025 (exact date not given; unpublished essay)); PROP-2026-12-29-004 (CANDIDATE-02) [unpublished essay, not peer reviewed; full text read by the card's agent]
+  Confidence: Speculative ("let's propose"). He also notes that any matrix with a 1 in every row has zero entropy rate, so zero mass is not unique to n-cycles.
+  Evidence: p. 13.
+
+PRS-75:
+  Problem: When can separate subjects of experience combine into one (the combination problem William James pressed)?
+  Resource: The join in the trace order: the least larger observer of which both are traces.
+  Solution: Two observers can combine exactly when their join exists, and the combination is that join. Joins do not exist in general, so some pairs cannot combine.
+  Date Added: 2026-12-30
+  Source: Consciousness And Its Spacetime Headset (Berggruen Prize Essay) - full text (paper, 2025 (exact date not given; unpublished essay)); PROP-2026-12-29-004 (CANDIDATE-03) [unpublished essay, not peer reviewed; full text read by the card's agent]
+  Confidence: Medium (follows from his definitions; that a join is a combined *subject* is an interpretation)
+  Evidence: p. 10: "Two conscious observers can combine if their join in the trace logic exists." Overlaps PRS-36, which records non-existence of joins but not this use of it.
+
+PRS-76:
+  Problem: If quantum theory is only the long-run behaviour of a deeper dynamics, is that not a hidden-variables theory of the kind Bell's theorem excludes?
+  Resource: Bell's theorem read as ruling out only theories that are local and measurement independent.
+  Solution: Accept the label. Conscious observers are said to be nonlocal and measurement dependent, so the theorem does not exclude them.
+  Date Added: 2026-12-30
+  Source: Consciousness And Its Spacetime Headset (Berggruen Prize Essay) - full text (paper, 2025 (exact date not given; unpublished essay)); PROP-2026-12-29-004 (CANDIDATE-04) [unpublished essay, not peer reviewed; full text read by the card's agent]
+  Confidence: Medium (nonlocality is a recognised way out). He adds that Bell targets only deterministic variables; that is contestable, since later versions of the theorem also cover probabilistic local theories.
+  Evidence: p. 14.
+
+PRS-77:
+  Problem: What standing should testimony from contemplative traditions have in a mathematical science of consciousness?
+  Resource: Revised section 5.3, which cites "a large and credible body of knowledge from spiritual and contemplative practice that we view as important input."
+  Solution: Contemplative knowledge is now an input, and trace logic is expected to resolve "long-standing disagreements and overlaps between these spiritual systems." The June version, as quoted in PRS-32, said: "We do not import contemplative claims as data; we use the mathematics to clarify which questions are well-posed." That sentence is absent from the October text.
+  Date Added: 2026-12-30
+  Source: A Science of Reality: Observers, Interfaces, and Traces (Trace Institute Whitepaper, version dated October 8, 2026) (paper, 2026-10-08); PROP-2026-12-29-005 (CANDIDATE-01) [institutional document; compared with quotations from the June version, not a line-by-line diff]
+  Confidence: High (both wordings) / Medium (that it is a change of policy and not only of phrasing; no reason is given, and "input" need not mean "data")
+  Evidence: Section 5.3, p. 10, against PRS-32 and PROP-2026-07-21-001.
+
+*Total PRS triplets: 77*
 *(Note: an earlier run left the running total at 26 while PRS-27 was already present, and PRS-27 sits out of sequence higher in this file alongside a stale "Total PRS triplets: 16" line. Neither existing entry has been renumbered or edited; only the closing total is corrected here.)*

@@ -1635,3 +1635,34 @@ Eleven of 42 triplets are Speculative (wolfram 2, carroll 1, rohr 2, wright 2, f
 - If Hoffman's claim holds as reported, he and Kastrup differ on whether a living body is the usual mark of a mind, although both start from consciousness.
 - CROSS-210 is a disagreement about ends, not about uncertainty: Carroll and the teleological traditions could agree on cautious steps and still differ on what makes a step an improvement.
 - **Not escalated:** the Hoffman claim rests on two third-party summaries, and the Carroll model is a toy he warns about.
+
+## FINDING-137 - Four sources describe being inside another's view without becoming it
+**Signals:** CROSS-212, CROSS-213, CROSS-214, CROSS-216 · **Sources:** mcgilchrist PRS-103..105; stump PRS-54..56; wright PRS-101, PRS-102; rohr PRS-135; fredrickson PRS-58..60; loughran PRS-34..36 · **Confidence:** MEDIUM for the convergence; SPECULATIVE for its use as a definition · **Recommended action:** ask Tom to rule on one question: does holding a view "as theirs" make someone a second-language speaker, a mature member, or neither? Then settle whether PRS-24..26 need a separate category.
+
+- Stump's wording is the most exact the network has for second-first-language competence: the same state in both people, but held as the other's.
+- It sits in tension with the project's own criteria, under which a mature member shares the core. The two may name different roles.
+- The sources share a Christian inheritance (Stump, Wright, Rohr) or a sympathy with it (McGilchrist), so they are not independent witnesses. Fredrickson is the outlier and measures something narrower.
+- **Not escalated:** the Wright evidence is second-hand, the Stump and Fredrickson papers are from 2013 and 2021, and the application to traditions is the network's.
+
+## FINDING-138 - The consciousness-first programs now face a stated standard, and one of them has moved on method
+**Signals:** CROSS-215, CROSS-221 · **Sources:** carroll PRS-132..134; hoffman PRS-73..77, PRS-64 · **Confidence:** MEDIUM · **Recommended action:** put the forced choice to the Kastrup and Hoffman agents and record which horn each takes; watch the Trace Institute publications page for a relativity proof.
+
+- Carroll's demand is precise: change the equation and say how, or accept its prediction for every brain.
+- Hoffman's essay offers proposals and eight conjectures. He says draft proofs exist and that they do not count until published.
+- Reading the essay in full removed support for one existing triplet (PRS-42) and the October whitepaper dropped the sentence behind another (PRS-32). Entries written from blurbs need this check.
+- **Not escalated:** whether the forced choice binds an idealist is disputed, and no new proof or test exists.
+
+## FINDING-139 - Levin's December work separates claims his program had tended to run together
+**Signals:** CROSS-217, CROSS-218, CROSS-219, CROSS-222 · **Sources:** levin PRS-191..201; hawkins PRS-105 · **Confidence:** MEDIUM · **Recommended action:** try the four comparison questions (PRS-198) on two existing bridge pages; read Sections 4 and 5 of the receiver-theory preprint before using it for ingression.
+
+- Three separations: separable goals are not separate agents (PRS-192); access to a pattern is not evidence of its source (PRS-195); purpose, intelligence and experience each need their own evidence (PRS-196).
+- Each one narrows what earlier evidence can be cited for, including evidence already in this wiki.
+- These are five items from one program in one month, so their agreement is not convergence.
+- **Not escalated:** two are unreviewed preprints, one was read only as an abstract, and the authorship of the blog page is not confirmed.
+
+## FINDING-140 - A candidate test for whether a bridge is real: can both sides reuse it?
+**Signals:** CROSS-220 · **Sources:** wolfram PRS-113, PRS-115, PRS-118; arkanihamed PRS-38 · **Confidence:** SPECULATIVE · **Recommended action:** apply the test to three existing synthesis pages and report how many pass.
+
+- Many entries in the cross-program index record resemblance. This test asks for more: an intermediate result that each side can use on its own problems.
+- Neither source is about traditions. The test should stand or fall on whether it sorts the existing bridges usefully.
+- **Not escalated:** untested.

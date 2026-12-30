@@ -277,3 +277,12 @@ Supporting note (no triplet minted, per the card): at 0:01:21 Carroll gives list
 - [PRS-129] Attend to several time horizons at once and prefer steps that can be checked and undone. See CROSS-210.
 - [PRS-130] Overconfidence, not long-range concern, as the main failure of ambitious plans. Rests on a toy model Carroll says he may have steered.
 - [PRS-131] Using a language model to turn a vague question into code without borrowing false rigour: check the code, the formalization, the citations, and whether the rival view was modelled fairly.
+
+## Ingestion — 2026-12-30 (approved via [C2A2-review-decision] 2026-12-29)
+
+- PROP-2026-12-25-001 -> PRS-132..PRS-134 (2021 paper, author's draft)
+
+**Open:**
+- [PRS-132] The forced choice: change the Core Theory equation, or accept its prediction for every brain. This is now the primary source behind PRS-01. See CROSS-215.
+- [PRS-134] Strong emergence is excluded for particles but left open where parts are complex and sense their surroundings. That is Levin's level.
+- Not reconciled: this paper's functional picture and his December 2026 openness about metabolism (PRS-123).

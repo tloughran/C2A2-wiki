@@ -153,3 +153,12 @@ Both are 2024 papers taken in as backlog ("significant work not yet captured", f
 - What do surface functions mean physically? They count triangulations; is that count itself a physical quantity? Also: a cut equation at finite alpha-prime (string length). The paper's own open questions (PROP-2026-12-18-002 CANDIDATE-02).
 - Does PRS-37 make "spacetime is emergent" operational rather than interpretive, since the pre-spacetime variables solve a problem the spacetime variables cannot cleanly pose? The proposer's reading, not the authors' claim (PROP-2026-12-18-003 CANDIDATE-02, Speculative); carried as CROSS-201.
 
+## Ingestion — 2026-12-30 (approved via [C2A2-review-decision] 2026-12-29)
+
+- PROP-2026-12-25-002 -> PRS-38, PRS-39 (2024 backlog; related to PRS-08, the hidden zeros)
+- PRS-35 corrected by annotation: "Time(s)" refers to a second, edge-based notion of time, not one time per vertex.
+
+**Open:**
+- [PRS-38, High] Joining surfaces without a new internal edge multiplies amplitudes. See CROSS-220.
+- [PRS-39] Survives loop integration in the multi-soft limit; High for pions, Medium for gluons.
+- Candidate triplet not yet carded: the edge-time result in arXiv:2611.41424.

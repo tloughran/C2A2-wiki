@@ -26457,3 +26457,17 @@ MONITOR-739:
   Related: DECISION-084; PREMISE-058; PRESUMPTION-1293
   PROVENANCE: Origin: 14a | Chain: [14a -> 15a, 15b -> 15c] | Original item: ASSUMPTION-2201 | Item type: ASSUMPTION (stated) | Transform at this step: Net evaluation and disposition | Current status: MONITORING
   Results: wiki/architecture/lit_search_results/for/ASSUMPTION-2201_for.md ; wiki/architecture/lit_search_results/against/ASSUMPTION-2201_against.md
+
+
+MONITOR-740:
+  Date: 2026-12-30
+  Source item: ASSUMPTION-2205 (DISPOSITION-1186)
+  Item type: ASSUMPTION (stated)
+  Priority: Medium
+  Disposition basis: 15a PARTIALLY-SUPPORTED (Moderate, preliminary); 15b PARTIALLY-CHALLENGED (Moderate, preliminary). The kinds of check are right and match published guidance. They cover readability, not completeness or a working restore.
+  What would change the disposition: (-> INCORPORATE, widened to "one file from every archive, file counts against the source, and one opened restore of the database") the wider test passes and becomes the rule; (-> REVISE) the wider test finds a gap that the present rule passed.
+  Owed check: In-house: the test already set for PRESUMPTION-1295, plus one file from each of the eight archives and a file count against the source.
+  Monitoring cadence: Weekly (default); first check due 2027-01-06
+  Related: PRESUMPTION-1295; ASSUMPTION-2193; REVISE-562; DECISION-098; OPEN-327
+  PROVENANCE: Origin: 14a | Chain: [14a -> 15a, 15b -> 15c] | Original item: ASSUMPTION-2205 | Item type: ASSUMPTION (stated) | Transform at this step: Net evaluation and disposition | Current status: MONITORING
+  Results: wiki/architecture/lit_search_results/for/ASSUMPTION-2205_for.md ; wiki/architecture/lit_search_results/against/ASSUMPTION-2205_against.md

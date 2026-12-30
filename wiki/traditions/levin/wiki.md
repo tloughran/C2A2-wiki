@@ -320,3 +320,19 @@ Open question: is the 'server' behind the thin client mind-like (idealism: Kastr
 
 **Open:**
 - [PRS-190, Medium] Steering vs specifying: when is an unintended solution a latent competence, and when only a badly chosen proxy?
+
+## Ingestion — 2026-12-30 (approved via [C2A2-review-decision] 2026-12-29)
+
+- PROP-2026-12-28-001 -> PRS-191..PRS-193
+- PROP-2026-12-28-002 -> PRS-194, PRS-195 (candidate 3, inspiration beyond humans, held: abstract only, supporting section unread)
+- PROP-2026-12-28-003 -> PRS-196..PRS-198 (authorship not confirmed)
+- PROP-2026-12-28-004 -> PRS-199 (candidates 1 and 3 held: he states problems and offers no answer)
+- PROP-2026-12-28-007 -> PRS-200, PRS-201
+
+**Open:**
+- [PRS-191] A test for agents beneath a model's persona. The authors report no detection. See CROSS-219.
+- [PRS-192] Separable goals do not establish separate agents.
+- [PRS-195] Access and provenance are different questions, which limits what sudden abilities can show about ingression.
+- [PRS-196..PRS-198] Bear directly on Active Question 13. See CROSS-218.
+- [PRS-200, PRS-201] Abstracts only. They do not replicate the agency ratchet (PRS-98), so Question 23 stays open. See CROSS-217.
+- **Held as questions (004):** what theory takes facts about a system and yields what we owe it; whether responsibility scales upward with enhanced capacity.

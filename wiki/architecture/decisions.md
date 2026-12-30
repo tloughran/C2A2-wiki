@@ -1736,3 +1736,35 @@ DECISION-096:
     Transform at each step:
       14a: Recorded from claude.ai session "Formal PRS visualization links" (chat/9d048f76), messages of 2026-12-28, read 2026-12-28 ~23:40 EST in Claude in Chrome (PRIMARY transcript; collapsed tool steps not read)
     Current status: ADOPTED
+
+
+DECISION-097:
+  Date: 2026-12-29 (primary transcript)
+  Title: Cylinder, Formal page and Start Here published
+  Decision: Tom approved one commit and push of five files to the public wiki: the Cylinder script, its file of 22 lines, the new Cylinder page, the rebuilt Formal page, and Start Here with links to chat walks 1 to 4.
+  Status: ADOPTED, executed (974515f6; live pages match, reported by the session). Checked here: the local Cylinder file holds 1,016 statements and 942 connections
+  Related: ASSUMPTION-2202 to -2204; PRESUMPTION-1294; PRESUMPTION-1297; OPEN-326
+  Provenance:
+    Origin: 14a
+    Chain: [14a]
+    Original item: DECISION-097
+    Item type: DECISION
+    Transform at each step:
+      14a: Recorded from claude.ai Code session "Rohr-Wright bridge Isabelle checks" (code/session_017aNtf5), visible messages ending 2026-12-29 4:02 PM, read 2026-12-29 ~23:40 EST in Claude in Chrome (PRIMARY transcript; collapsed tool steps and earlier messages not read)
+    Current status: ADOPTED
+
+
+DECISION-098:
+  Date: 2026-12-29 (primary transcript)
+  Title: Full local backup made; Oct 25 zip copied out of reach of the prune
+  Decision: The user turn asked for a full copy on H-Drive on the November 24 pattern, leaving out the build cache and adding C2A2-Formal, and for the Oct 25 zip to be copied first. Limits set: no secrets printed, nothing deleted, nothing uploaded, weekly script unchanged. Tom uploads the folder himself. The message speaks of Tom in the third person, so it may have been relayed from another session.
+  Status: ADOPTED, executed (39 GB, finished 15:08, all checks passed, reported by the session). Upload to Drive not confirmed
+  Related: ASSUMPTION-2205; PRESUMPTION-1295; PRESUMPTION-1296; OPEN-327
+  Provenance:
+    Origin: 14a
+    Chain: [14a]
+    Original item: DECISION-098
+    Item type: DECISION
+    Transform at each step:
+      14a: Recorded from claude.ai Code session "C2A2 Formal ROOT and ledger resume" (code/session_017aNtf6), backup messages of 2026-12-29, read 2026-12-29 ~23:40 EST in Claude in Chrome (PRIMARY transcript; collapsed tool steps and earlier messages not read)
+    Current status: ADOPTED

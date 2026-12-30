@@ -8,11 +8,27 @@
   "processed": false
  },
  {
+  "card": "PROP-2026-12-22-006",
+  "tradition": "loughran",
+  "source_date": "1994-07",
+  "title": "Freedom and Good in the Thomistic Tradition",
+  "file": "inbox/proposals/approved/2026-12-22_loughran_preference-one-way-rivalry-a-pair.md",
+  "processed": false
+ },
+ {
   "card": "PROP-2026-10-15-001",
   "tradition": "stump",
   "source_date": "1995-10-01",
   "title": "Non-Cartesian Substance Dualism and Materialism Without Reductionism",
   "file": "inbox/proposals/approved/2026-10-15_stump_non-cartesian-substance-dualism-configured-configurer.md",
+  "processed": false
+ },
+ {
+  "card": "PROP-2026-12-24-001",
+  "tradition": "stump",
+  "source_date": "2013-12-22",
+  "title": "Omnipresence, Indwelling, and the Second-Personal",
+  "file": "inbox/proposals/approved/2026-12-24_stump_omnipresence-indwelling-second-personal.md",
   "processed": false
  },
  {
@@ -24,11 +40,27 @@
   "processed": false
  },
  {
+  "card": "PROP-2026-12-25-001",
+  "tradition": "carroll",
+  "source_date": "2021",
+  "title": "Consciousness and the Laws of Physics",
+  "file": "inbox/proposals/approved/2026-12-25_carroll_consciousness-and-the-laws-of-physics.md",
+  "processed": false
+ },
+ {
   "card": "PROP-2026-12-10-001",
   "tradition": "stump",
   "source_date": "2021",
   "title": "The Sunflower",
   "file": "inbox/proposals/approved/2026-12-10_stump_sunflower-forgiveness-without-reconciliation.md",
+  "processed": false
+ },
+ {
+  "card": "PROP-2026-12-24-002",
+  "tradition": "fredrickson",
+  "source_date": "2021",
+  "title": "How the Affective Quality of Social Connections May Contribute to Public Health: Prosocial",
+  "file": "inbox/proposals/approved/2026-12-24_fredrickson_positivity-resonance-prosocial-community-health.md",
   "processed": false
  },
  {
@@ -128,6 +160,14 @@
   "processed": false
  },
  {
+  "card": "PROP-2026-12-25-002",
+  "tradition": "arkanihamed",
+  "source_date": "2024-05",
+  "title": "All-order splits and multi-soft limits for particle and string amplitudes",
+  "file": "inbox/proposals/approved/2026-12-25_arkanihamed_all-order-splits.md",
+  "processed": false
+ },
+ {
   "card": "PROP-2026-12-19-002",
   "tradition": "wolfram",
   "source_date": "2024-06-26",
@@ -205,6 +245,14 @@
   "source_date": "2025",
   "title": "Interparental positivity spillover theory: How parents' positive relational interactions i",
   "file": "inbox/proposals/approved/2026-06-25_fredrickson_interparental-positivity-spillover.md",
+  "processed": false
+ },
+ {
+  "card": "PROP-2026-12-29-004",
+  "tradition": "hoffman",
+  "source_date": "2025",
+  "title": "Consciousness And Its Spacetime Headset (Berggruen Prize Essay) - full text",
+  "file": "inbox/proposals/approved/2026-12-29_hoffman_spacetime-headset-essay-full-text.md",
   "processed": false
  },
  {
@@ -517,6 +565,14 @@
   "source_date": "2025-12",
   "title": "Bioelectric characterization of senescing human keratinocytes",
   "file": "inbox/proposals/approved/2026-05-11_levin_sediqi-bioelectric-senescing-keratinocytes.md",
+  "processed": false
+ },
+ {
+  "card": "PROP-2026-12-28-007",
+  "tradition": "levin",
+  "source_date": "2025-12",
+  "title": "Evolution by natural induction",
+  "file": "inbox/proposals/approved/2026-12-28_levin_evolution-by-natural-induction.md",
   "processed": false
  },
  {
@@ -3392,6 +3448,14 @@
   "processed": false
  },
  {
+  "card": "PROP-2026-12-29-003",
+  "tradition": "hawkins",
+  "source_date": "2026-09-02",
+  "title": "Hawkins, Brains and Robots - Oh My!",
+  "file": "inbox/proposals/approved/2026-12-29_hawkins_maney-interview-world-models.md",
+  "processed": false
+ },
+ {
   "card": "PROP-2026-09-12-002",
   "tradition": "levin",
   "source_date": "2026-09-03",
@@ -3493,6 +3557,14 @@
   "source_date": "2026-09-14",
   "title": "AMA | September 2026 (Mindscape Ask Me Anything)",
   "file": "inbox/proposals/approved/2026-09-15_carroll_ama-september-2026.md",
+  "processed": false
+ },
+ {
+  "card": "PROP-2026-12-29-002",
+  "tradition": "hoffman",
+  "source_date": "2026-09-14",
+  "title": "The Basement: Donald Hoffman | Consciousness, Math, and the Case for Letting Go",
+  "file": "inbox/proposals/approved/2026-12-29_hoffman_the-basement-tentative-relativity-proofs.md",
   "processed": false
  },
  {
@@ -3869,6 +3941,14 @@
   "source_date": "2026-10-08",
   "title": "The future with AI will be very different from what we're being sold - Stephen Wolfram",
   "file": "inbox/proposals/approved/2026-10-24_wolfram_jon-hernandez-ai-future-interview.md",
+  "processed": false
+ },
+ {
+  "card": "PROP-2026-12-29-005",
+  "tradition": "hoffman",
+  "source_date": "2026-10-08",
+  "title": "A Science of Reality: Observers, Interfaces, and Traces (Trace Institute Whitepaper, versi",
+  "file": "inbox/proposals/approved/2026-12-29_hoffman_trace-whitepaper-october-revision.md",
   "processed": false
  },
  {
@@ -4560,6 +4640,14 @@
   "processed": false
  },
  {
+  "card": "PROP-2026-12-27-001",
+  "tradition": "wright",
+  "source_date": "2026-11-20",
+  "title": "The Church as a Foretaste of God's New Creation \u2013 N.T. Wright",
+  "file": "inbox/proposals/approved/2026-12-27_wright_one-church-many-coloured-wisdom-ephesians-3-10.md",
+  "processed": false
+ },
+ {
   "card": "PROP-2026-11-22-002",
   "tradition": "wright",
   "source_date": "2026-11-22",
@@ -4680,6 +4768,14 @@
   "processed": false
  },
  {
+  "card": "PROP-2026-12-28-005",
+  "tradition": "friston",
+  "source_date": "2026-12",
+  "title": "The key dimensions of human action: Content and form",
+  "file": "inbox/proposals/approved/2026-12-28_friston_key-dimensions-of-human-action.md",
+  "processed": false
+ },
+ {
   "card": "PROP-2026-12-07-004",
   "tradition": "friston",
   "source_date": "2026-12-01",
@@ -4693,6 +4789,14 @@
   "source_date": "2026-12-01",
   "title": "The Question Matters More Than the Proof: Stephen Wolfram (Into the Impossible with Brian ",
   "file": "inbox/proposals/approved/2026-12-05_wolfram_into-the-impossible-keating-dark-matter-discrete-space.md",
+  "processed": false
+ },
+ {
+  "card": "PROP-2026-12-26-002",
+  "tradition": "wolfram",
+  "source_date": "2026-12-02",
+  "title": "History of Science and Technology Q&A (December 2, 2026)",
+  "file": "inbox/proposals/approved/2026-12-26_wolfram_history-qa-dec2-personal-history-with-ai.md",
   "processed": false
  },
  {
@@ -4784,11 +4888,35 @@
   "processed": false
  },
  {
+  "card": "PROP-2026-12-22-005",
+  "tradition": "loughran",
+  "source_date": "2026-12-09",
+  "title": "C2A2 Formal: ordered time and the wager",
+  "file": "inbox/proposals/approved/2026-12-22_loughran_time-ordered-and-branching.md",
+  "processed": false
+ },
+ {
   "card": "PROP-2026-12-19-001",
   "tradition": "fields",
   "source_date": "2026-12-10",
   "title": "Operational Protocols Cannot Certify Classicality",
   "file": "inbox/proposals/approved/2026-12-19_fields_operational-protocols-cannot-certify-classicality.md",
+  "processed": false
+ },
+ {
+  "card": "PROP-2026-12-23-002",
+  "tradition": "mcgilchrist",
+  "source_date": "2026-12-10",
+  "title": "Wholeness of Divided Minds with Dr Iain McGilchrist (See See by Ceci, Season 4: Mind, seas",
+  "file": "inbox/proposals/approved/2026-12-23_mcgilchrist_see-see-wholeness-of-divided-minds.md",
+  "processed": false
+ },
+ {
+  "card": "PROP-2026-12-26-001",
+  "tradition": "wolfram",
+  "source_date": "2026-12-11",
+  "title": "Future of Science and Technology Q&A (December 11, 2026)",
+  "file": "inbox/proposals/approved/2026-12-26_wolfram_future-sci-tech-qa-dec11-ai-math-irreducible-proofs.md",
   "processed": false
  },
  {
@@ -4848,6 +4976,22 @@
   "processed": false
  },
  {
+  "card": "PROP-2026-12-28-002",
+  "tradition": "levin",
+  "source_date": "2026-12-15",
+  "title": "\u201cGod Might Give It to Prince\u201d: On the Origin of Talent and the Receiver Theory of Genius",
+  "file": "inbox/proposals/approved/2026-12-28_levin_receiver-theory-of-genius.md",
+  "processed": false
+ },
+ {
+  "card": "PROP-2026-12-28-001",
+  "tradition": "levin",
+  "source_date": "2026-12-16",
+  "title": "Latent Agency in Large Language Models",
+  "file": "inbox/proposals/approved/2026-12-28_levin_latent-agency-in-large-language-models.md",
+  "processed": false
+ },
+ {
   "card": "PROP-2026-12-22-001",
   "tradition": "hawkins",
   "source_date": "2026-12-16",
@@ -4861,6 +5005,30 @@
   "source_date": "2026-12-17",
   "title": "C2A2 Formal: whose judgment is evidence",
   "file": "inbox/proposals/approved/2026-12-21_loughran_who-counts-mature-members-rivals.md",
+  "processed": false
+ },
+ {
+  "card": "PROP-2026-12-28-006",
+  "tradition": "friston",
+  "source_date": "2026-12-17",
+  "title": "Season 3 Episode 6 | The Physics of Sentience: Insights from Prof. Karl Friston",
+  "file": "inbox/proposals/approved/2026-12-28_friston_physics-of-sentience-cortexcast.md",
+  "processed": false
+ },
+ {
+  "card": "PROP-2026-12-22-007",
+  "tradition": "loughran",
+  "source_date": "2026-12-17",
+  "title": "C2A2 Formal: sharing, accepting and rejecting",
+  "file": "inbox/proposals/approved/2026-12-22_loughran_wholehearted-do-not-reject-what-they-share.md",
+  "processed": false
+ },
+ {
+  "card": "PROP-2026-12-28-004",
+  "tradition": "levin",
+  "source_date": "2026-12-17",
+  "title": "Diverse Intelligence: a primer on science relevant to philosophy and law",
+  "file": "inbox/proposals/approved/2026-12-28_levin_primer-relevant-to-philosophy-and-law.md",
   "processed": false
  },
  {
@@ -4912,6 +5080,22 @@
   "processed": false
  },
  {
+  "card": "PROP-2026-12-23-003",
+  "tradition": "kastrup",
+  "source_date": "2026-12-20",
+  "title": "AI-Augmented Humans (With Reality in Mind recording; free preview titled 'If we connect a ",
+  "file": "inbox/proposals/approved/2026-12-23_kastrup_ai-augmented-humans.md",
+  "processed": false
+ },
+ {
+  "card": "PROP-2026-12-27-003",
+  "tradition": "rohr",
+  "source_date": "2026-12-20",
+  "title": "Not Only a Children's Story",
+  "file": "inbox/proposals/approved/2026-12-27_rohr_not-only-a-childrens-story-love-by-attraction.md",
+  "processed": false
+ },
+ {
   "card": "PROP-2026-12-20-003",
   "tradition": "wright",
   "source_date": "2026-12-20",
@@ -4925,6 +5109,38 @@
   "source_date": "2026-12-21",
   "title": "Holiday Message 2026 | Multitermism and the Landscape of Futures",
   "file": "inbox/proposals/approved/2026-12-22_carroll_holiday-message-2026-landscape-of-futures.md",
+  "processed": false
+ },
+ {
+  "card": "PROP-2026-12-29-001",
+  "tradition": "hawkins",
+  "source_date": "2026-12-23",
+  "title": "2026/10 - COCO Part 3",
+  "file": "inbox/proposals/approved/2026-12-29_hawkins_coco-part-three-frame-fixes-work.md",
+  "processed": false
+ },
+ {
+  "card": "PROP-2026-12-23-001",
+  "tradition": "mcgilchrist",
+  "source_date": "2026-12-23",
+  "title": "Don't let the rationalists ruin Christmas",
+  "file": "inbox/proposals/approved/2026-12-23_mcgilchrist_unherd-rationalists-ruin-christmas.md",
+  "processed": false
+ },
+ {
+  "card": "PROP-2026-12-28-003",
+  "tradition": "levin",
+  "source_date": "2026-12-26",
+  "title": "Historical Background to Levin\u2019s Model",
+  "file": "inbox/proposals/approved/2026-12-28_levin_historical-background-to-levins-model.md",
+  "processed": false
+ },
+ {
+  "card": "PROP-2026-12-27-002",
+  "tradition": "wright",
+  "source_date": "2026-12-27",
+  "title": "Trump, King Cyrus and the Third Temple: N.T. Wright Responds",
+  "file": "inbox/proposals/approved/2026-12-27_wright_third-temple-cyrus-prophecy-as-political-warrant.md",
   "processed": false
  }
 ]

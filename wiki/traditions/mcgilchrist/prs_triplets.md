@@ -952,7 +952,34 @@ PRS-102:
   Confidence: Medium
   Evidence: Third-party transcript summary (sozai.app) of the "Hubris, Awe, and Compassion" chapter (07:00) and the Q&A on divine punishment; not spot-checked against the video.
 
-*Total PRS triplets: 102*
+PRS-103:
+  Problem: How can someone who cannot affirm a tradition's propositions as fact still take part in it honestly?
+  Resource: Belief distinguished from certainty; "true" in its older sense of "faithful"; William James on truth and experience; Keats's Negative Capability and Coleridge's suspension of disbelief.
+  Solution: Belief is a disposition of trust, not a certainty claim. One can enter the story as one enters Shakespeare, without first demanding factual proof, and dogmatism is rejected in both its religious and atheist forms.
+  Date Added: 2026-12-30
+  Source: Don't let the rationalists ruin Christmas (interview, 2026-12-23); PROP-2026-12-23-001 (CANDIDATE-01) [published extract only; quotations matched to the page through a fetch tool 2026-12-30]
+  Confidence: High (his stated position in the extract)
+  Evidence: "I don't think that 'belief' is certainty. In fact, it's the opposite of certainty."; "religion is not a matter of signing up to propositions, but about dispositions of the heart."
+
+PRS-104:
+  Problem: How does a tradition stay itself while being taken up afresh by each participant?
+  Resource: Ritual as something repeated and re-created; boundaries as constitutive, not merely restrictive.
+  Solution: The boundary gives the practice its identity, and each person's enactment renews it. Fixity of form and novelty of enactment are not opposed.
+  Date Added: 2026-12-30
+  Source: Don't let the rationalists ruin Christmas (interview, 2026-12-23); PROP-2026-12-23-001 (CANDIDATE-02) [published extract only; quotations matched to the page through a fetch tool 2026-12-30]
+  Confidence: Medium (the two statements are his; joining them into a single account of tradition is this agent's reading)
+  Evidence: "it's made anew each time in each person."; "We believe that boundaries are negative. But, of course, they make a thing what it is."
+
+PRS-105:
+  Problem: What is the relation between literal truth and the truth carried by story and ritual?
+  Resource: Hemisphere theory (the left hemisphere asks whether a thing is literally true); Damasio's patient Elliot, who could reason but was impaired without intuition.
+  Solution: Literal truth is nested within a greater truth, not its rival. Reason is needed but is not enough alone.
+  Date Added: 2026-12-30
+  Source: Don't let the rationalists ruin Christmas (interview, 2026-12-23); PROP-2026-12-23-001 (CANDIDATE-03) [published extract only; quotations matched to the page through a fetch tool 2026-12-30]
+  Confidence: High for the claim; Medium for the inference from the clinical case
+  Evidence: "Literal truth is a smaller kind of truth that sits within a greater kind of truth."; on the patient, "He used reason, but it wasn't enough."
+
+*Total PRS triplets: 105*
 ---
 
 ## CORRECTION — 2026-09-02: Ralston symposium delivery date

@@ -313,3 +313,30 @@ PRS-33:
   Source: C2A2 Formal: shared perception, and respect without agreement (dialogue-record, 2026-12-18); PROP-2026-12-21-008 (CANDIDATE-02)
   Confidence: High (Tom's own words)
   Evidence: Tom, 2026-12-18 14:19. Overlap: gives content to the civility PRS-02 asks for.
+
+PRS-34:
+  Problem: If "better for us" is judged now but tested later, what kind of time does the claim need? A judgment that later ones can overturn needs a before and after, and a wager needs more than one way things could still go.
+  Resource: "Direction in time matters, because information aggregates with time. So add the order and a current judgment notion."
+  Solution: Treat a time as a state of a community's information. Times are ordered, the past of any time is a single line, and the future may branch into several open courses. The wager speaks about every course still open.
+  Date Added: 2026-12-30
+  Source: C2A2 Formal: ordered time and the wager (dialogue-record, 2026-12-09); PROP-2026-12-22-005 (CANDIDATE-01)
+  Confidence: Medium
+  Evidence: Tom, 2026-12-09 18:20 (the Resource, his words); the branching design accepted at 18:59, "per your rec". The order (TI1 to TI3) is what he asked for. The single past (TI4) is thinner: Claude proposed it and Tom agreed to the design. Overlap: PROP-2026-12-21-004, candidate 01, uses branching time as its resource; this card states it.
+
+PRS-35:
+  Problem: When someone formed in two traditions says which is better, what must "better" and "rival" mean for that verdict to settle anything?
+  Resource: "A state of affairs S is good for person P (at t) iff S is actualizable (at t) and is such that for any other state of affairs S' which is actualizable (at t) and noncompossible with S, P would prefer S to S'"
+  Solution: One person at one time prefers one of two incompatible things and not also the other. Rivalry holds between the two members of a pair: "Any two rival traditions might be such that, when a given mature inhabitant of each becomes immersed in the other", both "would choose to inhabit the same tradition of the two."
+  Date Added: 2026-12-30
+  Source: Freedom and Good in the Thomistic Tradition (paper, 1994-07); PROP-2026-12-22-006 (CANDIDATE-01)
+  Confidence: Medium
+  Evidence: Loughran 1994, note 12 (the Resource) and the main text on MacIntyre (the Solution's quotations). That preference is one-way, and that rivalry is mutual and never with oneself, is what these words take for granted. The paper does not argue for it, so that step is Claude's reading. Overlap: none found.
+
+PRS-36:
+  Problem: If mature members share a core principle, could one of them reject it at the same time?
+  Resource: "To share is to mutually accept; accept and reject are antithetical, and cannot possibly be both true at once, except in a divided person"
+  Solution: Not if that person is wholehearted. Accepting and rejecting the same thing at once stays possible only for the divided. Tom calls this "a tautology, not a hypothesis."
+  Date Added: 2026-12-30
+  Source: C2A2 Formal: sharing, accepting and rejecting (dialogue-record, 2026-12-17); PROP-2026-12-22-007 (CANDIDATE-01)
+  Confidence: High (Tom's own words)
+  Evidence: Tom, 2026-12-17 16:37. This is the only source; nothing on it was found in his earlier papers. Overlap: PROP-2026-12-21-005, candidate 01, says the divided are not yet mature members; PROP-2026-12-21-006, candidate 01, says unity is agreement on what mature members share. This card joins the two.

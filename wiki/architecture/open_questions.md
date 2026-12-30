@@ -4437,3 +4437,31 @@ OPEN-325:
     Transform at each step:
       14a: Raised from this run's own handling of the private handoff (changelog/2026-12-28_changes.md)
     Current status: OPEN
+
+OPEN-326:
+  Raised: 2026-12-29 by 14a
+  Question: Which of the eight older Cylinder questions do the Dec 23 rulings close (RO1, RO2, RO7, WR7, holds_up, exchange_full, never_mature_alone, bin_complementary)? The session offers to list each beside its ruling. Five already show a Dec 23 ruling on the same statement; RO7, WR7 and bin_complementary do not.
+  Needs: Tom
+  Status: OPEN
+  Provenance:
+    Origin: 14a
+    Chain: [14a]
+    Original item: OPEN-326
+    Item type: OPEN QUESTION
+    Transform at each step:
+      14a: Raised from claude.ai Code session "Rohr-Wright bridge Isabelle checks" (code/session_017aNtf5), visible messages ending 2026-12-29 4:02 PM, read 2026-12-29 ~23:40 EST in Claude in Chrome (PRIMARY transcript; collapsed tool steps and earlier messages not read)
+    Current status: OPEN
+
+OPEN-327:
+  Raised: 2026-12-29 by 14a
+  Question: Which folders left out of the Dec 29 full copy should be covered? The session lists 11 folders of work, the largest being OpenStory-port (13 GB), Documents/ChatGPT (6.5 GB) and Downloads (3.3 GB), plus the offsite backup scripts and loose files in Documents.
+  Needs: Tom
+  Status: OPEN
+  Provenance:
+    Origin: 14a
+    Chain: [14a]
+    Original item: OPEN-327
+    Item type: OPEN QUESTION
+    Transform at each step:
+      14a: Raised from claude.ai Code session "C2A2 Formal ROOT and ledger resume" (code/session_017aNtf6), backup messages of 2026-12-29, read 2026-12-29 ~23:40 EST in Claude in Chrome (PRIMARY transcript; collapsed tool steps and earlier messages not read)
+    Current status: OPEN

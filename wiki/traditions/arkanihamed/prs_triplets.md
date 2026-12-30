@@ -361,6 +361,7 @@ PRS-35:
   Source: Cosmological Polytopes and the Emergence of Time(s) (paper, 2026-11-30); PROP-2026-12-04-002
   Confidence: Medium (stated in returned fragments of the paper; plural-times reading is this agent's gloss on the title)
   Evidence: Paper text as returned by search; abstract.
+  Correction: 2026-12-30 (PROP-2026-12-25-002; checked against the arXiv abstract): the gloss on the plural "Time(s)" is wrong. The paper contrasts the usual bulk time integrals with a second notion of time, associated with edges, obtained by integrating out the vertex variables instead. It does not mean one interaction time per vertex. Original text kept above.
 
 PRS-36:
   Problem: Can the curve-on-surface ("surfaceology") description of scattering amplitudes produce full loop integrands by its own internal logic, or does it still lean on summing Feynman diagrams?
@@ -380,7 +381,25 @@ PRS-37:
   Confidence: High (stated results; abstract, opening of the paper and a citing paper; full text not read)
   Evidence: Abstract: surface kinematics makes it possible "to define 'the' integrand satisfying both a (surface generalized) notion of gauge-invariance and consistent loop-cuts"; the obstruction is "essentially kinematical".
 
-*Total PRS triplets: 38*
+PRS-38:
+  Problem: Why do particle and string amplitudes factor into smaller amplitudes at places in kinematic space where there is no pole, and so no intermediate particle to explain it?
+  Resource: Surfaceology's u-variables (one per curve on a surface), with the fact that a sub-surface's u-variables are products of those of the larger surface.
+  Solution: Joining two surfaces so that no new internal edge appears defines "split kinematics" on which the amplitude for the joined surface equals the product of the two smaller amplitudes. The result extends to all orders in the topological expansion.
+  Date Added: 2026-12-30
+  Source: All-order splits and multi-soft limits for particle and string amplitudes (paper, 2024-05 (from the arXiv number)); PROP-2026-12-25-002 (CANDIDATE-01) [2024 backlog; abstract, introduction and opening of the tree-level section read]
+  Confidence: High (the paper's central claim)
+  Evidence: Introduction, equations 1.3 to 1.7.
+
+PRS-39:
+  Problem: Split kinematics constrains loop momenta, so splits hold for integrands but not, in general, for the integrated amplitudes that relate to measurement. Can anything be said after integration?
+  Resource: The multi-soft limit, in which all kinematic variables of one sub-surface go to zero, with masses added to keep the limit finite.
+  Solution: In that limit the constraints on loop momenta disappear and the factorization survives integration, at all loop orders. A simple shift of the kinematic variables relates the starting theory to pion and gluon amplitudes. The introduction claims new all-loop multi-soft expressions for pions, but promises only "brief comments" on gluons.
+  Date Added: 2026-12-30
+  Source: All-order splits and multi-soft limits for particle and string amplitudes (paper, 2024-05 (from the arXiv number)); PROP-2026-12-25-002 (CANDIDATE-02) [2024 backlog; abstract, introduction and opening of the tree-level section read]
+  Confidence: High for pions; Medium for gluons
+  Evidence: Abstract; introduction, "Splits and all-order loop-integrated multi-soft limits."
+
+*Total PRS triplets: 40*
 ## Agentic Calls
 *Added by Sewing Agent on 2026-05-10*
 

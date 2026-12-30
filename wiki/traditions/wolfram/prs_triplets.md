@@ -776,6 +776,7 @@ PRS-85:
   Source: Rule 30 Prizes: Now for humans and AIs (rule30prize.org, 2026-10-23); PROP-2026-11-07-001
   Confidence: Speculative (outcome open)
   Evidence: Wolfram X post 2026-10-22; all three problems listed open.
+  Status note: 2026-12-30 (PROP-2026-12-26-001): on 2026-12-11 Wolfram reported no AI progress ("I don't think the AI is getting anywhere on those problems"). This is an informal report, not a systematic test.
 
 PRS-86:
   Problem: If AI systems produce mathematical proofs (including security proofs for cryptographic schemes) that are beyond human understanding, on what basis can humans trust systems built on them?
@@ -1020,7 +1021,61 @@ PRS-112:
   Confidence: Medium (clearly stated, no formal construction given; Hoffman does not concede it)
   Evidence: Late-debate exchange; same transcript caveat. Partial answer to Active Research Question 9 (CROSS-203).
 
-*Total PRS triplets: 112*
+PRS-113:
+  Problem: Is the unreadability of AI-found proofs a defect of today's AI, or a permanent feature of mathematics?
+  Resource: Computational irreducibility applied to proof length, plus the idea of reusable "way stations" (intermediate results shared by many proofs).
+  Solution: Partly permanent. Where proofs share way stations, those become human mathematics; where they do not, a computer may have the proof but no human-level account of it exists.
+  Date Added: 2026-12-30
+  Source: Future of Science and Technology Q&A (December 11, 2026) (talk, 2026-12-11); PROP-2026-12-26-001 (CANDIDATE-02) [official transcript PDF, read through a fetch tool; video not watched]
+  Confidence: Medium. Clearly stated, but argued rather than proved. Overlaps PRS-87 and PRS-101; the way-station criterion is the new part.
+  Evidence: "There's no guarantee that the proof of a simple-to-state thing will itself be simple."
+
+PRS-114:
+  Problem: Does recursive self-improvement remove the limits on what AI can work out?
+  Resource: The distinction between improving a model (architecture, faster matrix multiplication) and shortcutting an irreducible computation.
+  Solution: Self-improvement is possible in principle, but for an irreducible task each step must still be followed. The limit covers irreducible tasks only; he does not say self-improvement is limited in general.
+  Date Added: 2026-12-30
+  Source: Future of Science and Technology Q&A (December 11, 2026) (talk, 2026-12-11); PROP-2026-12-26-001 (CANDIDATE-03) [official transcript PDF, read through a fetch tool; video not watched]
+  Confidence: Medium
+  Evidence: "No amount of training of neural nets is going to help you with that."
+
+PRS-115:
+  Problem: Why do distant areas of mathematics turn out to correspond, as in the Langlands program?
+  Resource: The low-level structure of metamathematical space, tied to the ruliad.
+  Solution: Correspondence is expected rather than surprising: metamathematical space is homogeneous, so ideas can be carried between fields. He says he does not see how to train a model on this idea.
+  Date Added: 2026-12-30
+  Source: Future of Science and Technology Q&A (December 11, 2026) (talk, 2026-12-11); PROP-2026-12-26-001 (CANDIDATE-04) [official transcript PDF, read through a fetch tool; video not watched]
+  Confidence: Speculative
+  Evidence: "it's then inevitable that metamathematical space is homogeneous in the sense..." (quote cut off in retrieval; complete it from the PDF)
+
+PRS-116:
+  Problem: How do you study complex behavior when the natural model systems (neural nets, self-gravitating gases) are too complicated to analyze?
+  Resource: One-dimensional cellular automata, reached by simplifying both systems until the result resembled neither.
+  Solution: Drop fidelity to the original system and study the simplest rules directly. This became the basis of his later work on simple programs.
+  Date Added: 2026-12-30
+  Source: History of Science and Technology Q&A (December 2, 2026) (talk, 2026-12-02); PROP-2026-12-26-002 (CANDIDATE-01) [official transcript PDF, read through a fetch tool; one participant's recollection]
+  Confidence: High as his account of his own path; the wider historical claim is not independently checked.
+  Evidence: "I simplified both of those things to something that wasn't really like either of those things."
+
+PRS-117:
+  Problem: Must a system that answers questions first solve a separate problem of "intelligence"?
+  Resource: The principle of computational equivalence, read as denying a sharp boundary between intelligence and computation.
+  Solution: No. If there is no bright line, computation can be used directly, which he gives as his reason for starting Wolfram|Alpha. He contrasts this with Doug Lenat's CYC, which encoded knowledge as unaided humans reason and which he calls a "pre-1600s approach."
+  Date Added: 2026-12-30
+  Source: History of Science and Technology Q&A (December 2, 2026) (talk, 2026-12-02); PROP-2026-12-26-002 (CANDIDATE-02) [official transcript PDF, read through a fetch tool; one participant's recollection]
+  Confidence: Medium. It is his retrospective reasoning, and Wolfram|Alpha's usefulness does not by itself establish the principle.
+  Evidence: "there really isn't a bright line distinction."
+
+PRS-118:
+  Problem: How does a research program handle a rival approach that it set aside and that later succeeds?
+  Resource: Wolfram's own record: neural nets dropped around 1981, an unresolved failure to reproduce Hopfield's results, doubt around the early OpenAI period, surprise at ChatGPT.
+  Solution: He acknowledges the misjudgment and then absorbs the rival as a partner, with computation as "a neural implant for the AI." Whether that is learning from the rival or only annexing it is left open.
+  Date Added: 2026-12-30
+  Source: History of Science and Technology Q&A (December 2, 2026) (talk, 2026-12-02); PROP-2026-12-26-002 (CANDIDATE-03) [official transcript PDF, read through a fetch tool; one participant's recollection]
+  Confidence: Speculative. The facts are his; the framing is ours.
+  Evidence: "Neural nets, they're too complicated, I'm not going to pay attention to those."; "unconvinced that the magic of AI was going to develop."
+
+*Total PRS triplets: 118*
 ## Agentic Calls
 *Added by Sewing Agent on 2026-06-07*
 

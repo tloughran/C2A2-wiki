@@ -245,3 +245,18 @@ First recorded two-way Hoffman-Levin dialogue in the wiki (the April talk, PRS-0
 **Open:**
 - [PRS-72, Speculative] Embodied observers as a set of measure zero. Which space, and which measure? Bears on Active Question 5. See CROSS-209.
 - **Held, not minted (candidate 2):** a reported tally of what is in hand (time dilation, length contraction, wave functions) and nine open conjectures. It updates PRS-64 and PRS-67 without a proof, so PRS-64 stays Speculative. The wiki's count of eight follows the whitepaper; the ninth is not identified.
+
+## Ingestion — 2026-12-30 (approved via [C2A2-review-decision] 2026-12-29)
+
+- PROP-2026-12-29-002 -> **0 triplets minted.** Candidate 1 added to PRS-64 as a dated status note; candidate 2 held (a worked illustration of PRS-64).
+- PROP-2026-12-29-004 -> PRS-73..PRS-76 (essay read in full; closes acquisition item 18)
+- PROP-2026-12-29-005 -> PRS-77
+
+**Annotated:** PRS-32, PRS-41, PRS-42, PRS-64, PRS-67. PRS-42 is not supported by the essay's text; whether to retire it is Tom's call.
+
+**Open:**
+- [PRS-73, Speculative] A mechanism for time dilation and length contraction. No Lorentz factor is derived.
+- [PRS-74, Speculative] Entropy rate as mass.
+- [PRS-75, Medium] Two observers combine only when their join exists. See CROSS-213.
+- [PRS-76, Medium] He accepts the hidden-variables label and gives up locality and measurement independence.
+- [PRS-77] Contemplative knowledge is now an input. See CROSS-221.

@@ -225,3 +225,13 @@ Open question: can the weight pooler be re-described as precision estimation (Fr
 - [PRS-102, Medium] Division of labour between sensorimotor AI and transformers, in Hawkins's own words. Bears on Active Question 10; first listening target in the Berkeley talk.
 - [PRS-103, Speculative] A power estimate given without derivation. Not the same quantity as PRS-16, which counts operations.
 - **Held as open questions, not minted (001 candidates 2 and 3, unresolved in the source):** how to bound an attention window and stop it returning, and whether that is the same operation as segmentation; how one module differs from many voting modules here, and how child objects are located in a compositional model.
+
+## Ingestion — 2026-12-30 (approved via [C2A2-review-decision] 2026-12-29)
+
+- PROP-2026-12-29-001 -> **0 triplets minted.** Candidate 1 added to PRS-100 as a dated status note; candidate 2 (which fix could cortex use?) held, unanswered on the page.
+- PROP-2026-12-29-003 -> PRS-104, PRS-105 (backfill)
+
+**Open:**
+- [PRS-104] World models learned by moving, against world models learned from passed-in data. No comparison with a current system is offered.
+- [PRS-105, Medium] Said in 2016 and reprinted in 2026. It covers motives arising inside the machine, not misuse or goals supplied from outside. See CROSS-222.
+- Status fact, September 2026: Hawkins estimates "maybe like a third" or a little more of the theory is implemented.

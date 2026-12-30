@@ -249,3 +249,13 @@ Open question (no triplet minted, PROP-2026-11-25-003, approved): did Kastrup's 
 - [held, not minted] How should a practitioner who denies AI consciousness actually instruct and work with AI agents? (closing segment, 2:07:24; members-only)
 
 **Follow-up:** 20 Dec session "What is your system prompt?" likely extends this.
+
+## Ingestion — 2026-12-30 (approved via [C2A2-review-decision] 2026-12-29)
+
+- PROP-2026-12-23-003 -> **0 triplets minted.** All three candidate Solutions are marked open on the card: the recording is members-only and the free preview was not watched.
+
+**Held as open questions:**
+- When a device is wired into a brain, or neurons are replaced one by one, does the alter's boundary move, stay put or fail? Does PRS-128's metabolism criterion answer this?
+- Could an AI form a dissociative boundary of its own?
+- Can agreement from an AI count as evidence for a philosophical position? This is also a method question for this network.
+- Next step: watch the 11:45 free preview.

@@ -41279,6 +41279,7 @@ ASSUMPTION-2190:
   Related decisions: DECISION-094; ASSUMPTION-2191
   Testability: testable empirically (in-house)
   Status: UNTESTED
+  Note 2026-12-29 (14a): consistent with four more failures, Dec 26 to 29 (HTTP 500, 194 rate-limit errors, reported by the session). The remedy itself is untested: no new client ID exists yet.
   Provenance:
     Origin: 14a
     Chain: [14a]
@@ -41295,7 +41296,8 @@ ASSUMPTION-2191:
   Type: empirical
   Related decisions: ASSUMPTION-2190; DECISION-094
   Testability: testable empirically (in-house)
-  Status: UNTESTED
+  Status: CHALLENGED
+  Note 2026-12-29 (14a): field result: with the slower settings live, all four nightly runs (Dec 26 to 29) exited 1. The session says the pacing "did not fix it on the shared key".
   Provenance:
     Origin: 14a
     Chain: [14a]
@@ -41303,7 +41305,8 @@ ASSUMPTION-2191:
     Item type: ASSUMPTION (stated)
     Transform at each step:
       14a: Extracted from claude.ai Code session "C2A2 Formal ROOT and ledger resume" (code/session_017aNtf6), backup messages of 2026-12-25, read 2026-12-25 ~23:33 EST in Claude in Chrome (PRIMARY transcript; collapsed tool steps not read)
-    Current status: UNTESTED
+      14a (2026-12-29): status updated from claude.ai Code session "C2A2 Formal ROOT and ledger resume" (code/session_017aNtf6), backup messages of 2026-12-29, read 2026-12-29 ~23:40 EST in Claude in Chrome (PRIMARY transcript; collapsed tool steps and earlier messages not read)
+    Current status: CHALLENGED
 
 ASSUMPTION-2192:
   Date identified: 2026-12-25
@@ -41478,3 +41481,73 @@ ASSUMPTION-2201:
     Current status: UNTESTED
 
 *2026-12-28 14a (cloud pass): ASSUMPTION-2195 to -2201 (7), all stated by Claude in session. Tom's own positions of that day are NOT registered: they are in a private handoff and on a private page, and these registers are public (OPEN-319, OPEN-325). Max ASSUMPTION-2201.*
+
+ASSUMPTION-2202:
+  Date identified: 2026-12-29
+  Statement: [stated, Claude] The new Cylinder script can be trusted because, run on the Dec 21 theories, "all 951 statements and all layers match today's page", and the one connection of 873 that differs is "a mistake in today's page".
+  Context: The old page linked Fredrickson's model to resonance only because the word appears in a comment; leaving it out moved four statements to "no triplet behind it". The page built this way was then published
+  Type: methodological
+  Related decisions: DECISION-097; PRESUMPTION-1294
+  Testability: testable empirically
+  Status: UNTESTED
+  Provenance:
+    Origin: 14a
+    Chain: [14a]
+    Original item: ASSUMPTION-2202
+    Item type: ASSUMPTION (stated)
+    Transform at each step:
+      14a: Extracted from claude.ai Code session "Rohr-Wright bridge Isabelle checks" (code/session_017aNtf5), visible messages ending 2026-12-29 4:02 PM, read 2026-12-29 ~23:40 EST in Claude in Chrome (PRIMARY transcript; collapsed tool steps and earlier messages not read)
+    Current status: UNTESTED
+
+ASSUMPTION-2203:
+  Date identified: 2026-12-29
+  Statement: [stated, Claude] A question stays marked open unless the ledger itself says it is ruled: eight questions Tom's rulings may have answered are still open "because the ledger doesn't say so".
+  Context: The eight: RO1, RO2, RO7, WR7, holds_up, exchange_full, never_mature_alone, bin_complementary. Claude offered to list each beside its ruling so Tom can say which to close
+  Type: methodological
+  Related decisions: DECISION-091; DECISION-097; PRESUMPTION-1298; OPEN-326
+  Testability: framework commitment (not testable)
+  Status: UNTESTED
+  Provenance:
+    Origin: 14a
+    Chain: [14a]
+    Original item: ASSUMPTION-2203
+    Item type: ASSUMPTION (stated)
+    Transform at each step:
+      14a: Extracted from claude.ai Code session "Rohr-Wright bridge Isabelle checks" (code/session_017aNtf5), visible messages ending 2026-12-29 4:02 PM, read 2026-12-29 ~23:40 EST in Claude in Chrome (PRIMARY transcript; collapsed tool steps and earlier messages not read)
+    Current status: UNTESTED
+
+ASSUMPTION-2204:
+  Date identified: 2026-12-29
+  Statement: [stated, Claude] Where no wording exists in the links map, Claude may write the plain-words line, provided it is marked as Claude's: "I wrote the other 22, and they are marked as Claude's."
+  Context: Of 65 new statements, 43 use the links map. Checked in the published file: 265 of all 1,016 lines are Claude's, and the page says nobody has reviewed them
+  Type: epistemic
+  Related decisions: DECISION-097; PRESUMPTION-1297
+  Testability: testable empirically
+  Status: UNTESTED
+  Provenance:
+    Origin: 14a
+    Chain: [14a]
+    Original item: ASSUMPTION-2204
+    Item type: ASSUMPTION (stated)
+    Transform at each step:
+      14a: Extracted from claude.ai Code session "Rohr-Wright bridge Isabelle checks" (code/session_017aNtf5), visible messages ending 2026-12-29 4:02 PM, read 2026-12-29 ~23:40 EST in Claude in Chrome (PRIMARY transcript; collapsed tool steps and earlier messages not read)
+    Current status: UNTESTED
+
+ASSUMPTION-2205:
+  Date identified: 2026-12-29
+  Statement: [stated, user turn, paraphrased] A backup counts as good when every archive reports its exit code and passes its check, the database check passes, and a few files unpacked from one archive match the originals; if any check fails, stop and say so.
+  Context: Written into the request for the full copy. Reported result: eight archives with exit 0 and no warnings, database check ok, four files identical. Extends ASSUMPTION-2193, which was about the offsite copy
+  Type: methodological
+  Related decisions: DECISION-098; PRESUMPTION-1295
+  Testability: testable via literature
+  Status: UNTESTED
+  Provenance:
+    Origin: 14a
+    Chain: [14a]
+    Original item: ASSUMPTION-2205
+    Item type: ASSUMPTION (stated)
+    Transform at each step:
+      14a: Extracted from claude.ai Code session "C2A2 Formal ROOT and ledger resume" (code/session_017aNtf6), backup messages of 2026-12-29, read 2026-12-29 ~23:40 EST in Claude in Chrome (PRIMARY transcript; collapsed tool steps and earlier messages not read)
+    Current status: UNTESTED
+
+*2026-12-29 14a (cloud pass): ASSUMPTION-2202 to -2205 (4). Field results added as notes to -2190 and -2191. Max ASSUMPTION-2205.*

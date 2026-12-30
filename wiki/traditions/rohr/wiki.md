@@ -301,3 +301,11 @@ Ingested 2 triplet(s): PRS-122, PRS-123. See prs_triplets.md. Confidence labels 
 - [PRS-134, Medium] Does "open vs watertight" match MacIntyre's test of whether a tradition can work through its own crises? (CROSS-205)
 - Held: can reality itself, not a wrongdoer, be the object of forgiveness?
 - Held: does myth heal by re-scaling a small self within deep time?
+
+## Ingestion — 2026-12-30 (approved via [C2A2-review-decision] 2026-12-29)
+
+- PROP-2026-12-27-003 -> PRS-135, PRS-136 (candidate 3, canon choice as evidence of a changed community, held as speculative)
+
+**Open:**
+- [PRS-135, Medium] Love acts by attraction. This differs from PRS-109, which concerns the soul's longing. Rohr does not explain why drawing a will is not manipulating it. See CROSS-216.
+- [PRS-136, Medium] The literalist's error is looking at the story instead of through it. That this is separable from whether the events happened is the card's reading. Refines PRS-133.

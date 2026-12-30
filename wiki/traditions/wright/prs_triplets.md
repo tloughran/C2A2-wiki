@@ -929,4 +929,22 @@ PRS-100:
   Confidence: Speculative (description-only)
   Evidence: Episode description, question (c).
 
-*Total PRS triplets: 100*
+PRS-101:
+  Problem: Is the diversity of persons and cultures an obstacle that unity overcomes, or does it do work that unity needs?
+  Resource: Wright on *polypoikilos* (Eph 3:10): the many-coloured wisdom of God is made known through a many-coloured community.
+  Solution: Plurality is the means of disclosure. Remove the differences and the community shows less of the wisdom it exists to show.
+  Date Added: 2026-12-30
+  Source: The Church as a Foretaste of God's New Creation – N.T. Wright (talk, 2026-11-20); PROP-2026-12-27-001 (CANDIDATE-01) [lecture not heard or read in full; search extracts and the organizers' report only]
+  Confidence: Medium (the reading of the word and the image are reported directly; "shows less" is the agent's inference from them)
+  Evidence: ICP report on the 3:10 section; the spring-flowers quotation.
+
+PRS-102:
+  Problem: What holds a genuinely diverse body together, if not shared temperament, culture or opinion?
+  Resource: Eph 1:10 (all things brought together under Christ) read with 3:10; the report's contrast with a collection of like-minded people.
+  Solution: Unity comes from a common head, not from convergence among the members. Agreement is therefore not the measure of unity.
+  Date Added: 2026-12-30
+  Source: The Church as a Foretaste of God's New Creation – N.T. Wright (talk, 2026-11-20); PROP-2026-12-27-001 (CANDIDATE-02) [lecture not heard or read in full; search extracts and the organizers' report only]
+  Confidence: Medium
+  Evidence: ICP report's paraphrase of Wright; not a verbatim quotation.
+
+*Total PRS triplets: 102*

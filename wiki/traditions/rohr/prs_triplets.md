@@ -1239,4 +1239,22 @@ PRS-134:
   Confidence: Medium
   Evidence: The meditation's list of modern ideologies and its 'open system' phrase. Candidate C2A2 tradition-health criterion (CROSS-205).
 
-*Total PRS triplets: 134*
+PRS-135:
+  Problem: How can God act on free persons without overriding them?
+  Resource: The newborn as the image of divine power: love that "proceeds by attraction" and does not impose, manipulate or demand.
+  Solution: Divine love acts by drawing. Its vulnerability is how it works, because what is defenceless can invite but cannot coerce.
+  Date Added: 2026-12-30
+  Source: Not Only a Children's Story (blog, 2026-12-20); PROP-2026-12-27-003 (CANDIDATE-01) [adapted from a 2016 message; not new writing]
+  Confidence: Medium (attraction is stated directly; the link to freedom and coercion is the agent's extension)
+  Evidence: Direct statements in the Dec 20 meditation.
+
+PRS-136:
+  Problem: What exactly goes wrong in a literalist reading of a sacred story?
+  Resource: Rohr's contrast between staying inside the story to prove it and letting it become "a doorway, a window to everything".
+  Solution: The error lies in the reader's stance, in attending to the story instead of through it. It is separable from whether the events occurred.
+  Date Added: 2026-12-30
+  Source: Not Only a Children's Story (blog, 2026-12-20); PROP-2026-12-27-003 (CANDIDATE-02) [adapted from a 2016 message; not new writing]
+  Confidence: Medium (contrast explicit; the separability clause is the agent's reading, and Rohr's Dec 18 piece is less neutral about historicity)
+  Evidence: Opening paragraphs of the Dec 20 meditation; compare PRS-133.
+
+*Total PRS triplets: 136*

@@ -1096,3 +1096,19 @@ Arkani-Hamed (amplituhedron, positive geometry): direct. Carroll: opposition on 
 ### 2026-12-23 — PROP-2026-12-22-003 (hoffman) + PROP-2026-12-22-004 (carroll): embodiment as exception; uncertain futures
 [forwarded by orchestrator; tension signals] [EVALUATED: 2026-12-23 -> FINDING-136]
 - **Hoffman x Kastrup x Levin** (CROSS-209); **Carroll x Loughran x MacIntyre x Stump** (CROSS-210).
+
+### 2026-12-30 — PROP-2026-12-23-001 (mcgilchrist) + 12-24-001/-002 (stump, fredrickson) + 12-27-001/-003 (wright, rohr) + 12-22-005..007 (loughran): entering, uniting and drawing
+[forwarded by orchestrator; C2A2-core bridge + tension signals] [EVALUATED: 2026-12-30 -> FINDING-137]
+- CROSS-212, CROSS-213, CROSS-214, CROSS-216.
+
+### 2026-12-30 — PROP-2026-12-25-001 (carroll) + PROP-2026-12-29-002/-004/-005 (hoffman): the burden of derivation
+[forwarded by orchestrator; tension + method signals] [EVALUATED: 2026-12-30 -> FINDING-138]
+- CROSS-215, CROSS-221.
+
+### 2026-12-30 — PROP-2026-12-28-001..004, -007 (levin) + PROP-2026-12-29-003 (hawkins): what counts as an agent, and what does not show one
+[forwarded by orchestrator; bridge + tension signals] [EVALUATED: 2026-12-30 -> FINDING-139]
+- CROSS-217, CROSS-218, CROSS-219, CROSS-222.
+
+### 2026-12-30 — PROP-2026-12-26-001/-002 (wolfram) + PROP-2026-12-25-002 (arkanihamed): reusable intermediate results
+[forwarded by orchestrator; C2A2-method signal] [EVALUATED: 2026-12-30 -> FINDING-140]
+- CROSS-220.

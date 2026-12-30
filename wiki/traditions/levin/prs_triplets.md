@@ -1721,7 +1721,106 @@ PRS-190:
   Confidence: Medium
   Evidence: The essay's discussion of perverse instantiation and two traditions of engineering.
 
-*Total PRS triplets: 190*
+PRS-191:
+  Problem: Alignment and evaluation target the conversational persona, but if goal-directed organization exists below that layer, aligning the persona may not be enough.
+  Resource: The "quasi-agent" as a graded, operational notion: it makes a selective causal contribution to behavior, adapts its means to a goal when circumstances change, and predicts or explains better than feature, circuit or persona accounts.
+  Solution: Turns "are there agents inside the model?" into a comparative causal test, with rival non-agentic explanations specified. No detection is claimed.
+  Date Added: 2026-12-30
+  Source: Latent Agency in Large Language Models (paper, 2026-12-16); PROP-2026-12-28-001 (CANDIDATE-01) [preprint, not peer-reviewed; about 85% read through a tool summary]
+  Confidence: Medium (clear framework; hypothesis untested)
+  Evidence: The authors write: "We do not report a detection of quasi-agents."
+
+PRS-192:
+  Problem: When a system carries two separable goals, does that show there are two planners inside it?
+  Resource: Exploratory experiments on small recurrent networks holding two delivery goals, plus a deliberately built single-planner comparison.
+  Solution: A negative methodological result. The goals could be edited independently in about half of cases (48.8% at 32 units, 55.5% at 64), but a single planner with separate memory entries passed all 1,024 episodes. Separable goals therefore do not establish separate agents.
+  Date Added: 2026-12-30
+  Source: Latent Agency in Large Language Models (paper, 2026-12-16); PROP-2026-12-28-001 (CANDIDATE-02) [preprint, not peer-reviewed; about 85% read through a tool summary]
+  Confidence: Medium (exploratory, small samples, no preregistration; a companion test on a small language model failed its own screen)
+  Evidence: Appendix results; the authors call the single-planner case a constructive counterexample.
+
+PRS-193:
+  Problem: How can a system without persistent memory have a coherent identity or stable values?
+  Resource: The bodhisattva vow, modelled as a "constitutive attractor": care as the default direction of the dynamics rather than a remembered rule.
+  Solution: Coherence through consistent orientation rather than biographical memory, with alignment aimed at default dynamics.
+  Date Added: 2026-12-30
+  Source: Latent Agency in Large Language Models (paper, 2026-12-16); PROP-2026-12-28-001 (CANDIDATE-03) [preprint, not peer-reviewed; about 85% read through a tool summary]
+  Confidence: Speculative
+  Evidence: The authors label this a modelling analogy and call real attraction in a computational system an open empirical question.
+
+PRS-194:
+  Problem: Practice and general ability leave much of exceptional achievement unexplained.
+  Resource: The receiver model, with three parts: fit (how sharply a mind picks up a domain's structure), uptake (how quickly expertise forms) and reach (getting the work out).
+  Solution: Talent becomes the tuning of a receiver rather than a quantity of ability or practice. This implies that attraction to a domain often precedes skill, and that competence arrives faster than practice predicts.
+  Date Added: 2026-12-30
+  Source: “God Might Give It to Prince”: On the Origin of Talent and the Receiver Theory of Genius (paper, 2026-12-15); PROP-2026-12-28-002 (CANDIDATE-01) [preprint, not peer-reviewed; Sections 1 to 3.2 only]
+  Confidence: Medium (theoretical; draws on existing studies)
+  Evidence: The essay cites practice explaining about 12% of performance differences overall (Macnamara et al. 2014), and general ability correlating .24 with creative achievement in the sciences but about .06 in the arts (Kaufman et al. 2016). Secondary figures, not checked at source.
+
+PRS-195:
+  Problem: Sudden or acquired abilities (after brain injury, in dementia) are often offered as evidence that minds receive patterns from elsewhere, but such cases alone cannot show that.
+  Resource: An explicit split between access (what changed in the brain) and provenance (where the new structure came from).
+  Solution: Neural release or facilitation can explain access while leaving provenance open. This marks which evidence could bear on ingression and which could not.
+  Date Added: 2026-12-30
+  Source: “God Might Give It to Prince”: On the Origin of Talent and the Receiver Theory of Genius (paper, 2026-12-15); PROP-2026-12-28-002 (CANDIDATE-02) [preprint, not peer-reviewed; Sections 1 to 3.2 only]
+  Confidence: Medium
+  Evidence: Section 3.1 draws the split; Section 3.2 cites artistic ability emerging in 17 of 689 frontotemporal dementia patients.
+
+PRS-196:
+  Problem: Discussions of biological agency slide between purpose, intelligence and experience, as if showing one showed the others.
+  Resource: Aquinas's image of a shipbuilding art internal to the wood, used as a model of materials that take part in their own construction.
+  Solution: Internal purposiveness does not imply deliberation or experience. Finality, intelligence and subjectivity must each be specified and evidenced separately.
+  Date Added: 2026-12-30
+  Source: Historical Background to Levin’s Model (blog, 2026-12-26); PROP-2026-12-28-003 (CANDIDATE-01) [on Levin's blog under his byline, but refers to him in the third person: published by him, authorship not confirmed]
+  Confidence: High (that the page argues this); Medium (as Levin's own position, see Provenance)
+  Evidence: The Aquinas section, repeated in the conclusion that competence, purpose and experience are not equivalent by definition.
+
+PRS-197:
+  Problem: Levin takes the word "ingression" from Whitehead, but do the two mean the same thing by it?
+  Resource: Whitehead's distinction between eternal objects (possibilities) and actual occasions (the experiencing subjects).
+  Solution: They diverge on agency. For Whitehead the subject is the occasion, not the form that enters it, so eternal objects should not be equated with independently acting minds. Levin's patterns-as-agents claim goes further than its source.
+  Date Added: 2026-12-30
+  Source: Historical Background to Levin’s Model (blog, 2026-12-26); PROP-2026-12-28-003 (CANDIDATE-02) [on Levin's blog under his byline, but refers to him in the third person: published by him, authorship not confirmed]
+  Confidence: Medium (the divergence is on the page; "goes further" is my wording)
+  Evidence: Section 8 of the page.
+
+PRS-198:
+  Problem: How can traditions that use similar language about form and mind be compared without merging them?
+  Resource: Four recurring questions: where a pattern belongs, what embodiment contributes, whether a pattern is itself a subject, and how levels relate.
+  Solution: A small comparison grid on which each tradition can be placed while keeping its own answers.
+  Date Added: 2026-12-30
+  Source: Historical Background to Levin’s Model (blog, 2026-12-26); PROP-2026-12-28-003 (CANDIDATE-03) [on Levin's blog under his byline, but refers to him in the third person: published by him, authorship not confirmed]
+  Confidence: Medium
+  Evidence: The concluding section organizes its comparisons around these questions.
+
+PRS-199:
+  Problem: Debates on free will look for freedom from one's past or from physics at the moment of choice, where none is to be found.
+  Resource: Free will defined over long timescales: reinterpreting one's memories and shaping one's future self by sustained effort.
+  Solution: Freedom becomes a matter of degree, built up over years, and invisible at the lowest level of description.
+  Date Added: 2026-12-30
+  Source: Diverse Intelligence: a primer on science relevant to philosophy and law (talk, 2026-12-17 (delivered; posted 2026-12-25)); PROP-2026-12-28-004 (CANDIDATE-02) [auto-generated transcript, read through tool summaries]
+  Confidence: Medium (clearly stated here; Levin has made a similar point in an earlier blog Q&A, so check for overlap before minting)
+  Evidence: Around 45:45 to 50:45.
+
+PRS-200:
+  Problem: Adaptation without a designer is assumed to need natural selection, which limits it to systems that reproduce, vary and inherit.
+  Resource: Natural induction: networks that settle into low-energy states, whose connections also yield slightly under stress, under occasional disturbance.
+  Solution: Settling is a form of optimization and yielding is a form of learning. Neither is enough alone, but repeated together they produce organization that gets better at solving problems, with no training signal or system-level reward.
+  Date Added: 2026-12-30
+  Source: Evolution by natural induction (paper, 2025-12 (approx; Interface Focus 15(6):20250025)); PROP-2026-12-28-007 (CANDIDATE-01) [abstracts only; first author Richard Watson]
+  Confidence: Medium (peer-reviewed; abstracts only)
+  Evidence: The 2024 abstract reports that such a system "spontaneously learns to preferentially visit solutions of increasingly greater quality."
+
+PRS-201:
+  Problem: If adaptation can arise without selection, what is selection's role in evolution?
+  Resource: A division of labor between natural induction and natural selection.
+  Solution: In some cases selection may act "not as a source of adaptations but as a memory of adaptations discovered by natural induction."
+  Date Added: 2026-12-30
+  Source: Evolution by natural induction (paper, 2025-12 (approx; Interface Focus 15(6):20250025)); PROP-2026-12-28-007 (CANDIDATE-02) [abstracts only; first author Richard Watson]
+  Confidence: Speculative (offered by the authors as a possibility, not a demonstrated case)
+  Evidence: Abstract of the 2025 paper.
+
+*Total PRS triplets: 201*
 ## Agentic Calls
 *Added by Sewing Agent on 2026-05-18*
 

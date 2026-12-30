@@ -90,3 +90,16 @@ Six C2A2 Formal cards. Quoted words are Tom's; the Problem and Resource framing 
 - [PRS-31, Medium] Can a reading of a dead member be shown wrong by a second accepted interpreter?
 - [PRS-32, Medium] Two levels of shared perception; the second is Claude's build, not yet confirmed. See CROSS-211.
 - Do masters who direct apprentices (PRS-13) belong in the account of health (PRS-30)? The card leaves them out for now.
+
+## Ingestion — 2026-12-30 (approved via [C2A2-review-decision] 2026-12-29)
+
+- PROP-2026-12-22-005 -> PRS-34
+- PROP-2026-12-22-006 -> PRS-35
+- PROP-2026-12-22-007 -> PRS-36
+
+The quoted words are Tom's; the Problem and Solution framing is Claude's.
+
+**Open:**
+- [PRS-34, Medium] The wager needs ordered time with a single past and a branching future. The single past (axiom TI4) was Claude's proposal, which Tom accepted.
+- [PRS-35, Medium] Preference is one-way; rivalry is mutual. The 1994 paper takes this for granted and does not argue for it.
+- [PRS-36, High] A wholehearted person cannot both share a principle and reject it. Joins PRS-24..PRS-28. See CROSS-212.

@@ -30803,3 +30803,51 @@ Weekly: no new re-trigger filed. Every MONITOR item due on or before 2026-12-27 
 *2026-12-28 (14a/14b cloud pass): 12 items queued: 8 literature-lane, 4 [IN-HOUSE].*
 
 *2026-12-29 (cloud-lit-2026-12-29): 8 literature-lane items from the 12-28 14a/14b pass processed. ASSUMPTION-2195, -2196, -2197, -2200, -2201 and PRESUMPTION-1289, -1291, -1293 searched 15a/15b (preliminary: 25 web searches, 18 pages fetched). DISPOSITION-1178 -> MONITOR-736 (Low), DISPOSITION-1179 -> MONITOR-737 (Medium), DISPOSITION-1180 -> MONITOR-738 (Medium), DISPOSITION-1181 -> REVISE-563 (Medium), DISPOSITION-1182 -> MONITOR-739 (Low), DISPOSITION-1183 -> REVISE-564 (High), DISPOSITION-1184 -> REVISE-565 (High), DISPOSITION-1185 -> REVISE-566 (Medium). No PREMISE minted; validated_premises.md unchanged. SYSTEMIC-RISK 2026-12-29 (one model in several seats). NOT done (fail loud): the 4 [IN-HOUSE] items of 12-28 and earlier in-house items, which are not literature work; the re-queued backlog and 15d blocks (163 bare literature-lane items by queue_scan.py on 12-28, not recounted), left alone while OPEN-296 (raised 2026-11-08) is unanswered. So "all queued items searched" is met for new intake only. Backups *.md.bak.20261229-pre-15pipeline. Lock logged in review/lit_pipeline.lock; it is a manual append and does not exclude a second copy. Budget: over the 4k/30k guideline. Prompt WIKI path ".../Wiki" resolved to mounted ".../wiki".*
+
+[QUEUED] [IN-HOUSE] [ASSUMPTION] ASSUMPTION-2202
+  Statement: [stated, Claude] The new Cylinder script can be trusted because, run on the Dec 21 theories, "all 951 statements and all layers match today's page", and the one connection of 873 that differs is "a mistake in today's page".
+  Claim to test: Open Fredrickson.thy at the model in question and confirm that the word occurs only in a comment and in no formula or proof.
+  PROVENANCE: Origin: 14a | Chain: [14a] | Original item: ASSUMPTION-2202 | Item type: ASSUMPTION (stated) | Current status: UNTESTED
+
+[QUEUED] [IN-HOUSE] [ASSUMPTION] ASSUMPTION-2204
+  Statement: [stated, Claude] Where no wording exists in the links map, Claude may write the plain-words line, provided it is marked as Claude's: "I wrote the other 22, and they are marked as Claude's."
+  Claim to test: Have Tom compare a random 20 of the 265 Claude-written lines with their formulas and count the ones that change the meaning.
+  PROVENANCE: Origin: 14a | Chain: [14a] | Original item: ASSUMPTION-2204 | Item type: ASSUMPTION (stated) | Current status: UNTESTED
+
+[QUEUED] [SEARCHED-15a: 2026-12-30] [SEARCHED-15b: 2026-12-30] [DISPOSITIONED-15c: 2026-12-30] [ASSUMPTION] ASSUMPTION-2205
+  Statement: [stated, user turn, paraphrased] A backup counts as good when every archive reports its exit code and passes its check, the database check passes, and a few files unpacked from one archive match the originals; if any check fails, stop and say so.
+  Claim to test: Search for guidance and failure studies on backup verification: how far do read-back and a small sample restore predict a successful full restore?
+  Result (2026-12-30): 15a PARTIALLY-SUPPORTED (Moderate); 15b PARTIALLY-CHALLENGED (Moderate); DISPOSITION-1186 -> MONITOR-740 (Medium)
+  PROVENANCE: Origin: 14a | Chain: [14a -> 15a, 15b -> 15c] | Original item: ASSUMPTION-2205 | Item type: ASSUMPTION (stated) | Current status: MONITORING
+
+[QUEUED] [SEARCHED-15a: 2026-12-30] [SEARCHED-15b: 2026-12-30] [DISPOSITIONED-15c: 2026-12-30] [PRESUMPTION] PRESUMPTION-1294
+  Statement: [inferred] Matching the old page is presumed to show that the new script is right. If the old page carried other mistakes, would a faithful copy not carry them too?
+  Claim to test: Search for the limits of regression testing against earlier output (golden master, the oracle problem) and for evidence on errors shared between versions.
+  Result (2026-12-30): 15a PARTIALLY-SUPPORTED (Moderate); 15b CHALLENGED (Strong); DISPOSITION-1187 -> REVISE-567 (Medium)
+  PROVENANCE: Origin: 14b | Chain: [14b -> 15a, 15b -> 15c] | Original item: PRESUMPTION-1294 | Item type: PRESUMPTION (unstated — surfaced by inference) | Current status: REVISION-FLAGGED
+
+[QUEUED] [IN-HOUSE] [PRESUMPTION] PRESUMPTION-1295
+  Statement: [inferred] Four small files from one archive are presumed to stand for all eight archives and the database snapshot. Has the part that would be hardest to rebuild been restored even once?
+  Claim to test: Restore the database snapshot to an empty folder, run the full integrity_check, and open one Cowork session from archive 07.
+  PROVENANCE: Origin: 14b | Chain: [14b] | Original item: PRESUMPTION-1295 | Item type: PRESUMPTION (unstated — surfaced by inference) | Current status: UNTESTED
+
+[QUEUED] [SEARCHED-15a: 2026-12-30] [SEARCHED-15b: 2026-12-30] [DISPOSITIONED-15c: 2026-12-30] [PRESUMPTION] PRESUMPTION-1296
+  Statement: [inferred] A second copy on the same drive is presumed to be a real second copy. What single event would take the original, the kept zip and the new full backup together?
+  Claim to test: Search for evidence on correlated failure of copies kept on one device or site, and for the grounds of the 3-2-1 rule.
+  Result (2026-12-30): 15a PARTIALLY-SUPPORTED (Weak-to-Moderate); 15b CHALLENGED (Strong); DISPOSITION-1188 -> REVISE-568 (High)
+  PROVENANCE: Origin: 14b | Chain: [14b -> 15a, 15b -> 15c] | Original item: PRESUMPTION-1296 | Item type: PRESUMPTION (unstated — surfaced by inference) | Current status: REVISION-FLAGGED
+
+[QUEUED] [SEARCHED-15a: 2026-12-30] [SEARCHED-15b: 2026-12-30] [DISPOSITIONED-15c: 2026-12-30] [PRESUMPTION] PRESUMPTION-1297
+  Statement: [inferred] Marking a line as Claude's is presumed to be enough for a public reader to weigh it properly. Do readers notice such labels, and do they change how the line is taken?
+  Claim to test: Search for studies of whether AI-authorship or "not reviewed" labels are noticed and change readers' trust or belief.
+  Result (2026-12-30): 15a PARTIALLY-SUPPORTED (Moderate); 15b CHALLENGED (Moderate); DISPOSITION-1189 -> REVISE-569 (Medium)
+  PROVENANCE: Origin: 14b | Chain: [14b -> 15a, 15b -> 15c] | Original item: PRESUMPTION-1297 | Item type: PRESUMPTION (unstated — surfaced by inference) | Current status: REVISION-FLAGGED
+
+[QUEUED] [IN-HOUSE] [PRESUMPTION] PRESUMPTION-1298
+  Statement: [inferred] "Open" is presumed to be the safe label when a question's status is unclear. Does showing as open something already ruled mislead less than leaving it blank?
+  Claim to test: List the five beside their Dec 23 rulings and record whether each ruling answers the older question fully, partly or not at all.
+  PROVENANCE: Origin: 14b | Chain: [14b] | Original item: PRESUMPTION-1298 | Item type: PRESUMPTION (unstated — surfaced by inference) | Current status: UNTESTED
+
+*2026-12-29 (14a/14b cloud pass): 8 items queued: 4 literature-lane, 4 [IN-HOUSE]. ASSUMPTION-2203 is a framework commitment and is not queued.*
+
+*2026-12-30 (cloud-lit-2026-12-30): 4 literature-lane items from the 12-29 14a/14b pass processed. ASSUMPTION-2205 and PRESUMPTION-1294, -1296, -1297 searched 15a/15b (preliminary: 15 web searches, 12 pages fetched). DISPOSITION-1186 -> MONITOR-740 (Medium); DISPOSITION-1187 -> REVISE-567 (Medium); DISPOSITION-1188 -> REVISE-568 (High); DISPOSITION-1189 -> REVISE-569 (Medium). No PREMISE minted; validated_premises.md unchanged. SYSTEMIC-RISK 2026-12-30 (agreement and copies counted as independent). NOT done (fail loud): the 4 [IN-HOUSE] items of 12-29 and earlier in-house items, which are not literature work; the re-queued backlog and 15d blocks (163 bare literature-lane items by queue_scan.py on 12-28, not recounted), left alone while OPEN-296 (raised 2026-11-08) is unanswered. So "all queued items searched" is met for new intake only. Backups *.md.bak.20261230-pre-15pipeline. Lock logged in review/lit_pipeline.lock; it is a manual append and does not exclude a second copy. Budget: over the 4k/30k guideline. Prompt WIKI path ".../Wiki" resolved to mounted ".../wiki".*

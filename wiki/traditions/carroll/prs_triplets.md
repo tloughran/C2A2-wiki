@@ -1190,4 +1190,31 @@ PRS-131:
   Confidence: Medium
   Evidence: His cautions about LLM-built models (0:28:58-0:40:46).
 
-*Total PRS triplets: 131*
+PRS-132:
+  Problem: Could intrinsically mental features of basic ontology help explain consciousness, given what physics already establishes about the matter in brains?
+  Resource: The Core Theory as "causally comprehensive" within its domain: tested at energy transfers up to about 10^11 eV, while the chemistry of organisms involves less than 10^2 eV.
+  Solution: A forced choice. Either modify the Core Theory equation and say exactly how, or accept its prediction for every brain. "There is no third alternative."
+  Date Added: 2026-12-30
+  Source: Consciousness and the Laws of Physics (paper, 2021 (Journal of Consciousness Studies, special issue on Goff's Galileo's Error)); PROP-2026-12-25-001 (CANDIDATE-01) [author's draft on PhilArchive, not the published version]
+  Confidence: High (that this is Carroll's argument; whether it succeeds is contested)
+  Evidence: Sections "Domains of Applicability" and "Consciousness and Quantum Field Theory."
+
+PRS-133:
+  Problem: Does the conceivability of zombies (physical duplicates of us without experience) count against physicalism?
+  Resource: "Passive mentalism": the view that mental aspects exist but have no effect on physical behavior. A zombie would sincerely report the same experiences we do.
+  Solution: The argument undermines itself. If zombies are possible, introspective reports are unreliable, yet introspection was the reason for adding mental aspects. He also offers a mirror argument: if physicalist consciousness is conceivable, zombies are impossible. He concedes that neither argument will move people already settled on the other side.
+  Date Added: 2026-12-30
+  Source: Consciousness and the Laws of Physics (paper, 2021 (Journal of Consciousness Studies, special issue on Goff's Galileo's Error)); PROP-2026-12-25-001 (CANDIDATE-02) [author's draft on PhilArchive, not the published version]
+  Confidence: High (as Carroll's argument)
+  Evidence: Sections "Passive Mentalism and Zombies" and "Is Physicalism Conceivable?"
+
+PRS-134:
+  Problem: Can strong emergence (new behavior in wholes that is not derivable from the parts) give minds their own causal powers?
+  Resource: The locality of quantum field theory: a field at a point responds only to fields at that same point, whether it is in a rock or a brain.
+  Solution: Strong emergence is "entirely incompatible" with effective field theory at the particle level. Carroll leaves it open where the parts are themselves complex and can sense their surroundings, and gives bacterial quorum sensing as the example.
+  Date Added: 2026-12-30
+  Source: Consciousness and the Laws of Physics (paper, 2021 (Journal of Consciousness Studies, special issue on Goff's Galileo's Error)); PROP-2026-12-25-001 (CANDIDATE-03) [author's draft on PhilArchive, not the published version]
+  Confidence: High (as Carroll's argument)
+  Evidence: Section "Strong Emergence," citing Miller and Bassler 2001 and Flack 2017.
+
+*Total PRS triplets: 134*

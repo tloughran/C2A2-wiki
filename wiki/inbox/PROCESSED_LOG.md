@@ -2993,3 +2993,40 @@ No new decision email (newest 1a29f6cc0dc9cfbe for 2026-12-22, applied 2026-12-2
 Phase 2: Hawkins (PROP-2026-12-29-001, -003) and Hoffman (-002, -004, -005) carded by Tuesday specialists; 10 traditions searched by orchestrator, one query each plus one page read, 0 proposals; leads checked were already carded or logged. Withdrawn duplicate stub 2026-12-29_hawkins_coco-part-three-two-fixes-work.md moved from pending/ to _pending_dupes_resolved/. Pending: 27 -> review/2026-12-29_review.html (opened). Gmail draft r-5754354916374318271. 2026-12-25 review page retired to review/_trash. 5.5 parser triplets=1408 vs status-line 1396 (same 12 gap). 5.6 2354 signals / 105 pairs / span to 2026-12-22, stale_days 7, no WARN. Phase 6: no git.
 
 2026-12-29 duplicate firing (~04:36): the primary run had already claimed review/archive/2026-12-29_decisions.md (04:35:23) and was mid-run; waited until it logged completion. Read-only checks passed: no newer decision email, all 27 pending cards in review page, one Gmail draft, review_log.html address-clean. No phases repeated; this line is the only write. No git.
+
+### 2026-12-30 orchestrator run (Wednesday)
+Decision email 1a2c3af30f888c6b ([C2A2-review-decision] 2026-12-29, was UNREAD, now marked read) applied: 27 APPROVE. No card has a `prop_id:` line; all located by the filename-date fallback (unique proposal_id match). Moved to approved/, copied to inbox/; archive review/archive/2026-12-30_decisions.md; email stored in provenance/decision_emails.json (43 emails); review/2026-12-29_review.html retired to review/_trash.
+Ingested:
+- 2026-12-22_loughran_time-ordered-and-branching.md / PROP-2026-12-22-005 -> loughran PRS-34
+- 2026-12-22_loughran_preference-one-way-rivalry-a-pair.md / PROP-2026-12-22-006 -> loughran PRS-35
+- 2026-12-22_loughran_wholehearted-do-not-reject-what-they-share.md / PROP-2026-12-22-007 -> loughran PRS-36
+- 2026-12-23_mcgilchrist_unherd-rationalists-ruin-christmas.md / PROP-2026-12-23-001 -> mcgilchrist PRS-103..PRS-105 (quotations matched to the page)
+- 2026-12-23_mcgilchrist_see-see-wholeness-of-divided-minds.md / PROP-2026-12-23-002 -> 0 triplets (publisher's description only; held)
+- 2026-12-23_kastrup_ai-augmented-humans.md / PROP-2026-12-23-003 -> 0 triplets (all three Solutions open; held as questions)
+- 2026-12-24_stump_omnipresence-indwelling-second-personal.md / PROP-2026-12-24-001 -> stump PRS-54..PRS-56
+- 2026-12-24_fredrickson_positivity-resonance-prosocial-community-health.md / PROP-2026-12-24-002 -> fredrickson PRS-58..PRS-60
+- 2026-12-25_carroll_consciousness-and-the-laws-of-physics.md / PROP-2026-12-25-001 -> carroll PRS-132..PRS-134
+- 2026-12-25_arkanihamed_all-order-splits.md / PROP-2026-12-25-002 -> arkanihamed PRS-38, PRS-39; PRS-35 corrected by annotation
+- 2026-12-26_wolfram_future-sci-tech-qa-dec11-ai-math-irreducible-proofs.md / PROP-2026-12-26-001 -> wolfram PRS-113..PRS-115; candidate 1 -> status note on PRS-85
+- 2026-12-26_wolfram_history-qa-dec2-personal-history-with-ai.md / PROP-2026-12-26-002 -> wolfram PRS-116..PRS-118
+- 2026-12-27_wright_one-church-many-coloured-wisdom-ephesians-3-10.md / PROP-2026-12-27-001 -> wright PRS-101, PRS-102
+- 2026-12-27_wright_third-temple-cyrus-prophecy-as-political-warrant.md / PROP-2026-12-27-002 -> 0 triplets (audio not heard; held as questions)
+- 2026-12-27_rohr_not-only-a-childrens-story-love-by-attraction.md / PROP-2026-12-27-003 -> rohr PRS-135, PRS-136 (candidate 3 held)
+- 2026-12-28_levin_latent-agency-in-large-language-models.md / PROP-2026-12-28-001 -> levin PRS-191..PRS-193
+- 2026-12-28_levin_receiver-theory-of-genius.md / PROP-2026-12-28-002 -> levin PRS-194, PRS-195 (candidate 3 held)
+- 2026-12-28_levin_historical-background-to-levins-model.md / PROP-2026-12-28-003 -> levin PRS-196..PRS-198
+- 2026-12-28_levin_primer-relevant-to-philosophy-and-law.md / PROP-2026-12-28-004 -> levin PRS-199 (candidates 1, 3 held)
+- 2026-12-28_levin_evolution-by-natural-induction.md / PROP-2026-12-28-007 -> levin PRS-200, PRS-201
+- 2026-12-28_friston_key-dimensions-of-human-action.md / PROP-2026-12-28-005 -> friston PRS-108
+- 2026-12-28_friston_physics-of-sentience-cortexcast.md / PROP-2026-12-28-006 -> friston PRS-109 (candidate 2 held)
+- 2026-12-29_hawkins_coco-part-three-frame-fixes-work.md / PROP-2026-12-29-001 -> 0 triplets; candidate 1 -> status note on PRS-100; candidate 2 held
+- 2026-12-29_hawkins_maney-interview-world-models.md / PROP-2026-12-29-003 -> hawkins PRS-104, PRS-105
+- 2026-12-29_hoffman_the-basement-tentative-relativity-proofs.md / PROP-2026-12-29-002 -> 0 triplets; candidate 1 -> status note on PRS-64; candidate 2 held
+- 2026-12-29_hoffman_spacetime-headset-essay-full-text.md / PROP-2026-12-29-004 -> hoffman PRS-73..PRS-76; annotations on PRS-41, PRS-42, PRS-67
+- 2026-12-29_hoffman_trace-whitepaper-october-revision.md / PROP-2026-12-29-005 -> hoffman PRS-77; annotation on PRS-32
+Total new triplets: 47 (13 candidates held, 3 recorded as status notes; 8 existing entries annotated, none rewritten).
+Cross/flags: CROSS-212..222; FINDING-137..140 (none escalated). Legacy unlogged backlog left under standing deferral.
+Counting note: the arkanihamed closing total runs one above its highest id (now 40 vs PRS-39) because id PRS-10 already appears twice in that file; not fixed.
+Phase 2: McGilchrist (PROP-2026-12-30-001, -002) and Kastrup (-003) carded by Wednesday specialists; 10 traditions searched by orchestrator, one query each plus one follow-up, 0 proposals (Stump 'What Are We?' already carded 2026-04-27). Pending: 3 -> review/2026-12-30_review.html (opened). Gmail draft r-4969380598802369444. 2026-12-26 review page retired to review/_trash. 5.5 parser triplets=1455 vs status-line 1443 (same 12 gap). 5.6 2458 signals / 105 pairs / span to 2026-12-29, stale_days 1, no WARN. Phase 6: no git.
+
+2026-12-30 duplicate firing (~04:36): the primary run had already claimed review/archive/2026-12-30_decisions.md (04:35:36) and was mid-run; waited until it logged completion (04:40:24). Read-only checks passed: no newer decision email, decision email marked read, all 27 approved cards in approved/ and inbox/ and logged, all 3 pending cards in review page, one Gmail draft, review_log.html address-clean. No phases repeated; this line is the only write. No git.

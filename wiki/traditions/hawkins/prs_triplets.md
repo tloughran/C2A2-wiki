@@ -949,6 +949,7 @@ PRS-100:
   Source: TBP research meeting '2026/10 - COCO Part Two' (presenter hlee; forum post 2026-12-09; TBP team meeting, Hawkins's participation not shown); PROP-2026-12-15-001
   Confidence: Speculative (chapter titles and forum description; no transcript; TBP team, not Hawkins himself)
   Evidence: Forum description and chapter titles.
+  Status note: 2026-12-30 (PROP-2026-12-29-001): the third COCO meeting (forum post 2026-12-23) reports two working fixes, a sensor-to-world transform in the messaging protocol and world-frame outputs with rotation hypotheses updated by movement. Chapter titles only; no metrics or test conditions seen. TBP team, not Hawkins himself.
 
 PRS-101:
   Problem: Monty's existing hypothesis-testing policy picks the next sensor move by comparing and mentally rotating multiple object hypotheses, which is costly and does not tell the system which parts of an object it has already understood ("Limitations of the Existing Hypothesis-Testing Policy").
@@ -977,7 +978,25 @@ PRS-103:
   Confidence: Speculative
   Evidence: Forum post, 2026-12-17: "a thousand to a million times the power". Do not merge with the existing triplet on computational savings over transformer pretraining: that counts operations, this is a claim about power.
 
-*Total PRS triplets: 103*
+PRS-104:
+  Problem: Now that much of the AI industry also says it wants "world models," what separates the Thousand Brains approach?
+  Resource: Hawkins's distinction between a model learned by moving and sensing and one learned by passing collected data through a deep network.
+  Solution: He holds that the data-trained version will be "very impoverished," limited to what it was exposed to and weak at generalising. His example: a robot shown a thousand T-shirt folds still cannot pick up a coffee pot.
+  Date Added: 2026-12-30
+  Source: Hawkins, Brains and Robots - Oh My! (interview, 2026-09-02); PROP-2026-12-29-003 (CANDIDATE-01) [backfill; quotations as edited by the interviewer]
+  Confidence: High (that he holds this) / Medium (the claim itself; no comparison with a current world-model system is offered)
+  Evidence: "it's going to be a very impoverished model of the world, and it can only learn what you can expose it to."
+
+PRS-105:
+  Problem: Does machine intelligence built on cortical principles carry an existential threat?
+  Resource: The old brain / new brain distinction: drives and emotions belong to older structures, while neocortex is a repeated, largely uniform unit.
+  Solution: Build only the neocortical part and the feared motives are absent. He adds that the older parts would be harder to reverse engineer, being many specific, interacting structures.
+  Date Added: 2026-12-30
+  Source: Hawkins, Brains and Robots - Oh My! (interview, 2026-09-02); PROP-2026-12-29-003 (CANDIDATE-02) [backfill; quotations as edited by the interviewer]
+  Confidence: Medium (**said in 2016**, reprinted in 2026; date it so). It addresses motives arising inside the machine, not misuse by people or goals supplied from outside.
+  Evidence: "if you're just building an intelligent machine, it's not dangerous at all."
+
+*Total PRS triplets: 105*
 ## Agentic Calls
 *Added by Sewing Agent on 2026-06-07*
 

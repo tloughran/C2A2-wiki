@@ -195,3 +195,12 @@ Open question: does contemplative practice raise positivity resonance across dif
 Ingested 2 triplets: PRS-56 (Medium), PRS-57 (Speculative). Abstract only; check both against the chapter text before upgrading confidence.
 The lab's current synthesis moves its stated frontier from individual to collective well-being, with the Global South named as an evidence gap. Builds on PRS-53 (dyad-level resonance), PRS-55 (resonance across group boundaries) and PRS-45/46 (relational mobility across cultures).
 Open question: what would a collective-level positivity-resonance measure be, and would it hold up across cultures where relational mobility is low? Bears on FLAG-019 (is the C2A2 valence metric mis-specified?).
+
+## Ingestion — 2026-12-30 (approved via [C2A2-review-decision] 2026-12-29)
+
+- PROP-2026-12-24-002 -> PRS-58..PRS-60 (2021 paper)
+
+**Open:**
+- [PRS-58, Medium] First evidence here on open question 3 (from dyad to group). It is correlational, self-reported and US-only.
+- [PRS-60] Null result on social distancing. The authors point to mandates, social bubbles and measurement; the "giving up contact" reading is the card's.
+- The study did not test contact across political or tradition lines, so it does not show that resonance bridges rival groups. See CROSS-214.

@@ -275,3 +275,13 @@ Ingested 3 triplet(s): PRS-92, PRS-93, PRS-94. See prs_triplets.md. Confidence l
 **Open:**
 - Active Research Question 9, partially answered by the principals (PRS-112): containment on Wolfram's side, sameness under another name on Hoffman's. No formal construction exists on either side.
 - [PRS-111, Medium] Does refuting "complexity needs complex ingredients" carry over to consciousness?
+
+## Ingestion — 2026-12-30 (approved via [C2A2-review-decision] 2026-12-29)
+
+- PROP-2026-12-26-001 -> PRS-113..PRS-115 (candidate 1 added to PRS-85 as a dated status note, not minted)
+- PROP-2026-12-26-002 -> PRS-116..PRS-118
+
+**Open:**
+- [PRS-113, Medium] Way stations: proofs that share intermediate results become human mathematics. Overlaps PRS-87 and PRS-101; the criterion is the new part. See CROSS-220.
+- [PRS-115, Speculative] The homogeneity sentence was cut off in the card. The transcript continues: "in the sense that you can kind of move things from this area of math", and he calls this the idea behind the Langlands program.
+- [PRS-118, Speculative] A program describing its own misjudgment of a rival. Learning from the rival, or annexing it? The facts are his; the framing is the card's.

@@ -294,3 +294,12 @@ Open question (no triplet minted, CANDIDATE-02): can market selection favour saf
 **Open:**
 - [PRS-107, Medium] If other minds are what keeps a free-energy minimiser out of the dark room, how much corrective friction is enough, and can it be measured? (CROSS-205)
 - Put to this program by Fields PRS-15: is the Markov blanket an objective partition or a pragmatic posit? (CROSS-202)
+
+## Ingestion — 2026-12-30 (approved via [C2A2-review-decision] 2026-12-29)
+
+- PROP-2026-12-28-005 -> PRS-108 (abstract and excerpts only)
+- PROP-2026-12-28-006 -> PRS-109 (candidate 2, volatility as the driver of complex intelligence, held: summary level only)
+
+**Open:**
+- [PRS-108, Medium] A second channel for understanding others: the manner of an act. What the paper says about active inference was not seen.
+- [PRS-109, Medium] The principle alone explains no particular trait. Bears on Question 17. The quote is from a third-party summary; read the Oxford transcript before citing it.

@@ -274,3 +274,13 @@ Open questions (no triplet minted; both approved cards had Solution 'to be extra
 - [PRS-102] Should a civilisation read the consequences of its value inversion as punishment or as information?
 
 **Caveat:** both triplets rest on a third-party transcript summary (sozai.app), not McGilchrist's own text.
+
+## Ingestion — 2026-12-30 (approved via [C2A2-review-decision] 2026-12-29)
+
+- PROP-2026-12-23-001 -> PRS-103..PRS-105 (published extract; quotations matched to the UnHerd page 2026-12-30)
+- PROP-2026-12-23-002 -> **0 triplets minted.** Publisher's description only; it restates a position already held here. Listening targets: individuality and wholeness; the exchange with Felix Körner.
+
+**Open:**
+- [PRS-103] Is a disposition of trust, without assent, enough for mature membership in a tradition, or only for a sympathetic visit? See CROSS-212.
+- [PRS-104, Medium] Joining his remark on boundaries to his remark on renewal is the card's step, not his.
+- [PRS-105] Literal truth nested in a greater truth. Compare Rohr PRS-133 and PRS-136 (CROSS-204).

@@ -253,3 +253,13 @@ Open questions (approved, no triplet minted because the card Solutions read 'to 
 - Does Hebrews 9:22 commit Christians to a transactional account of atonement, or is blood about cleansing so that God can dwell with his people? (the second reading is Wright's in *The Day the Revolution Began*, 2016; whether he states it here is unverified; possible Stump/Rohr convergence)
 - On what ground can a Christian resist assisted dying without dismissing suffering?
 - Should reported appearances of angels today be taken seriously, and on what test?
+
+## Ingestion — 2026-12-30 (approved via [C2A2-review-decision] 2026-12-29)
+
+- PROP-2026-12-27-001 -> PRS-101, PRS-102 (lecture not heard; organizers' report and search extracts only)
+- PROP-2026-12-27-002 -> **0 triplets minted.** Only the episode description was read, and the card recommends waiting for the audio (prior-run convention).
+
+**Open:**
+- [PRS-101, Medium] Plurality as the means by which wisdom is disclosed (Eph 3:10). "Shows less" is the card's inference. Obtain the lecture before quoting. See CROSS-213.
+- [PRS-102, Medium] Unity comes from a common head, not from likeness. Paul speaks of many peoples in one tradition; extending this to many traditions needs its own argument.
+- **Held as questions (002):** what separates interpreting prophecy from legitimating a ruler; whether prophecy still requires a rebuilt Temple.

@@ -477,4 +477,31 @@ PRS-53:
   Confidence: High for the thesis (stated in the abstract); Medium that the two-desires account of love does the work in this chapter (inferred from her other forgiveness writing; full chapter not read)
   Evidence: Abstract: "those respondents who are convinced that forgiveness should be denied the dying German soldier are mistaken ... in some cases of grave evil, repentance and making amends are not sufficient for the removal of guilt, and that reconciliation may be morally impermissible."
 
-*Total PRS triplets: 53*
+PRS-54:
+  Problem: What does being present to another person consist in, if direct knowledge of them and direct causal power over them are not enough?
+  Resource: Shared (joint) attention, tested on Homer's Zeus, who knows and can affect what happens at Troy while dining with the Ethiopians, yet is absent from Troy.
+  Solution: Presence at a place also requires availability to share attention with persons there. Stump says this corrects her own earlier account with Kretzmann, which used only unmediated causal and cognitive contact.
+  Date Added: 2026-12-30
+  Source: Omnipresence, Indwelling, and the Second-Personal (paper, 2013-12-22); PROP-2026-12-24-001 (CANDIDATE-01) [2013 article, full text read by the card's agent]
+  Confidence: High
+  Evidence: pp. 34-36: "one ingredient in a person's presence at a place is that person's availability for sharing attention with other persons also present at that place."
+
+PRS-55:
+  Problem: How can one person's mental state be in another person without the two being confused or merged?
+  Resource: Aquinas's account of cognition (the form of the thing known is in the knower in a different mode), joined to Gallese's "we-centric" space and the idea of mental states run "off-line."
+  Solution: In mind-reading, the same configuration is in both people, but differently: Paula has Jerome's intention within her *as Jerome's*. Sharing and the self-other distinction are held together.
+  Date Added: 2026-12-30
+  Source: Omnipresence, Indwelling, and the Second-Personal (paper, 2013-12-22); PROP-2026-12-24-001 (CANDIDATE-02) [2013 article, full text read by the card's agent]
+  Confidence: Medium. The structure is explicit in the text, but Stump calls the Aquinas parallel "very roughly analogous," and the mirror-neuron evidence she uses has since been contested.
+  Evidence: pp. 47-48: "The same configuration is in each of them, only differently insofar as it is off-line in Paula."
+
+PRS-56:
+  Problem: Two minds open to each other could be a union or an invasion. What separates them?
+  Resource: The contrast between stories of alien or demonic mind-invasion and mutual love, applied to the indwelling of the Holy Spirit.
+  Solution: Consent, mutuality, and each willing the other's good. Union requires welcome, and it leaves each person's own mind and self intact.
+  Date Added: 2026-12-30
+  Source: Omnipresence, Indwelling, and the Second-Personal (paper, 2013-12-22); PROP-2026-12-24-001 (CANDIDATE-03) [2013 article, full text read by the card's agent]
+  Confidence: High that this is her claim; Medium as an answer to open question 13 (docility vs. manipulation), which is the agent's application. Consent alone does not rule out a manipulator who has been welcomed.
+  Evidence: pp. 49-51: a union "that makes the two of them one without merging one into the other or in any other way depriving the human person of his own mind and self."
+
+*Total PRS triplets: 56*

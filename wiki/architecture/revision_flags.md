@@ -16620,3 +16620,33 @@ REVISE-566: [2026-12-29] Source item: PRESUMPTION-1293 (DISPOSITION-1185)
   Status: AWAITING TOM
   PROVENANCE: Origin: 14b | Chain: [14b -> 15a, 15b -> 15c] | Original item: PRESUMPTION-1293 | Item type: PRESUMPTION (unstated - surfaced by inference) | Transform at this step: Net evaluation and disposition | Current status: REVISION-FLAGGED
   Results: wiki/architecture/lit_search_results/for/PRESUMPTION-1293_for.md ; wiki/architecture/lit_search_results/against/PRESUMPTION-1293_against.md
+
+
+REVISE-567: [2026-12-30] Source item: PRESUMPTION-1294 (DISPOSITION-1187)
+  What is at risk: Confidence in the new Cylinder page, and in any later page accepted because it matches an earlier one.
+  Recommended action (for Tom): (1) Have a session compare 20 random statements and 20 random connections with the theory files, not with the old page. (2) Record the page as "matches the Dec 21 page; sample checked against source: n of 40". (3) Plant one known error and confirm that the script's check finds it.
+  Urgency: Medium
+  Related: ASSUMPTION-2202; DECISION-097; PREMISE-137; PREMISE-120; SYSTEMIC-RISK 2026-12-30
+  Status: AWAITING TOM
+  PROVENANCE: Origin: 14b | Chain: [14b -> 15a, 15b -> 15c] | Original item: PRESUMPTION-1294 | Item type: PRESUMPTION (unstated - surfaced by inference) | Transform at this step: Net evaluation and disposition | Current status: REVISION-FLAGGED
+  Results: wiki/architecture/lit_search_results/for/PRESUMPTION-1294_for.md ; wiki/architecture/lit_search_results/against/PRESUMPTION-1294_against.md
+
+
+REVISE-568: [2026-12-30] Source item: PRESUMPTION-1296 (DISPOSITION-1188)
+  What is at risk: The Dec 29 full backup and both copies of the Oct 25 zip, all on H-Drive.
+  Recommended action (for Tom): (1) Upload the Dec 29 backup folder to Drive, as you planned; if that is done, this flag can close once the upload is confirmed. (2) Include the kept Oct 25 zip in the upload, or put it on another device. (3) In backup reports, count devices and sites, not copies.
+  Urgency: High
+  Related: DECISION-098; ASSUMPTION-2190; OPEN-322; OPEN-327; REVISE-561; REVISE-562; PREMISE-222; SYSTEMIC-RISK 2026-12-30
+  Status: AWAITING TOM
+  PROVENANCE: Origin: 14b | Chain: [14b -> 15a, 15b -> 15c] | Original item: PRESUMPTION-1296 | Item type: PRESUMPTION (unstated - surfaced by inference) | Transform at this step: Net evaluation and disposition | Current status: REVISION-FLAGGED
+  Results: wiki/architecture/lit_search_results/for/PRESUMPTION-1296_for.md ; wiki/architecture/lit_search_results/against/PRESUMPTION-1296_against.md
+
+
+REVISE-569: [2026-12-30] Source item: PRESUMPTION-1297 (DISPOSITION-1189)
+  What is at risk: How public readers take the 22 new lines, and the 265 Claude-written lines in all.
+  Recommended action (for Tom): (1) Change the mark from who wrote it to what has not been done, for example "Claude's wording, not checked against the formula". (2) Put it at each line, with the formula visible beside it. (3) Check the lines in small batches, starting with those that state what a living thinker holds, and remove the mark as each is checked.
+  Urgency: Medium
+  Related: ASSUMPTION-2204; DECISION-097; PRESUMPTION-1277 / MONITOR-733; PREMISE-131; PREMISE-213
+  Status: AWAITING TOM
+  PROVENANCE: Origin: 14b | Chain: [14b -> 15a, 15b -> 15c] | Original item: PRESUMPTION-1297 | Item type: PRESUMPTION (unstated - surfaced by inference) | Transform at this step: Net evaluation and disposition | Current status: REVISION-FLAGGED
+  Results: wiki/architecture/lit_search_results/for/PRESUMPTION-1297_for.md ; wiki/architecture/lit_search_results/against/PRESUMPTION-1297_against.md

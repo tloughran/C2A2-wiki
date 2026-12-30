@@ -174,3 +174,12 @@ Ingested 1 triplet(s): PRS-52. See prs_triplets.md. Confidence labels preserved 
 
 ### Update 2026-12-11 — The Sunflower (OUP 2021 chapter) (PROP-2026-12-10-001)
 Ingested 1 triplet: PRS-53 (forgiveness owed, reconciliation refusable). CANDIDATE-02 (Speculative, method reading) held as Active Research Question 15. Abstract-level only; the card's recency note applies (2021 work, captured under the "significant work not yet captured" clause). Pairs with the 2026 *Good of Forgiveness* chapter (PROP-2026-08-25-050).
+
+## Ingestion — 2026-12-30 (approved via [C2A2-review-decision] 2026-12-29)
+
+- PROP-2026-12-24-001 -> PRS-54..PRS-56 (2013 article)
+
+**Open:**
+- [PRS-54, High] Presence requires availability to share attention. Stump says this corrects her earlier account with Kretzmann.
+- [PRS-55, Medium] Another's state held "as theirs". The mirror-neuron evidence she uses has since been contested. See CROSS-212 and CROSS-213.
+- [PRS-56] Consent and mutuality separate union from invasion. Open question 13 (docility vs manipulation) stays open: a manipulator who has been welcomed still passes the consent test.

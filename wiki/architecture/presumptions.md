@@ -28068,3 +28068,105 @@ PRESUMPTION-1293:
     Current status: UNTESTED
 
 *2026-12-28 14b (cloud pass): PRESUMPTION-1289 to -1293 (5). Checked against 14a 2195-2201 and by keyword against the register. Max PRESUMPTION-1293.*
+
+PRESUMPTION-1294:
+  Date surfaced: 2026-12-29
+  Statement: [inferred] Matching the old page is presumed to show that the new script is right. If the old page carried other mistakes, would a faithful copy not carry them too?
+  Evidence it was operative: The pass mark was agreement with the published page. One mistake surfaced only because the new method happened to differ from the old one there. Counter-evidence: text, thinkers and triplet links were also said to be checked independently of the page.
+  Why it was unstated: obvious to participants
+  Type: methodological
+  Related decisions: DECISION-097; ASSUMPTION-2202
+  Testability: testable via literature
+  Risk if wrong: Medium: shared errors would stay on the public page with added confidence.
+  Confidence: medium
+  Status: UNTESTED
+  Provenance:
+    Origin: 14b
+    Chain: [14b]
+    Original item: PRESUMPTION-1294
+    Item type: PRESUMPTION (unstated — surfaced by inference)
+    Transform at each step:
+      14b: Inferred from claude.ai Code session "Rohr-Wright bridge Isabelle checks" (code/session_017aNtf5), visible messages ending 2026-12-29 4:02 PM, read 2026-12-29 ~23:40 EST in Claude in Chrome (PRIMARY transcript; collapsed tool steps and earlier messages not read)
+    Current status: UNTESTED
+
+PRESUMPTION-1295:
+  Date surfaced: 2026-12-29
+  Statement: [inferred] Four small files from one archive are presumed to stand for all eight archives and the database snapshot. Has the part that would be hardest to rebuild been restored even once?
+  Evidence it was operative: The test unpacked two CLAUDE.md files, MEMORY.md and janitor.py from the Projects archive. The 9.1 GB database and the 8.2 GB of Cowork sessions and settings were checked but not restored. Counter-evidence: every archive was read back in full and the database passed quick_check, which is SQLite's lighter check.
+  Why it was unstated: oversight
+  Type: methodological
+  Related decisions: DECISION-098; ASSUMPTION-2205; PRESUMPTION-1286
+  Testability: testable empirically
+  Risk if wrong: High: a gap would be found only when the copy is needed.
+  Confidence: medium
+  Status: UNTESTED
+  Provenance:
+    Origin: 14b
+    Chain: [14b]
+    Original item: PRESUMPTION-1295
+    Item type: PRESUMPTION (unstated — surfaced by inference)
+    Transform at each step:
+      14b: Inferred from claude.ai Code session "C2A2 Formal ROOT and ledger resume" (code/session_017aNtf6), backup messages of 2026-12-29, read 2026-12-29 ~23:40 EST in Claude in Chrome (PRIMARY transcript; collapsed tool steps and earlier messages not read)
+    Current status: UNTESTED
+
+PRESUMPTION-1296:
+  Date surfaced: 2026-12-29
+  Statement: [inferred] A second copy on the same drive is presumed to be a real second copy. What single event would take the original, the kept zip and the new full backup together?
+  Evidence it was operative: The kept Oct 25 zip sits on H-Drive beside its original, and the new 39 GB copy is on H-Drive too. The nightly offsite job failed on all four nights, Dec 26 to 29. Counter-evidence: the kept zip answers a different risk (the weekly prune), and an upload to Drive by hand is planned.
+  Why it was unstated: obvious to participants
+  Type: structural
+  Related decisions: DECISION-098; ASSUMPTION-2190
+  Testability: testable via literature
+  Risk if wrong: High: until the upload, loss of one drive would remove the new full backup and both copies of the Oct 25 zip. November's full copy was uploaded to Drive, by the session's wording.
+  Confidence: high
+  Status: UNTESTED
+  Provenance:
+    Origin: 14b
+    Chain: [14b]
+    Original item: PRESUMPTION-1296
+    Item type: PRESUMPTION (unstated — surfaced by inference)
+    Transform at each step:
+      14b: Inferred from claude.ai Code session "C2A2 Formal ROOT and ledger resume" (code/session_017aNtf6), backup messages of 2026-12-29, read 2026-12-29 ~23:40 EST in Claude in Chrome (PRIMARY transcript; collapsed tool steps and earlier messages not read)
+    Current status: UNTESTED
+
+PRESUMPTION-1297:
+  Date surfaced: 2026-12-29
+  Statement: [inferred] Marking a line as Claude's is presumed to be enough for a public reader to weigh it properly. Do readers notice such labels, and do they change how the line is taken?
+  Evidence it was operative: The 22 new lines went public on the strength of the label. Tom approved the five-file push after previews that included the lines, but no comment from him on any line was seen. The page itself says the Claude-written lines are unreviewed. Whether he read them is not known.
+  Why it was unstated: culturally embedded
+  Type: epistemic
+  Related decisions: DECISION-097; ASSUMPTION-2204; PRESUMPTION-1277
+  Testability: testable via literature
+  Risk if wrong: Medium: a reader may take an unreviewed paraphrase as what a thinker holds.
+  Confidence: medium
+  Status: UNTESTED
+  Provenance:
+    Origin: 14b
+    Chain: [14b]
+    Original item: PRESUMPTION-1297
+    Item type: PRESUMPTION (unstated — surfaced by inference)
+    Transform at each step:
+      14b: Inferred from claude.ai Code session "Rohr-Wright bridge Isabelle checks" (code/session_017aNtf5), visible messages ending 2026-12-29 4:02 PM, read 2026-12-29 ~23:40 EST in Claude in Chrome (PRIMARY transcript; collapsed tool steps and earlier messages not read)
+    Current status: UNTESTED
+
+PRESUMPTION-1298:
+  Date surfaced: 2026-12-29
+  Statement: [inferred] "Open" is presumed to be the safe label when a question's status is unclear. Does showing as open something already ruled mislead less than leaving it blank?
+  Evidence it was operative: The page was published with the eight still open. Checked in the published file: five of them (RO1, RO2, holds_up, exchange_full, never_mature_alone) also carry a Dec 23 ruling, so a visitor meets both labels on one statement. Counter-evidence: some rulings may answer only part of the older question, and Claude disclosed all eight.
+  Why it was unstated: oversight
+  Type: normative
+  Related decisions: ASSUMPTION-2203; OPEN-326
+  Testability: testable empirically
+  Risk if wrong: Low: easily corrected, but it is on a public page.
+  Confidence: high
+  Status: UNTESTED
+  Provenance:
+    Origin: 14b
+    Chain: [14b]
+    Original item: PRESUMPTION-1298
+    Item type: PRESUMPTION (unstated — surfaced by inference)
+    Transform at each step:
+      14b: Inferred from claude.ai Code session "Rohr-Wright bridge Isabelle checks" (code/session_017aNtf5), visible messages ending 2026-12-29 4:02 PM, read 2026-12-29 ~23:40 EST in Claude in Chrome (PRIMARY transcript; collapsed tool steps and earlier messages not read)
+    Current status: UNTESTED
+
+*2026-12-29 14b (cloud pass): PRESUMPTION-1294 to -1298 (5). Checked against 14a 2202-2205 and by keyword against the register. Max PRESUMPTION-1298.*

@@ -979,7 +979,25 @@ PRS-107:
   Confidence: Medium (abstract only)
   Evidence: Preprint abstract. Cross-tradition: C2A2 core, McGilchrist, Fredrickson (CROSS-205).
 
-*Total PRS triplets: 107*
+PRS-108:
+  Problem: Accounts of how we understand others' actions explain what someone is doing, but give much less attention to how they do it and what that conveys.
+  Resource: Daniel Stern's "vitality forms", plus imaging evidence for a distinct insulo-cingulate network (dorso-central insula and middle cingulate cortex).
+  Solution: Social understanding draws on two interacting systems, one for the goal of an action and one for its affective form.
+  Date Added: 2026-12-30
+  Source: The key dimensions of human action: Content and form (paper, 2026-12 (journal issue, Neurosci. Biobehav. Rev. 191:106967; online 2026-09-09)); PROP-2026-12-28-005 (CANDIDATE-01) [abstract and excerpts only]
+  Confidence: Medium (peer-reviewed review; abstract and excerpts only)
+  Evidence: The abstract describes the two circuits as an architecture that "integrates goal representation with affective-motor expression."
+
+PRS-109:
+  Problem: If the free energy principle applies to everything that persists, what does it explain about any particular thing?
+  Resource: Friston's comparison of the principle with natural selection.
+  Solution: The principle alone explains no particular trait, just as natural selection alone does not say why someone speaks English. Explanation has to come from specific models built under it. (The second sentence is my reading, not quoted.)
+  Date Added: 2026-12-30
+  Source: Season 3 Episode 6 | The Physics of Sentience: Insights from Prof. Karl Friston (podcast, 2026-12-17); PROP-2026-12-28-006 (CANDIDATE-01) [Oxford transcript not read; quote from a third-party summary]
+  Confidence: Medium (direct quote, but from a third-party transcript and without its context)
+  Evidence: About 33:24: "It is useless in the same sense that natural selection doesn't tell you why I speak English."
+
+*Total PRS triplets: 109*
 ## Agentic Calls
 *Added by Sewing Agent on 2026-06-07*
 
