@@ -16,11 +16,13 @@ fetch_path: youtube-transcript-api (bash sandbox)
 synthesis: "[[Day-198 - Modesty and Humility - Contemporary]]"
 fidelity_checked: true
 tags: [summa, day/198, pars/II, q/160, q/161]
-last_qc_at: "2026-12-06T12:17:04"
-last_qc_outcome: "pass"
+last_qc_at: "2026-12-29T12:19:25"
+last_qc_outcome: "rewrote"
 ---
 
 # Day 198 — Modesty & Humility
+
+> Typo-cleanup applied to ASR: *Habish → Habash; Sumanir / Sumir / Suma → Summa; Aquinus → Aquinas; Sukunda Sukund day → Secunda Secundae; A Maria Press → Ave Maria Press; concupisence → concupiscence; magnanmity → magnanimity; ignomyomy → ignominy; irassable → irascible; hotty looks → haughty looks; reigning back → reining back; "Four, and this is quoting scripture" → For; to one superior → to one's superior; immodderate → immoderate; senseless smirth → senseless mirth*. Scripture and the Aquinas quotations are left as Habash delivers them.
 
 Q.160 treats modesty (the moderation of desire in ordinary outward things); Q.161 treats humility (the restraint of the impulse toward one's own excellence), paired with magnanimity.
 
@@ -92,7 +94,7 @@ conclude quite certainly that humility has to do with the sensitive appetite and
 
 directly from scripture where St. Paul said in humility let each esteem others better than themselves. And in respect to what our neighbor has from God, we
 
-can virtuously deem him or her better than ourselves. For humility by reigning back one's personal desire for excellence ought to be desired first of
+can virtuously deem him or her better than ourselves. For humility by reining back one's personal desire for excellence ought to be desired first of
 
 all out of reverence for God to whom belongs all glory ultimately. And if we seek personal glory, it is to glorify him. And therefore, the humble man out
 
@@ -130,7 +132,7 @@ humility stands before all others. Article six in our last article, whether 12 d
 
 Thomas writes, "The inward disposition of humility leads to certain outward signs in words, deeds, and gestures which manifest that which is hidden
 
-within as happens also with the other virtues. Four, and this is quoting scripture, a man is known by his look, and a wise man when thou meetest him by
+within as happens also with the other virtues. For, and this is quoting scripture, a man is known by his look, and a wise man when thou meetest him by
 
 his countenance. Then treating of these parts of humility, Benedict begins with the inward disposition of humility, which is the principle and foundation of
 
@@ -138,7 +140,7 @@ his countenance. Then treating of these parts of humility, Benedict begins with 
 
 life eternal which is prepared for those that fear God. Then as descending into the particular inner faculties of the man, first in regard to the will,
 
-Benedict calls for subjection of the will to God, then to one superior, and then through particularly difficult demands given by either. Then as
+Benedict calls for subjection of the will to God, then to one's superior, and then through particularly difficult demands given by either. Then as
 
 humility pertains to the mind of man, Benedict calls for a man to be prepared to recognize and admit his own shortcomings and faults to his abbot, to
 
@@ -150,9 +152,9 @@ external acts which flow from an inner disposition of humility, which Aquinas su
 
 not depart from the ordinary way, meaning according to the rules of the monastery, that one should not be in a hurry to speak, that one be not
 
-[10:21] immodderate in speech, with outward gestures, for instance, in restraining haughty looks and in outwardly checking a laughter and other signs of senseless
+[10:21] immoderate in speech, with outward gestures, for instance, in restraining haughty looks and in outwardly checking a laughter and other signs of senseless
 
-smirth. And we may wonder why laughter can pertain to a lack of humility. And I would guess it's because as scripture says, it is better to go to the house of
+mirth. And we may wonder why laughter can pertain to a lack of humility. And I would guess it's because as scripture says, it is better to go to the house of
 
 mourning than to go to the house of feasting. For this is the end of all mankind, i.e. death, and the living will lay it to heart. Sorrow is better than
 
@@ -170,6 +172,6 @@ of the Secunda Secundae that is of modesty and of humility. My name is Austin Ha
 
 - **Modesty** (Q.160) is an annexed part of temperance moderating concupiscence in 'mundane general' outward matters — dress, bearing, actions — as liberality is to magnificence so modesty is to temperance.
 - **Humility restrains the impulse toward excellence/honor** beyond what reason permits (Q.161 a.1-2). Its subject is the irascible appetite, especially the passion of *hope* (desire for the arduous good). It is paired with magnanimity, which *strengthens* against timidity — two virtues guarding the same good from opposite failures.
-- **Subjection to all** (a.3): per Phil 2:3 and Augustine, esteem others as better — because another may possess a good *hidden from me* whereby he is better, even if my own apparent good is not hidden. An explicitly epistemic humility about the unseen goods in others.
+- **Subjection to all** (a.3): per Phil 2:3 and Augustine, esteem others as better — first in respect of what the neighbor has from God, out of reverence for God; and also because another may possess a good *hidden from me* whereby he is better, even if my own apparent good is not hidden. An explicitly epistemic humility about the unseen goods in others.
 - **Humility ranks just below the theological and intellectual virtues and justice** (a.5): it makes a man 'a good subject to rule... in all matters,' whereas other virtues operate in some special matter. Christ's self-emptying (Phil 2:6-8) is the exemplar; Benedict's 12 degrees give the practical ladder.
-- Synthesis hook: humility = right-sizing the self under acknowledged perspective-limitation; 'another may have a good hidden to me' is nearly the project's central-theme epistemics in Aquinas's own voice.
+- Synthesis hook: humility = right-sizing the self under acknowledged perspective-limitation; 'another may have a good hidden to me' (Augustine, quoted by Aquinas in a.3 ad 2) is close to the project's central-theme epistemics. Aquinas's own main ground in a.3 is reverence for what is God's in the neighbor.

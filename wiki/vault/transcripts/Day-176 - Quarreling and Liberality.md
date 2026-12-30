@@ -16,43 +16,45 @@ fetched_at: 2026-05-31
 fetch_path: youtube-transcript-api (bash sandbox)
 synthesis: "[[Day-176 - Quarreling and Liberality - Contemporary]]"
 tags: [summa, day/176, pars/II-II, q/116-117]
-last_qc_at: "2026-12-15T12:17:20"
-last_qc_outcome: "pass"
+last_qc_at: "2026-12-29T20:20:22"
+last_qc_outcome: "rewrote"
 ---
 
 # Day 176 — Quarreling and Liberality
 
 > Austin Habash, *Think Catholic* — Summa Theologiae in a Year, Secunda Secundae, Q.116-117.
 
+> Typo cleanup (QC sweep 2026-12-29, against captions refetched that day): Habish → Habash; Sumanir → Summa; Aquinus → Aquinas; Suma / suma theologia → Summa / Summa Theologiae; sukunda sakund day / sakunda secund → Secunda Secundae (2×); suma day → Summa a day (as on other days); a Maria Press → Ave Maria Press (2×); suma 10en → Summa 10; aphability → affability; aforeset → aforesaid and quarrelome → quarrelsome (both in the quotation from Q.116 a.1); grievious → grievous (2×). The proper nouns had been changed earlier without a log line.
+
 [00:05] Hello, my name is Austin Habash, the founder of Think Catholic, and you're listening to the Summa podcast, where we study St. Thomas Aquinas's Summa
 
 Theologiae in a way simple and insightful for anyone to understand. The Summa podcast is brought to you by Think Catholic. Taking two questions of the
 
-Summa Day will seek to summarize St. Thomas's responses, discovering the brilliance of Aquinas and his Catholic faith. this day 176. So let's get
+Summa a day will seek to summarize St. Thomas's responses, discovering the brilliance of Aquinas and his Catholic faith. this day 176. So let's get
 
-started. We're covering today questions 116 117 of the Secundae Secundae that is of quarreling and of liberality. The translation that I always use in these
+started. We're covering today questions 116 117 of the Secunda Secundae that is of quarreling and of liberality. The translation that I always use in these
 
-[00:40] podcasts is the one generously provided to me by a Maria Press. The five volumes set translated by the fathers of the English Dominican province which you can
+[00:40] podcasts is the one generously provided to me by Ave Maria Press. The five volumes set translated by the fathers of the English Dominican province which you can
 
-now get at a discounted price from a Maria Press's site by typing in the code Summa 10en. And so here we go. Article one. and whether quarreling is opposed
+now get at a discounted price from Ave Maria Press's site by typing in the code Summa 10. And so here we go. Article one. and whether quarreling is opposed
 
 to the virtue of friendship or affability. What we are considering to be quarreling here is in Aquinas's words the contradiction which has the
 
-intention of displeasing. Now this is going to be opposed to the virtue of affability because aphability has the intention of pleasing others. Although
+intention of displeasing. Now this is going to be opposed to the virtue of affability because affability has the intention of pleasing others. Although
 
 [01:15] of course the affable man will not endorse evil for the sake of pleasing others. Yet this does not come from an intention to displease which is a
 
-particular mark of quarreling. In St. Thomas's words, quarreling is opposed to the aforeset friendship or affability to which it belongs to behave agreeably
+particular mark of quarreling. In St. Thomas's words, quarreling is opposed to the aforesaid friendship or affability to which it belongs to behave agreeably
 
 towards those among whom we dwell. Hence, Aristotle says that those who are opposed to everything with the intent of being disagreeable and care for nobody
 
-[01:44] are said to be peevish and quarrelome. Article two, whether quarreling is a more grievious sin than flattery. And it depends. Flattery can have a more
+[01:44] are said to be peevish and quarrelsome. Article two, whether quarreling is a more grievous sin than flattery. And it depends. Flattery can have a more
 
 malicious motive if, for example, it is employed in order to deceive another for the sake of gaining some illicit honor or good. Yet according to its kind,
 
 quarreling, since it is more distant from its contrary virtue, affability, since flattery still has an aspect of pleasing others to it, then quarreling
 
-[02:14] would be a more grievious sin according to its kind than flattery. Thus, in order to assess if this particular act of quarreling is more grievous than some
+[02:14] would be a more grievous sin according to its kind than flattery. Thus, in order to assess if this particular act of quarreling is more grievous than some
 
 particular act of flattery, we would have to assess the motive. But according to its kind, quarreling is more grievous. Moving then on to question 117
 
@@ -128,13 +130,13 @@ external possessions and this would be liberality. So liberality is not only not
 
 great virtue in itself. As all of us would probably agree, we love generous or liberal people. And with that, we come to the close of another episode. We
 
-[08:28] have just finished covering questions 116 and 117 of the Secundae Secundae that is of quarreling and of liberality. My name is Austin Habash with Think
+[08:28] have just finished covering questions 116 and 117 of the Secunda Secundae that is of quarreling and of liberality. My name is Austin Habash with Think
 
 Catholic and I cannot wait to see you tomorrow. [Music]
 
 ## Notes
 
-- Q.116 treats quarreling/contention (contentio) as the vice opposed to affability by defect — abrasive contradiction that fractures civic bonds.
+- Q.116 treats quarreling as the vice opposed to affability: contradiction with the intention of displeasing. Aquinas keeps it apart from contention (contentio), which belongs to discord and is contrary to charity (Q.116 a.1 ad 1).
 - Q.117 treats liberality (liberalitas): the right disposition toward external goods, giving freely; a part of justice, not its own debt-of-strict-right.
-- Aquinas: liberality is loved because the generous person uses money for others' good, not self; the mean is internal (right affection toward wealth), not the amount given.
+- Aquinas: the liberal are loved because they are useful to others in external goods, not because they are better in virtue (Q.117 a.6 ad 3); the mean is internal (right affection toward wealth), not the amount given.
 - Bridge target: liberality as expansion of the self/care-boundary (Levin); generosity as bond-building (Fredrickson); value of giving as a real higher-level pattern (Carroll).

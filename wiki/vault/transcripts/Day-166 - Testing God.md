@@ -16,15 +16,15 @@ fetch_path: youtube-transcript-api (bash sandbox)
 fidelity_checked: true
 synthesis: "[[Day-166 - Testing God - Contemporary]]"
 tags: [summa, day/166, pars/II-II, q/96-97]
-last_qc_at: "2026-12-15T00:17:45"
-last_qc_outcome: "pass"
+last_qc_at: "2026-12-29T16:19:58"
+last_qc_outcome: "rewrote"
 ---
 
 # Day 166 — Testing God
 
 Austin Habash's Day 166 episode of the *Summa* podcast covers Aquinas's Secunda Secundae, Q.96-97.
 
-> Typo cleanup: Summa nira → Summa in a Year (×2, ASR intro-name garble); Aquinas, assuma → Aquinas's Summa; day 66 → day 166 (ASR dropped the leading 1; episode is Day 166); A Maria Press → Ave Maria Press (2026-08-10 QC: the sponsor name was corrected at its second occurrence but not its first).
+> Typo cleanup: Summa nira → Summa in a Year (×2, ASR intro-name garble); Aquinas, assuma → Aquinas's Summa; day 66 → day 166 (ASR dropped the leading 1; episode is Day 166); A Maria Press → Ave Maria Press (2026-08-10 QC: the sponsor name was corrected at its second occurrence but not its first). Audit lines added by QC 2026-12-29, checked against refetched captions: beware less → beware lest; as opposed to religion → is opposed to religion; in a religion → in irreligion; intreating → entreating; these rights → these rites; the code sum 10 → Summa 10.
 
 [00:05] Hello, my name is Austin Habash, the founder of Think Catholic, and you're listening to the Summa in a Year podcast, where we study St. Thomas Aquinas's Summa
 
@@ -36,13 +36,13 @@ We're covering today questions 96 and 97 [00:33] of the Secunda Secundae that is
 
 the temptation of God. The translation that I always use in these podcasts is the one generously provided to me. Ave Maria Press, the five volume set,
 
-translated by the fathers of the English Dominican province, which you can now get at a discounted price from Ave Maria Press's site by typing in the code sum
+translated by the fathers of the English Dominican province, which you can now get at a discounted price from Ave Maria Press's site by typing in the code Summa
 
 10. And so, here we go. Article one. [01:02] Whether it be unlawful to practice the observances of the magical art. What are magical arts? As St. Thomas understands
 
 that it is the whispering certain words, making certain signs, or staring at certain shapes, expecting to acquire knowledge by means of them, which is of
 
-itself either a total waste of time, vain and frivolous, or even worse if one does these things for the sake of intreating the assistance of demons,
+itself either a total waste of time, vain and frivolous, or even worse if one does these things for the sake of entreating the assistance of demons,
 
 which is wrong for all the reasons we discussed in our last episode. Thus, in [01:30] response to our article, the magic arts are unlawful being either contrary to
 
@@ -58,7 +58,7 @@ superstitious and unlawful. So using salt to treat a wound, that's fine. But usi
 
 superstitious and unlawful. Notice though the difference between this act of false religion here and the acts of true religion which may employ signs and
 
-[02:29] words and prayers for God's assistance. But these rights precisely because if we take something like the anointing of the sick as an example are instituted by God
+[02:29] words and prayers for God's assistance. But these rites precisely because if we take something like the anointing of the sick as an example are instituted by God
 
 and handed down by his followers are acts of the virtue of religion as opposed to being an act coming through the vice of superstition. Article three.
 
@@ -82,9 +82,9 @@ it will not be unlawful. Then when it comes to holy words being worn around the 
 
 superstitious in themselves. But one would have to question the motive of the wearer to discern exactly what is intended and if this act then for this
 
-[04:27] particular person is superstitious. Giving the last word of this article to Aquinas, he says, "One should beware less besides the sacred words it
+[04:27] particular person is superstitious. Giving the last word of this article to Aquinas, he says, "One should beware lest besides the sacred words it
 
-contains something vain. For instance, certain written characters except the sign of the cross or if hope be placed in the manner of writing or fastening or
+contain something vain. For instance, certain written characters except the sign of the cross or if hope be placed in the manner of writing or fastening or
 
 any like vanity having no connection with reverence for God because this would be pronounced superstitious. Now we turn to irreligion. This is the
 
@@ -126,7 +126,7 @@ boldness, while thou stretchest out thy hand to heal, and signs and wonders are 
 
 temptation of God is opposed to the virtue of religion. In a sentence from St. Thomas, the end of religion is to pay reverence to God. Wherefore whatever
 
-pertains directly to irreverence for God as opposed to religion. Now it is evident that to tempt a person pertains to irreverence for him since no one
+pertains directly to irreverence for God is opposed to religion. Now it is evident that to tempt a person pertains to irreverence for him since no one
 
 presumes to tempt one of whose excellence he is sure. Hence it is manifest that to tempt God is a sin [08:23] opposed to religion. Article four in our
 
@@ -140,13 +140,13 @@ divine excellence, than if he expresses a doubt. Now, the superstitious man prof
 
 doubt of the divine excellence. Therefore, the sin of superstition is graver than the sin of tempting God. And with that, we close another episode. We
 
-have just finished covering questions 96 and 97 of the Secunda Secundae that is of [09:21] superstition in observances in a religion, i.e. by way of deficiency and
+have just finished covering questions 96 and 97 of the Secunda Secundae that is of [09:21] superstition in observances and in irreligion, i.e. by way of deficiency and
 
 of the temptation of God. My name is Austin Habash with Think Catholic and I cannot wait to see you tomorrow. [Music]
 
 ## Notes
 - Q.96 (Superstitions in Observances): wearing amulets, sacred relics around the neck, divinatory characters. Lawful insofar as text and intent are wholly directed to God; unlawful when the *means* presumes occult efficacy beyond what the words or matter naturally carry.
 - Aquinas's test: is the practice grounded in (a) divine institution, (b) the nature of the thing, or (c) tacit pact with demons? Only (a) and (b) are licit.
-- Q.97 (Temptation of God): tempting God = a deed by which one experimentally tests whether God's power, knowledge, or goodness will deliver. Explicit (Gideon-style demand for a sign without need) vs. implicit (refusing ordinary means while expecting miraculous rescue).
-- Distinction Aquinas makes: not every petition for a sign is tempting God. When God commands it, when faith is being established (Moses, Gideon at start), or when the need is real and no ordinary means is available, asking is permitted.
+- Q.97 (Temptation of God): tempting God = a deed by which one experimentally tests whether God's power, knowledge, or goodness will deliver. Explicit (meaning to try God's power, goodness or wisdom) vs. implicit (asking for or doing what has no other use than to prove them, such as refusing ordinary means while expecting rescue).
+- Distinction Aquinas makes: not every petition for a sign is tempting God. Asking is permitted when God prompts it, to learn God's will in a particular matter, for the good of others (the apostles in Acts 4), or in real need (Q.97 a.1, a.2 and ad 3). Gideon is not one of the permitted cases: Aquinas says he seems to have asked through weakness of faith and is not excused (a.2 ad 3; not in the episode).
 - Synthesis hook: this is the question of how an agent under resource-limitation should *test* its world-model. Aquinas's prohibition on tempting God maps neatly onto Friston-style active inference: a healthy agent runs cheap, in-distribution tests; the agent who demands miraculous confirmations is one who refuses to update on the evidence it already has.

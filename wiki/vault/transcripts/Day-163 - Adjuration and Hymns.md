@@ -15,8 +15,8 @@ fetched_at: 2026-05-28
 fetch_path: chrome-mcp via tactiq.io
 synthesis: "[[Day-163 - Adjuration and Hymns - Contemporary]]"
 fidelity_checked: true
-last_qc_at: "2026-12-15T00:17:44"
-last_qc_outcome: "pass"
+last_qc_at: "2026-12-29T16:19:57"
+last_qc_outcome: "rewrote"
 tags: [summa, day/163, pars/II-II, q/90–91]
 ---
 
@@ -24,7 +24,7 @@ tags: [summa, day/163, pars/II-II, q/90–91]
 
 Austin Habash's Day 163 episode of the *Summa* podcast covers Aquinas's Secunda Secundae, Q.90–91.
 
-> Typo cleanup (QC 2026-06-11): Summa nira -> Summa in a Year (podcast name, both intro occurrences; ASR garble, fresh ASR reads "Sumanir"); theologia -> Theologiae.
+> Typo cleanup (QC 2026-06-11): Summa nira -> Summa in a Year (podcast name, both intro occurrences; ASR garble, fresh ASR reads "Sumanir"); theologia -> Theologiae. Added QC 2026-12-29 (fixes present but unlogged): adgeration / ageration -> adjuration; Kyifus -> Caiaphas; onlogical -> ontological. Left as in the captions: "We don't hold that anger helps a man in warfare," which seems to be a mishearing.
 
 [00:04] Hello, my name is Austin Habash, the founder of Think Catholic, and you're listening to the Summa in a Year podcast, where we study St. Thomas Aquinas's Summa
 
@@ -101,7 +101,7 @@ the Secunda Secundae that is of the taking [05:43] of God's name by way of adjur
 praise. My name is Austin Habash with Think Catholic and I cannot wait to see you tomorrow. [Music]
 
 ## Notes
-- Adjuration: binding another by the divine name. Lawful between equals or downward; unlawful from inferior to superior (Caiaphas adjuring Christ is the cautionary case).
+- Adjuration: calling on another by the divine name. Aquinas's line in Q.90 a.1 is between binding, lawful only over one's subjects, and appealing to reverence without imposing an obligation, lawful toward anyone. Caiaphas adjuring Christ is the cautionary case of the first.
 - Exorcism is the paradigm case of lawful adjuration of demons — but adjuring demons *for information* is forbidden, because it constitutes alliance with the enemy.
 - Adjuration of irrational creatures: lawful only as appeal to God to act through them, or as expulsion of a demon using a creature as instrument.
 - Praise of God with the lips is *for our sake*, not for God's information — God already knows. The act stirs devotion in us and in our neighbor.

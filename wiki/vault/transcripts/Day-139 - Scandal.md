@@ -16,7 +16,7 @@ fetch_path: chrome-mcp via tactiq.io
 synthesis: "[[Day-139 - Scandal - Contemporary]]"
 fidelity_checked: true
 tags: [summa, day/139, pars/2, q/42-43]
-last_qc_at: "2026-12-13T16:17:51"
+last_qc_at: "2026-12-29T00:23:06"
 last_qc_outcome: "pass"
 ---
 

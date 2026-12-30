@@ -16,8 +16,8 @@ fetch_path: chrome-mcp via tactiq.io
 synthesis: "[[Day-147 - General Justice - Contemporary]]"
 fidelity_checked: true
 tags: [summa, day/147, pars/2, q/58-59]
-last_qc_at: "2026-12-21T00:17:35"
-last_qc_outcome: "pass"
+last_qc_at: "2026-12-29T04:22:08"
+last_qc_outcome: "rewrote"
 ---
 
 # Day 147 — General Justice
@@ -101,7 +101,7 @@ last_qc_outcome: "pass"
 ## Notes
 
 - The “real mean” vs the “relative mean” (a.10) is the synthesis-rich claim: justice’s standard is objective (the $10 for the $10 item), set by the relation between thing and person, not calibrated to the agent. Justice is the one moral virtue whose target is mind-independent in this way.
-- Justice is general (legal) AND particular (a.5–7): the same virtue scales from ordering all virtue toward the common good down to one-to-one dealings. A nested part–whole structure — the same ordering at multiple scales.
+- Justice is general (legal) AND particular (a.5–7). These are distinct virtues for Aquinas: the common and the individual good differ in kind and not only as many and few (a.7 ad 2, not covered in the episode). Reading them as one part–whole ordering at multiple scales is a step for the commentary to argue.
 - Justice resides in the will, not the passions (a.4); its act is “to consider the relation of one thing to another,” which “is proper to reason.” Justice is the will moved by a rational grasp of relation / otherness.
-- Justice “stands foremost among the moral virtues” (a.12) because the will is higher than the sensitive appetite and because the other virtues serve the end of acting justly toward God and neighbor.
+- Justice “stands foremost among the moral virtues” (a.12) because the will is higher than the sensitive appetite and, in the episode's account, because the other virtues serve the end of acting justly toward God and neighbor. Aquinas's own further reasons are that the common good transcends the individual's and that justice is the good of another.
 - One can suffer injustice only involuntarily (a.3, with the qualification that one may voluntarily accept less than one’s due) — Christ “willingly mistreated for the sake of others” is the host’s example; a hook for the kenotic / self-giving thread.

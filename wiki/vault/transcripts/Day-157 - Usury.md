@@ -16,8 +16,8 @@ length_tier: medium
 fidelity_checked: true
 synthesis: "[[Day-157 - Usury - Contemporary]]"
 tags: [summa, day/157, pars/2, q/78]
-last_qc_at: "2026-12-14T04:17:23"
-last_qc_outcome: "pass"
+last_qc_at: "2026-12-29T08:21:13"
+last_qc_outcome: "rewrote"
 ---
 
 # Day 157 — Usury
@@ -116,5 +116,5 @@ Article four in our last article, whether a sin of omission is more grievous tha
 
 - Q.78: usury = charging for the *use* of a thing whose use is its consumption (money). Aquinas's argument: selling something that does not exist.
 - Q.79: the quasi-integral parts of justice — doing good / declining evil — the two-sided structure of any just act.
-- Modern caveat the podcast itself raises: today money is no longer a pure measure but participates in productive capital (insurance, time-value, opportunity cost) — so the medieval bright line is more nuanced today.
+- Modern caveat, the editor's and not the podcast's: it can be argued that money today is no longer a pure measure but participates in productive capital (time-value, opportunity cost). The episode does not raise this. What it does contrast with usury is investing, where one keeps ownership and shares the risk and the profit (a.2 ad 5).
 - Substantive opening for the contemporary parallel: distinguish *productive interest* (genuine resource transfer) from *extractive usury* (rent-seeking on nothing).

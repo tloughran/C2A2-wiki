@@ -16,8 +16,8 @@ fetched_at: 2026-05-31
 fetch_path: youtube-transcript-api (bash sandbox)
 synthesis: "[[Day-179 - Fortitude - Contemporary]]"
 tags: [summa, day/179, pars/II-II, q/122-123]
-last_qc_at: "2026-12-15T12:17:20"
-last_qc_outcome: "pass"
+last_qc_at: "2026-12-29T20:20:23"
+last_qc_outcome: "rewrote"
 ---
 
 # Day 179 — Fortitude
@@ -25,6 +25,7 @@ last_qc_outcome: "pass"
 > Austin Habash, *Think Catholic* — Summa Theologiae in a Year, Secunda Secundae, Q.122-123.
 
 > Typo cleanup (QC sweep 2026-08-15): Austin Habish → Austin Habash (3×, episode intro and sign-off); Sumanir podcast → Summa podcast (2×); Aquinus's suma theologia → Aquinas's Summa Theologiae; Suma → Summa; suma 10 → Summa 10 (the discount code, as rendered on other days); sukunda secund / sukunda sukun day → Secunda Secundae (2×); questions 1223 → questions 122-123 (2×; the ASR ran the two question numbers together); a Maria Press → Ave Maria Press (2×). All fixes are 1:1 token substitutions verified against the raw ASR refetched 2026-08-15; no content change. The first seven had been applied silently by an earlier pass with no audit trail; they are logged here retrospectively.
+> Typo cleanup (QC sweep 2026-12-29, against captions refetched that day): disincined → disinclined; approximately → proximately (Habash is pointing to Aquinas's word); themsel → themselves; causes affect → causes effect; Tbertzius → Tiburtius; 'And St. Thomas's words' → 'In St. Thomas's words'. In the quotation from Q.123 a.12, from the printed text: 'as the good essentially' → 'has the good essentially'; 'justice affects' → 'justice effects'; 'reason and all human affairs' → 'reason in all human affairs'; 'reasons good' → 'reason's good'.
 
 [00:05] Hello, my name is Austin Habash, the founder of Think Catholic, and you're listening to the Summa podcast, where we study St. Thomas Aquinas's Summa
 
@@ -138,11 +139,11 @@ good and his actions good by removing that which might prove a hindrance to virt
 
 [08:07] specifically. Fortitude considered generally helps a man hold on to the proper good when his passions sway him to let it go. And temperance considered
 
-generically or generally helps a man forego an improper good when his passions sway him to seize it. And St. Thomas's words being drawn by some
+generically or generally helps a man forego an improper good when his passions sway him to seize it. In St. Thomas's words being drawn by some
 
 object of pleasure to something other than what the rectitude of reason requires. This obstacle is removed by the virtue of temperance. Secondly,
 
-[08:36] through the will being disincined to follow that which is in accordance with reason on account of some difficulty that presents itself. In order to remove
+[08:36] through the will being disinclined to follow that which is in accordance with reason on account of some difficulty that presents itself. In order to remove
 
 this obstacle, fortitude of the mind is requisite. Article two, whether fortitude is a special virtue. Fortitude can be understood as a general virtue as
 
@@ -184,15 +185,15 @@ arising fear is the chief act of fortitude. Article seven, whether the brave man
 
 acting bravely is simply for the sake of doing so. It's not even the good one happens to be pursuing that motivates a man to act bravely. It is the nature of
 
-[12:08] being brave itself that the brave man is aiming at or being motivated by at least approximately. That's the word Aquinas uses here. St. Thomas's response is very
+[12:08] being brave itself that the brave man is aiming at or being motivated by at least proximately. That's the word Aquinas uses here. St. Thomas's response is very
 
-brief. It's very deep. He argues that every creature's effects are similar to themsel. And we know this must be true because act follows being and because
+brief. It's very deep. He argues that every creature's effects are similar to themselves. And we know this must be true because act follows being and because
 
 there can never be more in the effect than in its cause. For example, I cannot create Japanese-speaking students because I do not myself speak Japanese.
 
 [12:39] And just as fire naturally tends to make things similar to itself, so to the virtuous man's effects are similar to himself. So here the brave man acts for
 
-his good habit. His acts correspond to his habit. This is called the proximate end of the agent. Proximate and that causes affect things similar to
+his good habit. His acts correspond to his habit. This is called the proximate end of the agent. Proximate and that causes effect things similar to
 
 themselves. In the words of the article, a brave man acts for the sake of his good habit. And the remote end is that everything we do, even the brave act, we
 
@@ -200,7 +201,7 @@ themselves. In the words of the article, a brave man acts for the sake of his go
 
 carrying out the right thing to do acting virtuously. But this joy can be blunted by physical pain unless supplemented by the grace of God in
 
-one's soul as it is written here. Thus the blessed Tbertzius while walking barefoot on the burning coal said that he felt as though he were walking on
+one's soul as it is written here. Thus the blessed Tiburtius while walking barefoot on the burning coal said that he felt as though he were walking on
 
 [13:39] roses. However, as St. Thomas concludes, "Even if one cannot feel the spiritual delight of fortitude in the midst of physical pain, his virtue is sufficient
 
@@ -238,11 +239,11 @@ the most untamed beasts are deterred from the greatest pleasures by fear of pain
 
 Article 12 in our last article whether fortitude excels among all other virtues and this is not the case. Giving the last word in our article to Aquinas he
 
-writes prudence since it is a perfection of reason as the good essentially while justice affects this good since it belongs to justice to establish the
+writes prudence since it is a perfection of reason has the good essentially while justice effects this good since it belongs to justice to establish the
 
-order of reason and all human affairs. Whereas the other virtues safeguard this good in as much as they moderate the passions, lest they lead man away from
+order of reason in all human affairs. Whereas the other virtues safeguard this good in as much as they moderate the passions, lest they lead man away from
 
-[16:51] reasons good. As to the order of the latter, fortitude holds the first place, because fears of danger of death have the greatest power to make man recede
+[16:51] reason's good. As to the order of the latter, fortitude holds the first place, because fears of danger of death have the greatest power to make man recede
 
 from the good of reason, and after fortitude comes temperance, since also pleasures of touch excel all others in hindering the good of reason. Therefore,
 

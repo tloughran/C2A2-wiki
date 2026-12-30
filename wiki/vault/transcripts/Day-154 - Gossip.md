@@ -16,23 +16,25 @@ length_tier: short
 fidelity_checked: true
 synthesis: "[[Day-154 - Gossip - Contemporary]]"
 tags: [summa, day/154, pars/2, q/72]
-last_qc_at: "2026-12-21T04:18:54"
-last_qc_outcome: "pass"
+last_qc_at: "2026-12-29T08:21:12"
+last_qc_outcome: "rewrote"
 ---
 
 # Day 154 — Gossip
 
 > Context: Q.72 reviling (contumely); Q.73 backbiting (detraction).
 
+> Typo cleanup (QC 2026-12-29, checked against a fresh ASR fetch): Habish → Habash; Sumanir → Summa; Suma / suma theologia → Summa / Summa Theologiae; Aquinus / Aquanis → Aquinas; a Maria Press → Ave Maria Press; sukunda sukund (day) → Secunda Secundae; weather reviving consistent words → whether reviling consists in words; contumulus → contumelious; deprivives → deprives; grievious → grievous; venally → venially; themsself → themself. No content was added or removed.
+
 [00:05] Hello, my name is Austin Habash, the founder of Think Catholic, and you're listening to the Summa podcast, where we study St. Thomas Aquinas's Summa Theologiae in a way simple and insightful
 
 for anyone to understand. The Summa podcast is brought to you by Think Catholic. Taking two questions of the Summa a day will seek to summarize St. Thomas's responses, discovering the
 
-brilliance of Aquinas and his Catholic faith is day 154. So let's get started. We're covering today questions 72 and 73 of the Secunda. Secunda that is of
+brilliance of Aquinas and his Catholic faith is day 154. So let's get started. We're covering today questions 72 and 73 of the Secunda Secundae that is of
 
 [00:35] reviling and of backbiting. The translation that I always use in these podcasts is the one generously provided to me by Ave Maria Press. The five volume set translated by the fathers of the
 
-English Dominican province which you can now get at a discounted price from Ave Maria Press's site by typing in the code Summa 10. And so here we go. Article one, weather reviling consists in words. St.
+English Dominican province which you can now get at a discounted price from Ave Maria Press's site by typing in the code Summa 10. And so here we go. Article one, whether reviling consists in words. St.
 
 Thomas says the contumelious are those who by word or deed revile and shame others. So reviling in the absolute broadest sense is dishonoring another by word or
 
@@ -56,7 +58,7 @@ However, our Lord, when he was struck, could justly say, "If I have spoken wrong
 
 [02:42] strike me?" Therefore, we can say that one ought to be prepared to be reviled and suffer it patiently if it is unto the salvation of souls, including our own and for the glory of God. However,
 
-if it is better for those standing by, better for the common good, that one defend themsself against the person shaming them, to set the record straight, or to prevent a scandal to the
+if it is better for those standing by, better for the common good, that one defend themself against the person shaming them, to set the record straight, or to prevent a scandal to the
 
 faithful, a doubting of the faith perhaps, then one ought to respond to such reviling. As Aquinas teaches, those
 
@@ -76,7 +78,7 @@ plain sight. Then just as theft pertains to taking in secret, backbiting or detr
 
 backbiting is a mortal sin. To destroy another's good name is worse than to destroy their physical property because people love their reputation more than their things. A man hated by all but
 
-with many possessions would find that more grievious than the opposite. And so if robbery and theft can be mortally
+with many possessions would find that more grievous than the opposite. And so if robbery and theft can be mortally
 
 [04:58] sinful, so too can backbiting, which we likely already know. But what we would like to know is when backbiting is not a mortal sin. And so I will quote St. Thomas at length here because of how
 
@@ -102,13 +104,13 @@ Therefore, and this is just my opinion, not mentioned in the article, leading so
 
 that they never receive grace are probably the worst things you could do to a man. But again, that's all an aside. The list given by Aquinas here,
 
-[07:02] beginning with the greatest injury down to the least, is the following. Murder is the most grievous since it deprivives man of the life which he already possesses. After this comes adultery,
+[07:02] beginning with the greatest injury down to the least, is the following. Murder is the most grievous since it deprives man of the life which he already possesses. After this comes adultery,
 
 which is contrary to the right order of human generation, whereby man enters upon life. In the last place come external goods, among which a man's good name takes precedence over wealth,
 
 because it is more akin to spiritual goods. Wherefore, it is written in Proverbs, a good name is better than great riches. Therefore, backbiting according to its genus or category is a
 
-more grievious sin than theft, but is less grievous than murder or adultery. Article four. Our last article, whether
+more grievous sin than theft, but is less grievous than murder or adultery. Article four. Our last article, whether
 
 [07:42] it is a grave sin for the listener to suffer or endure the backbiter. St. Jerome taught, "Take care not to have an itching tongue nor tingling ears, that is, neither detract others nor listen to
 
@@ -122,7 +124,7 @@ if one is not in a position required to rebuke such gossip, nor do they enjoy th
 
 then it may only be a venial sin. As Aquinas states, if however the sin is not pleasing to him and he fails to
 
-[08:50] withstand the backbiter through fear, negligence or even shame, he sins indeed, but much less than the backbiter. and as a rule venally. And with that we come to the close of
+[08:50] withstand the backbiter through fear, negligence or even shame, he sins indeed, but much less than the backbiter. and as a rule venially. And with that we come to the close of
 
 another episode. We have just finished covering questions 72 and 73 of the Secunda Secundae that is of reviling and of backbiting. My name is Austin Habash with Think Catholic and I cannot
 
@@ -132,5 +134,5 @@ wait to see you tomorrow. [Music]
 
 - Transition from injustice-of-deed (theft, judicial wrong) to injustice-of-word — the verbal injuries proper to the *public* offices of communication.
 - Q.72 reviling = face-to-face dishonor; Q.73 backbiting = damaging another's reputation behind their back.
-- Both are *mortal sin* by Aquinas's reasoning — they destroy a real good (the *fama* / public good of reputation) which the victim cannot defend.
-- Aquinas: backbiting can be more grievous than open hostility because it is *covert* and removes the chance of correction — exactly the perspectival-asymmetry failure the project is mapping.
+- Both are *mortal sin* by Aquinas's reasoning when the speaker intends the injury: reviling takes honor, backbiting takes the good name (Q.73 a.1-2).
+- Backbiting is *covert*, so the absent person cannot answer; the commentary makes much of this. Aquinas himself ranks reviling as the graver, because it shows greater contempt (Q.73 a.3 ad 2, not covered in the episode).

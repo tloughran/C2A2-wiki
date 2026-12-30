@@ -16,8 +16,8 @@ fetch_path: chrome-mcp via tactiq.io
 synthesis: "[[Day-136 - Envy - Contemporary]]"
 fidelity_checked: true
 tags: [summa, day/136, pars/2, q/36-37]
-last_qc_at: "2026-12-05T12:17:41"
-last_qc_outcome: "pass"
+last_qc_at: "2026-12-29T00:23:05"
+last_qc_outcome: "rewrote"
 ---
 
 # Day 136 — Envy
@@ -62,6 +62,6 @@ last_qc_outcome: "pass"
 
 - Envy defined (John Damascene) as sorrow at another's good apprehended as one's own evil — it diminishes one's own repute/excellence. Reads cleanly as a zero-sum misperception of a non-zero-sum reality.
 - Aquinas's nuance: we envy the *near* (rivals), not the far-above — envy is indexed to a comparison-class / reference frame, not to absolute goods.
-- Zeal vs. envy: sorrow at another's *spiritual* superiority that drives self-reform is praiseworthy — same affect, reordered object. The disorder is in the ordering, not the comparison.
+- Zeal vs. envy: sorrow at another's *spiritual* superiority that drives self-reform is praiseworthy. The line Habash quotes puts the difference in the reason for the sorrow ("not because he has it, but because the good which he has we have not"), not only in the object.
 - Paul-Barnabas "accidental discord" (Acts 15): each intends good, the divergence is "owing to human deficiency," and there is no sin — a clean medieval statement of perspective-limitation producing non-culpable disagreement (central theme).
 - Both envy and discord trace to defending the partial self (vainglory) against a good shared in common.

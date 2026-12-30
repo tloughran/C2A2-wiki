@@ -16,8 +16,8 @@ length_tier: short
 fidelity_checked: true
 synthesis: "[[Day-155 - Tale-Bearing and Derision - Contemporary]]"
 tags: [summa, day/155, pars/2, q/74]
-last_qc_at: "2026-12-21T04:18:54"
-last_qc_outcome: "pass"
+last_qc_at: "2026-12-29T08:21:13"
+last_qc_outcome: "rewrote"
 ---
 
 # Day 155 — Tale-Bearing and Derision
@@ -26,7 +26,7 @@ last_qc_outcome: "pass"
 > Series: *Summa in a Year* by Austin Habash. Day 155 of 308.
 > Summa reference: *Secunda Secundae, Q.74 tale-bearing (susurratio) + Q.75 derision (mockery)*
 
-> Typo cleanup applied (ASR-verified): Sumanir → Summa in a Year; Habish → Habash; Aquinus → Aquinas; Suma → Summa; sukunda sukund day → Secunda Secundae (the stray "day" was an ASR artifact of "-dae"); Tailbears/Tailbearers → Tale-bearers; justest → jest (×3); just → jest (closing Aquinas quote); damosine → Damascene; der/der's → derider/derider's; grievious → grievous; think catholic → Think Catholic. Quote note: the gloss on Romans 1 ends "deny or disparage others." with Habash's spoken aside "Good points." following — the ASR supports this split; character-level check against the Dominican translation (II-II Q.74 a.1) deferred, canonical source unreachable this session.
+> Typo cleanup applied (ASR-verified): Sumanir → Summa in a Year; Habish → Habash; Aquinus → Aquinas; Suma → Summa; sukunda sukund day → Secunda Secundae (the stray "day" was an ASR artifact of "-dae"); Tailbears/Tailbearers → Tale-bearers; justest → jest (×3); just → jest (closing Aquinas quote); damosine → Damascene; der/der's → derider/derider's; grievious → grievous; think catholic → Think Catholic. Quote note (QC 2026-12-29): the gloss on Romans 1 was first rendered with "Good points." as a spoken aside; the Dominican translation (II-II Q.74 a.1) reads "backbiters deny or disparage others' good points," so the words belong to the quotation and are restored to it.
 
 ## Transcript
 
@@ -42,7 +42,7 @@ Article one. Whether tale-bearing is a sin distinct from backbiting. Both tale-b
 
 [01:08] distinction between them is that backbiting is disparaging another in order to blacken or diminish their good name. It's about damaging another's reputation in front of others. Tale-bearing is about severing friendships. The tale-bearer is seeking to destroy the friendship between the one being disparaged and the one being told such disparaging remarks. St. Thomas writes here a gloss on Romans chapter 1, "Tale-bearers, backbiters," says, "tale-bearers sow discord among friends.
 
-[01:42] Backbiters deny or disparage others." Good points.
+[01:42] Backbiters deny or disparage others' good points."
 
 **Article 2 — Whether backbiting is a graver sin than tale-bearing**
 
@@ -72,5 +72,5 @@ Article two and our last
 
 - Tale-bearing = repeating disparagement *to sever a friendship*; its formal object is the destruction of social bonds, not (as in detraction) of reputation.
 - Derision = humiliating another by mocking their faults. Both are species of verbal sin against neighbor.
-- Aquinas: tale-bearing is among the gravest verbal sins because friendship is the supreme external good (citing Aristotle's *Ethics*).
+- Aquinas: tale-bearing is worse than backbiting, or even reviling, because a friend takes first place among external goods (Q.74 a.2, citing Aristotle's *Ethics* VIII).
 - The thread across 154-155: each verbal injustice attacks a different *axis* of community — honor, reputation, friendship, dignity — naming the distinct goods the wider whole protects.

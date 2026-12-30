@@ -16,8 +16,8 @@ fetch_path: chrome-mcp via tactiq.io
 synthesis: "[[Day-150 - The Death Penalty - Contemporary]]"
 fidelity_checked: true
 tags: [summa, day/150, pars/2, q/64-65]
-last_qc_at: "2026-12-05T20:17:44"
-last_qc_outcome: "pass"
+last_qc_at: "2026-12-29T04:22:08"
+last_qc_outcome: "rewrote"
 ---
 
 # Day 150 — The Death Penalty
@@ -83,7 +83,7 @@ last_qc_outcome: "pass"
 ## Notes
 
 - The part–whole / common-good argument reaches its sharpest form (a.2): the evildoer is excised “as a diseased member” for the health of the whole body politic. The whole-over-part logic that governs the entire Justice treatise here licenses killing — the synthesis must engage this directly and mark where it parts from Aquinas.
-- Lawful (a.2) vs prudent (same article): Aquinas grants the state’s right to execute but immediately notes our Lord counsels letting the wicked live lest the good be uprooted with them — the competence/telos seam from the prudence treatise resurfaces inside justice.
+- Lawful (a.2) vs prudent: the contrast is the episode's. Aquinas grants the state’s right to execute and limits our Lord’s counsel to let the wicked live to cases where the good would be killed with them (ad 1) — the competence/telos seam from the prudence treatise resurfaces inside justice.
 - Self-defense (a.7) is the historical seed of the principle of double effect: the act is licensed by the *intention* of self-preservation, with the aggressor’s death praeter intentionem and bounded by proportionality. A key hook for agency, intention, and responsibility.
 - Killing by culpable omission (a.8): “he who does not remove something whence homicide results, whereas he ought to remove it, is in a sense guilty.” Responsibility extends to what one fails to prevent — omission as causation.
 - Q.64 a.1’s ranking of beings (plants/animals for man; the imperfect for the perfect) is the strongly anthropocentric, hierarchical-teleology premise most in tension with the mind-monist / agency-at-all-scales frame — flag as the locus of sharpest reframing.

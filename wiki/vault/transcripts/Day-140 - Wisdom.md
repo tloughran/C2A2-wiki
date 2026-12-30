@@ -16,8 +16,8 @@ fetch_path: chrome-mcp via tactiq.io
 synthesis: "[[Day-140 - Wisdom - Contemporary]]"
 fidelity_checked: true
 tags: [summa, day/140, pars/2, q/44-45]
-last_qc_at: "2026-12-13T16:17:51"
-last_qc_outcome: "pass"
+last_qc_at: "2026-12-29T00:23:06"
+last_qc_outcome: "rewrote"
 ---
 
 # Day 140 — Wisdom
@@ -102,7 +102,7 @@ last_qc_outcome: "pass"
 
 ## Notes
 
-- Q.44 a.2 sufficient-reason analogy: grasping the principle entails grasping an uncaused, perfect being (God); and the love of God entails love of neighbor because "love unites affections." A metaphysical move — engage under the Levin/Hoffman/Kastrup frame (guardrail).
+- Q.44 a.2 sufficient-reason analogy (Habash's paraphrase; the article itself speaks only of principles and conclusions): grasping the principle entails grasping an uncaused, perfect being (God); and the love of God entails love of neighbor because "love unites affections." A metaphysical move — engage under the Levin/Hoffman/Kastrup frame (guardrail).
 - The gift of wisdom judges divine things by *connaturality* — by being made like God through grace; knowing-by-being, not by representation. The clearest bridge to the central theme: the limit where perspective-limitation is removed and the simple whole is seen.
 - Wisdom is both speculative and practical: from knowledge of the highest cause it orders lower things (the architect/philosopher analogy) — wisdom as the ordering of a whole.
 - Peace = "tranquility of order"; "it belongs to charity to be at peace, but to wisdom to make peace by setting things in order" (a.6) — the computational telos of loving unity, named in Aquinas's own terms.

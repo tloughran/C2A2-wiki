@@ -16,8 +16,8 @@ fetched_at: 2026-05-31
 fetch_path: youtube-transcript-api (bash sandbox)
 synthesis: "[[Day-177 - Covetousness - Contemporary]]"
 tags: [summa, day/177, pars/II-II, q/118-119]
-last_qc_at: "2026-12-15T12:17:20"
-last_qc_outcome: "pass"
+last_qc_at: "2026-12-29T20:20:22"
+last_qc_outcome: "rewrote"
 ---
 
 # Day 177 — Covetousness
@@ -26,6 +26,7 @@ last_qc_outcome: "pass"
 
 > Typo cleanup (QC sweep 2026-07-08): a Maria Press -> Ave Maria Press (x2); "is day 77" -> "is day 177" (ASR dropped the leading digit of the episode number).
 > Typo cleanup (QC sweep 2026-07-30): immodderate -> immoderate (x7); immodderateness -> immoderateness (x1) — ASR misspelling of the technical term rendering Aquinas's *immoderatus* in ST II-II Q.118.
+> Typo cleanup (QC sweep 2026-12-29, against captions refetched that day): Habish → Habash; Sumanir → Summa; Aquinus → Aquinas; Suma / suma theologia → Summa / Summa Theologiae; sukunda sukund / secund → Secunda Secundae (2×), all changed earlier without a log line. New: beatotific → beatific; open charity → hope, charity; venal → venial; aphibility / aphibability → affability; 'retain money moderately' → 'immoderately' (the sense of Q.118 a.8, where covetousness exceeds in retaining). In quotations, from the printed text: 'and such wise' → 'in such wise' (Q.118 a.4); 'but being less careful' → 'by being less careful' (Q.119 a.1); 'its likeness. There too, on the other hand' → 'its likeness thereto. On the other hand' (Q.119 a.3).
 
 [00:05] Hello, my name is Austin Habash, the founder of Think Catholic, and you're listening to the Summa podcast, where we study St. Thomas Aquinas's Summa
 
@@ -45,7 +46,7 @@ liberality is the virtue of which we will now be looking at the deficiency and t
 
 quality in the man directed towards riches is that it is contrary to the rule of reason. The end determines the means. And we have both a natural and
 
-the sustaining of the body, our family, the state as well as a supernatural end, the attainment of God via the beatotific vision. And if our desire for material
+the sustaining of the body, our family, the state as well as a supernatural end, the attainment of God via the beatific vision. And if our desire for material
 
 [01:39] wealth or goods goes beyond trespasses, what is necessary as a means for these ends, then this willful desire for riches will be contrary to reason and
 
@@ -67,13 +68,13 @@ whether covetousness is always a mortal sin. If this covetousness denotes acts c
 
 urgent need, then this will denote mortal sin. And when it comes to covetousness as it is opposed to liberality, Aquinas tells us,
 
-[03:18] "Accordingly, if the love of riches become so great as to be preferred to charity and such wise that a man through love of riches fear not to act counter
+[03:18] "Accordingly, if the love of riches become so great as to be preferred to charity in such wise that a man through love of riches fear not to act counter
 
 to the love of God and his neighbor, covetousness will then be a mortal sin. But if covetousness does not infringe on justice or charity, if it is just the
 
-immoderate desire for riches, then the act stemming from that desire may only be venal. Article five, whether covetousness is the greatest of sins.
+immoderate desire for riches, then the act stemming from that desire may only be venial. Article five, whether covetousness is the greatest of sins.
 
-[03:47] And as we said in the last episode, the greater the end or good be that is perverted, the more wicked that sin is, which makes the sins against faith, open
+[03:47] And as we said in the last episode, the greater the end or good be that is perverted, the more wicked that sin is, which makes the sins against faith, hope,
 
 charity, and religion, for example, much more grievous than an immoderate desire for riches, which is covetousness. However, Aquinas says a person could
 
@@ -109,7 +110,7 @@ going to go through in our next article. Article 8, whether treachery, fraud, fa
 
 daughters of covetousness. And these are the daughters of covetousness or the vices which arise easily from the immoderate desire for riches. And why
 
-[06:51] that is the case is because first of all, the greedy man is tempted to retain money moderately. And that pertains to insensibility to mercy, not giving to
+[06:51] that is the case is because first of all, the greedy man is tempted to retain money immoderately. And that pertains to insensibility to mercy, not giving to
 
 those in need. He will also be tempted to procure money which can lead then to the vice of restlessness in mind. Violence if he procure by force
 
@@ -123,7 +124,7 @@ prodigality is opposite to covetousness. On one side of the virtue of liberality
 
 [07:54] look at the vice contrary to liberality by way of excess and that is called prodigality. Aquinas tells us as regards affection for riches the covetous man
 
-exceeds by loving them more than he ought while the prodigal is deficient but being less careful of them than he ought. And as regards external action
+exceeds by loving them more than he ought while the prodigal is deficient by being less careful of them than he ought. And as regards external action
 
 prodigality implies excess in giving but deficiency in retaining and acquiring. While covetousness on the contrary denotes deficiency in giving but excess
 
@@ -137,7 +138,7 @@ and then subsequently turns in repentance to ask his father for forgiveness. Art
 
 [08:58] grievous sin than covetousness. And just like we've said about quarreling that it was more grievous in its kind than flattery when looking at the virtue of
 
-aphibility because flattery has more in common with aphibability and then quarreling does so too here. Prodigality is closer to liberality than
+affability because flattery has more in common with affability and then quarreling does so too here. Prodigality is closer to liberality than
 
 covetousness is, which makes covetousness the greater sin. Which is our response to this article in brief, but I would like to quote Aquinas at
 
@@ -149,7 +150,7 @@ one, not even to himself. Thirdly, because prodigality is easily cured. For not 
 
 prodigality, but he is easily reduced to a state of want since much useless spending impoverishes him and makes him unable to exceed in giving. Moreover,
 
-[10:08] prodigality is easily turned into virtue on account of its likeness. There too, on the other hand, the covetous man is not easily cured for the reasons which
+[10:08] prodigality is easily turned into virtue on account of its likeness thereto. On the other hand, the covetous man is not easily cured for the reasons which
 
 we have given already. And with that, we close another episode. We have just finished covering questions 118 and 119 of the Secunda Secundae that is of
 
@@ -157,7 +158,7 @@ covetousness and of prodigality. My name is Austin Habash with Think Catholic an
 
 ## Notes
 
-- Q.118 treats covetousness/avarice (avaritia): immoderate love of possessing; 'the root of all evils' (1 Tim 6:10) per Aquinas.
+- Q.118 treats covetousness/avarice (avaritia): immoderate love of possessing. 'The root of all evils' (1 Tim 6:10) is not quoted in the episode; Aquinas explains it at Q.119 a.2 ad 1, as meaning that there is no evil that does not at some time arise from covetousness.
 - Q.119 treats prodigality: the opposite excess — wasteful giving/spending; Aquinas holds it a lesser and more curable fault than covetousness.
 - Covetousness as defection from the cooperative whole — strong bridge to Levin's cancer-as-defection (cells revert to selfish unicellular behavior, lose integration).
 - Friston angle: covetousness as corrupted resource-estimate, over-provisioning against modeled future surprise.

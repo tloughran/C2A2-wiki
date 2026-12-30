@@ -24,17 +24,19 @@ last_qc_outcome: "pass"
 
 Austin Habash's Day 173 episode of the *Summa* podcast covers Aquinas's Secunda Secundae, Q.110-111.
 
-[00:05] Hello, my name is Austin Habish, the founder of Think Catholic, and you're listening to the Sumanir podcast, where we study St. Thomas Aquinas's Summa
+> Typo cleanup (QC sweep 2026-12-29, against captions refetched that day): Habish → Habash (2×); Sumanir / Sumir → Summa; Aquinus → Aquinas (changed earlier without a log line); Theologia → Theologiae; Summa Day → Summa a day (as on other days); sukunda secund / sukunda sukund → Secunda Secundae; a Maria Press → Ave Maria Press (2×); suma 10 → Summa 10; dissimilation → dissimulation; disformity → disconformity (his own word earlier in the episode); afficious → officious; jacose / joose → jocose; venally → venially; vic's opposed truth → vices opposed to truth. In the Newman quotation: extremist → extremest, then → than. Left as captioned: 'than his being opposed charity' (04:45).
 
-Theologia in a way simple and insightful for anyone to understand. The Sumir podcast is brought to you by Think Catholic. Taking two questions of the
+[00:05] Hello, my name is Austin Habash, the founder of Think Catholic, and you're listening to the Summa podcast, where we study St. Thomas Aquinas's Summa
 
-Summa Day will seek to summarize St. Thomas's responses discovering the brilliance of Aquinas and his Catholic faith is day 173. So let's get started.
+Theologiae in a way simple and insightful for anyone to understand. The Summa podcast is brought to you by Think Catholic. Taking two questions of the
 
-We're covering today questions 110 and 111 of the sukunda secund that is of the [00:36] vices opposed to truth and first of lying and of dissimilation and
+Summa a day will seek to summarize St. Thomas's responses discovering the brilliance of Aquinas and his Catholic faith is day 173. So let's get started.
 
-hypocrisy. The translation that I always use in these podcasts is the one generously provided to me by a Maria Press, the five volume set translated by
+We're covering today questions 110 and 111 of the Secunda Secundae that is of the [00:36] vices opposed to truth and first of lying and of dissimulation and
 
-the fathers of the English Dominican province, which you can now get at a discounted price from a Maria Press's site by typing in the code suma 10. And
+hypocrisy. The translation that I always use in these podcasts is the one generously provided to me by Ave Maria Press, the five volume set translated by
+
+the fathers of the English Dominican province, which you can now get at a discounted price from Ave Maria Press's site by typing in the code Summa 10. And
 
 so here we go. Article one, whether lying is always opposed to truth. Just like a man worshiping is not necessarily [01:07] exercising the virtue of religion unless
 
@@ -50,9 +52,9 @@ requisite components of a lie in the following words. If these three things conc
 
 finally the intention to deceive, then there is falsehood materially, since what was said is false formally on account of the will to tell an untruth
 
-and effectively on account of the will to impart a falsehood. Article two, [02:10] whether lies are sufficiently divided into afficious, jacose, and mischievous
+and effectively on account of the will to impart a falsehood. Article two, [02:10] whether lies are sufficiently divided into officious, jocose, and mischievous
 
-lies. Remember again that a lie is an intentional disformity between what we know and what we then signify or reveal with our words and deeds. And this is
+lies. Remember again that a lie is an intentional disconformity between what we know and what we then signify or reveal with our words and deeds. And this is
 
 wrong because the purpose of these signs, whether they be written or spoken or gestured, is precisely for the sake of being able to reveal what we know to
 
@@ -62,7 +64,7 @@ the nature, the reason for the existence of our digestive system specifically, s
 
 signify that which isn't true. And within these lies, there is a three-fold division. Some lies are spoken for the sake of gaining some advantage. These
 
-are officious lies. Other lies are spoken for the sake of pleasure. These are called joose lies. Lastly, there are lies spoken for the sake of harming
+are officious lies. Other lies are spoken for the sake of pleasure. These are called jocose lies. Lastly, there are lies spoken for the sake of harming
 
 [03:12] others and these are called mischievous lies. Article three, whether every lie is a sin. Lying is always wrong for the same reason adultery is always wrong and
 
@@ -86,13 +88,13 @@ Then from the aspect of the intention [04:45] even if a man's lie is seemingly l
 
 come out of an intention of hatred of one's neighbor or hatred of God than his being opposed charity this too would make the lie mortally sinful however in
 
-the case of the jacose or officious lies in which one might have been trying to do good to their neighbor albeit in a misguided way by some lie then the
+the case of the jocose or officious lies in which one might have been trying to do good to their neighbor albeit in a misguided way by some lie then the
 
-intention and the matter of this lie may [05:16] in fact be only venally sinful. As St. Thomas tells us, "If the false opinion engendered by the lie be about some
+intention and the matter of this lie may [05:16] in fact be only venially sinful. As St. Thomas tells us, "If the false opinion engendered by the lie be about some
 
 matter the knowledge of which is of no consequence, wherefore a lie of this kind considered in itself is not a mortal sin. And if the end intended be
 
-not contrary to charity, neither will the lie considered under this aspect be a mortal sin as in the case of a jacose lie where some little pleasure is
+not contrary to charity, neither will the lie considered under this aspect be a mortal sin as in the case of a jocose lie where some little pleasure is
 
 intended or of an officious lie where the good also of one's neighbor is intended. But as a final note which I [05:48] believe is worth mentioning, not even a
 
@@ -100,13 +102,13 @@ venial sin should be done voluntarily for the sake of some perceived good as St.
 
 may come? As some people slanderously charge us with saying their condemnation is just. And as St. John Henry Newman wrote, "The Catholic Church holds it
 
-better. for the sun and moon to drop from heaven, for the earth to fail, and for all of the many millions on it to die of starvation in extremist agony as
+better. for the sun and moon to drop from heaven, for the earth to fail, and for all of the many millions on it to die of starvation in extremest agony as
 
-[06:18] far as temporal affliction goes, then that one soul, I will not say, should be lost, but should commit one single venial sin, should tell one willful
+[06:18] far as temporal affliction goes, than that one soul, I will not say, should be lost, but should commit one single venial sin, should tell one willful
 
 untruth, or should steal one poor farthing without excuse. Now on to question 111 of dissimulation and hypocrisy. Article one, whether all
 
-dissimulation is a sin. I think the easiest word to equate with dissimilation since we rarely use that word here, which is used quite
+dissimulation is a sin. I think the easiest word to equate with dissimulation since we rarely use that word here, which is used quite
 
 frequently within this article, is pretending. And we have been saying we [06:51] can intentionally deceive our neighbor not only with our words spoken or
 
@@ -128,11 +130,11 @@ our Lord pretended he would go farther because he acted as if wishing to go fart
 
 from their faith, according to Gregory, or as Augustine says, because as he was about to go farther away from them by ascending into heaven, he was so to
 
-speak held back on earth by their hospitality." So, in response to [08:25] article, dissimilation or pretending is a sin by being a form of lying. But not
+speak held back on earth by their hospitality." So, in response to [08:25] article, dissimulation or pretending is a sin by being a form of lying. But not
 
-all kinds of pretending are lies. Article two, whether hypocrisy is the same as dissimilation. This article is answered briefly by St. Thomas. So
+all kinds of pretending are lies. Article two, whether hypocrisy is the same as dissimulation. This article is answered briefly by St. Thomas. So
 
-quoting him, he writes, "Hypocrisy is dissimilation, not however any form of dissimilation, but only when one person simulates another as when a sinner
+quoting him, he writes, "Hypocrisy is dissimulation, not however any form of dissimulation, but only when one person simulates another as when a sinner
 
 simulates the person of a just man." Augustine says that just as hypocrites by simulating other persons act the [08:57] parts of those they are not, since he
 
@@ -140,7 +142,7 @@ that acts the part of Agamemnon is not that man himself, but pretends to be, so 
 
 to seem what he is not is a hypocrite, for he pretends to be just without being so in reality. Article three, whether hypocrisy is contrary to the virtue of
 
-truth. Since dissimilation is contrary to the virtue of truth and hypocrisy is a kind of dissimilation, then it is also [09:27] contrary to the virtue of truth. But I
+truth. Since dissimulation is contrary to the virtue of truth and hypocrisy is a kind of dissimulation, then it is also [09:27] contrary to the virtue of truth. But I
 
 would like to point out here that although all of us are sinners and not nearly as just or righteous as we ought to be, attempting to act rightly and
 
@@ -166,14 +168,14 @@ though unworthy, or that he may obtain any temporal good in which he fixes his e
 
 sin. As for instance, when a man takes pleasure in the pretense itself of such a man, it is said in Aristotle's ethics that he would seem to be vain rather
 
-than evil. For the same applies to simulation as to a lie. We have just finished covering questions 110 and 111 [11:31] of the sukunda sukund that is of the
+than evil. For the same applies to simulation as to a lie. We have just finished covering questions 110 and 111 [11:31] of the Secunda Secundae that is of the
 
-vic's opposed truth and first of lying and of dissimulation and hypocrisy. My name is Austin Habish with think catholic and I cannot wait to see you
+vices opposed to truth and first of lying and of dissimulation and hypocrisy. My name is Austin Habash with think catholic and I cannot wait to see you
 
 tomorrow. [Music]
 
 ## Notes
 - Episode topic: Kinds of Lies. Summa locus (detected from ASR opening): Secunda Secundae, Q.110-111.
-- Transcript is verbatim ASR with light error cleanup (Summa/Aquinas/Theologiae/Secundae normalizations).
+- Transcript is verbatim ASR with light error cleanup, listed in the cleanup note at the top.
 - Q-locus auto-detected from the host's stated 'questions N and M' opening; verify against frontmatter before QC sign-off.
 - Synthesis hook: see paired Contemporary file for the mind-monist / C2A2 reframe.

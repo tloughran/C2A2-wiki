@@ -16,15 +16,15 @@ length_tier: medium
 fidelity_checked: true
 synthesis: "[[Day-151 - Possessions - Contemporary]]"
 tags: [summa, day/151, pars/2, q/66]
-last_qc_at: "2026-12-14T00:17:40"
-last_qc_outcome: "pass"
+last_qc_at: "2026-12-29T04:22:09"
+last_qc_outcome: "rewrote"
 ---
 
 # Day 151 — Possessions
 
 > Context: Q.66 theft & robbery; Q.67 the injustice of a judge in judging.
 
-> Typo cleanup (QC 2026-08-15, restored against a fresh ASR fetch): Habish → Habash; Sumanir → Summa in a Year (podcast name, both intro occurrences); Suma → Summa (throughout, incl. "code suma 10" → "code Summa 10"); Aquinus / Aquinus's → Aquinas / Aquinas's; Suma Theologia → Summa Theologiae; sukunda secund / secunda secund → Secunda Secundae (both occurrences); "a Maria Press" / "a Maria Press's" → Ave Maria Press / Ave Maria Press's (both occurrences); "imo day" → imago Dei; "jurical" and "jeritical" → juridical. No content was added or removed; all fixes are proper-noun and technical-term restorations.
+> Typo cleanup (QC 2026-08-15, restored against a fresh ASR fetch): Habish → Habash; Sumanir → Summa in a Year (podcast name, both intro occurrences); Suma → Summa (throughout, incl. "code suma 10" → "code Summa 10"); Aquinus / Aquinus's → Aquinas / Aquinas's; Suma Theologia → Summa Theologiae; sukunda secund / secunda secund → Secunda Secundae (both occurrences); "a Maria Press" / "a Maria Press's" → Ave Maria Press / Ave Maria Press's (both occurrences); "imo day" → imago Dei; "jurical" and "jeritical" → juridical. No content was added or removed; all fixes are proper-noun and technical-term restorations. (QC 2026-12-29: "jurical", "jeritically" and the closing "secunda secund", listed here but left standing, now corrected; also "immortal sin" → a mortal sin, restored from Q.66 a.6 ad 3, and "wellounded" → well-founded.)
 
 [00:05] Hello, my name is Austin Habash, the founder of Think Catholic, and you're listening to the Summa in a Year podcast, where we study St. Thomas Aquinas's Summa Theologiae in a way simple and insightful
 
@@ -88,7 +88,7 @@ himself injured in very little matters. And the person who takes such things can
 
 [05:24] will of the owner. And if a person takes such very little things, he may be proportionally excused from mortal sin. Yet if his intention is to rob and injure his neighbor, there may be
 
-immortal sin even in these very little things, even as there may be through consent and a mere thought. Article 7, whether it is lawful to steal through stress of need. This is a critical
+a mortal sin even in these very little things, even as there may be through consent and a mere thought. Article 7, whether it is lawful to steal through stress of need. This is a critical
 
 question which Aquinas is very firm on and important for us to understand. When it comes to possessions, the one who possesses everything first and thus
 
@@ -140,11 +140,11 @@ then issue a particular sentence or law regarding some very specific facts or ci
 
 truth that he knows on account of evidence to the contrary. This is a great question. If a judge has good
 
-[10:17] private grounds for holding a man guilty, should he pass sentence based on his private opinion which may be wellounded or on the evidence actually brought into the trial publicly? St.
+[10:17] private grounds for holding a man guilty, should he pass sentence based on his private opinion which may be well-founded or on the evidence actually brought into the trial publicly? St.
 
 Thomas says, "In matters touching his own person, a man must form his conscience from his own knowledge, but in matters concerning the public authority, he must form his conscience
 
-in accordance with the knowledge attainable in the public jurical procedure. The judge in exercising judgment is serving a public service and
+in accordance with the knowledge attainable in the public juridical procedure. The judge in exercising judgment is serving a public service and
 
 [10:50] thus must carry out that service according to the public evidence provided in the juridical procedure." giving the final word to Aquinas. It is the duty of a judge to pronounce
 
@@ -152,7 +152,7 @@ judgment in as much as he exercises public authority. Wherefore his judgment sho
 
 knows as a public person. And yet this same information may be of use to him, so that which he knows as a private individual, so that he can more rigorously sift the evidence brought
 
-forward and discover its weak points. If however he is unable to reject that evidence jeritically he must as stated
+forward and discover its weak points. If however he is unable to reject that evidence juridically he must as stated
 
 [11:29] above follow it in pronouncing sentence. Article three whether a judge may condemn a man who is not accused the judge stands as the personification or incarnation let's say of justice. He is
 
@@ -176,7 +176,7 @@ rightly pardon such a man. St. Thomas writes, "There is a difference between jud
 
 superior." So we see in the states, governors can pardon men from certain state violations, but only the president can pardon violations which are also considered federal offenses. And that
 
-does it for another episode. We have just finished covering questions 66 and 67 of the secunda secund that is of
+does it for another episode. We have just finished covering questions 66 and 67 of the Secunda Secundae that is of
 
 [13:43] theft and robbery and of the injustice of a judge in judging. My name is Austin Habash with Think Catholic and I cannot wait to see you tomorrow. [Music]
 
@@ -185,5 +185,5 @@ does it for another episode. We have just finished covering questions 66 and 67 
 - Q.66 opens the post-physical-injury arc of the justice treatise: external possessions, theft, and robbery as injustices of *taking*.
 - The argument: possession is natural for man (steward, *imago Dei*); private property is lawful but the *use* remains common; necessity overrides positive property law.
 - Aquinas: in dire necessity all things are common — taking another's goods to survive is *not theft*. Direct anchor for the central theme: justice presupposes the prior good of mutual flourishing.
-- Q.67 turns to the judge: judicial injustice (judging one outside one's jurisdiction, judging on suspicion, against the law, judging the absent) — the asymmetry of perspective in the judgment seat is the crux.
-- Robbery vs theft: violence vs stealth — robbery aggravated because it adds wrong to wrong, breaking the *peace* the political community is for.
+- Q.67 turns to the judge: he may not judge those outside his jurisdiction (a.1), must follow the public evidence even against his private knowledge (a.2), may not condemn one who is not accused (a.3), and may not remit punishment unless sovereign (a.4).
+- Robbery vs theft: violence vs stealth — robbery is graver because it is done with force against the owner's person as well as his goods (a.9).

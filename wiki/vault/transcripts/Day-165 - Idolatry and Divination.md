@@ -16,8 +16,8 @@ fetched_at: 2026-05-28
 fetch_path: chrome-mcp via tactiq.io
 synthesis: "[[Day-165 - Idolatry and Divination - Contemporary]]"
 fidelity_checked: true
-last_qc_at: "2026-12-15T00:17:45"
-last_qc_outcome: "pass"
+last_qc_at: "2026-12-29T16:19:58"
+last_qc_outcome: "rewrote"
 tags: [summa, day/165, pars/II-II, q/94–95]
 ---
 
@@ -25,7 +25,7 @@ tags: [summa, day/165, pars/II-II, q/94–95]
 
 Austin Habash's Day 165 episode of the *Summa* podcast covers Aquinas's Secunda Secundae, Q.94–95.
 
-> Typo cleanup: Summa nira → Summa in a Year (×2, ASR intro-name garble); theologia → Theologiae. Audit lines added by QC 2026-09-18, fixes present but unlogged (all ASR mishearings with exact antecedents): auggury / augguries → augury / auguries; sordilage → sortilege; forno / fornowledge → foreknow / foreknowledge; barsabis → Barsabbas; matias → Matthias (×2); idoltor → idolater. Audit lines added by QC 2026-09-26: apostilhip → apostleship (ASR mishearing, Acts 1:25). Quote restoration (Acts 1:23): raw ASR reads "...who was surnamed and Matthias," dropping "Justus" (confirmed against /tmp/day165_segments.json — the word is absent from the raw ASR itself, not lost in rendering); restored to "...who was surnamed Justus, and Matthias" per the canonical RSV text.
+> Typo cleanup: Summa nira → Summa in a Year (×2, ASR intro-name garble); theologia → Theologiae. Audit lines added by QC 2026-09-18, fixes present but unlogged (all ASR mishearings with exact antecedents): auggury / augguries → augury / auguries; sordilage → sortilege; forno / fornowledge → foreknow / foreknowledge; barsabis → Barsabbas; matias → Matthias (×2); idoltor → idolater. Audit lines added by QC 2026-09-26: apostilhip → apostleship (ASR mishearing, Acts 1:25). Quote restoration (Acts 1:23): raw ASR reads "...who was surnamed and Matthias," dropping "Justus" (confirmed against /tmp/day165_segments.json — the word is absent from the raw ASR itself, not lost in rendering); restored to "...who was surnamed Justus, and Matthias" per the canonical RSV text. Audit lines added by QC 2026-12-29: causal → casual ("casual or fortuitous future events," Q.95 a.5); law unlawful → unlawful; perversions s → perversions; A Maria Press → Ave Maria Press (×2); Summa 10en → Summa 10.
 
 [00:05] Hello, my name is Austin Habash, the founder of Think Catholic, and you're listening to the Summa in a Year podcast, where we study St. Thomas Aquinas's Summa
 
@@ -35,9 +35,9 @@ Summa a day will seek to summarize St. Thomas's responses, discovering the brill
 
 We're covering today questions 94 and 95 of the Secunda Secundae that is of idolatry and of superstition in [00:36] divinations. The translation that I
 
-always use in these podcasts is the one generously provided to me by a Maria Press. The five volume set translated by the fathers of the English Dominican
+always use in these podcasts is the one generously provided to me by Ave Maria Press. The five volume set translated by the fathers of the English Dominican
 
-province which you can now get at a discounted price from a Maria Press's site by typing in the code Summa 10en. And so here we go. Article one. whether
+province which you can now get at a discounted price from Ave Maria Press's site by typing in the code Summa 10. And so here we go. Article one. whether
 
 idolatry is rightly reckoned a species of superstition. Within the article, if one is interested, St. Thomas gives a kind of overview of idolatry in Greek
 
@@ -145,7 +145,7 @@ prophecy from God as well as if he seek to know the future through assistance of
 
 can take a much better guess at the future than ourselves though they are not God of course both of these kinds of [09:34] divination self-elevation in the first
 
-example and cooperation with the enemy in the second example both of these actions are perversions s of the due reverence to God alone. Therefore, they
+example and cooperation with the enemy in the second example both of these actions are perversions of the due reverence to God alone. Therefore, they
 
 are superstitious. Article three, whether we ought to distinguish several species of divination and we ought to distinguish many different kinds of
 
@@ -177,13 +177,13 @@ because it is attempting to be God instead of setting one's heart on following a
 
 by physical causes, so be it. This is not evil and not what we mean by divination. St. Thomas writes, "Accordingly, if anyone take observation
 
-of the stars in order to foreknow causal or [12:10] fortuitous future events or to know with certitude future human actions, his conduct is based on a false and vain
+of the stars in order to foreknow casual or [12:10] fortuitous future events or to know with certitude future human actions, his conduct is based on a false and vain
 
 opinion." And so, the operation of the demon introduces itself therein. Wherefore, it will be a superstitious and unlawful divination. On the other
 
 hand, if one were to apply the observation of the stars in order to foreknow those future things that are caused by the heavens, for instance,
 
-drought or rain or so forth, it will neither be law unlawful nor a superstitious divination. Article six, [12:41] whether divination by dreams is unlawful
+drought or rain or so forth, it will neither be unlawful nor a superstitious divination. Article six, [12:41] whether divination by dreams is unlawful
 
 as answered briefly by St. Thomas. Accordingly, we must say that there is no unlawful divination in making use of dreams for the foreknowledge of the future
 

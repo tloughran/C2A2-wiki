@@ -16,15 +16,15 @@ fetch_path: youtube-transcript-api (bash sandbox)
 fidelity_checked: true
 synthesis: "[[Day-167 - Perjury and Sacrilege - Contemporary]]"
 tags: [summa, day/167, pars/II-II, q/98-99]
-last_qc_at: "2026-12-15T00:17:45"
-last_qc_outcome: "pass"
+last_qc_at: "2026-12-29T16:19:58"
+last_qc_outcome: "rewrote"
 ---
 
 # Day 167 — Perjury and Sacrilege
 
 Austin Habash's Day 167 episode of the *Summa* podcast covers Aquinas's Secunda Secundae, Q.98-99.
 
-> Typo cleanup: Summa nira → Summa in a Year (ASR intro-name garble).
+> Typo cleanup: Summa nira → Summa in a Year (ASR intro-name garble). Audit lines added by QC 2026-12-29: sumaten → Summa 10; interlocator or speak → interlocutor to speak; jeritical → juridical; leger → legere; etmologically → etymologically; ir religion → irreligion; holy supplr → Holy Sepulchre; chalicees → chalices; grievious → grievous; sacriiggious → sacrilegious.
 
 [00:05] Hello, my name is Austin Habash, the founder of Think Catholic, and you're listening to the Summa in a Year podcast, where we study St. Thomas Aquinas's Summa
 
@@ -36,7 +36,7 @@ We're covering today questions 98 and 99 [00:33] of the Secunda Secundae that is
 
 generously provided to me, Ave Maria Press, the five volume set translated by the fathers of the English Dominican province, which you can now get at a
 
-discounted price from Ave Maria Press's site by typing in the code sumaten. And so here we go. Article one, whether it is necessary for perjury that the
+discounted price from Ave Maria Press's site by typing in the code Summa 10. And so here we go. Article one, whether it is necessary for perjury that the
 
 statement confirmed on oath be false. [01:02] Beginning with what is perjury? St. Thomas tells us that perjury is defined as a falsehood confirmed by oath.
 
@@ -48,7 +48,7 @@ what he says is not true, this will clearly be sinful. Not only because it [01:3
 
 commandments not to bear false witness but by swearing it also pertains to irreverence to God which is why this topic perjury has come under our broader
 
-treatment of ir religion in brief by St. Thomas to swear is to call God as witness. Now it is an irreverence to God to call him to witness to a falsehood
+treatment of irreligion in brief by St. Thomas to swear is to call God as witness. Now it is an irreverence to God to call him to witness to a falsehood
 
 because by doing so one implies either that God ignores the truth or that he is [01:59] willing to bear witness to a falsehood. Therefore perjury is manifestly a sin
 
@@ -62,13 +62,13 @@ whoever insults his brother shall be liable to the council and whoever says you 
 
 directly against the eighth commandment therefore in response to our article is mortally sinful. Article four whether he sins who demands an oath of a perjurer.
 
-[02:56] If a man seeking to motivate his interlocator or speak truthfully, and there is a kind of urgent need that this information be received honestly, then
+[02:56] If a man seeking to motivate his interlocutor to speak truthfully, and there is a kind of urgent need that this information be received honestly, then
 
 it is not sinful to demand the other to swear that they are telling the truth, even if they have a history of lying. But one should not ask another to swear
 
 needlessly, for this would pertain to irreverence of God, as our Lord taught. Then let what you say be simply yes or no. Anything more than this comes from
 
-evil. Also, if a man based on his office [03:26] or the jeritical proceedings or something like this must ask another to swear what they are about to say is
+evil. Also, if a man based on his office [03:26] or the juridical proceedings or something like this must ask another to swear what they are about to say is
 
 true, then there is not sin in this either, even if it is probable that the perjurer will lie again. St. Thomas writes, "If a man demands an oath as a
 
@@ -78,7 +78,7 @@ he will swear falsely or truly, because seemingly it is not that he exacts the [
 
 99 on sacrilege. Article one, whether sacrilege is the violation of a sacred thing. According to St. Thomas we take the word sacrilege from two Latin words
 
-sacrum so the sacred and leger which normally we translate to read but can also mean to gather or choose in other words sacrilege etmologically means to
+sacrum so the sacred and legere which normally we translate to read but can also mean to gather or choose in other words sacrilege etymologically means to
 
 take of what is sacred then in general [04:25] St. Thomas defined sacrilege in the following way. Whatever pertains to irreverence for sacred things is an
 
@@ -104,13 +104,13 @@ an essential distinction among those sacred things then we will have a different
 
 among sacred things we have first people, then places, then sacred things or items. People such as priests, bishops, places like cathedrals, the
 
-[06:21] holy supplr, then things like the sacraments, vestments, chalicees, and such. And as we have three different kinds of sacred things, so too in
+[06:21] Holy Sepulchre, then things like the sacraments, vestments, chalices, and such. And as we have three different kinds of sacred things, so too in
 
 response to our article, we have three different kinds or species of sacrilege. Article four, whether the punishment of sacrilege should be pecuniary. St.
 
 Thomas mentions here that the state at least in his day punished the crime of sacrilege by the death penalty which is noteworthy. I assume this would be for
 
-especially grievious acts of sacrilege [06:50] such as desecrating the eucharist. Then when it comes to the question of whether the church should punish a sacrileger by
+especially grievous acts of sacrilege [06:50] such as desecrating the eucharist. Then when it comes to the question of whether the church should punish a sacrileger by
 
 imposing a fine Aquinas argues here that the just punishment for abusing sacred things i.e. by committing sacrilege is to be deprived of those sacred things
 
@@ -120,7 +120,7 @@ excommunicated to begin with, it is [07:18] fitting that the church also impose 
 
 there is one thing that carnal men do care about, it is money. Giving the last word in our episode to St. Thomas, he writes, "Now it would seem that the
 
-sacriiggious man who reverences not sacred things is not sufficiently deterred from sinning by sacred things being withheld from him since he has no
+sacrilegious man who reverences not sacred things is not sufficiently deterred from sinning by sacred things being withheld from him since he has no
 
 care for them. Wherefore, according to human laws, he is sentenced to capital [07:47] punishment. And according to the statutes of the church which does not
 

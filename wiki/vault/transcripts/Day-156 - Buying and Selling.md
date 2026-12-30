@@ -16,15 +16,15 @@ length_tier: short
 fidelity_checked: true
 synthesis: "[[Day-156 - Buying and Selling - Contemporary]]"
 tags: [summa, day/156, pars/2, q/76]
-last_qc_at: "2026-12-14T04:17:23"
-last_qc_outcome: "pass"
+last_qc_at: "2026-12-29T08:21:13"
+last_qc_outcome: "rewrote"
 ---
 
 # Day 156 — Buying and Selling
 
 > Context: Q.76 cursing (maledictio); Q.77 cheating in buying and selling (the just price).
 
-> Typo cleanup (QC 2026-08-15, restored against a fresh ASR fetch): Habish → Habash; Sumanir → Summa in a Year (podcast name, both intro occurrences); Suma → Summa (throughout, incl. "code suma 10" → "code Summa 10"); Aquinus / Aquinus's → Aquinas / Aquinas's; suma theologia → Summa Theologiae; sakunda secund → Secunda Secundae; "a Maria Press" / "a Maria Press's" → Ave Maria Press / Ave Maria Press's (both occurrences). Retained as spoken: the stray "day" after "Secunda Secundae" in the opening announcement is an ASR artifact of the "-dae" ending and is left in place; it is marked here rather than silently deleted. No content was added or removed.
+> Typo cleanup (QC 2026-08-15, restored against a fresh ASR fetch): Habish → Habash; Sumanir → Summa in a Year (podcast name, both intro occurrences); Suma → Summa (throughout, incl. "code suma 10" → "code Summa 10"); Aquinus / Aquinus's → Aquinas / Aquinas's; suma theologia → Summa Theologiae; sakunda secund → Secunda Secundae; "a Maria Press" / "a Maria Press's" → Ave Maria Press / Ave Maria Press's (both occurrences). Retained as spoken: the stray "day" after "Secunda Secundae" in the opening announcement is an ASR artifact of the "-dae" ending and is left in place; it is marked here rather than silently deleted. No content was added or removed. (QC 2026-12-29, garbles left standing, now corrected: Rationalrational → Irrational; "and thy work" → "in thy work" (Q.76 a.2); soluble → salable (Q.77 a.3); acrewing → accruing; St. And Thomas → St. Thomas; venally → venially; the buyer do → due. Left as spoken: the closing Q.77 a.4 quotation joins two sentences. In the text, "he may lawfully do this" is said of one who buys to keep and later sells, not of one who buys to sell at a profit, ad 2.)
 
 [00:04] Hello, my name is Austin Habash, the founder of Think Catholic, and you're listening to the Summa in a Year podcast, where we study St. Thomas Aquinas's Summa Theologiae in a way simple and insightful
 
@@ -50,11 +50,11 @@ willing what is good and right. Article two, whether it is lawful to curse an ir
 
 the wayside, he went to it and found nothing on it but leaves only. And he said to it, may no fruit ever come from
 
-[02:08] you again, and the fig tree withered at once." Now, this article can be a little complicated, yet St. And Thomas answers it briefly. So allowing him to speak for himself, he writes, "Rationalrational
+[02:08] you again, and the fig tree withered at once." Now, this article can be a little complicated, yet St. Thomas answers it briefly. So allowing him to speak for himself, he writes, "Irrational
 
 creatures in relation to the rational creature is first by way of ministration." In so far as irrational creatures minister to the needs of man in the sense the Lord said to man,
 
-"Cursed is the earth and thy work so that its barrenness would be a punishment to man." Again, the irrational creature is related to the
+"Cursed is the earth in thy work so that its barrenness would be a punishment to man." Again, the irrational creature is related to the
 
 [02:38] rational creature by way of signification or sign. And thus our Lord cursed the fig tree in signification of Judea. Thirdly, the irrational creatures related to rational creatures as
 
@@ -68,7 +68,7 @@ man wishes or declares evil upon his neighbor in a manner not demanded by justic
 
 mortally sinful. But if a man curses brother off the cuff or without due deliberation, it may not have the malice
 
-[03:42] requisite for mortal sin and therefore would only be in this case venally sinful. Article four. whether cursing is a graver sin than backbiting. And I will refer the listener to the text if they
+[03:42] requisite for mortal sin and therefore would only be in this case venially sinful. Article four. whether cursing is a graver sin than backbiting. And I will refer the listener to the text if they
 
 want a deep dive on this question. But answered in a sentence by St. Thomas, it is impossible to do well in backbiting. Whereas cursing may be either good or an evil deed as appears from what has
 
@@ -90,13 +90,13 @@ philosophical argument, Aquinas says it would be unjust to charge someone for so
 
 something which does not exist as far as the seller and the product are concerned. which is unjust. St. Thomas writes, "If the one man derive a great advantage by becoming possessed of the
 
-other man's property, the seller ought not to raise the price, because the advantage acrewing to the buyer is not
+other man's property, the seller ought not to raise the price, because the advantage accruing to the buyer is not
 
 [05:55] due to the seller, but to a circumstance affecting the buyer. Now, no man should sell what is not his." Article two, whether a sale is rendered unlawful through a fault in the thing sold. if
 
 the computer someone sold was not actually a computer, it just looked like it, or was supposed to be two computers, but there ended up only being one in the box, or if it was supposed to be a
 
-computer in mint condition, but it was actually slightly broken in some way. All of these reasons would render the sale unlawful and the buyer do
+computer in mint condition, but it was actually slightly broken in some way. All of these reasons would render the sale unlawful and the buyer due
 
 [06:28] reimbursement. And if the seller knowingly, intentionally, maliciously made this unlawful sale, then along with the reimbursement, they can justly be required to pay more or make
 
@@ -104,7 +104,7 @@ satisfaction in addition to that reimbursement, and that is to compensate for th
 
 seller is bound to state the defects of the things sold, which we already likely know the answer to this question. So,
 
-[07:00] quoting Aquinas, who quotes Ambrose in the article, Ambrose says, "In all contracts, the defects of the soluble commodity must be stated, and unless the seller make them known, although the
+[07:00] quoting Aquinas, who quotes Ambrose in the article, Ambrose says, "In all contracts, the defects of the salable commodity must be stated, and unless the seller make them known, although the
 
 buyer has already acquired a right to them, the contract is voided on account of the fraudulent action." Article four in our last article, whether in trading it is lawful to sell a thing at a higher
 

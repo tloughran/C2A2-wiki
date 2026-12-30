@@ -16,8 +16,8 @@ length_tier: medium
 fidelity_checked: true
 synthesis: "[[Day-158 - Religion - Contemporary]]"
 tags: [summa, day/158, pars/2, q/80]
-last_qc_at: "2026-11-28T00:17:02"
-last_qc_outcome: "pass"
+last_qc_at: "2026-12-29T08:21:14"
+last_qc_outcome: "rewrote"
 ---
 
 # Day 158 — Religion
@@ -124,7 +124,7 @@ Article 8 in our last article whether religion is the same as sanctity. What doe
 
 ## Notes
 
-- Q.80 enumerates the *potential* parts of justice — virtues annexed to justice that fall short of its strict definition (rendering due *according to equality*) because the debt is unpayable (religion, piety, observance, gratitude, truthfulness, friendship, liberality, epieikeia).
+- Q.80 enumerates the *potential* parts of justice — virtues annexed to justice that fall short of its strict definition (rendering due *according to equality*): some because the debt cannot be equaled (religion, piety, observance), others because the thing is less strictly due (truthfulness, gratitude, revenge; then liberality, affability or friendship).
 - Q.81: religion as the virtue by which we render to God the worship and reverence due to Him — strictly an act of justice, even though we can never pay back equally.
-- Aquinas: religion is a *moral* virtue (not theological — its object is the *act of worship*, not God Himself); it is the highest of the moral virtues because its object is most excellent.
+- Aquinas: religion is a *moral* virtue (not theological — its object is the *act of worship*, not God Himself); it is the highest of the moral virtues because its acts are ordered directly to God's honor (a.6).
 - Major pivot point: from interpersonal justice to justice-toward-God. The whole structure of religion (devotion, prayer, adoration, sacrifice) about to unfold in Days 159-160 is *this part* of justice.

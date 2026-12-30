@@ -16,15 +16,15 @@ fetch_path: youtube-transcript-api (bash sandbox)
 fidelity_checked: true
 synthesis: "[[Day-168 - Simony and Piety - Contemporary]]"
 tags: [summa, day/168, pars/II-II, q/100-101]
-last_qc_at: "2026-12-15T00:17:46"
-last_qc_outcome: "pass"
+last_qc_at: "2026-12-29T16:19:58"
+last_qc_outcome: "rewrote"
 ---
 
 # Day 168 — Simony and Piety
 
 Austin Habash's Day 168 episode of the *Summa* podcast covers Aquinas's Secunda Secundae, Q.100-101.
 
-> Typo cleanup: Summa nira → Summa in a Year (ASR intro-name garble); Aquinas, a suma → Aquinas's Summa.
+> Typo cleanup: Summa nira → Summa in a Year (ASR intro-name garble); Aquinas, a suma → Aquinas's Summa. Audit lines added by QC 2026-12-29: with a reverence → with irreverence (Q.100 a.1; the caption reverses the sense); The sin of Simon / why Simon falls → simony; questions and 101 → questions 100 and 101; eukarist → Eucharist; renumeration → remuneration (×4); enexed → annexed; Mechisedc → Melchizedek; conceleelebrating → concelebrating; prelets → prelates; there too → thereto; sukunda sukund → Secunda Secundae; suma → Summa; a spiritual things → spiritual things.
 
 [00:04] Hello, my name is Austin Habash, the founder of Think Catholic, and you're listening to the Summa in a Year podcast, where we study St. Thomas Aquinas's Summa
 
@@ -32,13 +32,13 @@ Theologiae in a way simple and insightful for anyone to understand. The Summa po
 
 Summa a day will seek to summarize St. Thomas's responses discovering the brilliance of Aquinas and his Catholic faith is day 168. So let's get started.
 
-We're covering today questions and 101 [00:33] of the Secunda Secundae that is on simony and of piety. The translation that I always use in these podcasts is the one
+We're covering today questions 100 and 101 [00:33] of the Secunda Secundae that is on simony and of piety. The translation that I always use in these podcasts is the one
 
 generously provided to me, Ave Maria Press, the five volume set translated by the fathers of the English Dominican province, which you can now get at a
 
-discounted price from Ave Maria Press's site by typing in the code suma 10. And so here we go. Article one, whether Simony is an intentional will to buy or
+discounted price from Ave Maria Press's site by typing in the code Summa 10. And so here we go. Article one, whether Simony is an intentional will to buy or
 
-sell something spiritual or connected [01:02] with a spiritual thing. The sin of Simon takes its name from Simon the magician who becomes Christian in the book of
+sell something spiritual or connected [01:02] with a spiritual thing. The sin of simony takes its name from Simon the magician who becomes Christian in the book of
 
 Acts chapter 8 who then goes on to try and buy the right to confirm or ordain others as it is written. Now when Simon saw that the spirit was given through
 
@@ -46,15 +46,15 @@ the laying on of the apostles hands, he offered them money, saying, "Give me als
 
 Spirit." But Peter said to him, "Your silver perished with you because you [01:32] thought you could obtain the gift of God with money." Simon is trying to buy some
 
-spiritual thing which is contrary to reason because a spiritual things like the sacrament of the eukarist are above worldly value. B because men do not own
+spiritual thing which is contrary to reason because spiritual things like the sacrament of the Eucharist are above worldly value. B because men do not own
 
 the Holy Spirit and thus they do not have the right to sell things like the sacrament of confirmation, the sacrament of holy orders. And lastly, C, spiritual
 
 gifts have been given to mankind by the [02:01] gracious will of God and should be passed on with the same gratuitity as Jesus taught, "Freely you have received,
 
-freely you ought to give." Lastly, in explaining why Simon falls under a particular kind of irreligion, specifically Aquinas tells us, "By
+freely you ought to give." Lastly, in explaining why simony falls under a particular kind of irreligion, specifically Aquinas tells us, "By
 
-buying or selling a spiritual thing, a man treats God and divine things with a reverence and consequently commits a sin of irreligion." Article two, whether it
+buying or selling a spiritual thing, a man treats God and divine things with irreverence and consequently commits a sin of irreligion." Article two, whether it
 
 is always unlawful to give money for the [02:29] sacraments. A priest cannot charge for the sacraments because of the reasons we've already mentioned. However, since
 
@@ -64,7 +64,7 @@ priest a financial offering or a stipend as we call it today. Not in order to pu
 
 life of the cleric which is lawful. As the code of canon law paragraph 945 [02:57] states, in accord with the approved practice of the church, any priest
 
-celebrating or conceleelebrating the mass is permitted to receive an offering to apply the mass for a specific intention. In other words, I can
+celebrating or concelebrating the mass is permitted to receive an offering to apply the mass for a specific intention. In other words, I can
 
 lawfully ask a priest to pray the mass with some specific intention of mine and then give him a monetary offering as a thank you for doing so andor for the
 
@@ -82,7 +82,7 @@ for things annexed to spiritual things. A simple example of this would be sellin
 
 of the mass and consecration of the wine and bread into the body and blood of our Lord and the chalice itself would likely have been consecrated to God by prayer
 
-beforehand, can that chalice then be lawfully sold? St. Thomas says, "Sacred [04:26] vessels also are enexed to spiritual things as to their end. Wherefore their
+beforehand, can that chalice then be lawfully sold? St. Thomas says, "Sacred [04:26] vessels also are annexed to spiritual things as to their end. Wherefore their
 
 consecration cannot be sold, yet their material can be sold for the needs of the church or of the poor, provided they first be broken after prayer has been
 
@@ -94,9 +94,9 @@ Since by breaking it into pieces, making it unrecognizable as a chalice, it woul
 
 who may use that metal for any kinds of purposes. Article five, whether it is lawful to grant spiritual things in return for an equivalent of service or
 
-for an oral renumeration. [05:24] Like instead of charging someone $10 to baptize their child, imagine a priest instead contracted the parents of the
+for an oral remuneration. [05:24] Like instead of charging someone $10 to baptize their child, imagine a priest instead contracted the parents of the
 
-child to fix the priest's home in return, or to in return give him an oral renumeration, which is defined in the article as either praise that pertains
+child to fix the priest's home in return, or to in return give him an oral remuneration, which is defined in the article as either praise that pertains
 
 to human favor, which has its price, or a request, whereby man's favor is obtained, or the contrary avoided. In simple words, it would mean either
 
@@ -104,19 +104,19 @@ to human favor, which has its price, or a request, whereby man's favor is obtain
 
 disfavor you have incurred. In summary, in response to our article, whether a priest charges equivalent service, as our article calls it, or oral
 
-renumeration for spiritual things, such would be unlawful and considered simony. Article six. Whether those who are guilty of Simony are fittingly punished
+remuneration for spiritual things, such would be unlawful and considered simony. Article six. Whether those who are guilty of Simony are fittingly punished
 
 by being deprived of what they have [06:21] acquired by Simony. Yes, they are. Just like the man who steals a car is justly then deprived of that car, so to the
 
 person who buys or bribes his way into holy orders can then be justly deprived of his priestly faculties, the celebration of the Eucharist,
 
-confession, and the like. However, just like Jesus Christ, this ordained man is still a priest forever according to the order of Mechisedc as it is written in
+confession, and the like. However, just like Jesus Christ, this ordained man is still a priest forever according to the order of Melchizedek as it is written in
 
-scripture for holy orders bestows a [06:50] character on the soul like confirmation like baptism which St. Thomas will go through in depth later in the suma. But
+scripture for holy orders bestows a [06:50] character on the soul like confirmation like baptism which St. Thomas will go through in depth later in the Summa. But
 
-in response to article St. Thomas says, "Our Lord whose stewards and ministers are the prelets of churches ordered spiritual things to be given gratis
+in response to article St. Thomas says, "Our Lord whose stewards and ministers are the prelates of churches ordered spiritual things to be given gratis
 
-according to Matthew 10:8. Freely have you received, freely give. Wherefore, whosoever acquires spiritual things in return for a renumeration
+according to Matthew 10:8. Freely have you received, freely give. Wherefore, whosoever acquires spiritual things in return for a remuneration
 
 cannot lawfully retain them. Moreover, [07:20] those who are guilty of simony by either selling or buying spiritual things, as well as those who act as gobetween are
 
@@ -168,7 +168,7 @@ at least honor and service. This is piety and it is a special virtue distinct fr
 
 that regards an object under a special aspect." Now, a thing is indebted in a special way to that which is its [11:15] connatural principle of being and
 
-government. And piety regards this principle in as much as it pays duty and homage to our parents and country and to those who are related there too.
+government. And piety regards this principle in as much as it pays duty and homage to our parents and country and to those who are related thereto.
 
 Therefore, piety is a special virtue. Article four in our last article, whether the duties of piety towards one's parents should be omitted for the
 
@@ -198,15 +198,15 @@ parents to the prejudice of God. In such a case, the duties of piety towards one
 
 God. If however by paying the services due to our parents we are not withdrawn from the service of God then will it be an act of piety and there will be no
 
-need to set piety aside for the sake of religion. And so we come to the end of another episode. We have just finished [13:40] covering questions 101 of the sukunda
+need to set piety aside for the sake of religion. And so we come to the end of another episode. We have just finished [13:40] covering questions 101 of the Secunda
 
-sukund that is on simony and of piety. My name is Austin Habash with think catholic and I cannot wait to see you tomorrow.
+Secundae that is on simony and of piety. My name is Austin Habash with think catholic and I cannot wait to see you tomorrow.
 
 [Music]
 
 ## Notes
 - Q.100 (Simony): buying or selling spiritual things — sacraments, ecclesiastical office, the gift of God for a price. From Simon Magus (Acts 8) trying to buy the Spirit's power. Aquinas: spiritual gifts are *not* in the order of exchangeable goods; pricing them treats grace as commodity and the church as marketplace.
 - Three species: gift of the hand (money), gift of the tongue (flattery, lobbying), gift of obsequiousness (servile favor). All three are forms of corrupting the office of grace by exchanging it for created goods.
-- Penalties for simony in Aquinas's era were severe — restitution of revenues, deposition. Aquinas notes the office once received may still confer grace (the sacrament is valid), but the simonist incurs personal guilt and obligation of restitution.
+- Penalties for simony in Aquinas's era were severe — restitution of revenues, deposition. Aquinas holds that one ordained through simony receives the character of the order, because the sacrament is efficacious, but not its grace or its exercise; he is suspended and bound to give up what he acquired (Q.100 a.6 ad 1, ad 3).
 - Q.101 (Piety): not the modern 'piety' of churchgoing but the virtue of rendering duty to those from whom we receive being — parents and country. A part of justice, distinct from latria (worship of God) and observance (honor to superiors as such).
 - Synthesis hook: simony is the original anti-pattern of mistaking the symbolic order for the market order. Piety is the original positive pattern of recognizing relational debt prior to and not reducible to contract. Both bear on how a community-of-inquiry transmits the goods of a tradition without commodifying them — a live problem for AI-mediated knowledge institutions.
