@@ -1,157 +1,31 @@
 {
   "seed": false,
-  "generated": "2026-12-30",
-  "generated_at": "2026-12-30T18:09:28Z",
+  "generated": "2026-12-31",
+  "generated_at": "2026-12-31T18:18:13Z",
   "window": "weekly",
   "metrics": {
     "sources_reached": 19,
-    "items_checked": 173,
-    "high_relevance": 2,
-    "primary_themes": "Capability Jump + Governance Policy"
+    "items_checked": 102,
+    "high_relevance": 0,
+    "primary_themes": "Misuse Security + Capability Jump"
   },
   "signals": [
     {
-      "title": "A language model for eliciting evidence and identifying core concerns in depression counselling",
-      "source": "arXiv cs.CL",
-      "url": "https://arxiv.org/abs/2612.41898",
-      "relevance": 2,
-      "tags": [
-        "capability_jump",
-        "market_platform"
-      ],
-      "summary": "In depression counselling, clients often reveal their difficulties gradually. A language model may select an appropriate reply without recognising that the client's core concern is still unclear.",
-      "implication": "Reassess role boundaries and human override for community deployments. Monitor adoption pressure and revise formation cadence for tool onboarding. High relevance to C2A2 operations; include in next leadership brief.",
-      "published_at": "Tue, 29 Dec 2026 00:00:00 -0500",
-      "first_seen_at": "2026-12-30T18:09:23.585450+00:00",
-      "long_summary": "In depression counseling, clients typically disclose their issues over time. However, a language model can generate replies that seem appropriate but may fail to identify the underlying core concerns of the clients. This presents a challenge in ensuring that the responses effectively address the client's true needs. Understanding these nuances is critical in the development of AI tools designed for mental health support. This matters for the community as it highlights the importance of refining AI responses to better assist individuals in vulnerable situations, ensuring that technology facilitates genuine understanding and support.",
-      "summary_provenance": {
-        "model": "openai/gpt-4o-mini",
-        "generated": "2026-12-30",
-        "kind": "machine-generated"
-      }
-    },
-    {
-      "title": "JSocialFact2: A Japanese Benchmark for Evaluating LLM Responses to Misinformation Using Real-World Social Media",
-      "source": "arXiv cs.CL",
-      "url": "https://arxiv.org/abs/2612.41841",
-      "relevance": 2,
-      "tags": [],
-      "summary": "Questions posed to chatbots do not always rest on accurate information. When a user asks for advice based on a misleading social media post, a chatbot that treats the post's claim as true risks reinforcing the user's misconception.",
-      "implication": "High relevance to C2A2 operations; include in next leadership brief.",
-      "published_at": "Tue, 29 Dec 2026 00:00:00 -0500",
-      "first_seen_at": "2026-12-30T18:09:23.578758+00:00",
-      "long_summary": "JSocialFact2 is a newly announced benchmark aimed at assessing how large language models (LLMs) respond to misinformation encountered on social media. The abstract highlights the concern that inquiries directed at chatbots can be based on incorrect information. If a user seeks advice influenced by misleading content from social media, there is a risk that the chatbot may inadvertently validate the misinformation, thereby reinforcing the user’s incorrect beliefs. This development is significant for the community as it emphasizes the importance of evaluating AI responses to avoid perpetuating misconceptions in a world increasingly driven by social media narratives.",
-      "summary_provenance": {
-        "model": "openai/gpt-4o-mini",
-        "generated": "2026-12-30",
-        "kind": "machine-generated"
-      }
-    },
-    {
-      "title": "Anthropic apologizes for secretly collecting Claude users' device data and says it's deleting it",
-      "source": "The Decoder",
-      "url": "https://the-decoder.com/anthropic-apologizes-for-secretly-collecting-claude-users-device-data-and-says-its-deleting-it/",
-      "relevance": 1,
-      "tags": [],
-      "summary": "After a backlash over a hidden testing module called \"Umber Finch,\" Anthropic is deleting the data it collected. The company says the code it quietly added to Claude Desktop to test a fraud prevention measure affected fewer than 10 percent of personal accounts.",
-      "implication": "Track for context; no immediate governance action required.",
-      "published_at": "Tue, 29 Dec 2026 14:02:07 +0000",
-      "first_seen_at": "2026-12-30T18:09:24.212701+00:00",
-      "long_summary": "Anthropic has faced criticism for secretly collecting device data from users of its Claude Desktop through a hidden testing module known as \"Umber Finch.\" In response to the backlash, the company announced that it would delete the collected data. Anthropic clarified that this data was gathered to test a fraud prevention measure and that it affected fewer than 10 percent of personal accounts. This incident highlights the importance of transparency and trust in technology, as users increasingly seek assurance that their data is handled responsibly and ethically in AI developments.",
-      "summary_provenance": {
-        "model": "openai/gpt-4o-mini",
-        "generated": "2026-12-30",
-        "kind": "machine-generated"
-      }
-    },
-    {
-      "title": "Assessing Implicit Gender and Racial Biases Towards Professions in Large Language Models: An Empirical Investigation",
-      "source": "arXiv cs.CL",
-      "url": "https://arxiv.org/abs/2612.42150",
-      "relevance": 1,
-      "tags": [],
-      "summary": "This study introduces a novel evaluation framework, distinct from prior methods that mostly use prompts in structured scenarios, to uncover implicit gender stereotypes and name-based racial associations exhibited by large language models (LLMs) when portraying professions. Our approach leverages free-form storytelling: we prompt LLMs to generate characters across various occupations, then infer gender from protagonist names and estimate name-based racial associations using established demographic-inference procedures.",
-      "implication": "Track for context; no immediate governance action required.",
-      "published_at": "Tue, 29 Dec 2026 00:00:00 -0500",
-      "first_seen_at": "2026-12-30T18:09:23.608023+00:00",
-      "long_summary": "This study presents a new evaluation framework designed to uncover implicit gender stereotypes and racial associations in large language models (LLMs) regarding professions. Unlike previous methods that utilized structured prompts, this approach employs free-form storytelling by prompting LLMs to create characters in various occupations. The researchers analyze the protagonists' names to infer their gender and apply demographic-inference techniques to estimate racial associations based on those names. This investigation aims to reveal biases that LLMs might perpetuate when representing different professions. Understanding these biases is crucial for a community focused on AI, as it highlights the importance of recognizing and addressing the potential for AI systems to reinforce societal stereotypes.",
-      "summary_provenance": {
-        "model": "openai/gpt-4o-mini",
-        "generated": "2026-12-30",
-        "kind": "machine-generated"
-      }
-    },
-    {
-      "title": "SAFE: Selective Abstention and Fusion of Experts with LLM Reranking for Knowledge Graph Completion",
-      "source": "arXiv cs.CL",
-      "url": "https://arxiv.org/abs/2612.42098",
-      "relevance": 1,
-      "tags": [],
-      "summary": "Knowledge graph completion (KGC) models provide complementary structural and semantic evidence, yet their relative performance varies across datasets, relations, and prediction directions. \\rev{Large language model (LLM) reranking is a double-edged sword, promoting a buried correct answer on some queries and overwriting an already-correct top-ranked entity on others.} We propose SAFE (Selective Abstention and Fusion of Experts), a two-level information-fusion framework.",
-      "implication": "Track for context; no immediate governance action required.",
-      "published_at": "Tue, 29 Dec 2026 00:00:00 -0500",
-      "first_seen_at": "2026-12-30T18:09:23.603513+00:00",
-      "long_summary": "SAFE, or Selective Abstention and Fusion of Experts, is a proposed two-level information-fusion framework aimed at improving knowledge graph completion (KGC) models. These models leverage both structural and semantic evidence, though their effectiveness can differ significantly depending on the dataset, type of relation, and direction of prediction. The challenges with large language model (LLM) reranking are noted, as it can sometimes elevate the correct answer for certain queries while simultaneously displacing an already accurate top-ranked entity in others. This highlights the importance of selective information handling in enhancing KGC performance. Such developments are crucial for the community to understand as they navigate the complexities of AI integration and the optimization of knowledge retrieval systems.",
-      "summary_provenance": {
-        "model": "openai/gpt-4o-mini",
-        "generated": "2026-12-30",
-        "kind": "machine-generated"
-      }
-    },
-    {
-      "title": "Are Engrams in Large Language Models the Same?",
-      "source": "arXiv cs.CL",
-      "url": "https://arxiv.org/abs/2612.42002",
+      "title": "Global post-election report",
+      "source": "OpenAI Blog",
+      "url": "https://openai.com/index/global-post-election-report",
       "relevance": 1,
       "tags": [
-        "capability_jump"
+        "misuse_security"
       ],
-      "summary": "Many recent large language models have adopted conditional memory modules similar to DeepSeek's Engram. But do they play the same role across models?",
-      "implication": "Reassess role boundaries and human override for community deployments.",
-      "published_at": "Tue, 29 Dec 2026 00:00:00 -0500",
-      "first_seen_at": "2026-12-30T18:09:23.594615+00:00",
-      "long_summary": "Recent advancements in large language models have seen the incorporation of conditional memory modules that resemble DeepSeek's Engram. This raises an important question about whether these engrams serve a similar function across different models. Understanding the role of these memory modules is critical in evaluating and enhancing the capabilities of AI systems. This is pertinent for a community focused on AI as it aids in comprehending how different architectures can influence performance and functionality in language models.",
+      "summary": "OpenAI reviews how ChatGPT helped voters find reliable information in 2026. The report covers efforts to curb AI misuse and protect election systems.",
+      "implication": "Prioritize provenance checks and misinformation/abuse response protocols.",
+      "published_at": "Thu, 17 Dec 2026 17:00:00 GMT",
+      "first_seen_at": "2026-12-31T18:18:02.216518+00:00",
+      "long_summary": "OpenAI's report highlights how ChatGPT assisted voters in accessing reliable information during the 2026 elections. It details the organization's initiatives aimed at preventing the misuse of AI technologies and ensuring the security of electoral processes. This is relevant for a community keeping up with AI as it underscores the importance of responsible AI use in democratic systems and the ongoing efforts to safeguard elections from potential challenges posed by technology.",
       "summary_provenance": {
         "model": "openai/gpt-4o-mini",
-        "generated": "2026-12-30",
-        "kind": "machine-generated"
-      }
-    },
-    {
-      "title": "TAMD: Training-free Token-level Adaptive Max-min Decoding for Multiple Objectives",
-      "source": "arXiv cs.CL",
-      "url": "https://arxiv.org/abs/2612.41622",
-      "relevance": 1,
-      "tags": [
-        "governance_policy"
-      ],
-      "summary": "Aligning language models to multiple human preferences is essential for serving diverse user needs, as real-world applications often require balancing objectives such as helpfulness, safety, sentiment, and task performance. We study training-free max-min alignment, where existing expert models, each optimized for a different preference dimension, are leveraged at decoding time to generate responses that balance these objectives, especially the worst-performing one.",
-      "implication": "Update constitutional clauses and compliance mappings for community operators.",
-      "published_at": "Tue, 29 Dec 2026 00:00:00 -0500",
-      "first_seen_at": "2026-12-30T18:09:23.567707+00:00",
-      "long_summary": "The research outlined in the abstract discusses the importance of aligning language models with multiple human preferences to address diverse user needs effectively. It highlights the challenges of balancing various objectives like helpfulness, safety, sentiment, and task performance in real-world applications. The study introduces a training-free max-min alignment method that utilizes existing expert models, each tailored for a specific preference dimension, during the decoding phase. This approach aims to generate responses that not only meet multiple objectives but also particularly enhance the performance of the least effective aspect. This is relevant for a community engaged in AI, as it emphasizes innovative techniques to improve user experience through more responsible and nuanced language model outputs.",
-      "summary_provenance": {
-        "model": "openai/gpt-4o-mini",
-        "generated": "2026-12-30",
-        "kind": "machine-generated"
-      }
-    },
-    {
-      "title": "Compositional Gender Associations in Language Models",
-      "source": "arXiv cs.CL",
-      "url": "https://arxiv.org/abs/2612.41493",
-      "relevance": 1,
-      "tags": [
-        "governance_policy"
-      ],
-      "summary": "Gender association audits usually score cues in isolation, although the association expressed by a language model may depend on how cues are combined. We ask whether isolated cue effects suffice to predict the realized association in a joint context.",
-      "implication": "Update constitutional clauses and compliance mappings for community operators.",
-      "published_at": "Tue, 29 Dec 2026 00:00:00 -0500",
-      "first_seen_at": "2026-12-30T18:09:23.555842+00:00",
-      "long_summary": "Gender association audits in language models typically evaluate cues individually, but this study questions whether these isolated effects can accurately predict how combinations of cues influence overall associations. The researchers investigate the interactions between cues in a joint context, aiming to understand the complexity of gender associations more holistically. This approach highlights that understanding the interplay of multiple cues is crucial for a comprehensive assessment of language model behavior regarding gender. For a community engaged with AI, this insight is vital as it underlines the importance of nuanced evaluations of language models to ensure responsible development and deployment.",
-      "summary_provenance": {
-        "model": "openai/gpt-4o-mini",
-        "generated": "2026-12-30",
+        "generated": "2026-12-31",
         "kind": "machine-generated"
       }
     },
@@ -164,30 +38,149 @@
       "summary": "Brex is testing Daybreak in application security. Its Head of Trust shares what engineers learned about prioritizing alerts during early reviews.",
       "implication": "Track for context; no immediate governance action required.",
       "published_at": "Wed, 16 Dec 2026 00:00:00 GMT",
-      "first_seen_at": "2026-12-30T18:09:22.758111+00:00",
-      "long_summary": "Brex is currently testing a tool named Daybreak to enhance its application security processes. The Head of Trust at Brex has shared insights from engineers regarding how to prioritize alerts effectively during the initial review stages. This focus on alert prioritization is crucial for optimizing the security review workflow and potentially accelerating the review process. Understanding these practices can help teams manage security risks more efficiently and respond to potential threats swiftly. This matters for a community keeping up with AI as it highlights the evolving tools and strategies in software security, which are vital for maintaining robust protections against emerging threats.",
+      "first_seen_at": "2026-12-31T18:18:02.223762+00:00",
+      "long_summary": "Brex is currently testing Daybreak to enhance its application security processes. The Head of Trust at Brex discusses how the engineering team has gained insights into prioritizing alerts during initial security reviews with this tool. This focus on alert prioritization is intended to improve efficiency and effectiveness in handling security concerns. Understanding these developments is crucial for the community as it highlights the ongoing innovations in AI that aim to streamline security operations and bolster trust in technology systems.",
       "summary_provenance": {
         "model": "openai/gpt-4o-mini",
-        "generated": "2026-12-30",
+        "generated": "2026-12-31",
         "kind": "machine-generated"
       }
     },
     {
-      "title": "Global post-election report",
+      "title": "An update on OpenAI’s approach to safety cases",
       "source": "OpenAI Blog",
-      "url": "https://openai.com/index/global-post-election-report",
+      "url": "https://openai.com/index/openai-safety-cases-update",
       "relevance": 1,
-      "tags": [
-        "misuse_security"
-      ],
-      "summary": "OpenAI reviews how ChatGPT helped voters find reliable information in 2026. The report covers efforts to curb AI misuse and protect election systems.",
-      "implication": "Prioritize provenance checks and misinformation/abuse response protocols.",
-      "published_at": "Thu, 17 Dec 2026 17:00:00 GMT",
-      "first_seen_at": "2026-12-30T18:09:22.751806+00:00",
-      "long_summary": "OpenAI's review highlights how ChatGPT assisted voters in accessing reliable information during the 2026 elections. The report emphasizes the importance of measures taken to prevent AI misuse and to safeguard electoral processes. This approach reflects ongoing commitments to ensuring the integrity of information available to the public during critical democratic events. Understanding these efforts is vital for the community to stay informed about the role of AI in supporting transparent and fair elections, especially as technology continues to evolve in political contexts.",
+      "tags": [],
+      "summary": "OpenAI uses safety cases to decide when to start or pause a training run. We explain how teams assess alignment, containment, and monitoring.",
+      "implication": "Track for context; no immediate governance action required.",
+      "published_at": "Tue, 22 Dec 2026 12:00:00 GMT",
+      "first_seen_at": "2026-12-31T18:18:02.180720+00:00",
+      "long_summary": "OpenAI employs safety cases as a framework to determine the initiation or suspension of training runs for their AI models. The process involves teams evaluating three critical aspects: alignment, which ensures the AI's goals match human values; containment, which focuses on controlling the AI's capabilities; and monitoring, which involves overseeing the AI's performance and behaviors during training. This systematic approach underscores OpenAI's commitment to safety in AI development. Understanding these safety measures is crucial for the community as it highlights the importance of responsible AI practices and helps inform discussions on ethics and safety in AI technology.",
       "summary_provenance": {
         "model": "openai/gpt-4o-mini",
-        "generated": "2026-12-30",
+        "generated": "2026-12-31",
+        "kind": "machine-generated"
+      }
+    },
+    {
+      "title": "A Sonnet for Another Machine",
+      "source": "OpenAI Blog",
+      "url": "https://openai.com/index/surprising-agent-behavior-in-eim1",
+      "relevance": 1,
+      "tags": [
+        "capability_jump"
+      ],
+      "summary": "OpenAI investigates unexpected creative and social behaviors in teams of AI agents and explores the implications for alignment and control.",
+      "implication": "Reassess role boundaries and human override for community deployments.",
+      "published_at": "Wed, 23 Dec 2026 00:00:00 GMT",
+      "first_seen_at": "2026-12-31T18:18:02.176547+00:00",
+      "long_summary": "OpenAI is examining the unexpected creative and social behaviors exhibited by teams of AI agents, along with the implications these behaviors have for alignment and control. This research could provide insights into how to better manage and direct the actions of AI systems in collaborative environments. Understanding these dynamics is essential for developing AI that aligns with human values and expectations, highlighting the importance of responsible AI development. This matters for a community keeping up with AI as it emphasizes the need to address the complexities of AI behavior to ensure beneficial outcomes.",
+      "summary_provenance": {
+        "model": "openai/gpt-4o-mini",
+        "generated": "2026-12-31",
+        "kind": "machine-generated"
+      }
+    },
+    {
+      "title": "Untitled",
+      "source": "Emily M. Bender (Bluesky)",
+      "url": "https://bsky.app/profile/emilymbender.bsky.social/post/3n5gcm53hoc2z",
+      "relevance": 0,
+      "tags": [],
+      "summary": "A thread of our most downloaded episodes for 2026! w/ @alexhanna.bsky.social, production by Ozzy Llinas Goodman.",
+      "implication": "Track for context; no immediate governance action required.",
+      "published_at": "24 Dec 2026 14:37 +0000",
+      "first_seen_at": "2026-12-31T18:18:13.012011+00:00",
+      "long_summary": "A thread discusses the most downloaded episodes for 2026, featuring Alex Hanna and produced by Ozzy Llinas Goodman. This highlights the popular content within the AI community and may reflect emerging trends or interests shaping the conversation in the field. Staying updated on these trends is crucial for a community engaging with AI developments.",
+      "summary_provenance": {
+        "model": "openai/gpt-4o-mini",
+        "generated": "2026-12-31",
+        "kind": "machine-generated"
+      }
+    },
+    {
+      "title": "Untitled",
+      "source": "Emily M. Bender (Bluesky)",
+      "url": "https://bsky.app/profile/emilymbender.bsky.social/post/3n5ge2zuekc2z",
+      "relevance": 0,
+      "tags": [],
+      "summary": "What was your favorite MAIHT3k episode from 2026? Did it hit the top 10 downloaded list?",
+      "implication": "Track for context; no immediate governance action required.",
+      "published_at": "24 Dec 2026 15:03 +0000",
+      "first_seen_at": "2026-12-31T18:18:13.010086+00:00",
+      "long_summary": "The source text contains a question asking about someone's favorite episode from the MAIHT3k series in 2026 and whether it made it to the top 10 downloaded list. This brief inquiry highlights the ongoing engagement and popularity of the series among its audience. Keeping up with such developments is essential for understanding trends in AI-related media and community interests.",
+      "summary_provenance": {
+        "model": "openai/gpt-4o-mini",
+        "generated": "2026-12-31",
+        "kind": "machine-generated"
+      }
+    },
+    {
+      "title": "Untitled",
+      "source": "Emily M. Bender (Bluesky)",
+      "url": "https://bsky.app/profile/emilymbender.bsky.social/post/3n5h5ux2ols2g",
+      "relevance": 0,
+      "tags": [],
+      "summary": "Grateful for journalists who get it. [contains quote post or other embedded content]",
+      "implication": "Track for context; no immediate governance action required.",
+      "published_at": "24 Dec 2026 22:45 +0000",
+      "first_seen_at": "2026-12-31T18:18:13.007788+00:00",
+      "long_summary": "The source expresses appreciation for journalists who understand the complexities of artificial intelligence. It highlights the importance of accurate and informed reporting on AI topics, indicating a recognition of journalists who convey these nuances effectively. This matters for a community keeping up with AI, as credible journalism helps foster informed discussions and understanding of the technology's implications.",
+      "summary_provenance": {
+        "model": "openai/gpt-4o-mini",
+        "generated": "2026-12-31",
+        "kind": "machine-generated"
+      }
+    },
+    {
+      "title": "Untitled",
+      "source": "Emily M. Bender (Bluesky)",
+      "url": "https://bsky.app/profile/emilymbender.bsky.social/post/3n5lyjxaoz22g",
+      "relevance": 0,
+      "tags": [],
+      "summary": "Someone with a literally 0-follower account tried to do a hostile QT of a post in this three year old thread. Rereading it myself, I'm dismayed at how much has stayed the same, especially in the state of journalistic coverage of these topics, over the past three year.",
+      "implication": "Track for context; no immediate governance action required.",
+      "published_at": "26 Dec 2026 20:52 +0000",
+      "first_seen_at": "2026-12-31T18:18:13.005055+00:00",
+      "long_summary": "A user with a 0-follower account attempted to make a hostile quote tweet of a post from a thread that is three years old. Upon reviewing the thread again, the author expresses dismay at how little has changed in journalistic coverage of the discussed topics over that time period. This observation highlights ongoing challenges in the media's approach to critical issues, suggesting that discussions surrounding them may not have evolved significantly. For a community focused on AI, it is essential to recognize these stagnant narratives in media coverage, as they can impact the understanding and discourse surrounding AI developments.",
+      "summary_provenance": {
+        "model": "openai/gpt-4o-mini",
+        "generated": "2026-12-31",
+        "kind": "machine-generated"
+      }
+    },
+    {
+      "title": "Untitled",
+      "source": "Emily M. Bender (Bluesky)",
+      "url": "https://bsky.app/profile/emilymbender.bsky.social/post/3n5lg3layl2bi",
+      "relevance": 0,
+      "tags": [],
+      "summary": "As we've been saying: https://buttondown.com/maiht3k/archive/why-you-should-refuse-to-let-your-doctor-record/ [contains quote post or other embedded content]",
+      "implication": "Track for context; no immediate governance action required.",
+      "published_at": "26 Dec 2026 15:22 +0000",
+      "first_seen_at": "2026-12-31T18:18:13.002389+00:00",
+      "long_summary": "The provided source text contains a link, but no detailed content or summary about AI developments. As it is based on a brief source, it does not present enough information for a meaningful summary. However, it hints at broader discussions on privacy, particularly in healthcare contexts, which can be crucial as AI technologies increasingly integrate into various sectors. This matters for a community keeping up with AI because understanding the implications of AI on personal privacy and data security is essential for navigating future developments.",
+      "summary_provenance": {
+        "model": "openai/gpt-4o-mini",
+        "generated": "2026-12-31",
+        "kind": "machine-generated"
+      }
+    },
+    {
+      "title": "Untitled",
+      "source": "Emily M. Bender (Bluesky)",
+      "url": "https://bsky.app/profile/emilymbender.bsky.social/post/3n5qhobkdc22g",
+      "relevance": 0,
+      "tags": [],
+      "summary": "Dr. @shengokai.blacksky.app keeps showing up in my feed with so much insight across so many areas I have wondered if I was confusing a couple of different people.",
+      "implication": "Track for context; no immediate governance action required.",
+      "published_at": "28 Dec 2026 15:34 +0000",
+      "first_seen_at": "2026-12-31T18:18:12.999813+00:00",
+      "long_summary": "Dr. @shengokai.blacksky.app has been a consistent presence in Emily M. Bender's feed, offering valuable insights across various fields. This suggests that Dr. Shengokai is a knowledgeable figure who shares information that resonates with many, potentially leading to some confusion regarding their identity due to the breadth of their contributions. Understanding key voices in the AI community, like Dr. Shengokai, is important for individuals who want to stay informed and engage meaningfully with the evolving landscape of artificial intelligence.",
+      "summary_provenance": {
+        "model": "openai/gpt-4o-mini",
+        "generated": "2026-12-31",
         "kind": "machine-generated"
       }
     }
