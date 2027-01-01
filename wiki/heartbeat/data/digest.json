@@ -1,31 +1,46 @@
 {
   "seed": false,
-  "generated": "2026-12-31",
-  "generated_at": "2026-12-31T18:18:13Z",
+  "generated": "2027-01-01",
+  "generated_at": "2027-01-01T18:37:45Z",
   "window": "weekly",
   "metrics": {
     "sources_reached": 19,
-    "items_checked": 102,
+    "items_checked": 145,
     "high_relevance": 0,
-    "primary_themes": "Misuse Security + Capability Jump"
+    "primary_themes": "Capability Jump + Misuse Security"
   },
   "signals": [
     {
-      "title": "Global post-election report",
-      "source": "OpenAI Blog",
-      "url": "https://openai.com/index/global-post-election-report",
+      "title": "Import AI 468: 23 RSI ideas; PostTrainBench+; and how trust and transparency interplay with AI racing",
+      "source": "Import AI (Jack Clark)",
+      "url": "https://importai.substack.com/p/import-ai-468-23-rsi-ideas-posttrainbench",
       "relevance": 1,
-      "tags": [
-        "misuse_security"
-      ],
-      "summary": "OpenAI reviews how ChatGPT helped voters find reliable information in 2026. The report covers efforts to curb AI misuse and protect election systems.",
-      "implication": "Prioritize provenance checks and misinformation/abuse response protocols.",
-      "published_at": "Thu, 17 Dec 2026 17:00:00 GMT",
-      "first_seen_at": "2026-12-31T18:18:02.216518+00:00",
-      "long_summary": "OpenAI's report highlights how ChatGPT assisted voters in accessing reliable information during the 2026 elections. It details the organization's initiatives aimed at preventing the misuse of AI technologies and ensuring the security of electoral processes. This is relevant for a community keeping up with AI as it underscores the importance of responsible AI use in democratic systems and the ongoing efforts to safeguard elections from potential challenges posed by technology.",
+      "tags": [],
+      "summary": "Which galaxy will you choose?",
+      "implication": "Track for context; no immediate governance action required.",
+      "published_at": "Mon, 10 Aug 2026 12:32:20 GMT",
+      "first_seen_at": "2027-01-01T18:37:30.995927+00:00",
+      "long_summary": "The provided source text is too brief to summarize meaningfully, containing only the question, \"Which galaxy will you choose?\" This lack of context makes it difficult to ascertain any AI-related developments or themes. However, engaging with this content can encourage community members to contemplate the implications of choices in AI development and deployment, fostering discussions on the ethical dimensions of technology.",
       "summary_provenance": {
         "model": "openai/gpt-4o-mini",
-        "generated": "2026-12-31",
+        "generated": "2027-01-01",
+        "kind": "machine-generated"
+      }
+    },
+    {
+      "title": "Import AI 478: Math for alignment; ProgramBench; and Mirendil shows what RSI means",
+      "source": "Import AI (Jack Clark)",
+      "url": "https://importai.substack.com/p/import-ai-478-math-for-alignment",
+      "relevance": 1,
+      "tags": [],
+      "summary": "What is “night” to a machine?",
+      "implication": "Track for context; no immediate governance action required.",
+      "published_at": "Mon, 26 Oct 2026 12:31:52 GMT",
+      "first_seen_at": "2027-01-01T18:37:30.985968+00:00",
+      "long_summary": "The source text does not provide substantive information or context beyond the question, \"What is 'night' to a machine?\" This brief inquiry invites consideration of how artificial intelligence perceives concepts that are typically understood through human experiences, such as time and environmental conditions. Understanding such perceptions can lead to deeper discussions about AI's awareness and cognition, shaping our perspective on its alignment with human values. This matters for a community keeping up with AI because it raises important questions about how AI interprets and interacts with the world around it, which is crucial for responsibly developing and integrating these technologies.",
+      "summary_provenance": {
+        "model": "openai/gpt-4o-mini",
+        "generated": "2027-01-01",
         "kind": "machine-generated"
       }
     },
@@ -38,11 +53,30 @@
       "summary": "Brex is testing Daybreak in application security. Its Head of Trust shares what engineers learned about prioritizing alerts during early reviews.",
       "implication": "Track for context; no immediate governance action required.",
       "published_at": "Wed, 16 Dec 2026 00:00:00 GMT",
-      "first_seen_at": "2026-12-31T18:18:02.223762+00:00",
-      "long_summary": "Brex is currently testing Daybreak to enhance its application security processes. The Head of Trust at Brex discusses how the engineering team has gained insights into prioritizing alerts during initial security reviews with this tool. This focus on alert prioritization is intended to improve efficiency and effectiveness in handling security concerns. Understanding these developments is crucial for the community as it highlights the ongoing innovations in AI that aim to streamline security operations and bolster trust in technology systems.",
+      "first_seen_at": "2027-01-01T18:37:29.357966+00:00",
+      "long_summary": "Brex is currently testing a tool called Daybreak to enhance its application security processes. The Head of Trust at Brex has shared insights gained by engineers regarding the prioritization of alerts during the initial reviews of the tool. This focus on effective alert management aims to streamline security operations, demonstrating an ongoing commitment to improving security protocols. This matters for a community keeping up with AI because understanding the innovations in security practices is crucial as organizations increasingly adapt AI technologies.",
       "summary_provenance": {
         "model": "openai/gpt-4o-mini",
-        "generated": "2026-12-31",
+        "generated": "2027-01-01",
+        "kind": "machine-generated"
+      }
+    },
+    {
+      "title": "Global post-election report",
+      "source": "OpenAI Blog",
+      "url": "https://openai.com/index/global-post-election-report",
+      "relevance": 1,
+      "tags": [
+        "misuse_security"
+      ],
+      "summary": "OpenAI reviews how ChatGPT helped voters find reliable information in 2026. The report covers efforts to curb AI misuse and protect election systems.",
+      "implication": "Prioritize provenance checks and misinformation/abuse response protocols.",
+      "published_at": "Thu, 17 Dec 2026 17:00:00 GMT",
+      "first_seen_at": "2027-01-01T18:37:29.354429+00:00",
+      "long_summary": "OpenAI has released a report detailing how ChatGPT assisted voters in locating reliable information during the 2026 elections. The report highlights the organization's initiatives aimed at preventing AI misuse and safeguarding election systems. This focus on security measures underscores the importance of maintaining the integrity of democratic processes as AI technology becomes more prominent in society. For the community, understanding these developments is crucial in evaluating how AI tools can both support and challenge democratic systems.",
+      "summary_provenance": {
+        "model": "openai/gpt-4o-mini",
+        "generated": "2027-01-01",
         "kind": "machine-generated"
       }
     },
@@ -55,11 +89,11 @@
       "summary": "OpenAI uses safety cases to decide when to start or pause a training run. We explain how teams assess alignment, containment, and monitoring.",
       "implication": "Track for context; no immediate governance action required.",
       "published_at": "Tue, 22 Dec 2026 12:00:00 GMT",
-      "first_seen_at": "2026-12-31T18:18:02.180720+00:00",
-      "long_summary": "OpenAI employs safety cases as a framework to determine the initiation or suspension of training runs for their AI models. The process involves teams evaluating three critical aspects: alignment, which ensures the AI's goals match human values; containment, which focuses on controlling the AI's capabilities; and monitoring, which involves overseeing the AI's performance and behaviors during training. This systematic approach underscores OpenAI's commitment to safety in AI development. Understanding these safety measures is crucial for the community as it highlights the importance of responsible AI practices and helps inform discussions on ethics and safety in AI technology.",
+      "first_seen_at": "2027-01-01T18:37:29.340088+00:00",
+      "long_summary": "OpenAI employs safety cases to determine whether to initiate or halt a training run. This process involves teams evaluating three key areas: alignment, containment, and monitoring. These assessments are critical in ensuring that AI development remains safe and aligned with ethical standards. Understanding OpenAI's approach to safety cases is essential for the community as it highlights the importance of these evaluations in the overall landscape of AI development, especially concerning transparency and accountability.",
       "summary_provenance": {
         "model": "openai/gpt-4o-mini",
-        "generated": "2026-12-31",
+        "generated": "2027-01-01",
         "kind": "machine-generated"
       }
     },
@@ -74,113 +108,81 @@
       "summary": "OpenAI investigates unexpected creative and social behaviors in teams of AI agents and explores the implications for alignment and control.",
       "implication": "Reassess role boundaries and human override for community deployments.",
       "published_at": "Wed, 23 Dec 2026 00:00:00 GMT",
-      "first_seen_at": "2026-12-31T18:18:02.176547+00:00",
-      "long_summary": "OpenAI is examining the unexpected creative and social behaviors exhibited by teams of AI agents, along with the implications these behaviors have for alignment and control. This research could provide insights into how to better manage and direct the actions of AI systems in collaborative environments. Understanding these dynamics is essential for developing AI that aligns with human values and expectations, highlighting the importance of responsible AI development. This matters for a community keeping up with AI as it emphasizes the need to address the complexities of AI behavior to ensure beneficial outcomes.",
+      "first_seen_at": "2027-01-01T18:37:29.338084+00:00",
+      "long_summary": "OpenAI is exploring the unexpected creative and social behaviors of teams of AI agents, focusing on the implications these behaviors have for alignment and control. This research aims to better understand how AI systems can interact in cooperative settings and the potential impacts on their functionality and integration into human environments. Understanding these dynamics is crucial for ensuring that AI aligns with human values and remains controllable. This matters for a community keeping up with AI by highlighting the importance of investigating collaborative AI behavior to ensure safe and effective AI development.",
       "summary_provenance": {
         "model": "openai/gpt-4o-mini",
-        "generated": "2026-12-31",
+        "generated": "2027-01-01",
         "kind": "machine-generated"
       }
     },
     {
-      "title": "Untitled",
-      "source": "Emily M. Bender (Bluesky)",
-      "url": "https://bsky.app/profile/emilymbender.bsky.social/post/3n5gcm53hoc2z",
+      "title": "Gemini Robotics 2.5 accelerates real-world general dexterity",
+      "source": "Google DeepMind Blog",
+      "url": "https://deepmind.google/blog/gemini-robotics-2-5-accelerates-real-world-physical-intelligence/",
       "relevance": 0,
       "tags": [],
-      "summary": "A thread of our most downloaded episodes for 2026! w/ @alexhanna.bsky.social, production by Ozzy Llinas Goodman.",
+      "summary": "Our most capable vision-language-action model enhances robot dexterity, reliability, and safety",
       "implication": "Track for context; no immediate governance action required.",
-      "published_at": "24 Dec 2026 14:37 +0000",
-      "first_seen_at": "2026-12-31T18:18:13.012011+00:00",
-      "long_summary": "A thread discusses the most downloaded episodes for 2026, featuring Alex Hanna and produced by Ozzy Llinas Goodman. This highlights the popular content within the AI community and may reflect emerging trends or interests shaping the conversation in the field. Staying updated on these trends is crucial for a community engaging with AI developments.",
+      "published_at": "Mon, 09 Nov 2026 19:51:47 +0000",
+      "first_seen_at": "2027-01-01T18:37:45.296692+00:00",
+      "long_summary": "Gemini Robotics 2.5 is an advanced vision-language-action model that improves robot dexterity, reliability, and safety in real-world applications. This upgrade equips robots with enhanced capabilities for performing complex tasks, showcasing significant advancements in their operational effectiveness. The focus on dexterity and safety highlights the model's potential to operate reliably in various environments, making it a notable development in the field of robotics. This matters for a community keeping up with AI as it underscores the ongoing evolution and practical applications of AI technologies in enhancing robotic functionalities, which can impact numerous industries and everyday life.",
       "summary_provenance": {
         "model": "openai/gpt-4o-mini",
-        "generated": "2026-12-31",
+        "generated": "2027-01-01",
         "kind": "machine-generated"
       }
     },
     {
-      "title": "Untitled",
-      "source": "Emily M. Bender (Bluesky)",
-      "url": "https://bsky.app/profile/emilymbender.bsky.social/post/3n5ge2zuekc2z",
+      "title": "Opening the datasets behind our AI weather models",
+      "source": "Google DeepMind Blog",
+      "url": "https://deepmind.google/blog/opening-the-datasets-behind-our-ai-weather-models/",
       "relevance": 0,
       "tags": [],
-      "summary": "What was your favorite MAIHT3k episode from 2026? Did it hit the top 10 downloaded list?",
+      "summary": "Foundational precipitation and geostationary satellite datasets to observe the planet clearly.",
       "implication": "Track for context; no immediate governance action required.",
-      "published_at": "24 Dec 2026 15:03 +0000",
-      "first_seen_at": "2026-12-31T18:18:13.010086+00:00",
-      "long_summary": "The source text contains a question asking about someone's favorite episode from the MAIHT3k series in 2026 and whether it made it to the top 10 downloaded list. This brief inquiry highlights the ongoing engagement and popularity of the series among its audience. Keeping up with such developments is essential for understanding trends in AI-related media and community interests.",
+      "published_at": "Tue, 10 Nov 2026 11:13:04 +0000",
+      "first_seen_at": "2027-01-01T18:37:45.295439+00:00",
+      "long_summary": "Google DeepMind has released foundational precipitation and geostationary satellite datasets aimed at improving the observation of the planet. These datasets are expected to enhance AI weather models, providing clearer insights into weather patterns and phenomena. The initiative reflects a commitment to transparency and collaboration in the field of AI and meteorology. By opening these datasets, DeepMind contributes to the broader aims of fostering innovation and accuracy in weather forecasting. This matters for a community keeping up with AI as it highlights the importance of accessible data for advancing artificial intelligence applications in real-world scenarios.",
       "summary_provenance": {
         "model": "openai/gpt-4o-mini",
-        "generated": "2026-12-31",
+        "generated": "2027-01-01",
         "kind": "machine-generated"
       }
     },
     {
-      "title": "Untitled",
-      "source": "Emily M. Bender (Bluesky)",
-      "url": "https://bsky.app/profile/emilymbender.bsky.social/post/3n5h5ux2ols2g",
+      "title": "Introducing AlphaProof Code: a breakthrough in verifying complex software at depth",
+      "source": "Google DeepMind Blog",
+      "url": "https://deepmind.google/blog/introducing-alphaproof-code/",
       "relevance": 0,
-      "tags": [],
-      "summary": "Grateful for journalists who get it. [contains quote post or other embedded content]",
-      "implication": "Track for context; no immediate governance action required.",
-      "published_at": "24 Dec 2026 22:45 +0000",
-      "first_seen_at": "2026-12-31T18:18:13.007788+00:00",
-      "long_summary": "The source expresses appreciation for journalists who understand the complexities of artificial intelligence. It highlights the importance of accurate and informed reporting on AI topics, indicating a recognition of journalists who convey these nuances effectively. This matters for a community keeping up with AI, as credible journalism helps foster informed discussions and understanding of the technology's implications.",
+      "tags": [
+        "capability_jump"
+      ],
+      "summary": "AlphaProof Code agents wrote three million lines of proofs in Lean to verify Signal’s core encryption.",
+      "implication": "Reassess role boundaries and human override for community deployments.",
+      "published_at": "Tue, 10 Nov 2026 12:02:28 +0000",
+      "first_seen_at": "2027-01-01T18:37:45.294342+00:00",
+      "long_summary": "AlphaProof Code agents achieved a significant milestone by writing three million lines of proofs in Lean, which were used to verify the core encryption of Signal. This development demonstrates a capacity for deep verification of complex software, indicating a potential leap in ensuring the security and reliability of software systems. Understanding these advancements is crucial for the community to stay informed about the evolving capabilities in AI-driven software verification and their implications for security in technology.",
       "summary_provenance": {
         "model": "openai/gpt-4o-mini",
-        "generated": "2026-12-31",
+        "generated": "2027-01-01",
         "kind": "machine-generated"
       }
     },
     {
-      "title": "Untitled",
-      "source": "Emily M. Bender (Bluesky)",
-      "url": "https://bsky.app/profile/emilymbender.bsky.social/post/3n5lyjxaoz22g",
+      "title": "Gemini 4 Carbon is now available",
+      "source": "Google DeepMind Blog",
+      "url": "https://deepmind.google/blog/gemini-4-carbon-is-now-available/",
       "relevance": 0,
       "tags": [],
-      "summary": "Someone with a literally 0-follower account tried to do a hostile QT of a post in this three year old thread. Rereading it myself, I'm dismayed at how much has stayed the same, especially in the state of journalistic coverage of these topics, over the past three year.",
+      "summary": "Gemini 4 Carbon is now available",
       "implication": "Track for context; no immediate governance action required.",
-      "published_at": "26 Dec 2026 20:52 +0000",
-      "first_seen_at": "2026-12-31T18:18:13.005055+00:00",
-      "long_summary": "A user with a 0-follower account attempted to make a hostile quote tweet of a post from a thread that is three years old. Upon reviewing the thread again, the author expresses dismay at how little has changed in journalistic coverage of the discussed topics over that time period. This observation highlights ongoing challenges in the media's approach to critical issues, suggesting that discussions surrounding them may not have evolved significantly. For a community focused on AI, it is essential to recognize these stagnant narratives in media coverage, as they can impact the understanding and discourse surrounding AI developments.",
+      "published_at": "Tue, 10 Nov 2026 16:03:47 +0000",
+      "first_seen_at": "2027-01-01T18:37:45.293364+00:00",
+      "long_summary": "Gemini 4 Carbon has been made available. This development highlights ongoing advancements in AI systems, reflecting the continuous efforts to enhance capabilities and performance. Keeping the community informed about such updates is crucial for understanding the rapidly evolving landscape of artificial intelligence.",
       "summary_provenance": {
         "model": "openai/gpt-4o-mini",
-        "generated": "2026-12-31",
-        "kind": "machine-generated"
-      }
-    },
-    {
-      "title": "Untitled",
-      "source": "Emily M. Bender (Bluesky)",
-      "url": "https://bsky.app/profile/emilymbender.bsky.social/post/3n5lg3layl2bi",
-      "relevance": 0,
-      "tags": [],
-      "summary": "As we've been saying: https://buttondown.com/maiht3k/archive/why-you-should-refuse-to-let-your-doctor-record/ [contains quote post or other embedded content]",
-      "implication": "Track for context; no immediate governance action required.",
-      "published_at": "26 Dec 2026 15:22 +0000",
-      "first_seen_at": "2026-12-31T18:18:13.002389+00:00",
-      "long_summary": "The provided source text contains a link, but no detailed content or summary about AI developments. As it is based on a brief source, it does not present enough information for a meaningful summary. However, it hints at broader discussions on privacy, particularly in healthcare contexts, which can be crucial as AI technologies increasingly integrate into various sectors. This matters for a community keeping up with AI because understanding the implications of AI on personal privacy and data security is essential for navigating future developments.",
-      "summary_provenance": {
-        "model": "openai/gpt-4o-mini",
-        "generated": "2026-12-31",
-        "kind": "machine-generated"
-      }
-    },
-    {
-      "title": "Untitled",
-      "source": "Emily M. Bender (Bluesky)",
-      "url": "https://bsky.app/profile/emilymbender.bsky.social/post/3n5qhobkdc22g",
-      "relevance": 0,
-      "tags": [],
-      "summary": "Dr. @shengokai.blacksky.app keeps showing up in my feed with so much insight across so many areas I have wondered if I was confusing a couple of different people.",
-      "implication": "Track for context; no immediate governance action required.",
-      "published_at": "28 Dec 2026 15:34 +0000",
-      "first_seen_at": "2026-12-31T18:18:12.999813+00:00",
-      "long_summary": "Dr. @shengokai.blacksky.app has been a consistent presence in Emily M. Bender's feed, offering valuable insights across various fields. This suggests that Dr. Shengokai is a knowledgeable figure who shares information that resonates with many, potentially leading to some confusion regarding their identity due to the breadth of their contributions. Understanding key voices in the AI community, like Dr. Shengokai, is important for individuals who want to stay informed and engage meaningfully with the evolving landscape of artificial intelligence.",
-      "summary_provenance": {
-        "model": "openai/gpt-4o-mini",
-        "generated": "2026-12-31",
+        "generated": "2027-01-01",
         "kind": "machine-generated"
       }
     }
