@@ -4465,3 +4465,33 @@ OPEN-327:
     Transform at each step:
       14a: Raised from claude.ai Code session "C2A2 Formal ROOT and ledger resume" (code/session_017aNtf6), backup messages of 2026-12-29, read 2026-12-29 ~23:40 EST in Claude in Chrome (PRIMARY transcript; collapsed tool steps and earlier messages not read)
     Current status: OPEN
+
+
+OPEN-328:
+  Raised: 2026-12-31 by 14b
+  Question: Should each triplet record who brought it in, who assessed it and who approved it, or is a link to the proposal log enough? Triplets have no such field now; 1,324 of 1,455 carry a PROP number, 131 do not. This matters before any analysis of the vault's authorship is promised.
+  Needs: Tom
+  Status: OPEN
+  Provenance:
+    Origin: 14b
+    Chain: [14b]
+    Original item: OPEN-328
+    Item type: OPEN QUESTION
+    Transform at each step:
+      14b: Raised from PRESUMPTION-1299 and a script count over traditions/*/prs_triplets.md on 2027-01-01
+      14a (2027-01-01 nightly): still open. For triplets that carry a PROP number, the number was found in the proposal records in every case (612 distinct; 607 in approved/), so a link may be enough for those. The 131 without one are not covered. See ASSUMPTION-2212
+    Current status: OPEN
+
+OPEN-329:
+  Raised: 2026-12-31 by 14a
+  Question: Should the larger inter-tradition dialogue study, parked on July 2, restart, and on a second model family? The Dec 31 drafts assume it and ask you to decide first.
+  Needs: Tom
+  Status: OPEN
+  Provenance:
+    Origin: 14a
+    Chain: [14a]
+    Original item: OPEN-329
+    Item type: OPEN QUESTION
+    Transform at each step:
+      14a: Raised from an unsent draft doc dated 2026-12-31 ("C2A2 funding asks"), read 2027-01-01 ~21:25 EST (DOCUMENT ONLY: the session that wrote it was not found, so what Tom said there is not known)
+    Current status: OPEN

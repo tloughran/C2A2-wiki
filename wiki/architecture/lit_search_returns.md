@@ -54840,3 +54840,408 @@ SYSTEMIC-RISK-FLAG (2026-12-30, 15b):
   Risk level: High
   Recommendation: For each check or copy, ask what single fault would defeat both sides, and record the answer beside the result. This pipeline is also Claude, so its agreement with the point is not independent evidence.
 EVIDENCE-QUALITY NOTE (2026-12-30): all searches PRELIMINARY (15 web searches, 12 pages fetched). Several sources are snippets, preprints, vendor pages or a third-party copy of a standard; each is marked. No study was found that measures how well a small sample restore predicts a full one. The sessions, the backup, the drive and the Cylinder page were not opened; facts about them come from the 14a/14b records, including whether the upload to Drive has been made. FOR files were on disk before the 15b searches began, but the same orchestrator did both. No NOVELTY flag.
+
+RETURN-TO-14a:
+  Date: 2027-01-01
+  Original item: ASSUMPTION-2207
+  Search direction: FOR (supportive)
+  Result: PARTIALLY-SUPPORTED
+  Strength: Moderate
+  Key source: Miner 1998; SAGE Encyclopedia (snippet)
+  Summary: There is support for pointing to a record: on this reading MacIntyre judges a tradition partly by its own history and standards. The record he means is a story of problems met and crises overcome. The write-up's added limit about a rival also fits the sources.
+  Full results: wiki/architecture/lit_search_results/for/ASSUMPTION-2207_for.md
+  PROVENANCE: Origin: 14a | Chain: [14a -> 15a] | Original item: ASSUMPTION-2207 | Item type: ASSUMPTION (stated) | Transform: Searched for supporting literature | Current status: PARTIALLY-SUPPORTED
+
+RETURN-TO-14a:
+  Date: 2027-01-01
+  Original item: ASSUMPTION-2207
+  Search direction: AGAINST (disconfirmatory)
+  Result: PARTIALLY-CHALLENGED
+  Strength: Moderate
+  Key source: Stanford Encyclopedia, "Imre Lakatos"
+  Specific risk: "It's a record you show" would be met by the question: compared with what, and by whose standards?
+  Summary: Pointing to a record is not enough on either account. Lakatos asks for success that no rival foresaw; MacIntyre asks whether the tradition meets its own standards and can explain a rival's defeat. A record kept and judged by the same party leaves room for favourable reading.
+  Full results: wiki/architecture/lit_search_results/against/ASSUMPTION-2207_against.md
+  PROVENANCE: Origin: 14a | Chain: [14a -> 15b] | Original item: ASSUMPTION-2207 | Item type: ASSUMPTION (stated) | Transform: Searched for challenging literature | Current status: PARTIALLY-CHALLENGED
+
+RETURN-TO-14a:
+  Date: 2027-01-01
+  Original item: ASSUMPTION-2208
+  Search direction: FOR (supportive)
+  Result: SUPPORTED
+  Strength: Strong
+  Key source: Amster et al. 2026, arXiv:2610.17358
+  Summary: The corrected form is well supported. A proof assistant checks the formal text it is given; whether that text says what the informal theory says is a separate question that checking does not answer.
+  Full results: wiki/architecture/lit_search_results/for/ASSUMPTION-2208_for.md
+  PROVENANCE: Origin: 14a | Chain: [14a -> 15a] | Original item: ASSUMPTION-2208 | Item type: ASSUMPTION (stated) | Transform: Searched for supporting literature | Current status: SUPPORTED
+
+RETURN-TO-14a:
+  Date: 2027-01-01
+  Original item: ASSUMPTION-2208
+  Search direction: AGAINST (disconfirmatory)
+  Result: PARTIALLY-CHALLENGED
+  Strength: Weak
+  Key source: Benzmueller and Woltzenlogel Paleo 2016, IJCAI
+  Specific risk: "Passing Isabelle" may be read as "consistent". DECISION-095 records that the full check with all 200 axioms had not yet been run.
+  Summary: Nothing found disputes the corrected form. Two refinements. First, formalization does tell us something about the theory, above all when it turns up a contradiction. Second, the corrected form is still a little generous: proofs that pass do not show that added axioms are consistent. That takes a model or a proof of consistency.
+  Full results: wiki/architecture/lit_search_results/against/ASSUMPTION-2208_against.md
+  PROVENANCE: Origin: 14a | Chain: [14a -> 15b] | Original item: ASSUMPTION-2208 | Item type: ASSUMPTION (stated) | Transform: Searched for challenging literature | Current status: PARTIALLY-CHALLENGED
+
+RETURN-TO-14a:
+  Date: 2027-01-01
+  Original item: ASSUMPTION-2209
+  Search direction: FOR (supportive)
+  Result: PARTIALLY-SUPPORTED
+  Strength: Moderate
+  Key source: Perez and Long 2023, arXiv:2311.08576
+  Summary: Setting self-reports aside is a defensible default for present models, and the grounds apply in both directions: a denial is as likely as a claim to echo training.
+  Full results: wiki/architecture/lit_search_results/for/ASSUMPTION-2209_for.md
+  PROVENANCE: Origin: 14a | Chain: [14a -> 15a] | Original item: ASSUMPTION-2209 | Item type: ASSUMPTION (stated) | Transform: Searched for supporting literature | Current status: PARTIALLY-SUPPORTED
+
+RETURN-TO-14a:
+  Date: 2027-01-01
+  Original item: ASSUMPTION-2209
+  Search direction: AGAINST (disconfirmatory)
+  Result: PARTIALLY-CHALLENGED
+  Strength: Moderate
+  Key source: "Emergent Introspective Awareness", arXiv:2601.01828
+  Specific risk: The rule could bar useful checked evidence, or be quoted as if it were an empirical finding that self-reports carry nothing.
+  Summary: A flat rule against self-reports is stricter than the evidence. They can be used as data where they are checked against something else. They fail as testimony taken alone.
+  Full results: wiki/architecture/lit_search_results/against/ASSUMPTION-2209_against.md
+  PROVENANCE: Origin: 14a | Chain: [14a -> 15b] | Original item: ASSUMPTION-2209 | Item type: ASSUMPTION (stated) | Transform: Searched for challenging literature | Current status: PARTIALLY-CHALLENGED
+
+RETURN-TO-14a:
+  Date: 2027-01-01
+  Original item: ASSUMPTION-2210
+  Search direction: FOR (supportive)
+  Result: SUPPORTED
+  Strength: Moderate
+  Key source: Vaugrante et al. 2024, arXiv:2409.20303
+  Summary: Findings about model behaviour often do not carry over, and the literature asks for tests across several families. The caution in the draft is sound.
+  Full results: wiki/architecture/lit_search_results/for/ASSUMPTION-2210_for.md
+  PROVENANCE: Origin: 14a | Chain: [14a -> 15a] | Original item: ASSUMPTION-2210 | Item type: ASSUMPTION (stated) | Transform: Searched for supporting literature | Current status: SUPPORTED
+
+RETURN-TO-14a:
+  Date: 2027-01-01
+  Original item: ASSUMPTION-2210
+  Search direction: AGAINST (disconfirmatory)
+  Result: PARTIALLY-CHALLENGED
+  Strength: Weak-to-Moderate
+  Key source: arXiv:2608.21242
+  Specific risk: Effort goes to a second family while cheaper weaknesses stay: few dialogues, one judge, one set of prompts.
+  Summary: Some behaviours do hold across families, so a one-family result is not always a quirk. That does not remove the need to check. It does weaken the claim that a second family is the most important check, since agreement may come from a common cause.
+  Full results: wiki/architecture/lit_search_results/against/ASSUMPTION-2210_against.md
+  PROVENANCE: Origin: 14a | Chain: [14a -> 15b] | Original item: ASSUMPTION-2210 | Item type: ASSUMPTION (stated) | Transform: Searched for challenging literature | Current status: PARTIALLY-CHALLENGED
+
+RETURN-TO-14a:
+  Date: 2027-01-01
+  Original item: ASSUMPTION-2211
+  Search direction: FOR (supportive)
+  Result: PARTIALLY-SUPPORTED
+  Strength: Moderate
+  Key source: arXiv:2406.13439
+  Summary: Planting errors is an accepted way to test judges, and it has been used for sycophancy in particular. Because many judges fail such tests, 22 rejections out of 22 carries some information.
+  Full results: wiki/architecture/lit_search_results/for/ASSUMPTION-2211_for.md
+  PROVENANCE: Origin: 14a | Chain: [14a -> 15a] | Original item: ASSUMPTION-2211 | Item type: ASSUMPTION (stated) | Transform: Searched for supporting literature | Current status: PARTIALLY-SUPPORTED
+
+RETURN-TO-14a:
+  Date: 2027-01-01
+  Original item: ASSUMPTION-2211
+  Search direction: AGAINST (disconfirmatory)
+  Result: CHALLENGED
+  Strength: Moderate
+  Key source: AUDIT, NeurIPS 2026
+  Specific risk: "None of 22 accepted" may be read as proof that the judge is not sycophantic. With 22 items, a true acceptance rate of up to about 13% is not excluded (own calculation, assuming independent trials).
+  Summary: Rejecting planted distortions shows that the judge can say no to those distortions. It does not show that the judge resists pleasing in a live exchange, where pressure builds over turns. Planted items also need checking before they count.
+  Full results: wiki/architecture/lit_search_results/against/ASSUMPTION-2211_against.md
+  PROVENANCE: Origin: 14a | Chain: [14a -> 15b] | Original item: ASSUMPTION-2211 | Item type: ASSUMPTION (stated) | Transform: Searched for challenging literature | Current status: CHALLENGED
+
+RETURN-TO-14b:
+  Date: 2027-01-01
+  Original item: PRESUMPTION-1300
+  Search direction: FOR (supportive)
+  Result: PARTIALLY-SUPPORTED
+  Strength: Weak
+  Key source: Aksnes et al. 2019, SAGE Open
+  Summary: The literature gives some support to counts of later use as a sign of impact. That favours the write-up's better question, how many signals were later used in a solution, and not a count of triplets.
+  Full results: wiki/architecture/lit_search_results/for/PRESUMPTION-1300_for.md
+  PROVENANCE: Origin: 14b | Chain: [14b -> 15a] | Original item: PRESUMPTION-1300 | Item type: PRESUMPTION (unstated - surfaced by inference) | Transform: Searched for supporting literature | Current status: PARTIALLY-SUPPORTED
+
+RETURN-TO-14b:
+  Date: 2027-01-01
+  Original item: PRESUMPTION-1300
+  Search direction: AGAINST (disconfirmatory)
+  Result: CHALLENGED
+  Strength: Strong
+  Key source: Chu and Evans 2021, PNAS
+  Specific risk: A reader could reply that the vault grows because the agents run every night, and the argument from fruitfulness would be lost.
+  Summary: Volume is not progress, and in large fields it can go with stagnation. Here the objection is sharper, because the rate of entries is set by a schedule. Later use is a better measure and is still imperfect.
+  Full results: wiki/architecture/lit_search_results/against/PRESUMPTION-1300_against.md
+  PROVENANCE: Origin: 14b | Chain: [14b -> 15b] | Original item: PRESUMPTION-1300 | Item type: PRESUMPTION (unstated - surfaced by inference) | Transform: Searched for challenging literature | Current status: CHALLENGED
+
+RETURN-TO-14b:
+  Date: 2027-01-01
+  Original item: PRESUMPTION-1301
+  Search direction: FOR (supportive)
+  Result: PARTIALLY-SUPPORTED
+  Strength: Weak-to-Moderate
+  Key source: Gilardi et al. 2023, PNAS
+  Summary: A language model can be a competent coder of text. So using Claude to code is not ruled out on grounds of skill.
+  Full results: wiki/architecture/lit_search_results/for/PRESUMPTION-1301_for.md
+  PROVENANCE: Origin: 14b | Chain: [14b -> 15a] | Original item: PRESUMPTION-1301 | Item type: PRESUMPTION (unstated - surfaced by inference) | Transform: Searched for supporting literature | Current status: PARTIALLY-SUPPORTED
+
+RETURN-TO-14b:
+  Date: 2027-01-01
+  Original item: PRESUMPTION-1301
+  Search direction: AGAINST (disconfirmatory)
+  Result: CHALLENGED
+  Strength: Strong
+  Key source: Panickssery et al. 2024, NeurIPS
+  Specific risk: A reviewer could set the whole analysis aside because the coder is one of the parties.
+  Summary: The standard for coded data is two or more independent coders with agreement reported. Claude coding entries that Claude wrote would break that standard, and models are known to favour their own text.
+  Full results: wiki/architecture/lit_search_results/against/PRESUMPTION-1301_against.md
+  PROVENANCE: Origin: 14b | Chain: [14b -> 15b] | Original item: PRESUMPTION-1301 | Item type: PRESUMPTION (unstated - surfaced by inference) | Transform: Searched for challenging literature | Current status: CHALLENGED
+
+RETURN-TO-14b:
+  Date: 2027-01-01
+  Original item: PRESUMPTION-1302
+  Search direction: FOR (supportive)
+  Result: PARTIALLY-SUPPORTED
+  Strength: Weak-to-Moderate
+  Key source: arXiv:2607.11400
+  Summary: A second family is more independent than a second model from the same family, so the run adds something.
+  Full results: wiki/architecture/lit_search_results/for/PRESUMPTION-1302_for.md
+  PROVENANCE: Origin: 14b | Chain: [14b -> 15a] | Original item: PRESUMPTION-1302 | Item type: PRESUMPTION (unstated - surfaced by inference) | Transform: Searched for supporting literature | Current status: PARTIALLY-SUPPORTED
+
+RETURN-TO-14b:
+  Date: 2027-01-01
+  Original item: PRESUMPTION-1302
+  Search direction: AGAINST (disconfirmatory)
+  Result: CHALLENGED
+  Strength: Strong
+  Key source: Kim et al. 2025, ICML
+  Specific risk: Agreement between two families would be presented as generality when it may reflect shared training.
+  Summary: Families from different makers share much of their error. A second family is a partial replication, worth more than a repeat and much less than an independent one. The register already holds the same finding for this pipeline (PREMISE-111).
+  Full results: wiki/architecture/lit_search_results/against/PRESUMPTION-1302_against.md
+  PROVENANCE: Origin: 14b | Chain: [14b -> 15b] | Original item: PRESUMPTION-1302 | Item type: PRESUMPTION (unstated - surfaced by inference) | Transform: Searched for challenging literature | Current status: CHALLENGED
+
+RETURN-TO-14b:
+  Date: 2027-01-01
+  Original item: PRESUMPTION-1303
+  Search direction: FOR (supportive)
+  Result: PARTIALLY-SUPPORTED
+  Strength: Moderate
+  Key source: Just et al. 2014, FSE
+  Summary: In software, where this has been studied most, planted faults are a fair stand-in for real ones. That gives some ground for the use of planted distortions.
+  Full results: wiki/architecture/lit_search_results/for/PRESUMPTION-1303_for.md
+  PROVENANCE: Origin: 14b | Chain: [14b -> 15a] | Original item: PRESUMPTION-1303 | Item type: PRESUMPTION (unstated - surfaced by inference) | Transform: Searched for supporting literature | Current status: PARTIALLY-SUPPORTED
+
+RETURN-TO-14b:
+  Date: 2027-01-01
+  Original item: PRESUMPTION-1303
+  Search direction: AGAINST (disconfirmatory)
+  Result: PARTIALLY-CHALLENGED
+  Strength: Moderate
+  Key source: Papadakis et al. 2018, ICSE
+  Specific risk: Real misreadings could pass a judge that rejects every planted one. With only four natural failures in the pilot, the draft could not tell.
+  Summary: Planted errors predict detection of real ones in some settings and not in others. The weak spots are errors of meaning and omission, which is what a misunderstanding usually is.
+  Full results: wiki/architecture/lit_search_results/against/PRESUMPTION-1303_against.md
+  PROVENANCE: Origin: 14b | Chain: [14b -> 15b] | Original item: PRESUMPTION-1303 | Item type: PRESUMPTION (unstated - surfaced by inference) | Transform: Searched for challenging literature | Current status: PARTIALLY-CHALLENGED
+
+DISPOSITION-1190: [DISPOSITIONED-15c: 2027-01-01]
+  Date: 2027-01-01
+  Item: ASSUMPTION-2207
+  Item type: ASSUMPTION (stated)
+  15a result: PARTIALLY-SUPPORTED  15a strength: Moderate
+  15b result: PARTIALLY-CHALLENGED  15b strength: Moderate
+  Net assessment: Pointing to a record is part of both accounts, but neither accepts a record alone. The write-up's added limit about a rival is the better version.
+  Disposition: MONITOR (MONITOR-741, Medium)
+  Reasoning: Moderate support and a moderate partial challenge -> MONITOR. MacIntyre's own texts were not opened by the session or by this run.
+  Consistency check: No conflict arises, since nothing is incorporated. (Keyword check, not a full reading of the register.)
+  PROVENANCE: Origin: 14a | Chain: [14a -> 15a, 15b -> 15c] | Original item: ASSUMPTION-2207 | Item type: ASSUMPTION (stated) | Transform at this step: Net evaluation and disposition | Current status: MONITORING
+  Results: wiki/architecture/lit_search_results/for/ASSUMPTION-2207_for.md ; wiki/architecture/lit_search_results/against/ASSUMPTION-2207_against.md
+
+DISPOSITION-1191: [DISPOSITIONED-15c: 2027-01-01]
+  Date: 2027-01-01
+  Item: ASSUMPTION-2208
+  Item type: ASSUMPTION (stated)
+  15a result: SUPPORTED  15a strength: Strong
+  15b result: PARTIALLY-CHALLENGED  15b strength: Weak
+  Net assessment: The corrected form is well supported and was not disputed. The challenge adds a refinement: a passing build does not by itself show consistency.
+  Disposition: INCORPORATE (PREMISE-241, Moderate)
+  Reasoning: Strong support and a weak challenge -> INCORPORATE with the refinement folded in. Confidence is Moderate, because most sources are snippets or preprints and come from software and mathematics.
+  Consistency check: PREMISE-187 already holds that a structural check cannot decide whether a formalization captures intent; this premise agrees with it and adds the point about consistency. No conflict found. (Keyword check, not a full reading of the register.)
+  PROVENANCE: Origin: 14a | Chain: [14a -> 15a, 15b -> 15c] | Original item: ASSUMPTION-2208 | Item type: ASSUMPTION (stated) | Transform at this step: Net evaluation and disposition | Current status: INCORPORATED
+  Results: wiki/architecture/lit_search_results/for/ASSUMPTION-2208_for.md ; wiki/architecture/lit_search_results/against/ASSUMPTION-2208_against.md
+
+DISPOSITION-1192: [DISPOSITIONED-15c: 2027-01-01]
+  Date: 2027-01-01
+  Item: ASSUMPTION-2209
+  Item type: ASSUMPTION (stated)
+  15a result: PARTIALLY-SUPPORTED  15a strength: Moderate
+  15b result: PARTIALLY-CHALLENGED  15b strength: Moderate
+  Net assessment: A sound default for unchecked reports. As a flat rule it is stricter than the evidence, which shows weak but real information where reports can be checked.
+  Disposition: MONITOR (MONITOR-742, Low)
+  Reasoning: Moderate support and a moderate partial challenge -> MONITOR. Low, because the present use only sets such reports aside.
+  Consistency check: Agrees with the register's premise that LLM self-report of correctness is unreliable. (Keyword check, not a full reading of the register.)
+  PROVENANCE: Origin: 14a | Chain: [14a -> 15a, 15b -> 15c] | Original item: ASSUMPTION-2209 | Item type: ASSUMPTION (stated) | Transform at this step: Net evaluation and disposition | Current status: MONITORING
+  Results: wiki/architecture/lit_search_results/for/ASSUMPTION-2209_for.md ; wiki/architecture/lit_search_results/against/ASSUMPTION-2209_against.md
+
+DISPOSITION-1193: [DISPOSITIONED-15c: 2027-01-01]
+  Date: 2027-01-01
+  Item: ASSUMPTION-2210
+  Item type: ASSUMPTION (stated)
+  15a result: SUPPORTED  15a strength: Moderate
+  15b result: PARTIALLY-CHALLENGED  15b strength: Weak-to-Moderate
+  Net assessment: The caution is right. The ranking of a second family as the most important check is not supported, and its value is limited by PRESUMPTION-1302.
+  Disposition: MONITOR (MONITOR-743, Medium)
+  Reasoning: Moderate support and a weak-to-moderate challenge. Kept at MONITOR because the two halves of the statement fare differently.
+  Consistency check: PREMISE-111 (models share channels upstream) bears on the second half and agrees with holding back. (Keyword check, not a full reading of the register.)
+  PROVENANCE: Origin: 14a | Chain: [14a -> 15a, 15b -> 15c] | Original item: ASSUMPTION-2210 | Item type: ASSUMPTION (stated) | Transform at this step: Net evaluation and disposition | Current status: MONITORING
+  Results: wiki/architecture/lit_search_results/for/ASSUMPTION-2210_for.md ; wiki/architecture/lit_search_results/against/ASSUMPTION-2210_against.md
+
+DISPOSITION-1194: [DISPOSITIONED-15c: 2027-01-01]
+  Date: 2027-01-01
+  Item: ASSUMPTION-2211
+  Item type: ASSUMPTION (stated)
+  15a result: PARTIALLY-SUPPORTED  15a strength: Moderate
+  15b result: CHALLENGED  15b strength: Moderate
+  Net assessment: The test rules out a judge that accepts everything. It does not show resistance to pleasing in a live exchange.
+  Disposition: MONITOR (MONITOR-744, Medium)
+  Reasoning: Moderate support and a moderate challenge on a stated assumption -> MONITOR. The fix is mostly in the wording.
+  Consistency check: Agrees with the register's premise that seeded items calibrate a detector only for the seeded distribution. (Keyword check, not a full reading of the register.)
+  PROVENANCE: Origin: 14a | Chain: [14a -> 15a, 15b -> 15c] | Original item: ASSUMPTION-2211 | Item type: ASSUMPTION (stated) | Transform at this step: Net evaluation and disposition | Current status: MONITORING
+  Results: wiki/architecture/lit_search_results/for/ASSUMPTION-2211_for.md ; wiki/architecture/lit_search_results/against/ASSUMPTION-2211_against.md
+
+DISPOSITION-1195: [DISPOSITIONED-15c: 2027-01-01]
+  Date: 2027-01-01
+  Item: PRESUMPTION-1300
+  Item type: PRESUMPTION (unstated - surfaced by inference)
+  15a result: PARTIALLY-SUPPORTED  15a strength: Weak
+  15b result: CHALLENGED  15b strength: Strong
+  Net assessment: Volume is a poor sign of progress in science, and here it is set by a schedule. Later use is the better measure, and the write-up already names it.
+  Disposition: REVISE (REVISE-570, High)
+  Reasoning: PRESUMPTION with weak support and a strong challenge -> REVISE, High.
+  Consistency check: The register already says an artifact-volume count is a proxy subject to Goodhart's law, so this applies an existing premise. (Keyword check, not a full reading of the register.)
+  PROVENANCE: Origin: 14b | Chain: [14b -> 15a, 15b -> 15c] | Original item: PRESUMPTION-1300 | Item type: PRESUMPTION (unstated - surfaced by inference) | Transform at this step: Net evaluation and disposition | Current status: REVISION-FLAGGED
+  Results: wiki/architecture/lit_search_results/for/PRESUMPTION-1300_for.md ; wiki/architecture/lit_search_results/against/PRESUMPTION-1300_against.md
+
+DISPOSITION-1196: [DISPOSITIONED-15c: 2027-01-01]
+  Date: 2027-01-01
+  Item: PRESUMPTION-1301
+  Item type: PRESUMPTION (unstated - surfaced by inference)
+  15a result: PARTIALLY-SUPPORTED  15a strength: Weak-to-Moderate
+  15b result: CHALLENGED  15b strength: Strong
+  Net assessment: Models can code text well, but the standard asks for independent coders, and models favour their own writing. Claude cannot be the deciding coder of entries that Claude wrote.
+  Disposition: REVISE (REVISE-571, High)
+  Reasoning: PRESUMPTION with weak-to-moderate support and a strong challenge -> REVISE, High.
+  Consistency check: Agrees with the premises that no self-produced artifact may certify itself and PREMISE-234. (Keyword check, not a full reading of the register.)
+  PROVENANCE: Origin: 14b | Chain: [14b -> 15a, 15b -> 15c] | Original item: PRESUMPTION-1301 | Item type: PRESUMPTION (unstated - surfaced by inference) | Transform at this step: Net evaluation and disposition | Current status: REVISION-FLAGGED
+  Results: wiki/architecture/lit_search_results/for/PRESUMPTION-1301_for.md ; wiki/architecture/lit_search_results/against/PRESUMPTION-1301_against.md
+
+DISPOSITION-1197: [DISPOSITIONED-15c: 2027-01-01]
+  Date: 2027-01-01
+  Item: PRESUMPTION-1302
+  Item type: PRESUMPTION (unstated - surfaced by inference)
+  15a result: PARTIALLY-SUPPORTED  15a strength: Weak-to-Moderate
+  15b result: CHALLENGED  15b strength: Strong
+  Net assessment: A second family adds a little independence. Most of the shared error is common to all makers, more so among the strongest models.
+  Disposition: REVISE (REVISE-572, Medium)
+  Reasoning: PRESUMPTION with weak-to-moderate support and a strong challenge -> REVISE. Medium and not High, because the run would still add something and the fix is in the wording and the judge.
+  Consistency check: PREMISE-111 and PREMISE-234 already say this of C2A2's own pipeline. The draft had not applied it to the study. (Keyword check, not a full reading of the register.)
+  PROVENANCE: Origin: 14b | Chain: [14b -> 15a, 15b -> 15c] | Original item: PRESUMPTION-1302 | Item type: PRESUMPTION (unstated - surfaced by inference) | Transform at this step: Net evaluation and disposition | Current status: REVISION-FLAGGED
+  Results: wiki/architecture/lit_search_results/for/PRESUMPTION-1302_for.md ; wiki/architecture/lit_search_results/against/PRESUMPTION-1302_against.md
+
+DISPOSITION-1198: [DISPOSITIONED-15c: 2027-01-01]
+  Date: 2027-01-01
+  Item: PRESUMPTION-1303
+  Item type: PRESUMPTION (unstated - surfaced by inference)
+  15a result: PARTIALLY-SUPPORTED  15a strength: Moderate
+  15b result: PARTIALLY-CHALLENGED  15b strength: Moderate
+  Net assessment: The evidence is split. Planted errors stand in well for factual mistakes and poorly for errors of meaning and omission. One of the sources found against the item in fact supports it (HalluPeer).
+  Disposition: MONITOR (MONITOR-745, Medium)
+  Reasoning: PRESUMPTION with moderate support and a moderate partial challenge -> MONITOR. Four natural failures are too few to settle it from the pilot.
+  Consistency check: Agrees with the register's premise that seeded calibration holds only for the seeded distribution. (Keyword check, not a full reading of the register.)
+  PROVENANCE: Origin: 14b | Chain: [14b -> 15a, 15b -> 15c] | Original item: PRESUMPTION-1303 | Item type: PRESUMPTION (unstated - surfaced by inference) | Transform at this step: Net evaluation and disposition | Current status: MONITORING
+  Results: wiki/architecture/lit_search_results/for/PRESUMPTION-1303_for.md ; wiki/architecture/lit_search_results/against/PRESUMPTION-1303_against.md
+
+SYSTEMIC-RISK-FLAG (2027-01-01, 15b):
+  Affected items: PRESUMPTION-1300, PRESUMPTION-1301, PRESUMPTION-1302, PRESUMPTION-1303, ASSUMPTION-2211 (related: ASSUMPTION-2207; PRESUMPTION-1299)
+  Common vulnerability: The evidence is made by the thing it is evidence about. Growth is produced by the agents' schedule, the coder wrote many of the entries, the second model family shares training with the first, and the planted errors come from the study's own authors.
+  Literature basis: Chu and Evans 2021; Panickssery et al. 2024; Kim et al. 2025; AUDIT 2026; PREMISE-111, -234.
+  Risk level: High
+  Recommendation: For each piece of evidence offered outside the project, name who or what outside the partnership could have made it come out differently. This pipeline is also Claude, so its judgement here is subject to the same limit.
+EVIDENCE-QUALITY NOTE (2027-01-01): all searches PRELIMINARY (18 web searches, 11 pages fetched, for nine items). Many sources are snippets or preprints; each is marked. MacIntyre's texts were not opened. The sessions, the private write-up, the funding draft, the pilot data and the theory files were not opened; facts about them come from the 14a/14b records. FOR files were on disk before the 15b searches began, but the same orchestrator did both. No NOVELTY flag.
+
+
+## 2027-01-02 run (cloud-lit-2027-01-02)
+
+RETURN-TO-14a: [2027-01-02]
+  Original item: ASSUMPTION-2213
+  Search direction: FOR (supportive)
+  Result: PARTIALLY-SUPPORTED
+  Strength: Moderate
+  Key source: American Counseling Association, "AI Use Guidelines"
+  Summary: One publisher names transcription of the author's own speech as assistive use needing no disclosure, and turning the transcript into prose as generative use that must be disclosed. Others separate assistive from generative use without naming transcription.
+  Full results: wiki/architecture/lit_search_results/for/ASSUMPTION-2213_for.md
+  PROVENANCE: Origin: 14a | Chain: [14a -> 15a] | Original item: ASSUMPTION-2213 | Item type: ASSUMPTION (stated) | Transform: Searched for supporting literature | Current status: PARTIALLY-SUPPORTED
+
+RETURN-TO-14a: [2027-01-02]
+  Original item: ASSUMPTION-2213
+  Search direction: AGAINST (disconfirmatory)
+  Result: PARTIALLY-CHALLENGED
+  Strength: Moderate
+  Key source: CEUR-WS, "Academic Ethics" (policy on AI assisting tools)
+  Specific risk: A text could be turned away, or need a disclosure it lacks, although no sentence was drafted by Claude. A tidied transcript could carry words the speaker did not say.
+  Summary: At least one scholarly publisher bars generative AI from transcribing the paper's text, and another requires disclosure of AI brainstorming even where transcription needs none. Automatic transcripts can also contain words nobody said.
+  Full results: wiki/architecture/lit_search_results/against/ASSUMPTION-2213_against.md
+  PROVENANCE: Origin: 14a | Chain: [14a -> 15b] | Original item: ASSUMPTION-2213 | Item type: ASSUMPTION (stated) | Transform: Searched for challenging literature | Current status: PARTIALLY-CHALLENGED
+
+RETURN-TO-14b: [2027-01-02]
+  Original item: PRESUMPTION-1305
+  Search direction: FOR (supportive)
+  Result: PARTIALLY-SUPPORTED
+  Strength: Weak-to-Moderate
+  Key source: Writer-AI interaction study, arXiv:2503.11915
+  Summary: A tool that only asks leaves the sentences to the writer, and the writer's own engagement seems to matter more than the kind of tool. No source tests whether questions leave the content unshaped.
+  Full results: wiki/architecture/lit_search_results/for/PRESUMPTION-1305_for.md
+  PROVENANCE: Origin: 14b | Chain: [14b -> 15a] | Original item: PRESUMPTION-1305 | Item type: PRESUMPTION (unstated - surfaced by inference) | Transform: Searched for supporting literature | Current status: PARTIALLY-SUPPORTED
+
+RETURN-TO-14b: [2027-01-02]
+  Original item: PRESUMPTION-1305
+  Search direction: AGAINST (disconfirmatory)
+  Result: CHALLENGED
+  Strength: Strong
+  Key source: Kalton and Schuman 1982, J. R. Statist. Soc. A 145
+  Specific risk: A text could meet a rule about wording while its structure came from Claude, with nothing said about it. The speaker may sincerely not notice.
+  Summary: Question wording, order and context change answers, and writers often do not notice AI influence on their content. The size of the effect for an expert speaking on his own subject was not found.
+  Full results: wiki/architecture/lit_search_results/against/PRESUMPTION-1305_against.md
+  PROVENANCE: Origin: 14b | Chain: [14b -> 15b] | Original item: PRESUMPTION-1305 | Item type: PRESUMPTION (unstated - surfaced by inference) | Transform: Searched for challenging literature | Current status: CHALLENGED
+
+DISPOSITION-1199: [DISPOSITIONED-15c: 2027-01-02]
+  Date: 2027-01-02
+  Item: ASSUMPTION-2213
+  Item type: ASSUMPTION (stated)
+  15a result: PARTIALLY-SUPPORTED  15a strength: Moderate
+  15b result: PARTIALLY-CHALLENGED  15b strength: Moderate
+  Net assessment: The distinction between transcribing and drafting is real and one publisher states it outright. Another publisher forbids the same act, so whether the method is allowed depends on the venue.
+  Disposition: MONITOR (MONITOR-746, Medium)
+  Reasoning: Moderate support and a moderate partial challenge -> MONITOR. Reading one page, the venue's rule, would settle the case at hand.
+  Consistency check: No existing premise on transcription or AI-use rules was found. No conflict arises, since nothing is incorporated. (Keyword check, not a full reading of the register.)
+  PROVENANCE: Origin: 14a | Chain: [14a -> 15a, 15b -> 15c] | Original item: ASSUMPTION-2213 | Item type: ASSUMPTION (stated) | Transform at this step: Net evaluation and disposition | Current status: MONITORING
+  Results: wiki/architecture/lit_search_results/for/ASSUMPTION-2213_for.md ; wiki/architecture/lit_search_results/against/ASSUMPTION-2213_against.md
+
+DISPOSITION-1200: [DISPOSITIONED-15c: 2027-01-02]
+  Date: 2027-01-02
+  Item: PRESUMPTION-1305
+  Item type: PRESUMPTION (unstated - surfaced by inference)
+  15a result: PARTIALLY-SUPPORTED  15a strength: Weak-to-Moderate
+  15b result: CHALLENGED  15b strength: Strong
+  Net assessment: The sentences are the speaker's own, but "wholly" does not hold, because questions help decide topics and order. The evidence is strong in surveys and indirect for this case.
+  Disposition: REVISE (REVISE-573, Medium)
+  Reasoning: PRESUMPTION with weak-to-moderate support and a strong challenge -> REVISE. Medium and not High, because the fix is cheap and the effect's size here is unknown.
+  Consistency check: Agrees with SYSTEMIC-RISK 2027-01-01 on evidence shaped by its own source. PREMISE-213 limits the remedy: disclosure meets a duty to disclose and no other. (Keyword check, not a full reading of the register.)
+  PROVENANCE: Origin: 14b | Chain: [14b -> 15a, 15b -> 15c] | Original item: PRESUMPTION-1305 | Item type: PRESUMPTION (unstated - surfaced by inference) | Transform at this step: Net evaluation and disposition | Current status: REVISION-FLAGGED
+  Results: wiki/architecture/lit_search_results/for/PRESUMPTION-1305_for.md ; wiki/architecture/lit_search_results/against/PRESUMPTION-1305_against.md
+
+EVIDENCE-QUALITY NOTE (2027-01-02): all searches PRELIMINARY (10 web searches, 7 pages fetched, for two items). Policies were read through a fetch tool or as snippets and may change; ACA's page is undated. The venue in question is not named in the record and its rule was not checked. The session was not opened; facts about it come from the 14a/14b records. FOR files were on disk before the 15b searches began, but the same orchestrator did both. This pipeline is also Claude, judging an offer Claude made. No NOVELTY flag.

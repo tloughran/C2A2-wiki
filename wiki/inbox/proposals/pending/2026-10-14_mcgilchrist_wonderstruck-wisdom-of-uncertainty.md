@@ -8,7 +8,19 @@ source_url: https://channelmcgilchrist.com/dr-iain-mcgilchrist-on-the-wisdom-of-
 source_date: 2026-10-08
 searched_on: 2026-10-14
 status: pending
+prior_disposition: CHANGE (2026-10-15)
+tracked_by: agent-16
+tracking_id: WATCH-005
+resolved_by: agent-16
+resolved_on: 2027-01-02
+resolution: condition-met
 ---
+
+> [RESOLVED by Agent 16: 2027-01-02 — condition met: transcript obtained]
+> **Not ready to approve as written.** The text below predates the transcript and still rests on the title alone. The McGilchrist agent should reprocess it first, per Tom's CHANGE of 2026-10-15.
+> Transcript: `wiki/deferred/resolved/2027-01-02_WATCH-005_transcript.txt` (machine transcript, no speaker labels).
+> Correction to check: the main interviewer appears to be someone addressed as "Nigel", not Elizabeth Rovere as stated below.
+> Timestamps, caveats and history: `wiki/deferred/resolved/2027-01-02_WATCH-005.md`.
 
 ## Summary
 A 47-minute conversation between McGilchrist and Elizabeth Rovere (host of The Wonderstruck Podcast, produced with the Harvard Divinity School Center for the Study of World Religions), posted to Channel McGilchrist on 8 October 2026. The video is at https://www.youtube.com/watch?v=xZcB-tmvJaU. The only text available is the title, so the subject is uncertainty as a form of wisdom.

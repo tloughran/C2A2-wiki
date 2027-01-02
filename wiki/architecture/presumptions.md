@@ -28170,3 +28170,149 @@ PRESUMPTION-1298:
     Current status: UNTESTED
 
 *2026-12-29 14b (cloud pass): PRESUMPTION-1294 to -1298 (5). Checked against 14a 2202-2205 and by keyword against the register. Max PRESUMPTION-1298.*
+
+
+PRESUMPTION-1299:
+  Date surfaced: 2026-12-31
+  Statement: [inferred] The vault is presumed to show, for each triplet, whose work it drew on, who brought it in, who assessed it and who approved it. Can that be read off the record as it stands?
+  Evidence it was operative: The write-up lists coding a sample for exactly these four things as work still to do, and does not ask whether the entries hold them. Checked here by script: triplets carry Problem, Resource, Solution, Date Added, Source and Confidence, with no field for who brought, assessed or approved. Counter-evidence: 1,324 of 1,455 carry a PROP number, so much may be recovered by joining to the proposal files and the processed log. That join was not tried.
+  Why it was unstated: oversight
+  Type: structural (architectural)
+  Related decisions: ASSUMPTION-2206; OPEN-328
+  Testability: testable empirically
+  Risk if wrong: High: if the join fails, a claim that dependence is on the record could not be shown from the record.
+  Confidence: high
+  Status: UNTESTED
+  Provenance:
+    Origin: 14b
+    Chain: [14b]
+    Original item: PRESUMPTION-1299
+    Item type: PRESUMPTION (unstated — surfaced by inference)
+    Transform at each step:
+      14b: Inferred from the private working doc written in claude.ai session "AI-human relationships and natural law" (chat/9f2f2507), messages of 2026-12-31, read 2027-01-01 ~21:20 EST (session read as PRIMARY transcript; doc read in full)
+      14b (2027-01-01 nightly): partial evidence only, status unchanged: all 612 distinct PROP numbers in the triplets were found in approved/, PROCESSED_LOG.md or review/archive/ (607 in approved/). Who assessed and who approved was not recovered; the 50-triplet test is still to do. See ASSUMPTION-2212
+    Current status: UNTESTED
+
+PRESUMPTION-1300:
+  Date surfaced: 2026-12-31
+  Statement: [inferred] Growth in triplets and signals is presumed to show fruitfulness. Could it instead show how often the agents run?
+  Evidence it was operative: "The triplets are countable. The cross-tradition signals grow over time." Most entries come through scheduled agents, so the count rises with the schedule and with approvals. Counter-evidence: the write-up also asks how many signals were later used in a solution, which would be a better measure.
+  Why it was unstated: obvious to participants
+  Type: epistemic
+  Related decisions: ASSUMPTION-2207
+  Testability: testable via literature
+  Risk if wrong: Medium-High: volume would be offered as evidence of progress.
+  Confidence: high
+  Status: UNTESTED
+  Provenance:
+    Origin: 14b
+    Chain: [14b]
+    Original item: PRESUMPTION-1300
+    Item type: PRESUMPTION (unstated — surfaced by inference)
+    Transform at each step:
+      14b: Inferred from claude.ai session "AI-human relationships and natural law" (chat/9f2f2507), messages of 2026-12-31, read 2027-01-01 ~21:20 EST in Claude in Chrome (PRIMARY transcript; collapsed tool steps not read)
+    Current status: UNTESTED
+
+PRESUMPTION-1301:
+  Date surfaced: 2026-12-31
+  Statement: [inferred] The analysis is presumed able to be done from inside the partnership it describes. Who codes the sample, if Claude wrote many of the entries and is one of the parties?
+  Evidence it was operative: The to-do list says to code a sample but names no coder and no second reader. The doc does grant that the witnesses are interested parties, and answers only by setting AI self-reports aside.
+  Why it was unstated: oversight
+  Type: methodological
+  Related decisions: ASSUMPTION-2209; PRESUMPTION-1299
+  Testability: testable via literature
+  Risk if wrong: High: a reviewer could set the result aside on this ground alone.
+  Confidence: high
+  Status: UNTESTED
+  Provenance:
+    Origin: 14b
+    Chain: [14b]
+    Original item: PRESUMPTION-1301
+    Item type: PRESUMPTION (unstated — surfaced by inference)
+    Transform at each step:
+      14b: Inferred from the private working doc written in claude.ai session "AI-human relationships and natural law" (chat/9f2f2507), messages of 2026-12-31, read 2027-01-01 ~21:20 EST (session read as PRIMARY transcript; doc read in full)
+    Current status: UNTESTED
+
+PRESUMPTION-1302:
+  Date surfaced: 2026-12-31
+  Statement: [inferred] Two vendors' model families are presumed to be independent enough for a second run to count as a real replication. How much training data and behaviour do they share?
+  Evidence it was operative: The draft treats a second family as the key check on generalization and does not mention shared data or shared errors.
+  Why it was unstated: culturally embedded
+  Type: methodological
+  Related decisions: ASSUMPTION-2210; OPEN-329
+  Testability: testable via literature
+  Risk if wrong: Medium: agreement between families would be read as stronger than it is.
+  Confidence: medium
+  Status: UNTESTED
+  Provenance:
+    Origin: 14b
+    Chain: [14b]
+    Original item: PRESUMPTION-1302
+    Item type: PRESUMPTION (unstated — surfaced by inference)
+    Transform at each step:
+      14b: Inferred from an unsent draft doc dated 2026-12-31 ("C2A2 funding asks"), read 2027-01-01 ~21:25 EST (DOCUMENT ONLY: the session that wrote it was not found, so what Tom said there is not known)
+    Current status: UNTESTED
+
+PRESUMPTION-1303:
+  Date surfaced: 2026-12-31
+  Statement: [inferred] Planted distortions are presumed to resemble the misunderstandings that arise in real exchanges. Would a judge that rejects the planted ones also catch the natural ones?
+  Evidence it was operative: None of 22 planted distortions was accepted, and this is offered as a guard. The same draft says the pilot had only four failures of understanding, so there is little to compare. Counter-evidence: human readers are planned as a check.
+  Why it was unstated: too foundational to notice
+  Type: methodological
+  Related decisions: ASSUMPTION-2211; OPEN-329
+  Testability: testable via literature
+  Risk if wrong: Medium: the test could be passed while real misreadings go through.
+  Confidence: medium
+  Status: UNTESTED
+  Provenance:
+    Origin: 14b
+    Chain: [14b]
+    Original item: PRESUMPTION-1303
+    Item type: PRESUMPTION (unstated — surfaced by inference)
+    Transform at each step:
+      14b: Inferred from an unsent draft doc dated 2026-12-31 ("C2A2 funding asks"), read 2027-01-01 ~21:25 EST (DOCUMENT ONLY: the session that wrote it was not found, so what Tom said there is not known)
+    Current status: UNTESTED
+
+PRESUMPTION-1304:
+  Date surfaced: 2026-12-31
+  Statement: [inferred] An attribution spoken in a live chat is presumed safe to save at once. How many "Tom said" lines in memory and in these registers are really Claude's?
+  Evidence it was operative: Aloud, Claude credited Tom with a definition that was Claude's own line from August. Memory was updated several times during the talk, before the write-up found the mistake. Whether the wrong credit was saved was not checked. Counter-evidence: the write-up did catch it, and keeps a table of who contributed what.
+  Why it was unstated: oversight
+  Type: epistemic
+  Related decisions: ASSUMPTION-2209
+  Testability: testable empirically
+  Risk if wrong: Medium-High: these registers depend on telling Tom's statements from Claude's.
+  Confidence: high
+  Status: UNTESTED
+  Provenance:
+    Origin: 14b
+    Chain: [14b]
+    Original item: PRESUMPTION-1304
+    Item type: PRESUMPTION (unstated — surfaced by inference)
+    Transform at each step:
+      14b: Inferred from claude.ai session "AI-human relationships and natural law" (chat/9f2f2507), messages of 2026-12-31, read 2027-01-01 ~21:20 EST in Claude in Chrome (PRIMARY transcript; collapsed tool steps not read)
+    Current status: UNTESTED
+
+*2026-12-31 14b (cloud pass, run late on 2027-01-01): PRESUMPTION-1299 to -1304 (6). Checked against 14a 2206-2211 and by keyword against the register. Max PRESUMPTION-1304.*
+
+PRESUMPTION-1305:
+  Date surfaced: 2027-01-01
+  Statement: [inferred] Words spoken in answer to Claude's questions are presumed to be wholly the speaker's own. Do the choice, order and framing of the questions also shape the text, and should that be disclosed?
+  Evidence it was operative: Claude declined to draft, then supplied the questions that would structure the answers, and offered the transcript as the speaker's words. The questions' influence was not mentioned. Counter-evidence: the questions are open, and the speaker may ignore them.
+  Why it was unstated: culturally embedded
+  Type: methodological
+  Related decisions: ASSUMPTION-2213; ASSUMPTION-2209; PRESUMPTION-1304
+  Testability: testable via literature
+  Risk if wrong: Medium: a text could meet an AI-use rule in its wording while its structure came from the AI.
+  Confidence: medium
+  Status: UNTESTED
+  Provenance:
+    Origin: 14b
+    Chain: [14b]
+    Original item: PRESUMPTION-1305
+    Item type: PRESUMPTION (unstated — surfaced by inference)
+    Transform at each step:
+      14b: Inferred from claude.ai session "AI-human relationships and natural law" (chat/9f2f2507), exchange of 2027-01-01 ~10:39 PM EST, read 2027-01-01 ~23:33 EST in Claude in Chrome (PRIMARY transcript; collapsed tool steps not read)
+    Current status: UNTESTED
+
+*2027-01-01 14b (cloud nightly pass): PRESUMPTION-1305 (1). Checked against 14a 2212-2213 and by keyword against the register. Max PRESUMPTION-1305.*

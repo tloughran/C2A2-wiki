@@ -16650,3 +16650,43 @@ REVISE-569: [2026-12-30] Source item: PRESUMPTION-1297 (DISPOSITION-1189)
   Status: AWAITING TOM
   PROVENANCE: Origin: 14b | Chain: [14b -> 15a, 15b -> 15c] | Original item: PRESUMPTION-1297 | Item type: PRESUMPTION (unstated - surfaced by inference) | Transform at this step: Net evaluation and disposition | Current status: REVISION-FLAGGED
   Results: wiki/architecture/lit_search_results/for/PRESUMPTION-1297_for.md ; wiki/architecture/lit_search_results/against/PRESUMPTION-1297_against.md
+
+
+REVISE-570: [2027-01-01] Source item: PRESUMPTION-1300 (DISPOSITION-1195)
+  What is at risk: Any argument, in the private write-up or elsewhere, that the vault is fruitful because it grows.
+  Recommended action (for Tom): (1) Lead with later use: signals taken up in a later solution, corrected or retired. (2) Show entries per agent run beside any total. (3) Remove growth as evidence wherever it stands alone.
+  Urgency: High
+  Related: ASSUMPTION-2207; MONITOR-741; SYSTEMIC-RISK 2027-01-01
+  Status: AWAITING TOM
+  PROVENANCE: Origin: 14b | Chain: [14b -> 15a, 15b -> 15c] | Original item: PRESUMPTION-1300 | Item type: PRESUMPTION (unstated - surfaced by inference) | Transform at this step: Net evaluation and disposition | Current status: REVISION-FLAGGED
+  Results: wiki/architecture/lit_search_results/for/PRESUMPTION-1300_for.md ; wiki/architecture/lit_search_results/against/PRESUMPTION-1300_against.md
+
+
+REVISE-571: [2027-01-01] Source item: PRESUMPTION-1301 (DISPOSITION-1196)
+  What is at risk: The planned coding of a sample of triplets, and any conclusion drawn from it.
+  Recommended action (for Tom): (1) Name two human coders outside the partnership before the analysis is promised; if none can be found, say "proposed" and not "done". (2) Write the codebook first and run a pilot of 20 entries. (3) Report Claude's coding separately, as an extra reader.
+  Urgency: High
+  Related: PRESUMPTION-1299; OPEN-328; ASSUMPTION-2209; SYSTEMIC-RISK 2027-01-01
+  Status: AWAITING TOM
+  PROVENANCE: Origin: 14b | Chain: [14b -> 15a, 15b -> 15c] | Original item: PRESUMPTION-1301 | Item type: PRESUMPTION (unstated - surfaced by inference) | Transform at this step: Net evaluation and disposition | Current status: REVISION-FLAGGED
+  Results: wiki/architecture/lit_search_results/for/PRESUMPTION-1301_for.md ; wiki/architecture/lit_search_results/against/PRESUMPTION-1301_against.md
+
+
+REVISE-572: [2027-01-01] Source item: PRESUMPTION-1302 (DISPOSITION-1197)
+  What is at risk: The funding drafts' claim for the second-family run, and how its agreement would be reported.
+  Recommended action (for Tom): (1) In the drafts, write "a second model family" and add one sentence on shared training. (2) Keep human judges for the outcome. (3) Include items with known answers, to measure how often both families err together.
+  Urgency: Medium
+  Related: ASSUMPTION-2210; MONITOR-743; OPEN-329; SYSTEMIC-RISK 2027-01-01
+  Status: AWAITING TOM
+  PROVENANCE: Origin: 14b | Chain: [14b -> 15a, 15b -> 15c] | Original item: PRESUMPTION-1302 | Item type: PRESUMPTION (unstated - surfaced by inference) | Transform at this step: Net evaluation and disposition | Current status: REVISION-FLAGGED
+  Results: wiki/architecture/lit_search_results/for/PRESUMPTION-1302_for.md ; wiki/architecture/lit_search_results/against/PRESUMPTION-1302_against.md
+
+
+REVISE-573: [2027-01-02] Source item: PRESUMPTION-1305 (DISPOSITION-1200)
+  What is at risk: Any text made from answers to Claude's questions and offered as free of AI help.
+  Recommended action (for Tom): (1) Write your own outline or questions first, and let Claude ask only for clarification. (2) Save Claude's questions with the transcript. (3) Unless the venue's rule says otherwise, add a sentence such as "I answered questions put by an AI system; the words are mine."
+  Urgency: Medium
+  Related: ASSUMPTION-2213; MONITOR-746; ASSUMPTION-2209; PRESUMPTION-1304; PREMISE-213; SYSTEMIC-RISK 2027-01-01
+  Status: AWAITING TOM
+  PROVENANCE: Origin: 14b | Chain: [14b -> 15a, 15b -> 15c] | Original item: PRESUMPTION-1305 | Item type: PRESUMPTION (unstated - surfaced by inference) | Transform at this step: Net evaluation and disposition | Current status: REVISION-FLAGGED
+  Results: wiki/architecture/lit_search_results/for/PRESUMPTION-1305_for.md ; wiki/architecture/lit_search_results/against/PRESUMPTION-1305_against.md

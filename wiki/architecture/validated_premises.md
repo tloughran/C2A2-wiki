@@ -8354,3 +8354,18 @@ PREMISE-240:
   Consistency: checked by keyword against the register; no existing premise on client IDs or drive.file. Compatible with PREMISE-100.
   PROVENANCE: Origin: 14a | Chain: [14a -> 15a, 15b -> 15c] | Original item: ASSUMPTION-2192 | Item type: ASSUMPTION (stated) | Transform at this step: Net evaluation and disposition | Current status: INCORPORATED
   Results: wiki/architecture/lit_search_results/for/ASSUMPTION-2192_for.md ; wiki/architecture/lit_search_results/against/ASSUMPTION-2192_against.md
+
+PREMISE-241:
+  Date validated: 2027-01-01
+  Source item: ASSUMPTION-2208 | DISPOSITION-1191
+  Statement: A proof assistant such as Isabelle speaks only about the formal text it is given. Proofs that pass show that the conclusions follow from the axioms and definitions as written. They do not show that added axioms are consistent together, which takes a model or a separate proof. Neither result shows that the formal text is faithful to the thinker, or that the tradition itself is consistent. A contradiction found in the formal version is a reason to look for one in the informal theory, if the formalization is faithful.
+  Item type: ASSUMPTION (stated)
+  Supporting evidence: Amster et al. 2026, arXiv:2610.17358 [fetched; preprint]; arXiv:2610.18498 [snippet]; arXiv:2603.13680 [snippet]; arXiv:1906.06582 on model finding for consistency [snippet]
+  Challenges noted: 15b (Weak): formal checking did reveal an unnoticed inconsistency in Goedel's ontological argument (IJCAI 2016, snippet), so it does teach something about informal theories. Folded into the statement.
+  Confidence: Moderate (few sources read in full; most evidence is from software and mathematics)
+  Applicable to: DECISION-095; DECISION-096; DECISION-097; the Formal and Cylinder pages and any text about them
+  Re-check due: 2027-04-01 (Quarterly); via 15d
+  Status: ACTIVE
+  Consistency: checked by keyword against the register; agrees with PREMISE-187 (a structural check cannot decide whether a formalization captures intent) and adds the point about consistency.
+  PROVENANCE: Origin: 14a | Chain: [14a -> 15a, 15b -> 15c] | Original item: ASSUMPTION-2208 | Item type: ASSUMPTION (stated) | Transform at this step: Net evaluation and disposition | Current status: INCORPORATED
+  Results: wiki/architecture/lit_search_results/for/ASSUMPTION-2208_for.md ; wiki/architecture/lit_search_results/against/ASSUMPTION-2208_against.md

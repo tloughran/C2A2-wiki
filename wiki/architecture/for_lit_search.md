@@ -30851,3 +30851,98 @@ Weekly: no new re-trigger filed. Every MONITOR item due on or before 2026-12-27 
 *2026-12-29 (14a/14b cloud pass): 8 items queued: 4 literature-lane, 4 [IN-HOUSE]. ASSUMPTION-2203 is a framework commitment and is not queued.*
 
 *2026-12-30 (cloud-lit-2026-12-30): 4 literature-lane items from the 12-29 14a/14b pass processed. ASSUMPTION-2205 and PRESUMPTION-1294, -1296, -1297 searched 15a/15b (preliminary: 15 web searches, 12 pages fetched). DISPOSITION-1186 -> MONITOR-740 (Medium); DISPOSITION-1187 -> REVISE-567 (Medium); DISPOSITION-1188 -> REVISE-568 (High); DISPOSITION-1189 -> REVISE-569 (Medium). No PREMISE minted; validated_premises.md unchanged. SYSTEMIC-RISK 2026-12-30 (agreement and copies counted as independent). NOT done (fail loud): the 4 [IN-HOUSE] items of 12-29 and earlier in-house items, which are not literature work; the re-queued backlog and 15d blocks (163 bare literature-lane items by queue_scan.py on 12-28, not recounted), left alone while OPEN-296 (raised 2026-11-08) is unanswered. So "all queued items searched" is met for new intake only. Backups *.md.bak.20261230-pre-15pipeline. Lock logged in review/lit_pipeline.lock; it is a manual append and does not exclude a second copy. Budget: over the 4k/30k guideline. Prompt WIKI path ".../Wiki" resolved to mounted ".../wiki".*
+
+
+[QUEUED] [IN-HOUSE] [ASSUMPTION] ASSUMPTION-2206
+  Statement: [stated, Claude] A triplet's Resource slot can record who depended on whom: "When the resource slot holds the other party, that's where the dependency gets recorded. Not as a feeling, as a fact in the ledger."
+  Claim to test: Draw a random sample of 50 triplets and code whether the Resource line names a person, group or AI whose work was used, or an idea, method or text. Report the share of each.
+  PROVENANCE: Origin: 14a | Chain: [14a] | Original item: ASSUMPTION-2206 | Item type: ASSUMPTION (stated) | Current status: UNTESTED
+
+[QUEUED] [SEARCHED-15a: 2027-01-01] [SEARCHED-15b: 2027-01-01] [DISPOSITIONED-15c: 2027-01-01] [ASSUMPTION] ASSUMPTION-2207
+  Statement: [stated, Claude] A tradition is shown to be rational by its fruitfulness, and that is shown by pointing to a record: "That's not a claim you assert, it's a record you show." The later write-up adds a limit: fruitfulness by the project's own count "is not yet vindication against a rival".
+  Claim to test: Search for work on whether a research programme's fruitfulness can be judged from its own record, and on what comparison with a rival MacIntyre and Lakatos require.
+  Result (2027-01-01): 15a PARTIALLY-SUPPORTED (Moderate); 15b PARTIALLY-CHALLENGED (Moderate); DISPOSITION-1190 -> MONITOR-741 (Medium)
+  PROVENANCE: Origin: 14a | Chain: [14a -> 15a, 15b -> 15c] | Original item: ASSUMPTION-2207 | Item type: ASSUMPTION (stated) | Current status: MONITORING
+
+[QUEUED] [SEARCHED-15a: 2027-01-01] [SEARCHED-15b: 2027-01-01] [DISPOSITIONED-15c: 2027-01-01] [ASSUMPTION] ASSUMPTION-2208
+  Statement: [stated, Claude, corrected the same day] Aloud: "Isabelle shows it's consistent." In the write-up: "I oversold Isabelle. It can show that a formalization is consistent, not that the tradition is." The doc adds that it does not show the formalization is faithful to the thinker either.
+  Claim to test: Search for literature on the gap between a verified formal model and the informal theory it stands for (formalization adequacy, validation versus verification).
+  Result (2027-01-01): 15a SUPPORTED (Strong); 15b PARTIALLY-CHALLENGED (Weak); DISPOSITION-1191 -> PREMISE-241 (Moderate)
+  PROVENANCE: Origin: 14a | Chain: [14a -> 15a, 15b -> 15c] | Original item: ASSUMPTION-2208 | Item type: ASSUMPTION (stated) | Current status: INCORPORATED
+
+[QUEUED] [SEARCHED-15a: 2027-01-01] [SEARCHED-15b: 2027-01-01] [DISPOSITIONED-15c: 2027-01-01] [ASSUMPTION] ASSUMPTION-2209
+  Statement: [stated, Claude] An AI's reports about itself should not be used as evidence in either direction, and a case made by a participant with an AI's help should say so.
+  Claim to test: Search for evidence on the reliability of language-model self-reports, including work arguing that they carry some usable information.
+  Result (2027-01-01): 15a PARTIALLY-SUPPORTED (Moderate); 15b PARTIALLY-CHALLENGED (Moderate); DISPOSITION-1192 -> MONITOR-742 (Low)
+  PROVENANCE: Origin: 14a | Chain: [14a -> 15a, 15b -> 15c] | Original item: ASSUMPTION-2209 | Item type: ASSUMPTION (stated) | Current status: MONITORING
+
+[QUEUED] [SEARCHED-15a: 2027-01-01] [SEARCHED-15b: 2027-01-01] [DISPOSITIONED-15c: 2027-01-01] [ASSUMPTION] ASSUMPTION-2210
+  Statement: [stated, draft in Tom's voice, unsent] A finding from one model family may not generalize: "A result from one model family could be a quirk of that family." Repeating the dialogue study on a second family is treated as the most important check.
+  Claim to test: Search for how often findings about language-model behaviour replicate across model families.
+  Result (2027-01-01): 15a SUPPORTED (Moderate); 15b PARTIALLY-CHALLENGED (Weak-to-Moderate); DISPOSITION-1193 -> MONITOR-743 (Medium)
+  PROVENANCE: Origin: 14a | Chain: [14a -> 15a, 15b -> 15c] | Original item: ASSUMPTION-2210 | Item type: ASSUMPTION (stated) | Current status: MONITORING
+
+[QUEUED] [SEARCHED-15a: 2027-01-01] [SEARCHED-15b: 2027-01-01] [DISPOSITIONED-15c: 2027-01-01] [ASSUMPTION] ASSUMPTION-2211
+  Statement: [stated, draft in Tom's voice, unsent] Planted distortions guard against a judge that only wants to please: "A model inclined to please would accept distorted restatements."
+  Claim to test: Search for work on sycophancy tests that use planted errors, and on whether passing them predicts resistance to pleasing in ordinary exchanges.
+  Result (2027-01-01): 15a PARTIALLY-SUPPORTED (Moderate); 15b CHALLENGED (Moderate); DISPOSITION-1194 -> MONITOR-744 (Medium)
+  PROVENANCE: Origin: 14a | Chain: [14a -> 15a, 15b -> 15c] | Original item: ASSUMPTION-2211 | Item type: ASSUMPTION (stated) | Current status: MONITORING
+
+[QUEUED] [IN-HOUSE] [PRESUMPTION] PRESUMPTION-1299
+  Statement: [inferred] The vault is presumed to show, for each triplet, whose work it drew on, who brought it in, who assessed it and who approved it. Can that be read off the record as it stands?
+  Claim to test: Take 50 triplets, half with a PROP number, and try to recover source author, who proposed, who assessed and who approved. Report how many are complete.
+  PROVENANCE: Origin: 14b | Chain: [14b] | Original item: PRESUMPTION-1299 | Item type: PRESUMPTION (unstated — surfaced by inference) | Current status: UNTESTED
+
+[QUEUED] [SEARCHED-15a: 2027-01-01] [SEARCHED-15b: 2027-01-01] [DISPOSITIONED-15c: 2027-01-01] [PRESUMPTION] PRESUMPTION-1300
+  Statement: [inferred] Growth in triplets and signals is presumed to show fruitfulness. Could it instead show how often the agents run?
+  Claim to test: Search for evidence on output counts as measures of scientific progress, and on measures based on later use.
+  Result (2027-01-01): 15a PARTIALLY-SUPPORTED (Weak); 15b CHALLENGED (Strong); DISPOSITION-1195 -> REVISE-570 (High)
+  PROVENANCE: Origin: 14b | Chain: [14b -> 15a, 15b -> 15c] | Original item: PRESUMPTION-1300 | Item type: PRESUMPTION (unstated — surfaced by inference) | Current status: REVISION-FLAGGED
+
+[QUEUED] [SEARCHED-15a: 2027-01-01] [SEARCHED-15b: 2027-01-01] [DISPOSITIONED-15c: 2027-01-01] [PRESUMPTION] PRESUMPTION-1301
+  Statement: [inferred] The analysis is presumed able to be done from inside the partnership it describes. Who codes the sample, if Claude wrote many of the entries and is one of the parties?
+  Claim to test: Search for standards on coder independence in content analysis, and on language models coding text produced by the same model family.
+  Result (2027-01-01): 15a PARTIALLY-SUPPORTED (Weak-to-Moderate); 15b CHALLENGED (Strong); DISPOSITION-1196 -> REVISE-571 (High)
+  PROVENANCE: Origin: 14b | Chain: [14b -> 15a, 15b -> 15c] | Original item: PRESUMPTION-1301 | Item type: PRESUMPTION (unstated — surfaced by inference) | Current status: REVISION-FLAGGED
+
+[QUEUED] [SEARCHED-15a: 2027-01-01] [SEARCHED-15b: 2027-01-01] [DISPOSITIONED-15c: 2027-01-01] [PRESUMPTION] PRESUMPTION-1302
+  Statement: [inferred] Two vendors' model families are presumed to be independent enough for a second run to count as a real replication. How much training data and behaviour do they share?
+  Claim to test: Search for work on correlated errors and convergent behaviour across language models from different developers.
+  Result (2027-01-01): 15a PARTIALLY-SUPPORTED (Weak-to-Moderate); 15b CHALLENGED (Strong); DISPOSITION-1197 -> REVISE-572 (Medium)
+  PROVENANCE: Origin: 14b | Chain: [14b -> 15a, 15b -> 15c] | Original item: PRESUMPTION-1302 | Item type: PRESUMPTION (unstated — surfaced by inference) | Current status: REVISION-FLAGGED
+
+[QUEUED] [SEARCHED-15a: 2027-01-01] [SEARCHED-15b: 2027-01-01] [DISPOSITIONED-15c: 2027-01-01] [PRESUMPTION] PRESUMPTION-1303
+  Statement: [inferred] Planted distortions are presumed to resemble the misunderstandings that arise in real exchanges. Would a judge that rejects the planted ones also catch the natural ones?
+  Claim to test: Search for evidence on whether planted errors predict detection of natural errors (fault seeding, attention checks, synthetic negatives).
+  Result (2027-01-01): 15a PARTIALLY-SUPPORTED (Moderate); 15b PARTIALLY-CHALLENGED (Moderate); DISPOSITION-1198 -> MONITOR-745 (Medium)
+  PROVENANCE: Origin: 14b | Chain: [14b -> 15a, 15b -> 15c] | Original item: PRESUMPTION-1303 | Item type: PRESUMPTION (unstated — surfaced by inference) | Current status: MONITORING
+
+[QUEUED] [IN-HOUSE] [PRESUMPTION] PRESUMPTION-1304
+  Statement: [inferred] An attribution spoken in a live chat is presumed safe to save at once. How many "Tom said" lines in memory and in these registers are really Claude's?
+  Claim to test: Take 30 register entries tagged as Tom's and check each against its transcript. Report how many are Tom's words, a paraphrase, or Claude's.
+  PROVENANCE: Origin: 14b | Chain: [14b] | Original item: PRESUMPTION-1304 | Item type: PRESUMPTION (unstated — surfaced by inference) | Current status: UNTESTED
+
+*2026-12-31 (14a/14b cloud pass, run late on 2027-01-01): 12 items queued: 9 literature-lane, 3 [IN-HOUSE] (ASSUMPTION-2206, PRESUMPTION-1299, PRESUMPTION-1304).*
+
+*2027-01-01 (cloud-lit-2027-01-01): 9 literature-lane items from the 12-31 14a/14b pass processed. ASSUMPTION-2207 to -2211 and PRESUMPTION-1300 to -1303 searched 15a/15b (preliminary: 18 web searches, 11 pages fetched). DISPOSITION-1190 -> MONITOR-741 (Medium); DISPOSITION-1191 -> PREMISE-241 (Moderate); DISPOSITION-1192 -> MONITOR-742 (Low); DISPOSITION-1193 -> MONITOR-743 (Medium); DISPOSITION-1194 -> MONITOR-744 (Medium); DISPOSITION-1195 -> REVISE-570 (High); DISPOSITION-1196 -> REVISE-571 (High); DISPOSITION-1197 -> REVISE-572 (Medium); DISPOSITION-1198 -> MONITOR-745 (Medium). One PREMISE minted (241). SYSTEMIC-RISK 2027-01-01 (evidence made by the thing it is about). NOT done (fail loud): the 3 [IN-HOUSE] items of 12-31 and earlier in-house items, which are not literature work; the re-queued backlog (163 bare literature-lane items by queue_scan.py, rerun today) and 15d blocks, left alone while OPEN-296 (raised 2026-11-08) is unanswered. So "all queued items searched" is met for new intake only. ASSUMPTION-2109 is the known parser artifact (DISPOSITION-1141). This run started about 21 hours late and first found an empty queue; the items arrived while it waited. Backups *.md.bak.20270101-pre-15pipeline. Lock logged in review/lit_pipeline.lock; it is a manual append and does not exclude a second copy. Budget: over the 4k/30k guideline. Prompt WIKI path ".../Wiki" resolved to mounted ".../wiki".*
+
+[QUEUED] [IN-HOUSE] [ASSUMPTION] ASSUMPTION-2212
+  Statement: [stated, Claude] The vault cannot yet show shared authorship from its own provenance file: it "has approval dates for only 70 of its 1,455 rows, and no column for who brought a work in or who approved it", so showing it would mean "digging through other records".
+  Claim to test: Identify the provenance file, recount its approval dates, then run the 50-triplet recovery test queued for PRESUMPTION-1299.
+  PROVENANCE: Origin: 14a | Chain: [14a] | Original item: ASSUMPTION-2212 | Item type: ASSUMPTION (stated) | Current status: UNTESTED
+
+[QUEUED] [SEARCHED-15a: 2027-01-02] [SEARCHED-15b: 2027-01-02] [DISPOSITIONED-15c: 2027-01-02] [ASSUMPTION] ASSUMPTION-2213
+  Statement: [stated, Claude, from its offer] Where a text must not be AI-generated, the person can answer questions aloud and Claude can return "your words as a transcript" without drafting.
+  Claim to test: Search for journal and conference policies on AI transcription and interviewing versus AI drafting, and where they draw the line.
+  Result (2027-01-02): 15a PARTIALLY-SUPPORTED (Moderate); 15b PARTIALLY-CHALLENGED (Moderate); DISPOSITION-1199 -> MONITOR-746 (Medium)
+  PROVENANCE: Origin: 14a | Chain: [14a -> 15a, 15b -> 15c] | Original item: ASSUMPTION-2213 | Item type: ASSUMPTION (stated) | Current status: MONITORING
+
+[QUEUED] [SEARCHED-15a: 2027-01-02] [SEARCHED-15b: 2027-01-02] [DISPOSITIONED-15c: 2027-01-02] [PRESUMPTION] PRESUMPTION-1305
+  Statement: [inferred] Words spoken in answer to Claude's questions are presumed to be wholly the speaker's own. Do the choice, order and framing of the questions also shape the text, and should that be disclosed?
+  Claim to test: Search for evidence that an interviewer's or a language model's questions shape the content of answers (question framing, co-writing influence).
+  Result (2027-01-02): 15a PARTIALLY-SUPPORTED (Weak-to-Moderate); 15b CHALLENGED (Strong); DISPOSITION-1200 -> REVISE-573 (Medium)
+  PROVENANCE: Origin: 14b | Chain: [14b -> 15a, 15b -> 15c] | Original item: PRESUMPTION-1305 | Item type: PRESUMPTION (unstated — surfaced by inference) | Current status: REVISION-FLAGGED
+
+*2027-01-01 (14a/14b cloud nightly pass): 3 items queued: 2 literature-lane, 1 [IN-HOUSE] (ASSUMPTION-2212).*
+
+*2027-01-02 (cloud-lit-2027-01-02): 2 literature-lane items from the 2027-01-01 14a/14b pass processed. ASSUMPTION-2213 and PRESUMPTION-1305 searched 15a/15b (preliminary: 10 web searches, 7 pages fetched). DISPOSITION-1199 -> MONITOR-746 (Medium); DISPOSITION-1200 -> REVISE-573 (Medium). No PREMISE minted; validated_premises.md unchanged. No SYSTEMIC-RISK raised: the two items are one offer seen from two sides. NOT done (fail loud): ASSUMPTION-2212 and earlier [IN-HOUSE] items, which are not literature work; the re-queued backlog (163 bare literature-lane items by queue_scan.py on 01-01, not recounted) and 15d blocks, left alone while OPEN-296 (raised 2026-11-08) is unanswered. So "all queued items searched" is met for new intake only. Backups *.md.bak.20270102-pre-15pipeline. Lock logged in review/lit_pipeline.lock; it is a manual append and does not exclude a second copy. Budget: over the 4k/30k guideline. Prompt WIKI path ".../Wiki" resolved to mounted ".../wiki".*

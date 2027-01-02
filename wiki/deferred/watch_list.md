@@ -23,8 +23,8 @@ WATCH-003:
   Check method: Check `review/archive/` for a later decisions file naming PROP-2026-07-19-001 or the beatitudes-week-two slug; check whether the file reappears in any proposals/ subfolder.
   Check cadence: Weekly
 
-  Last checked: 2026-12-30
-  Check count: 49
+  Last checked: 2027-01-01
+  Check count: 50
   Result history:
     - 2026-07-21: No disposition found in any decision archive file. File absent from pending/, approved/, denied/, needs_review/, inbox/, and the vault. Condition NOT met.
     - 2026-07-28: `review/archive/` unchanged at 16 files, latest still `2026-07-23_decisions.md` — no decision file has been written since intake, so no later disposition can exist. Content grep across `review/archive/` for `2026-07-19-001` and `beatitudes-week-two`: zero matches. Filename/content search across `pending/` (16 files), `approved/` (254), `denied/` (1), `needs_review/` (1): absent. Condition NOT met. No review pass has run since 2026-07-23, so this item cannot move until Tom next reviews.
@@ -95,6 +95,7 @@ WATCH-003:
     - 2026-12-23 (CHECK RUN OFF-CADENCE: new decision email; count now **47**; next on-cadence check stays 2026-12-25): Gmail `[C2A2-review-decision] 2026-12-22` (thread 1a29f6cc0dc9cfbe, sent 2026-12-22 20:23Z; 10 APPROVE: PROP-2026-12-21-003..-008, -12-22-001..-004; not yet in `review/archive/`, 45 files, newest `2026-12-22_decisions.md`, which archives the 12-21 email already counted) does not name PROP-2026-07-19-001 or the INTEGRITY FLAG. grep for `2026-07-19-001` / `beatitudes-week-two` across `review/archive/`, `pending/`, `denied/`, `needs_review/`: only the known `2026-08-27_decisions.md`. Condition NOT met. Still STALE.
     - 2026-12-25 (ON-CADENCE CHECK; count now **48**; next on-cadence check 2027-01-01): Gmail `subject:C2A2-review-decision after:2026/12/22` returns only thread 1a29f6cc0dc9cfbe (12-22, already counted); no newer decision email. New `review/archive/2026-12-24_decisions.md` records no decisions. grep for `2026-07-19-001` / `beatitudes-week-two` across `review/archive/`, `pending/`, `denied/`, `needs_review/`: only the known `2026-08-27_decisions.md`. The 12-24 evening summary (item 7) still lists the ruling as waiting on Tom. Condition NOT met. Still STALE.
     - 2026-12-30 (CHECK RUN OFF-CADENCE: new decision email; count now **49**; next on-cadence check stays 2027-01-01): Gmail `[C2A2-review-decision] 2026-12-29` (thread 1a2c3af30f888c6b, sent 2026-12-29 21:22Z, after both 12-29 Agent 16 runs; 27 APPROVE, matching the 27 cards in `pending/` one for one; not yet in `review/archive/`, 52 files, newest `2026-12-29_decisions.md`, which records no decisions) does not name PROP-2026-07-19-001 or the INTEGRITY FLAG. grep for `2026-07-19-001` / `beatitudes-week-two` across `review/archive/`, `pending/`, `denied/`, `needs_review/`: only the known `2026-08-27_decisions.md`. Condition NOT met. Still STALE.
+    - 2027-01-01 (ON-CADENCE CHECK, run ~21:05; count now **50**; next on-cadence check 2027-01-08): Gmail search `"C2A2-review-decision" after:2026/12/28` returns only thread 1a2c3af30f888c6b (the 12-29 email, already counted 12-30). `review/archive/` 53 files; the new `2026-12-30_decisions.md` archives that same email (27 APPROVE) and does not name PROP-2026-07-19-001. grep for the ID / `beatitudes-week-two` across `review/archive/`: only the known `2026-08-27_decisions.md`; the original file has not reappeared in any proposals/ subfolder. No ruling in the 12-30 chat summary or the 2027-01-01 cowork summary. Condition NOT met. Still STALE.
 
   On resolution:
     Action: Close the item (archive to resolved/) if Tom confirms deliberate omission; re-queue to pending/ if Tom wants it reviewed.
@@ -117,8 +118,8 @@ WATCH-004:
   Check method: File check — grep `needs_review/2026-10-01_fredrickson_bipr-dementia-caregivers-conflict.md` and `pending/` (by proposal_id PROP-2026-10-01-001) for the false sentence; check `pending/` for a revised copy.
   Check cadence: Weekly
 
-  Last checked: 2026-12-25
-  Check count: 12
+  Last checked: 2027-01-01
+  Check count: 13
   Result history:
     - 2026-10-08: Intake. File in `needs_review/` carries Tom's CHANGE instruction appended (processed 2026-10-07); false sentence still present in Cross-Tradition Signals; no revised copy in `pending/`. Condition NOT met. Classified as a content correction needing a tradition-agent or human edit — not a real-world event. Agent 16 does not edit proposal content.
     - 2026-10-13: On-cadence check. `needs_review/2026-10-01_fredrickson_bipr-dementia-caregivers-conflict.md` unchanged since 2026-10-08 02:38; flagged sentence still present at line 38 (CT Signals "C2A2 core" bullet) as well as in Tom's quoted instruction at line 46. grep of `pending/` for PROP-2026-10-01-001: no match. Condition NOT met. Next on-cadence check 2026-10-20.
@@ -132,6 +133,7 @@ WATCH-004:
     - 2026-12-11: On-cadence check; count now **10**; next check 2026-12-18. File mtime still 2026-10-08 02:38; flagged sentence ("…structurally a conflict conversation between unequal-capacity partners…") still present (2 matches: CT Signals bullet and Tom's quoted instruction). `pending/` (1 file, Stump) has no PROP-2026-10-01-001 copy. Neither the 12-10 email nor `2026-12-10_decisions.md` names the item. Condition NOT met. Stale flag stands.
     - 2026-12-18: On-cadence check; count now **11**; next check 2026-12-25. File mtime still 2026-10-08; flagged sentence ("…structurally a conflict conversation between unequal-capacity partners…") still present (2 matches: CT Signals bullet and Tom's quoted instruction). `pending/` holds 1 file, `2026-12-17_fredrickson_positive-emotions-well-being-collective.md` (PROP-2026-12-17-001, a different item, approved in the 12-17 email); no PROP-2026-10-01-001 copy. Decision emails/files since 12-11 do not name the item. Condition NOT met. Stale flag stands.
     - 2026-12-25: On-cadence check; count now **12**; next check 2027-01-01. File mtime still 2026-10-08; flagged sentence ("…structurally a conflict conversation between unequal-capacity partners…") still present (2 matches: CT Signals bullet and Tom's quoted instruction). grep of `pending/` and `approved/` for PROP-2026-10-01-001: no match (the Fredrickson card in `pending/`, 12-24, is a different item). No decision email since 12-22. Condition NOT met. Stale flag stands.
+    - 2027-01-01: On-cadence check; count now **13**; next check 2027-01-08. File mtime still 2026-10-08; flagged sentence still present (2 matches: CT Signals bullet at line 38 and Tom's quoted instruction at line 46). grep of `pending/` and `approved/` for PROP-2026-10-01-001: no match (the 2027-01-01 Fredrickson card in `pending/` is a different item). The 12-29 decision email does not name it. Condition NOT met. Stale flag stands.
 
   On resolution:
     Action: re-queue proposal to pending/ with note [RESOLVED by Agent 16: date — condition met: CT Signals sentence corrected per Tom's CHANGE]
@@ -145,43 +147,7 @@ WATCH-004:
     Original item: PROP-2026-10-01-001, filed 2026-10-01.
     Chain: Fredrickson agent (2026-10-01) → pending/ → CHANGE in review pass → needs_review/ (2026-10-07) → picked up by Agent 16 on 2026-10-08.
 
-WATCH-005:
-  Channel: review-conditional
-  Date added: 2026-10-17
-  Source: PROP-2026-10-14-002 (McGilchrist — "Wisdom of Uncertainty", Wonderstruck Podcast / HDS CSWR, posted 2026-10-08; YouTube xZcB-tmvJaU)
-
-  Condition: A transcript of the Wonderstruck episode (YouTube captions or published text) is available to the wiki, OR Tom supplies it. Tom's CHANGE (2026-10-15): "Pull the YouTube transcript, ask for Tom's assistance if needed; reprocess this important dialogue."
-  Check method: Fetch channelmcgilchrist.com episode page; web search for transcript; test YouTube caption route (https://www.youtube.com/watch?v=xZcB-tmvJaU) and Wonderstruck/Acast show notes.
-  Check cadence: Weekly
-
-  Last checked: 2026-12-26
-  Check count: 11
-  Result history:
-    - 2026-10-17: Intake. Channel McGilchrist page fetched: title, 47:39 runtime and embedded YouTube player only; no body text, no transcript link. Web search "Wisdom of Uncertainty Wonderstruck Elizabeth Rovere transcript": only generic Wonderstruck show pages, no transcript. Agent 16 did not attempt a caption pull (outside targeted condition check). Condition NOT met. Needs Tom: paste the YouTube URL / transcript into a Cowork session, per his own "ask for Tom's assistance" instruction.
-      [ADDENDUM 2026-10-17, second Agent 16 instance — same day, count NOT incremented]: The YouTube watch page itself (https://www.youtube.com/watch?v=xZcB-tmvJaU) was fetched. Its player data lists an auto-generated (ASR) caption track, so a transcript does exist. The track is labelled `lang=ar`, which suggests YouTube misdetected the spoken language; if so, the auto-captions may be garbled. The timedtext URL is not in this agent's fetch provenance set, so the pull was refused. Sharpened ask for Tom: open the video's "Show transcript" panel and paste the text into a session or a vault file. Pasting the watch URL alone may not be enough, because the caption URL is derived from it and is still refused.
-
-    - 2026-10-24: Weekly check. Web search `McGilchrist "Wisdom of Uncertainty" Wonderstruck transcript` returned no transcript. The only Wonderstruck/McGilchrist hit is the older John Cleese episode (podcastrex show notes, not a transcript). Vault grep for `xZcB-tmvJaU` / "Wisdom of Uncertainty" / "Wonderstruck" outside deferred/ found no transcript file. The caption pull was not retried, because it was refused on 10-17 and nothing has changed. Condition NOT met. The ask to Tom is unchanged: paste the "Show transcript" text into a session or vault file.
-    - 2026-10-31: Weekly check. Web search `McGilchrist "Wisdom of Uncertainty" Wonderstruck Rovere transcript`: no transcript. Hits were generic Wonderstruck show pages (podnews, Acast, Castbox, TuneIn), the older Cleese episode, and unrelated "wisdom of uncertainty" items (Maggie Jackson's book, the Ellis book). The search engine's summary suggested the episode "may not exist". Agent 16 rejects that: the Channel McGilchrist episode page and the YouTube watch page were both fetched on 10-17. Vault grep for `xZcB-tmvJaU` / "Wisdom of Uncertainty" outside deferred/ found only the needs_review card itself. The caption pull was not retried. Condition NOT met. Next check 2026-11-07. The ask to Tom is unchanged.
-    - 2026-11-07: Weekly check. Web search `McGilchrist "Wisdom of Uncertainty" Wonderstruck transcript` returned no transcript. Hits were other McGilchrist interviews with transcripts (TGS 85 PDF, rosetta.to pages, Metacast), the Ellis book and unrelated items; nothing names Wonderstruck or this episode. Vault grep for `xZcB-tmvJaU` / "Wisdom of Uncertainty" outside deferred/ found only the needs_review card itself. The caption pull was not retried (refused 10-17; nothing has changed). Condition NOT met. Next check 2026-11-14. The ask to Tom is unchanged: paste the YouTube "Show transcript" text into a session or vault file. Two more unmoved checks reach the 6-check stale threshold.
-    - 2026-11-14: Weekly check; count now **5**. Web search `McGilchrist "Wisdom of Uncertainty" Wonderstruck transcript`: no transcript. Hits were other McGilchrist transcripts (TGS 85/165/217 PDFs, BatGap, UnHerd 2026-09 "AI versus the human soul", Consilience 2023, rosetta.to pages) and a Channel McGilchrist listing of a different Wonderstruck episode (Kinross House keynote, 2024). Nothing names this episode. Vault grep for `xZcB-tmvJaU` / "Wisdom of Uncertainty" outside deferred/ found only the needs_review card. The caption pull was not retried (refused 10-17; nothing has changed). Condition NOT met. Next check 2026-11-21. **One more unmoved check reaches the 6-check stale threshold.** The ask to Tom is unchanged: paste the YouTube "Show transcript" text into a session or vault file.
-    - 2026-11-21: Weekly check; count now **6** (stale threshold reached — see STALE-WATCH-FLAG raised 2026-11-21). Web search `McGilchrist "Wisdom of Uncertainty" Wonderstruck transcript`: no transcript. Hits were the same set of other McGilchrist transcripts (Consilience 2023 PDF, UnHerd 2026-09, TGS 85/165/217 PDFs, BatGap, resilience.org, rosetta.to, Jim Rutt ep 333, Big Think) and an Audible podcast listing; nothing names Wonderstruck or this episode. Vault grep for `xZcB-tmvJaU` / "Wisdom of Uncertainty" outside deferred/: only the needs_review card itself. Caption pull not attempted (unchanged reason: needs Tom). Condition NOT met. Next check 2026-11-28.
-    - 2026-11-28: Weekly check; count now **7** (STALE flag of 11-21 stands). Web search `McGilchrist "Wisdom of Uncertainty" Wonderstruck transcript`: no transcript. Hits were the same set of other McGilchrist transcripts (Consilience 2023 PDF, UnHerd 2026-09, TGS 85/165/217 PDFs, BatGap, resilience.org, rosetta.to, Jim Rutt ep 333, Big Think, Planet Critical) and an Audible listing; nothing names Wonderstruck or this episode. Vault grep for `xZcB-tmvJaU` / "Wisdom of Uncertainty" outside deferred/: only the needs_review card and the 11-21 cowork_to_chat summary (no transcript). Caption pull not attempted (needs Tom). Condition NOT met. Next check 2026-12-05.
-    - 2026-12-05: Weekly check; count now **8** (STALE flag of 11-21 stands). Web search `McGilchrist "Wisdom of Uncertainty" Wonderstruck transcript`: no transcript. Hits were the same set of other McGilchrist transcripts (Consilience 2023 PDF, UnHerd 2023/2026-09, BatGap, TGS 85/165/217 PDFs, resilience.org, Big Think, Jim Rutt ep 333) and the Channel McGilchrist listing of the different 2024 Kinross House Wonderstruck keynote (transcript on singjupost; not this episode). Nothing names this episode. Vault grep for `xZcB-tmvJaU` / "Wisdom of Uncertainty" outside deferred/: only the needs_review card and the 11-21/11-28 cowork_to_chat summaries (no transcript). Caption pull not attempted (needs Tom). Condition NOT met. Next check 2026-12-12.
-    - 2026-12-12: Weekly check; count now **9** (STALE flag of 11-21 stands). Web search `McGilchrist "Wisdom of Uncertainty" Wonderstruck transcript`: no transcript. Hits were the same set of other McGilchrist transcripts (Consilience 2023 PDF, UnHerd 2023/2026-09, BatGap, TGS 85/165/217 PDFs, resilience.org, Big Think, Jim Rutt ep 333, rosetta.to, an Audible listing) and the Channel McGilchrist listing of the different 2024 Kinross House Wonderstruck keynote. Nothing names this episode. Vault grep for `xZcB-tmvJaU` / "Wisdom of Uncertainty" outside deferred/: only the needs_review card and the 11-21/11-28 cowork summaries (no transcript). Caption pull not attempted (refused 10-17; nothing changed). Condition NOT met. Next check 2026-12-19. Ask to Tom unchanged: paste YouTube "Show transcript" text into a session or vault file.
-    - 2026-12-19: Weekly check; count now **10** (STALE flag of 11-21 stands). Web search `McGilchrist "Wisdom of Uncertainty" Wonderstruck transcript`: no transcript. Hits were the same set of other McGilchrist transcripts (Consilience 2023 PDF, UnHerd 2023/2026-09, BatGap, TGS 85/165/217 PDFs, resilience.org, Big Think, Jim Rutt ep 333, rosetta.to, an Audible TGS listing); nothing names Wonderstruck or this episode. Vault grep for `xZcB-tmvJaU` / "Wisdom of Uncertainty" outside deferred/: only the needs_review card and the 11-21/11-28 cowork summaries (no transcript). Caption pull not attempted (refused 10-17; nothing changed). Condition NOT met. Next check 2026-12-26. Ask to Tom unchanged: paste YouTube "Show transcript" text into a session or vault file.
-    - 2026-12-26: Weekly check; count now **11** (STALE flag of 11-21 stands). Web search `McGilchrist "Wisdom of Uncertainty" Wonderstruck transcript`: no transcript of this episode. Hits were other McGilchrist items (Consilience 2023 PDF, UnHerd 2023/2026-09, BatGap, TGS 165/217 PDFs, resilience.org, Big Think, Jim Rutt ep 333, rosetta.to, an Audible TGS listing). Vault grep for `xZcB-tmvJaU` / "Wisdom of Uncertainty" outside deferred/: only the needs_review card and the 11-21/11-28 cowork summaries (no transcript). Episode page and YouTube captions not re-fetched. Condition NOT met. Next check 2027-01-02. Ask to Tom unchanged: paste YouTube "Show transcript" text into a session or vault file.
-
-  On resolution:
-    Action: re-queue proposal to pending/ with transcript attached; route to 05_mcgilchrist_agent for reprocessing
-    Destination: wiki/inbox/proposals/pending/
-    Context to attach: Tom's CHANGE text; note that PRS-CANDIDATE-01 was Speculative on title only; Faustian-bargain talk (3nWw91wErsc) probably duplicates PROP-2026-09-29-002.
-
-  Status: WATCHING (HUMAN ASSISTANCE REQUESTED)
-
-  PROVENANCE:
-    Origin: review decision (CHANGE, 2026-10-15)
-    Original item: PROP-2026-10-14-002
-    Chain: McGilchrist agent (2026-10-14) -> pending/ -> CHANGE -> needs_review/ -> Agent 16 (2026-10-17)
+*(WATCH-005 RESOLVED 2027-01-02 — moved to RESOLVED INDEX below. Full entry and history: `wiki/deferred/resolved/2027-01-02_WATCH-005.md`.)*
 
 WATCH-006:
   Channel: review-conditional
@@ -192,8 +158,8 @@ WATCH-006:
   Check method: File check — pending/ for PROP-2026-10-13-001 revised copy; macintyre PRS triplet files for the overlap passages (pp.116, 124-126, 202-205, 229, 233, 134, 33). No sewing-agent definition exists in agents/ (only 01-20), so ownership is unclear.
   Check cadence: Weekly
 
-  Last checked: 2026-12-28
-  Check count: 16
+  Last checked: 2027-01-02
+  Check count: 17
   Result history:
     - 2026-10-17: Intake. Classified as agent action / possibly human. No revised copy in pending/. Condition NOT met. Flag: no "sewing agent" in agents/; Tom to confirm which agent/session owns this. Also PROP-2026-10-13-001/-002 ID collision still open.
 
@@ -221,6 +187,7 @@ WATCH-006:
       **Ask to Tom: (1) did you approve the 12-24 MacIntyre write? (2) If so, may WATCH-006 close with no re-queue?** On yes to both: archive to `resolved/` and mark the card superseded.
     - 2026-12-26: On-cadence check; count now **16**. No change since 12-25: MacIntyre `prs_triplets.md`, `wiki.md` and the card are all unchanged since 2026-12-24 09:50 UTC; no revised copy of PROP-2026-10-13-001 in `pending/` (the one ID match in `approved/` is the Hoffman card, the known ID collision). No confirmation from Tom found. The question is now registered as OPEN-318; the 12-25 cowork summary (item 2) adds that the write went in as PR #26, merged under Tom's GitHub account about 12:08 AM on 12-24, and says this does not show who gave the go-ahead (reported there; not checked by Agent 16). Not re-queued, not archived. Next on-cadence check 2027-01-02. Ask to Tom unchanged: (1) did you approve the write? (2) if so, may WATCH-006 close with no re-queue?
     - 2026-12-28: Off-cadence event check (not counted, following the 11-30 convention; count stays 16; next on-cadence check 2027-01-02). Trigger: `architecture/sewing_agent_log.md` updated 2026-12-27 09:36 UTC with `## Run: 2026-12-27`. That run processed 10 `pending/` cards, injected 46 calls and extended 10 bridge notes; it lists this card by name under "Not processed (cap of 10)". So the Sewing Agent has the card on its carry-over list, and a later run may add calls to it; that would not meet this condition. MacIntyre `prs_triplets.md`, `wiki.md` and the card unchanged since 2026-12-24; no revised copy of PROP-2026-10-13-001 in `pending/`. No confirmation from Tom found (OPEN-318 still listed as open in the 12-27 cowork summary). Not re-queued, not archived. Ask to Tom unchanged.
+    - 2027-01-02: On-cadence check; count now **17**; next on-cadence check 2027-01-09. MacIntyre `prs_triplets.md`, `wiki.md` and the card unchanged since 2026-12-24 09:50 UTC; no copy of PROP-2026-10-13-001 in `pending/` (8 cards at check time); the one ID match in `approved/` is the known Hoffman collision. OPEN-318 still reads "Needs: Tom, Status: OPEN". `architecture/sewing_agent_log.md` unchanged since 12-27. Not re-queued, not archived. Ask to Tom unchanged: (1) did you approve the 12-24 write? (2) if so, may WATCH-006 close with no re-queue?
 
   On resolution:
     Action: re-queue proposal to pending/ with note
@@ -243,8 +210,8 @@ WATCH-007:
   Check method: Check `review/archive/` and decision emails for a later disposition or note naming PROP-2026-11-10-001; check card mtime for an appended note.
   Check cadence: Weekly (plus off-cadence on any new decision file)
 
-  Last checked: 2026-12-30
-  Check count: 20
+  Last checked: 2027-01-01
+  Check count: 21
   Result history:
     - 2026-11-12: Intake. CHECK, no note. Targeted fact check toward reading (d): direct fetch of https://github.com/thousandbrainsproject/tbp.monty/pull/1174 refused (URL not in this run's fetch provenance set); web search `tbp.monty pull 1174 "correctly merge new and previous pose vectors"` returned no GitHub hit (only TBP forum threads on pose handling, unrelated). So the PR quotes remain **unverified by Agent 16** — not refuted. No vault file other than the card and pipeline logs mentions the item. Condition NOT met.
     - 2026-11-13 (CHECK RUN OFF-CADENCE: new decision file; count now **2**; next on-cadence check stays 2026-11-19): `review/archive/2026-11-12_decisions.md` holds 4 APPROVE (PROP-2026-11-11-001..-004) and does not name PROP-2026-11-10-001. Card mtime unchanged since this agent's own tag write (11-12 02:38); no note appended. Vault `.md` files newer than the last watch-list write: no mention of the item beyond the 11-12 cowork summary (carry-over). Condition NOT met.
@@ -268,6 +235,7 @@ WATCH-007:
     - 2026-12-23 (CHECK RUN OFF-CADENCE: new decision email; count now **18**; next on-cadence check stays 2026-12-24): Gmail `[C2A2-review-decision] 2026-12-22` (thread 1a29f6cc0dc9cfbe, sent 2026-12-22 20:23Z; 10 APPROVE: PROP-2026-12-21-003..-008, -12-22-001..-004; not yet in `review/archive/`, 45 files, newest `2026-12-22_decisions.md`, which archives the 12-21 email already counted) does not name PROP-2026-11-10-001 and supplies no CHECK note. The two Hawkins cards approved are different items. Card mtime unchanged (11-15). Condition NOT met. Still STALE.
     - 2026-12-24 (ON-CADENCE CHECK; count now **19**; next on-cadence check 2026-12-31): Gmail `subject:C2A2-review-decision after:2026/12/22` returns only thread 1a29f6cc0dc9cfbe (the 12-22 email, already counted 12-23); no newer decision email. `review/archive/` newest is `2026-12-23_decisions.md`, which archives that same email (10 APPROVE) and does not name PROP-2026-11-10-001. Card mtime unchanged (11-15); no note from Tom. The 12-23 daily syncs and changelog carry no ruling on it. Condition NOT met. Still STALE.
     - 2026-12-30 (CHECK RUN OFF-CADENCE: new decision email; count now **20**; next on-cadence check stays 2026-12-31): Gmail `[C2A2-review-decision] 2026-12-29` (thread 1a2c3af30f888c6b, sent 2026-12-29 21:22Z, after both 12-29 Agent 16 runs; 27 APPROVE, matching the 27 cards in `pending/` one for one; not yet in `review/archive/`, 52 files, newest `2026-12-29_decisions.md`, which records no decisions) does not name PROP-2026-11-10-001 and supplies no CHECK note. The two Hawkins cards approved (PROP-2026-12-29-001, -003) are different items. Card mtime unchanged (11-15). Condition NOT met. Still STALE.
+    - 2027-01-01 (ON-CADENCE CHECK, due 12-31, one day late because no 12-31 run is on file; count now **21**; next on-cadence check 2027-01-08): Gmail search `"C2A2-review-decision" after:2026/12/28` returns only thread 1a2c3af30f888c6b (the 12-29 email, already counted 12-30). `review/archive/` 53 files; the new `2026-12-30_decisions.md` archives that same email (27 APPROVE); it does not name PROP-2026-11-10-001 and supplies no CHECK note. Card mtime unchanged (11-15); no note from Tom. No ruling in the 12-30 chat summary or the 2027-01-01 cowork summary. Condition NOT met. Still STALE.
 
   On resolution:
     Action: per Tom's stated check — if a fact/cross-reference check, run it and re-queue to pending/ with the result; if a content edit, mark AWAITING-HUMAN-EDIT; if an external condition (e.g. video URL / transcript found), keep WATCHING with that condition.
@@ -626,7 +594,7 @@ STALE-WATCH-FLAG:
   Assessment: **Unlikely to be met as things stand.** The file has not been touched since 2026-10-08. No agent's selection rule reaches `needs_review/` (same pattern as WATCH-006: the Fredrickson agent files new cards to `pending/` — two on 11-12 — but does not revisit CHANGE items). The edit is one sentence; the condition depends on someone being assigned, not on time.
   Recommendation: **Escalate to Tom** — one of: (a) make the one-sentence edit yourself (the replacement wording is already in your CHANGE note at line 46); (b) instruct the Fredrickson agent (06) to revise CHANGE items in `needs_review/` on its next run; or (c) authorize Agent 16 to apply this specific edit (outside its brief, which bars content changes — needs your explicit instruction). Secondary: extend cadence to biweekly until assigned. Not recommended: Cancel — the CHANGE encodes a method rule (mature-to-mature exchange is what carries evidence) that the card currently contradicts.
 
-**[STALE-WATCH-FLAG raised 2026-11-21]**
+**[STALE-WATCH-FLAG raised 2026-11-21 — CLOSED 2027-01-02: WATCH-005 resolved]**
 
 STALE-WATCH-FLAG:
   Item: WATCH-005 (McGilchrist — "Wisdom of Uncertainty", Wonderstruck / HDS CSWR, PROP-2026-10-14-002)
@@ -647,6 +615,14 @@ STALE-WATCH-FLAG:
   Recommendation: **Escalate to Tom** — one line in the next decision email: either (a) restate the disposition (APPROVE / DENY), or (b) give the CHECK note (authorship, date, PR-quote verification, or other). Secondary: move to event-only checking (decision emails) instead of weekly. Not recommended: Cancel without a ruling.
 
 ## RESOLVED INDEX
+
+### WATCH-005 — RESOLVED 2027-01-02
+  Channel: review-conditional
+  Source: PROP-2026-10-14-002 (McGilchrist — "Wisdom of Uncertainty", Wonderstruck Podcast / HDS CSWR; YouTube xZcB-tmvJaU)
+  Condition met: full machine transcript obtained with the vidIQ transcript tool.
+  Resolution action executed: card re-queued to `inbox/proposals/pending/`; dispatch written for the McGilchrist agent. Card content not yet reprocessed.
+  Status: RESOLVED
+  Archive: wiki/deferred/resolved/2027-01-02_WATCH-005.md (transcript alongside, same name stem)
 
 ### WATCH-002 — RESOLVED 2026-09-08
   Channel: review-conditional
@@ -8468,4 +8444,41 @@ A second Agent 16 instance started at ~02:37, while the first was still writing.
 
   Duplicate firing (OPEN-299 pattern): the full 2026-12-30 run above wrote at 02:34. Re-verified before acting: `needs_review/` 5 files, all [TRACKED-16], none modified since 12-24; `review/archive/` newest still `2026-12-29_decisions.md` (no proposals moved; the new 12-29 decision email is not yet applied, so all 27 cards are still in `pending/`; none carries a WATCH-003..007 tag); `resolved/` unchanged (2 files); `sewing_agent_log.md` unchanged since 12-27. WATCH-004: flagged sentence still present. WATCH-006: `[DONE 2026-12-24]` note present on the card, awaiting Tom. Only vault `.md` outside deferred/ newer than 02:15 is `review/2026-12-30_lit-pipeline_skipped-lock-unavailable.md`, which was listed by name only.
   Items checked: 0 (this morning's checks already done above, not re-counted) · Resolved: 0 · Watching: 5 · Stale: 5 (flags stand) · New: 0.
+  *No files moved or routed; Gmail not re-queried; no notification sent. Paired daily firings still await Tom's ruling (OPEN-299).*
+
+## AGENT 16 RUN SUMMARY — 2027-01-01
+
+  Timing: scheduled 02:30, ran ~21:05 as a catch-up. No Agent 16 run is on file for 12-31, and the 2027-01-01 cowork summary reports no wiki file dated between 12-30 08:50 and ~20:55 today (cause unknown). WATCH-007's 12-31 check was therefore one day late; nothing else was missed.
+  Intake: all 5 `needs_review/` files carry [TRACKED-16]; none modified since 12-24. New items added: 0.
+  Event sweep: no decision email since 12-29 (already counted), so no off-cadence trigger. `pending/` 7 cards (12-30: Kastrup, McGilchrist ×2; 01-01: Arkani-Hamed, Carroll, Fredrickson, Stump), none watched. `sewing_agent_log.md` unchanged since 12-27, so no WATCH-006 trigger; MacIntyre `prs_triplets.md` and `wiki.md` unchanged since 12-24. The 12-30 chat summary and 2027-01-01 cowork summary were read in full: both still list WATCH-003 to -007 as waiting on Tom.
+  Items checked: 3 on cadence (WATCH-003 count 50, WATCH-004 count 13, WATCH-007 count 21). All NOT met.
+  Resolved: 0 · Watching: 5 (WATCH-003..007) · Stale: 5 flags on file (existing flags stand; no new STALE-WATCH-FLAG).
+  Next scheduled checks: WATCH-005/-006 2027-01-02 · WATCH-003/-004/-007 2027-01-08 · WATCH-006 event trigger Sewing run Sun 2027-01-03 · any new decision email triggers WATCH-003/-007.
+  Waiting on Tom (unchanged): WATCH-003 INTEGRITY ruling · WATCH-004 Fredrickson CT-Signals edit · WATCH-005 YouTube "Show transcript" text (xZcB-tmvJaU) · WATCH-006 confirm the 12-24 MacIntyre write and closure without re-queue (OPEN-318) · WATCH-007 what the CHECK is for.
+
+*Nothing routed to pending/, resolved/, or incoming_dispatches.md. No web checks run (none due). No notification sent (no state change). Standing advisories: watch_list.md over 1 MiB (split recommended); paired daily firings (OPEN-299) await Tom; off-cadence counting rule awaits Tom.*
+
+## AGENT 16 RUN SUMMARY — 2027-01-01 (second firing, 21:09)
+
+  Duplicate firing (OPEN-299 pattern; late catch-up of the 02:30 slot): the full 2027-01-01 run above wrote at 21:06. Re-verified before acting: `needs_review/` 5 files, all [TRACKED-16], none modified since 12-24; `review/archive/` newest still `2026-12-30_decisions.md`; `pending/` 8 cards (one new since the run above: Fields, PROP-2027-01-01-005), none watched; `resolved/` unchanged (2 files); `sewing_agent_log.md` unchanged since 12-27; MacIntyre `prs_triplets.md` unchanged since 12-24. WATCH-004: flagged sentence still present. WATCH-006: `[DONE 2026-12-24]` note present on the card, awaiting Tom. Other vault files written since 21:00 were listed by name only.
+  Items checked: 0 (today's checks already done above, not re-counted) · Resolved: 0 · Watching: 5 · Stale: 5 (flags stand) · New: 0. Next: WATCH-005/-006 on 2027-01-02.
+  *No files moved or routed; Gmail not re-queried; no notification sent. Paired daily firings still await Tom's ruling (OPEN-299).*
+
+## AGENT 16 RUN SUMMARY — 2027-01-02
+
+  Intake: all 5 `needs_review/` files carried [TRACKED-16]; none modified since 12-24. New items added: 0. (`2026-04-21_carroll_singer-mindscape-351.md` is a leftover copy from WATCH-001, resolved 2026-05-12 and since approved; not watched.)
+  Event sweep: Gmail shows no decision email since 12-29 (already counted). `pending/` held 8 cards, none watched. `sewing_agent_log.md` unchanged since 12-27. Vault mentions of watched IDs in files written since 01-01 20:00 UTC were searched (output capped, not exhaustive): no Tom ruling found.
+  Items checked: 2 on cadence (WATCH-005 count 12, **MET**; WATCH-006 count 17, NOT met).
+  Resolved: 1 — WATCH-005 (transcript obtained; card re-queued to `pending/`; McGilchrist agent dispatched).
+  Still watching: 4 (WATCH-003, -004, -006, -007) · Stale: 4 flags stand; the WATCH-005 flag is closed; no new STALE-WATCH-FLAG.
+  Next scheduled checks: WATCH-006 event trigger Sewing run Sun 2027-01-03 · WATCH-003/-004/-007 2027-01-08 · WATCH-006 2027-01-09 · any new decision email triggers WATCH-003/-007.
+  Waiting on Tom: **PROP-2026-10-14-002: do not approve until the McGilchrist agent has reprocessed it** · unchanged: WATCH-003 INTEGRITY ruling · WATCH-004 Fredrickson CT-Signals edit · WATCH-006 confirm the 12-24 MacIntyre write and closure without re-queue (OPEN-318) · WATCH-007 what the CHECK is for.
+
+*One web search and one vidIQ transcript call (5 credits). Tom notified of the WATCH-005 resolution. Standing advisories: watch_list.md over 1 MiB (split recommended); paired daily firings (OPEN-299) await Tom; off-cadence counting rule awaits Tom.*
+
+## AGENT 16 RUN SUMMARY — 2027-01-02 (second firing, 02:37)
+
+  Duplicate firing (OPEN-299 pattern): the full 2027-01-02 run above wrote at 02:35. Re-verified before acting: `needs_review/` 4 files, all [TRACKED-16], none modified since 12-24; `review/archive/` newest still `2026-12-30_decisions.md`; `pending/` 9 cards, including the re-queued PROP-2026-10-14-002; `sewing_agent_log.md` unchanged since 12-27. WATCH-004: flagged sentence still present. WATCH-006: `[DONE 2026-12-24]` note present on the card, awaiting Tom.
+  WATCH-005 resolution verified on disk: one copy of the card (in `pending/`, with resolution note), archive and transcript files present (transcript runs 0:00 to 47:30), dispatch present in `master/incoming_dispatches.md`, index entry present. Transcript content and speaker attribution were not checked.
+  Items checked: 0 (this morning's checks already done above, not re-counted) · Resolved: 0 further · Watching: 4 · Stale: 4 (flags stand) · New: 0.
   *No files moved or routed; Gmail not re-queried; no notification sent. Paired daily firings still await Tom's ruling (OPEN-299).*

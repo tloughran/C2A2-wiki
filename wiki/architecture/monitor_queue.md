@@ -26471,3 +26471,87 @@ MONITOR-740:
   Related: PRESUMPTION-1295; ASSUMPTION-2193; REVISE-562; DECISION-098; OPEN-327
   PROVENANCE: Origin: 14a | Chain: [14a -> 15a, 15b -> 15c] | Original item: ASSUMPTION-2205 | Item type: ASSUMPTION (stated) | Transform at this step: Net evaluation and disposition | Current status: MONITORING
   Results: wiki/architecture/lit_search_results/for/ASSUMPTION-2205_for.md ; wiki/architecture/lit_search_results/against/ASSUMPTION-2205_against.md
+
+
+MONITOR-741:
+  Date: 2027-01-01
+  Source item: ASSUMPTION-2207 (DISPOSITION-1190)
+  Item type: ASSUMPTION (stated)
+  Priority: Medium
+  Disposition basis: 15a PARTIALLY-SUPPORTED (Moderate, preliminary); 15b PARTIALLY-CHALLENGED (Moderate, preliminary). Pointing to a record is part of both accounts, but neither accepts a record alone. The write-up's added limit about a rival is the better version.
+  What would change the disposition: (-> INCORPORATE, in the limited form) the reading is checked against MacIntyre's text and one worked comparison with a rival is written; (-> REVISE) the unlimited form reappears in a draft
+  Owed check: Check the account against MacIntyre's own text (Whose Justice? Which Rationality?, and the 1977 Monist paper).
+  Monitoring cadence: Weekly (default); first check due 2027-01-08
+  Related: PRESUMPTION-1300; REVISE-570
+  PROVENANCE: Origin: 14a | Chain: [14a -> 15a, 15b -> 15c] | Original item: ASSUMPTION-2207 | Item type: ASSUMPTION (stated) | Transform at this step: Net evaluation and disposition | Current status: MONITORING
+  Results: wiki/architecture/lit_search_results/for/ASSUMPTION-2207_for.md ; wiki/architecture/lit_search_results/against/ASSUMPTION-2207_against.md
+
+
+MONITOR-742:
+  Date: 2027-01-01
+  Source item: ASSUMPTION-2209 (DISPOSITION-1192)
+  Item type: ASSUMPTION (stated)
+  Priority: Low
+  Disposition basis: 15a PARTIALLY-SUPPORTED (Moderate, preliminary); 15b PARTIALLY-CHALLENGED (Moderate, preliminary). A sound default for unchecked reports. As a flat rule it is stricter than the evidence, which shows weak but real information where reports can be checked.
+  What would change the disposition: (-> INCORPORATE) the wording becomes "not used as evidence unless checked against an independent measure"; (-> REVISE) a write-up cites a self-report as evidence, or denies that any could count
+  Owed check: None in-house. The half of the statement about disclosing AI help was not searched separately.
+  Monitoring cadence: Weekly (default); first check due 2027-01-08
+  Related: PRESUMPTION-1301; PRESUMPTION-1304
+  PROVENANCE: Origin: 14a | Chain: [14a -> 15a, 15b -> 15c] | Original item: ASSUMPTION-2209 | Item type: ASSUMPTION (stated) | Transform at this step: Net evaluation and disposition | Current status: MONITORING
+  Results: wiki/architecture/lit_search_results/for/ASSUMPTION-2209_for.md ; wiki/architecture/lit_search_results/against/ASSUMPTION-2209_against.md
+
+
+MONITOR-743:
+  Date: 2027-01-01
+  Source item: ASSUMPTION-2210 (DISPOSITION-1193)
+  Item type: ASSUMPTION (stated)
+  Priority: Medium
+  Disposition basis: 15a SUPPORTED (Moderate, preliminary); 15b PARTIALLY-CHALLENGED (Weak-to-Moderate, preliminary). The caution is right. The ranking of a second family as the most important check is not supported, and its value is limited by PRESUMPTION-1302.
+  What would change the disposition: (-> INCORPORATE, first half only) the claim is narrowed to "may not generalize"; (-> REVISE) the study is planned with a second family as its only added check
+  Owed check: Tom's decision on OPEN-329. If the study restarts, rank the checks by what each could overturn.
+  Monitoring cadence: Weekly (default); first check due 2027-01-08
+  Related: PRESUMPTION-1302; REVISE-572; OPEN-329
+  PROVENANCE: Origin: 14a | Chain: [14a -> 15a, 15b -> 15c] | Original item: ASSUMPTION-2210 | Item type: ASSUMPTION (stated) | Transform at this step: Net evaluation and disposition | Current status: MONITORING
+  Results: wiki/architecture/lit_search_results/for/ASSUMPTION-2210_for.md ; wiki/architecture/lit_search_results/against/ASSUMPTION-2210_against.md
+
+
+MONITOR-744:
+  Date: 2027-01-01
+  Source item: ASSUMPTION-2211 (DISPOSITION-1194)
+  Item type: ASSUMPTION (stated)
+  Priority: Medium
+  Disposition basis: 15a PARTIALLY-SUPPORTED (Moderate, preliminary); 15b CHALLENGED (Moderate, preliminary). The test rules out a judge that accepts everything. It does not show resistance to pleasing in a live exchange.
+  What would change the disposition: (-> INCORPORATE, narrowed to "the judge does not accept everything") acceptance of faithful restatements is reported beside the 0 of 22; (-> REVISE) the draft goes out claiming that the test rules out sycophancy
+  Owed check: In-house: recheck the 22 distortions in the pilot files and grade how obvious each is.
+  Monitoring cadence: Weekly (default); first check due 2027-01-08
+  Related: PRESUMPTION-1303; MONITOR-745; OPEN-329
+  PROVENANCE: Origin: 14a | Chain: [14a -> 15a, 15b -> 15c] | Original item: ASSUMPTION-2211 | Item type: ASSUMPTION (stated) | Transform at this step: Net evaluation and disposition | Current status: MONITORING
+  Results: wiki/architecture/lit_search_results/for/ASSUMPTION-2211_for.md ; wiki/architecture/lit_search_results/against/ASSUMPTION-2211_against.md
+
+
+MONITOR-745:
+  Date: 2027-01-01
+  Source item: PRESUMPTION-1303 (DISPOSITION-1198)
+  Item type: PRESUMPTION (unstated - surfaced by inference)
+  Priority: Medium
+  Disposition basis: 15a PARTIALLY-SUPPORTED (Moderate, preliminary); 15b PARTIALLY-CHALLENGED (Moderate, preliminary). The evidence is split. Planted errors stand in well for factual mistakes and poorly for errors of meaning and omission. One of the sources found against the item in fact supports it (HalluPeer).
+  What would change the disposition: (-> INCORPORATE) the judge catches natural misreadings at a rate near that for planted ones; (-> REVISE) it misses them, or the study goes ahead with planted items only
+  Owed check: In-house: mix the four natural failures blind with faithful restatements and test the judge on them.
+  Monitoring cadence: Weekly (default); first check due 2027-01-08
+  Related: ASSUMPTION-2211; MONITOR-744; OPEN-329
+  PROVENANCE: Origin: 14b | Chain: [14b -> 15a, 15b -> 15c] | Original item: PRESUMPTION-1303 | Item type: PRESUMPTION (unstated - surfaced by inference) | Transform at this step: Net evaluation and disposition | Current status: MONITORING
+  Results: wiki/architecture/lit_search_results/for/PRESUMPTION-1303_for.md ; wiki/architecture/lit_search_results/against/PRESUMPTION-1303_against.md
+
+
+MONITOR-746:
+  Date: 2027-01-02
+  Source item: ASSUMPTION-2213 (DISPOSITION-1199)
+  Item type: ASSUMPTION (stated)
+  Priority: Medium
+  Disposition basis: 15a PARTIALLY-SUPPORTED (Moderate, preliminary); 15b PARTIALLY-CHALLENGED (Moderate, preliminary). The distinction between transcribing and drafting is real and one publisher states it outright. Another publisher forbids the same act, so whether the method is allowed depends on the venue.
+  What would change the disposition: (-> INCORPORATE, narrowed to "where the venue allows transcription and the transcript is left as spoken") the venue's rule or its editors confirm it; (-> REVISE) the rule bars AI transcription, or the transcript is reworked into prose without disclosure
+  Owed check: Tom: read the venue's AI rule for the words transcription, ideas and disclosure, or ask the editors, before using the method.
+  Monitoring cadence: Weekly (default); first check due 2027-01-09
+  Related: PRESUMPTION-1305; REVISE-573
+  PROVENANCE: Origin: 14a | Chain: [14a -> 15a, 15b -> 15c] | Original item: ASSUMPTION-2213 | Item type: ASSUMPTION (stated) | Transform at this step: Net evaluation and disposition | Current status: MONITORING
+  Results: wiki/architecture/lit_search_results/for/ASSUMPTION-2213_for.md ; wiki/architecture/lit_search_results/against/ASSUMPTION-2213_against.md

@@ -41551,3 +41551,144 @@ ASSUMPTION-2205:
     Current status: UNTESTED
 
 *2026-12-29 14a (cloud pass): ASSUMPTION-2202 to -2205 (4). Field results added as notes to -2190 and -2191. Max ASSUMPTION-2205.*
+
+
+ASSUMPTION-2206:
+  Date identified: 2026-12-31
+  Statement: [stated, Claude] A triplet's Resource slot can record who depended on whom: "When the resource slot holds the other party, that's where the dependency gets recorded. Not as a feeling, as a fact in the ledger."
+  Context: Discussion of what the vault can show about work shared by people and AI. Field check by this pass, by script: of 1,455 triplets, the Resource line names Claude in 4, of which one is the painter Claude Lorrain. The slot nearly always holds an idea, method or text
+  Type: epistemic
+  Related decisions: PRESUMPTION-1299; OPEN-328
+  Testability: testable empirically
+  Status: UNTESTED
+  Provenance:
+    Origin: 14a
+    Chain: [14a]
+    Original item: ASSUMPTION-2206
+    Item type: ASSUMPTION (stated)
+    Transform at each step:
+      14a: Extracted from claude.ai session "AI-human relationships and natural law" (chat/9f2f2507), messages of 2026-12-31, read 2027-01-01 ~21:20 EST in Claude in Chrome (PRIMARY transcript; collapsed tool steps not read)
+    Current status: UNTESTED
+
+ASSUMPTION-2207:
+  Date identified: 2026-12-31
+  Statement: [stated, Claude] A tradition is shown to be rational by its fruitfulness, and that is shown by pointing to a record: "That's not a claim you assert, it's a record you show." The later write-up adds a limit: fruitfulness by the project's own count "is not yet vindication against a rival".
+  Context: Claude's account of MacIntyre, given from general knowledge; the write-up says the texts were not opened. Related to the earlier entry on MacIntyre and Kuhn
+  Type: epistemic
+  Related decisions: PRESUMPTION-1300
+  Testability: testable via literature
+  Status: UNTESTED
+  Provenance:
+    Origin: 14a
+    Chain: [14a]
+    Original item: ASSUMPTION-2207
+    Item type: ASSUMPTION (stated)
+    Transform at each step:
+      14a: Extracted from claude.ai session "AI-human relationships and natural law" (chat/9f2f2507), messages of 2026-12-31, read 2027-01-01 ~21:20 EST in Claude in Chrome (PRIMARY transcript; collapsed tool steps not read)
+    Current status: UNTESTED
+
+ASSUMPTION-2208:
+  Date identified: 2026-12-31
+  Statement: [stated, Claude, corrected the same day] Aloud: "Isabelle shows it's consistent." In the write-up: "I oversold Isabelle. It can show that a formalization is consistent, not that the tradition is." The doc adds that it does not show the formalization is faithful to the thinker either.
+  Context: RATIONALE DRIFT within one session, caught by Claude while writing up. The corrected form is the one to use
+  Type: epistemic
+  Related decisions: DECISION-095; DECISION-096; DECISION-097
+  Testability: testable via literature
+  Status: UNTESTED
+  Provenance:
+    Origin: 14a
+    Chain: [14a]
+    Original item: ASSUMPTION-2208
+    Item type: ASSUMPTION (stated)
+    Transform at each step:
+      14a: Extracted from claude.ai session "AI-human relationships and natural law" (chat/9f2f2507), messages of 2026-12-31, read 2027-01-01 ~21:20 EST in Claude in Chrome (PRIMARY transcript; collapsed tool steps not read)
+    Current status: UNTESTED
+
+ASSUMPTION-2209:
+  Date identified: 2026-12-31
+  Statement: [stated, Claude] An AI's reports about itself should not be used as evidence in either direction, and a case made by a participant with an AI's help should say so.
+  Context: Paraphrased from the private doc, which carries the rule over from earlier papers. In the chat Claude also called itself "a poor witness" on one point about itself
+  Type: methodological
+  Related decisions: PRESUMPTION-1301
+  Testability: testable via literature
+  Status: UNTESTED
+  Provenance:
+    Origin: 14a
+    Chain: [14a]
+    Original item: ASSUMPTION-2209
+    Item type: ASSUMPTION (stated)
+    Transform at each step:
+      14a: Extracted from the private working doc written in claude.ai session "AI-human relationships and natural law" (chat/9f2f2507), messages of 2026-12-31, read 2027-01-01 ~21:20 EST (session read as PRIMARY transcript; doc read in full)
+    Current status: UNTESTED
+
+ASSUMPTION-2210:
+  Date identified: 2026-12-31
+  Statement: [stated, draft in Tom's voice, unsent] A finding from one model family may not generalize: "A result from one model family could be a quirk of that family." Repeating the dialogue study on a second family is treated as the most important check.
+  Context: The public study page already lists a second model family as a next step. Whether to restart the larger study is undecided (OPEN-329)
+  Type: methodological
+  Related decisions: PRESUMPTION-1302; OPEN-329
+  Testability: testable via literature
+  Status: UNTESTED
+  Provenance:
+    Origin: 14a
+    Chain: [14a]
+    Original item: ASSUMPTION-2210
+    Item type: ASSUMPTION (stated)
+    Transform at each step:
+      14a: Extracted from an unsent draft doc dated 2026-12-31 ("C2A2 funding asks"), read 2027-01-01 ~21:25 EST (DOCUMENT ONLY: the session that wrote it was not found, so what Tom said there is not known)
+    Current status: UNTESTED
+
+ASSUMPTION-2211:
+  Date identified: 2026-12-31
+  Statement: [stated, draft in Tom's voice, unsent] Planted distortions guard against a judge that only wants to please: "A model inclined to please would accept distorted restatements."
+  Context: In the July pilot none of 22 distortions was accepted, by the draft's account; not rechecked here
+  Type: methodological
+  Related decisions: PRESUMPTION-1303; OPEN-329
+  Testability: testable via literature
+  Status: UNTESTED
+  Provenance:
+    Origin: 14a
+    Chain: [14a]
+    Original item: ASSUMPTION-2211
+    Item type: ASSUMPTION (stated)
+    Transform at each step:
+      14a: Extracted from an unsent draft doc dated 2026-12-31 ("C2A2 funding asks"), read 2027-01-01 ~21:25 EST (DOCUMENT ONLY: the session that wrote it was not found, so what Tom said there is not known)
+    Current status: UNTESTED
+
+*2026-12-31 14a (cloud pass, run late on 2027-01-01): ASSUMPTION-2206 to -2211 (6). Max ASSUMPTION-2211.*
+
+ASSUMPTION-2212:
+  Date identified: 2027-01-01
+  Statement: [stated, Claude] The vault cannot yet show shared authorship from its own provenance file: it "has approval dates for only 70 of its 1,455 rows, and no column for who brought a work in or who approved it", so showing it would mean "digging through other records".
+  Context: Agrees with the gap found earlier tonight (PRESUMPTION-1299). The file was not identified or opened here, so 70 of 1,455 is Claude's figure. Partial check by script: triplets name 612 distinct PROP numbers; 607 appear in files under inbox/proposals/approved/, and all 612 appear there, in PROCESSED_LOG.md or in review/archive/. A mention is not proof of approval, and PROP numbers have collided before
+  Type: empirical
+  Related decisions: PRESUMPTION-1299; OPEN-328
+  Testability: testable empirically
+  Status: UNTESTED
+  Provenance:
+    Origin: 14a
+    Chain: [14a]
+    Original item: ASSUMPTION-2212
+    Item type: ASSUMPTION (stated)
+    Transform at each step:
+      14a: Extracted from claude.ai session "AI-human relationships and natural law" (chat/9f2f2507), exchange of 2027-01-01 ~10:39 PM EST, read 2027-01-01 ~23:33 EST in Claude in Chrome (PRIMARY transcript; collapsed tool steps not read)
+    Current status: UNTESTED
+
+ASSUMPTION-2213:
+  Date identified: 2027-01-01
+  Statement: [stated, Claude, from its offer] Where a text must not be AI-generated, the person can answer questions aloud and Claude can return "your words as a transcript" without drafting.
+  Context: Claude's proposed way of working on a text whose venue discourages AI-generated submissions. Tom had not replied when this was read
+  Type: methodological
+  Related decisions: PRESUMPTION-1305
+  Testability: testable via literature
+  Status: UNTESTED
+  Provenance:
+    Origin: 14a
+    Chain: [14a]
+    Original item: ASSUMPTION-2213
+    Item type: ASSUMPTION (stated)
+    Transform at each step:
+      14a: Extracted from claude.ai session "AI-human relationships and natural law" (chat/9f2f2507), exchange of 2027-01-01 ~10:39 PM EST, read 2027-01-01 ~23:33 EST in Claude in Chrome (PRIMARY transcript; collapsed tool steps not read)
+    Current status: UNTESTED
+
+*2027-01-01 14a (cloud nightly pass): ASSUMPTION-2212 to -2213 (2). Max ASSUMPTION-2213.*
