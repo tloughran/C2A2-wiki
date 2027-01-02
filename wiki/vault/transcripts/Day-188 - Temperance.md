@@ -15,22 +15,22 @@ fetched_at: 2026-06-02
 fetch_path: youtube-transcript-api via bash sandbox
 synthesis: "[[Day-188 - Temperance - Contemporary]]"
 fidelity_checked: true
-last_qc_at: "2026-11-22T12:18:49"
-last_qc_outcome: "pass"
+last_qc_at: "2026-12-30T00:19:26"
+last_qc_outcome: "rewrote"
 tags: [summa, day/188, pars/II, q/140]
 ---
 
 # Day 188 — Temperance
 
-> Typo cleanup (QC sweep 2026-06-12): Perence → Temperance (within the Aquinas quote, ST II-II Q.141 a.1 ad 3); aforce said → aforesaid (within the Aquinas quote, Q.141 a.3); Aquana → Aquinas; unchased → unchaste. Verified against raw ASR refetched 2026-06-12.
+> Typo cleanup (QC sweep 2026-06-12): Perence → Temperance (within the Aquinas quote, ST II-II Q.141 a.1 ad 3); aforce said → aforesaid (within the Aquinas quote, Q.141 a.3); Aquana → Aquinas; unchased → unchaste. Verified against raw ASR refetched 2026-06-12. QC sweep 2026-12-30: podcast name restored (caption "sumanir/sumir"); Augustine in Q.141 a.6, caption "attainment of a lover" → "attachment of a lover"; "fear and hope of" → "fear in the hope of" (Q.141 a.3); "odor and food" → "odor in food" (Q.141 a.5), all three restored from the Dominican-fathers text; "ender goal" → "end or goal" and "Less in both" → "Thus in both" (inferred); two quotation breaks repaired.
 
 *Aquinas closes fortitude with its precepts in the divine law (Q.140), then opens the treatise on temperance (Q.141). Temperance moderates the greatest bodily pleasures — those of touch, in food and procreation — bringing the concupiscible passions under reason. It is a cardinal virtue but not the greatest, since it regards the good of the individual rather than the many.*
 
 ## Transcript
 
-[00:04] Hello, my name is Austin Habash, the founder of Think Catholic, and you're listening to the Summa podcast, where we study St. Thomas Aquinas's Summa
+[00:04] Hello, my name is Austin Habash, the founder of Think Catholic, and you're listening to the Summa in a Year podcast, where we study St. Thomas Aquinas's Summa
 
-Theologiae in a way simple and insightful for anyone to understand. The Summa podcast is brought to you by Think Catholic. Taking two questions of the
+Theologiae in a way simple and insightful for anyone to understand. The Summa in a Year podcast is brought to you by Think Catholic. Taking two questions of the
 
 Summa a day will seek to summarize St. Thomas's responses discovering the brilliance of Aquinas and his Catholic faith is day 188. So let's get started.
 
@@ -42,7 +42,7 @@ province which you can now get at a discounted price from Ave Maria Press's site
 
 precepts of fortitude are suitably given in the divine law are laws prescribing fortitude. Precepts calling man to moderate fear and daring fittingly given
 
-in the divine law. And they are given in both the old and the new law. And this on account of the ender goal of the law, which is for a man to cleave to God in
+in the divine law. And they are given in both the old and the new law. And this on account of the end or goal of the law, which is for a man to cleave to God in
 
 [01:15] his righteousness, which will at times require man to face the danger of death boldly. As it is written in the book of Deuteronomy, "Fear ye them not, because
 
@@ -50,7 +50,7 @@ the Lord your God is in the midst of you and will fight for you against your ene
 
 kingdom of heaven, Jesus commanded, "Do not fear those who kill the body, but cannot kill the soul. Rather fear him who can destroy both body and soul in
 
-hell. Less in both the old and new covenants precepts requiring acts of fortitude are suitably given. Article two whether the precepts of the parts of
+hell." Thus in both the old and new covenants precepts requiring acts of fortitude are suitably given. Article two whether the precepts of the parts of
 
 [01:51] fortitude are suitably given in the divine law. St. Thomas doesn't give us any examples here, but simply states that since the divine law adequately
 
@@ -58,9 +58,9 @@ directs a man to his beatific end, and therefore also commands the capital and a
 
 magnificence, we find Jesus saying, "Heal the sick, raise the dead, cleanse those who have leprosy, drive out demons. Freely you have received, freely
 
-you give." In regard to magnanimity, Christ taught, "If anyone serves me, he must follow me and where I am." There shall my servant be also. If anyone
+you give." In regard to magnanimity, Christ taught, "If anyone serves me, he must follow me and where I am, there shall my servant be also. If anyone
 
-[02:26] serves me, the father will honor him. Looking at patience, our Lord enjoins. Bless those who curse you. Pray for those who abuse you. To him who strikes
+[02:26] serves me, the father will honor him." Looking at patience, our Lord enjoins. Bless those who curse you. Pray for those who abuse you. To him who strikes
 
 you on the cheek, offer the other also. And from him who takes away your cloak, do not withhold your coat as well. Then lastly, when it comes to perseverance,
 
@@ -106,7 +106,7 @@ thorough illuminating treatment not only of temperance here as to how it affects
 
 passions, it is worth beginning. By quoting him, he writes, "Just as the virtue of fortitude, which by its very nature bestows firmness, is chiefly
 
-[06:07] concerned with the passion of fear, which regards flight from bodily evils, and consequently with daring, which attacks the objects of fear and hope of
+[06:07] concerned with the passion of fear, which regards flight from bodily evils, and consequently with daring, which attacks the objects of fear in the hope of
 
 attaining some good. So too, temperance, which denotes a kind of moderation, is chiefly concerned with those passions that tend toward sensible goods, desire,
 
@@ -140,7 +140,7 @@ here that temperance is primarily about the pleasures of touch yet secondarily a
 
 Aquinas's words in regard to either use we consider as secondary whatever makes the use more pleasurable such as beauty and adornment in woman and a pleasing
 
-savor and likewise odor and food. Hence, temperance is chiefly about the pleasure of touch that results essentially from the use of these necessary things.
+savor and likewise odor in food. Hence, temperance is chiefly about the pleasure of touch that results essentially from the use of these necessary things.
 
 [09:04] Secondarily, however, temperance and intemperance are about pleasures of taste, smell, or sight. In as much as the sensible object of these senses conduced
 
@@ -152,7 +152,7 @@ that temperance is more about taste than about the other senses. Article six, wh
 
 testaments, the temperate man finds confirmation of the rule, forbidding him to love the things of this life, or to deem any of them desirable for their own
 
-sake, and commanding him to avail himself of those things with the moderation of a user, not the attainment of a lover, in so far as they are
+sake, and commanding him to avail himself of those things with the moderation of a user, not the attachment of a lover, in so far as they are
 
 requisite for the needs of this life and of his station. I'm going to add another quote. This is from the famous Dominican of Florence, father Girolamo Savonarola
 
@@ -201,5 +201,5 @@ cannot wait to see you tomorrow.
 - Temperance moderates desire and pleasure of *touch* — the pleasures most natural to the animal, tied to preservation of self (food/drink) and species (procreation) (Q.141 a.4). The most resource-bound of the virtues: a precision-weighting / homeostatic-regulation problem.
 - Its corresponding gift is *fear* — fear of offending God withholds man from the most seductive pleasures (a.1). Fear here is regulatory, not pathological.
 - Temperance is cardinal (a.7) because it governs the greatest/most necessary pleasures, hardest to abstain from — but NOT the greatest virtue (a.8): justice and fortitude regard the good of the many (more 'godlike'); temperance regards only the individual's own passions.
-- The rule of temperance is set by the *need of the present life and one's station* (a.6) — Augustine's 'moderation of a user, not the attainment of a lover'; Savonarola's medicine analogy. An explicitly homeostatic/resource criterion.
+- The rule of temperance is set by the *need of the present life and one's station* (a.6) — Augustine's 'moderation of a user, not the attachment of a lover'; Savonarola's medicine analogy. An explicitly homeostatic/resource criterion.
 - Central-theme hook: temperance is the agent computing the good under the scarcity of its own bodily appetites — moderation as keeping the local model aligned to the whole.

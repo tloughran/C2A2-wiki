@@ -1,5 +1,5 @@
 ---
-generated: 2026-12-30
+generated: 2027-01-02
 ---
 
 # Summa Index — Summary

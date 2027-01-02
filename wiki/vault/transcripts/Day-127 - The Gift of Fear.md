@@ -16,8 +16,8 @@ fetch_path: youtube-transcript-api via bash sandbox
 synthesis: "[[Day-127 - The Gift of Fear - Contemporary]]"
 fidelity_checked: true
 tags: [summa, day/127, pars/2, q/18-19]
-last_qc_at: "2026-11-27T12:17:07"
-last_qc_outcome: "pass"
+last_qc_at: "2027-01-01T21:16:18"
+last_qc_outcome: "rewrote"
 ---
 
 # Day 127 — The Gift of Fear
@@ -26,11 +26,13 @@ last_qc_outcome: "pass"
 
 ---
 
+> Typo cleanup (QC 2027-01-01, caption mishearings): Secundae secund -> Secundae; council of tren declaration -> Council of Trent declaration; Survile -> Servile; survival fear -> servile fear; Felio -> Filial; felio -> filial; wayfairers -> wayfarers; Sierra chapter -> Sirach chapter; maluable or amiable -> malleable or amenable; chasteed -> chaste.
+
 [00:04] Hello, my name is Austin Habash, the founder of Think Catholic, and you're listening to the Summa podcast where we study St. Thomas Aquinas Summa Theologiae in a way simple and insightful
 
 for anyone to understand. The Summa podcast is brought to you by Think Catholic. Taking two questions of the Summa a day will seek to summarize St. Thomas's responses discovering the
 
-brilliance of Aquinas and his Catholic faith is day 127. So let's get started. [00:30] We're covering today questions 20 and 21 of the Secunda Secundae secund that is of the subject of hope and of the gift of fear.
+brilliance of Aquinas and his Catholic faith is day 127. So let's get started. [00:30] We're covering today questions 20 and 21 of the Secunda Secundae that is of the subject of hope and of the gift of fear.
 
 The translation that I always use in these podcasts is the one generously provided to me by Ave Maria Press. The five volume set translated by the fathers of the English Dominican
 
@@ -52,7 +54,7 @@ is seen is not hope. For who hopes for what he sees? But if we hope for what we 
 
 entrance to hell in his classic, the divine comedy. There it was written, "Abandon hope all ye who enter here." In [02:32] St. Thomas's words, "Everlastingness of damnation is a necessary condition of
 
-the punishment of the damned." Consequently, there is no hope either in the blessed or in the damned. On the other hand, hope can be in wayfairers, that's us, whether of this life or in
+the punishment of the damned." Consequently, there is no hope either in the blessed or in the damned. On the other hand, hope can be in wayfarers, that's us, whether of this life or in
 
 purgatory, because in either case, they apprehend happiness as a future possible thing. Article four, whether there is certainty in the hope of a wayfarer. Can we here as part of the church militant
 
@@ -64,9 +66,7 @@ have that great gift of perseverance unto the end, unless he has learned this [0
 
 special revelation, a special grace if he did have it because we also see him saying in 1 Corinthians chapter 4, I am not aware of anything against myself, but I am not therefore acquitted. It is
 
-the Lord who judges me. Therefore, do not pronounce judgment before the time before the Lord comes. St. Thomas will give us in this article a synthesis of [04:00] the Pauline confidence and the council
-
-of tren declaration by telling us that since God is all powerful all merciful. We can hope in him certainly without doubt but when we consider ourselves our own weakness our own proclivity to sin
+the Lord who judges me. Therefore, do not pronounce judgment before the time before the Lord comes. St. Thomas will give us in this article a synthesis of [04:00] the Pauline confidence and the Council of Trent declaration by telling us that since God is all powerful all merciful. We can hope in him certainly without doubt but when we consider ourselves our own weakness our own proclivity to sin
 
 we have much to doubt about for if we cut ourselves off from grace we may never return. In St. Thomas's words that some who have hope fail to obtain happiness is due to a fault of the free
 
@@ -108,17 +108,17 @@ greatest evil, which is the case with [08:00] one who has charity, consequently 
 
 And they are different because they are concerned essentially with different things. Both filial and servile fear are fears because they shrink away from a possible evil. This is what they have in
 
-common. But what distinguishes them specifically making them different species or kinds of fear is what exactly [08:30] they are shrinking back from. Survile fear shrinks back from the possibility
+common. But what distinguishes them specifically making them different species or kinds of fear is what exactly [08:30] they are shrinking back from. Servile fear shrinks back from the possibility
 
-of punishment which could come from God. Felio fear shuns or shrinks back from the possibility of losing God through one's fault. In summary from St. Thomas, survival fear looks upon God as the
+of punishment which could come from God. Filial fear shuns or shrinks back from the possibility of losing God through one's fault. In summary from St. Thomas, servile fear looks upon God as the
 
-cause of the infliction of punishment. Whereas felio fear looks upon him not as the active cause of guilt but rather as the term where from it shrinks to be [09:00] separated by guilt. Article six. Whether
+cause of the infliction of punishment. Whereas filial fear looks upon him not as the active cause of guilt but rather as the term where from it shrinks to be [09:00] separated by guilt. Article six. Whether
 
-servile fear remains with charity. Survile fear stems from self-love since it is precisely ourselves that we do not want to suffer the pain of punishment. Now, that is not necessarily a bad
+servile fear remains with charity. Servile fear stems from self-love since it is precisely ourselves that we do not want to suffer the pain of punishment. Now, that is not necessarily a bad
 
 thing. Not all self-love is disordered self-love. As we said in our first episodes of this podcast, every creature naturally tends toward its own perfection, preservation, and
 
-propagation. We tend towards these goods naturally. We love them because of and [09:31] out of our nature. However, there are kinds of survival fears or fears of punishment from God, which can come from
+propagation. We tend towards these goods naturally. We love them because of and [09:31] out of our nature. However, there are kinds of servile fears or fears of punishment from God, which can come from
 
 disordered loves. For a man may despise God and still fear the punishment in hell which awaits him. However, if one through love of God also fears the punishment which comes through
 
@@ -138,7 +138,7 @@ gifts of understanding and knowledge is the beginning of wisdom. Yet in so far a
 
 considered in this way can also be called the beginning of wisdom. In St. Thomas's words, servile fear is like a principle disposing a man to wisdom from [11:30] without in so far as he refrains from
 
-sin through fear of punishment. According to Sierra chapter 1 where it says the fear of the Lord driveth out sin. On the other hand, chasteed or filial fear is the beginning of wisdom
+sin through fear of punishment. According to Sirach chapter 1 where it says the fear of the Lord driveth out sin. On the other hand, chaste or filial fear is the beginning of wisdom
 
 as being the first effect of wisdom. So the fear of fault or the fear of losing God comes as a result of wisdom because it belongs to wisdom. Not only to know God but also to coordinate one's conduct
 
@@ -152,7 +152,7 @@ conclude that initial fear as we understand it here does not differ essentially 
 
 along with the other gifts of the Holy Spirit where it says at the beginning of verse two and of verse three, "And the spirit of the Lord shall rest upon him, the spirit of knowledge and the fear of
 
-the Lord, and his delight shall be in the fear of the Lord. The gifts of the [13:00] Holy Spirit make a man maluable or amiable to the divine inspiration, to the movements of the Holy Spirit in the
+the Lord, and his delight shall be in the fear of the Lord. The gifts of the [13:00] Holy Spirit make a man malleable or amenable to the divine inspiration, to the movements of the Holy Spirit in the
 
 soul. And as filial fear of God makes a man shrink back from those things which might be displeasing to God, it at the same time disposes him to the commands of God, to the movements of the Holy
 
@@ -180,7 +180,7 @@ spirit, emptying oneself externally and internally out of a love of God and in o
 
 take to prayer. He writes, "Whoever would strive to obtain a perfect share of spiritual goods needs to begin by despising earthly goods. Wherefore fear holds the first place among the gifts
 
-and we have just finished covering questions 20 and 21 of the Secunda Secundae secund that is of the subject of hope and of the gift of fear. My name is Austin Habash with Think Catholic and I
+and we have just finished covering questions 20 and 21 of the Secunda Secundae that is of the subject of hope and of the gift of fear. My name is Austin Habash with Think Catholic and I
 
 [16:01] cannot wait to see you tomorrow. [Music]
 

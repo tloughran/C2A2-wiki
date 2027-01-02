@@ -15,26 +15,28 @@ fetched_at: 2026-06-02
 fetch_path: youtube-transcript-api via bash sandbox
 synthesis: "[[Day-187 - Softness - Contemporary]]"
 fidelity_checked: true
-last_qc_at: "2026-12-21T20:19:26"
+last_qc_at: "2026-12-30T00:19:26"
 last_qc_outcome: "rewrote"
 tags: [summa, day/187, pars/II, q/138]
 ---
 
 # Day 187 — Softness
 
-> Typo cleanup (QC sweep 2026-06-12): effeminite → effeminate (within the Aquinas/Aristotle quotation, ST II-II Q.138 a.1; matches the Dominican-fathers translation). Verified against raw ASR refetched 2026-06-12. QC sweep 2026-12-21: "the mind and the endurance" → "the mind in the endurance" (ASR homophone within the Q.139 a.1 quotation). Checked against raw ASR refetched 2026-12-21 and the Dominican-fathers text.
+> Typo cleanup (QC sweep 2026-06-12): effeminite → effeminate (within the Aquinas/Aristotle quotation, ST II-II Q.138 a.1; matches the Dominican-fathers translation). Verified against raw ASR refetched 2026-06-12. QC sweep 2026-12-21: "the mind and the endurance" → "the mind in the endurance" (ASR homophone within the Q.139 a.1 quotation). Checked against raw ASR refetched 2026-12-21 and the Dominican-fathers text. QC sweep 2026-12-30: podcast name restored (caption "sumanir"); "Aquinas, a Summa Theologia" → "Aquinas's Summa Theologiae"; "to me. Ave Maria Press" → "to me by Ave Maria Press"; "vice is opposed" → "vices opposed". Transcript header added.
 
 *Aquinas treats the vices opposed to perseverance — softness/effeminacy and pertinacity (Q.138) — and then the gift of fortitude (Q.139). Softness yields to even gentle pressure; pertinacity clings stubbornly from vainglory. The gift of fortitude is the Spirit-given confidence that natural courage cannot supply.*
 
-[00:05] Hello, my name is Austin Habash, the founder of Think Catholic, and you're listening to the Summa podcast, where we study St. Thomas Aquinas, a Summa
+## Transcript
 
-Theologia in a way simple and insightful for anyone to understand. The Summa podcast is brought to you by Think Catholic. Taking two questions of the
+[00:05] Hello, my name is Austin Habash, the founder of Think Catholic, and you're listening to the Summa in a Year podcast, where we study St. Thomas Aquinas's Summa
+
+Theologiae in a way simple and insightful for anyone to understand. The Summa in a Year podcast is brought to you by Think Catholic. Taking two questions of the
 
 Summa a day, we'll seek to summarize St. Thomas's responses discovering the brilliance of Aquinas and his Catholic faith is day 187. So let's get started.
 
 [00:33] We're covering today questions 138 and 139 of the Secunda Secundae that is of the vices opposed to perseverance and of the gift of fortitude. The translation that
 
-I always use in these podcasts is the one generously provided to me. Ave Maria Press, the five volume set, translated by the fathers of the English
+I always use in these podcasts is the one generously provided to me by Ave Maria Press, the five volume set, translated by the fathers of the English
 
 Dominican province, which you can now get at a discounted price from Ave Maria Press's site by typing in the code Summa 10. And so here we go. Article one,
 
@@ -106,7 +108,7 @@ merely to do virtuous deeds but furthermore to do them with an insatiable desire
 
 Wherefore Augustine ascribes the fourth beatitude concerning the hunger and thirst for justice to the fourth gift namely fortitude. And with that we close
 
-another episode. We have just finished covering questions 138 139 of the Secunda Secundae that is of the vice is opposed to perseverance and of the
+another episode. We have just finished covering questions 138 139 of the Secunda Secundae that is of the vices opposed to perseverance and of the
 
 [06:48] gift of fortitude. My name is Austin Habash with think catholic and I cannot wait to see you tomorrow. [Music]
 

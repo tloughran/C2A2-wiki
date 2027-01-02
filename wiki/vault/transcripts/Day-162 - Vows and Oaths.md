@@ -15,8 +15,8 @@ fetched_at: 2026-05-28
 fetch_path: chrome-mcp via tactiq.io
 synthesis: "[[Day-162 - Vows and Oaths - Contemporary]]"
 fidelity_checked: true
-last_qc_at: "2026-11-28T12:18:22"
-last_qc_outcome: "pass"
+last_qc_at: "2027-01-01T21:16:19"
+last_qc_outcome: "rewrote"
 tags: [summa, day/162, pars/II-II, q/88–89]
 ---
 
@@ -26,6 +26,8 @@ Austin Habash's Day 162 episode of the *Summa* podcast covers Aquinas's Secunda 
 
 > Typo cleanup (QC 2026-06-11): Summa nira -> Summa in a Year (podcast name, both intro occurrences; ASR garble, fresh ASR reads "Sumanir"); Theologia -> Theologiae.
 > Typo cleanup (QC 2026-08-10): countenance -> continence (2 remaining instances, "the vow of perfect continence" and "forego perfect continence or celibacy"; the 2026-06-11 pass corrected the same term in 3 other places and missed these two). Restored technical terms verified against the live ASR: leosized -> laicized; unairring -> unerring; vicor -> vicar. Also anulled -> annulled. Left as heard: "continency" (4) — the archaic form used in the Dominican Fathers translation Habash reads from, not an ASR error.
+>
+> Typo cleanup (QC 2027-01-01, caption mishearings): a Maria Press -> Ave Maria Press; sum 10 -> Summa 10; Prelets -> Prelates; prelet -> prelate; abbott -> abbot; foottool -> footstool; nothing is confirmed saved by -> nothing is confirmed save by; a null marriage -> annul marriage; children combine themselves -> children can bind themselves; 30:es 4-6 -> 30 verses 4-6; an oath can be avoided -> an oath can be voided; Latin right -> Latin rite.
 
 [00:05] Hello, my name is Austin Habash, the founder of Think Catholic, and you're listening to the Summa in a Year podcast, where we study St. Thomas Aquinas's Summa
 
@@ -35,9 +37,9 @@ Summa Day will seek to summarize St. Thomas's responses discovering the brillian
 
 We're covering today questions 88 and 89 of the Secunda Secundae that is of vows [00:37] and of oaths. The translation that I always use in these podcasts is the one
 
-generously provided to me by a Maria Press. the five volume set translated by the fathers of the English Dominican province which you can now get at a
+generously provided to me by Ave Maria Press. the five volume set translated by the fathers of the English Dominican province which you can now get at a
 
-discounted price from a Maria Press site by typing in the code sum 10. And in this episode we have about 22 articles. So to cover them we may have to move
+discounted price from Ave Maria Press site by typing in the code Summa 10. And in this episode we have about 22 articles. So to cover them we may have to move
 
 especially quickly in order to keep this episode within our normal time. So here we go. Article one, whether a vow consists in a mere purpose of the will.
 
@@ -91,17 +93,17 @@ adds to fasting or almsgiving a perfection it would not have had otherwise. Arti
 
 orders and by the profession of a certain rule. St. Thomas responds, "These vows alone, the reception of holy orders and by the profession of a
 
-[05:16] certain rule, are an impediment to the contract of marriage and a null marriage, if it be contracted, which is the effect of a solemn vow. These vows
+[05:16] certain rule, are an impediment to the contract of marriage and annul marriage, if it be contracted, which is the effect of a solemn vow. These vows
 
 to holy orders and the profession of a rule are solemn because they indicate a lifelong altering state instead of the commitment to a particular deed at a
 
 particular time. Article 8, whether those who are subject to another's power are hindered from taking vows. Briefly from Aquinas, it is commanded in the
 
-book of Numbers 30:es 4-6 that if a [05:47] woman vow anything being in her father's house and yet but a girl in age, she is not bound by the vow unless her father
+book of Numbers 30 verses 4-6 that if a [05:47] woman vow anything being in her father's house and yet but a girl in age, she is not bound by the vow unless her father
 
 consent. And the same is said a little bit later in that same chapter of the woman that has a husband. Therefore, in like manner, other persons that are
 
-subject to another's power cannot bind themselves by vow. Article 9, whether children combine themselves by vow to enter religion before puberty, St.
+subject to another's power cannot bind themselves by vow. Article 9, whether children can bind themselves by vow to enter religion before puberty, St.
 
 Thomas teaches if however they attain the use of reason before reaching the years of puberty they can for their own part bind themselves by vow but their
 
@@ -125,7 +127,7 @@ from keeping chastity St. Thomas argues that a religious cannot be dispensed of 
 
 up with his profession of the perfect life. This is not the case with those bound to continence and holy orders [07:54] which is why in the Eastern Catholic
 
-rights a married man can become a priest can continue to make use of the carnal union within marriage. In the Latin right, celibacy is required of the
+rights a married man can become a priest can continue to make use of the carnal union within marriage. In the Latin rite, celibacy is required of the
 
 priests and bishops, but this is a ecclesiastical law which could be changed if the supreme pontiff decided to do so. However, the religious who vow
 
@@ -141,7 +143,7 @@ bishop is no more absolved from his vow of poverty than from his vow of continen
 
 being the dispenser of the common goods of the church. And like manner, neither is he dispensed from his vow of obedience. It is an accident that he is
 
-not bound to obey, if he have no superior, just as the abbott of a monastery, who nevertheless is not dispensed from his vow of obedience. Now
+not bound to obey, if he have no superior, just as the abbot of a monastery, who nevertheless is not dispensed from his vow of obedience. Now
 
 according to canon law today a solemnly [09:25] professed religious by the permission of the pope could be absolved of their solemn vows of continency along with
 
@@ -149,11 +151,11 @@ their other vows and then go on and get married. Yet, interestingly enough, when
 
 stripped of his clerical faculties, what is called being laicized today, he is not necessarily granted the right to forego perfect
 
-continence or celibacy. We're talking [09:56] about the Latin right here. that actually has to be granted as a separate indulgence or permission to then forego
+continence or celibacy. We're talking [09:56] about the Latin rite here. that actually has to be granted as a separate indulgence or permission to then forego
 
-celibacy from the supreme pontiff in order to enter marriage. Article 12, whether the authority of a prelet is required for commutation or the
+celibacy from the supreme pontiff in order to enter marriage. Article 12, whether the authority of a prelate is required for commutation or the
 
-dispensation of a vow. Prelets in this context would mean religious superiors such as your abbot, such as the pope, for example. Since they stand in God's
+dispensation of a vow. Prelates in this context would mean religious superiors such as your abbot, such as the pope, for example. Since they stand in God's
 
 place receiving the solemn vows of religious, it is fitting that they also [10:28] be God's representatives, especially the pope, in granting commutation, which is
 
@@ -169,7 +171,7 @@ character of it will be the topic of future articles. Article 2, whether it is l
 
 God. You shall serve him and swear by his name. Yet at the same time, Jesus Christ says, "But I say to you, do not [11:32] swear at all, either by heaven, for it
 
-is the throne of God, or by the earth, for it is his foottool, or by Jerusalem, for it is the city of the great king. Let what you say be simply yes or no.
+is the throne of God, or by the earth, for it is his footstool, or by Jerusalem, for it is the city of the great king. Let what you say be simply yes or no.
 
 Anything more than this comes from evil. Then bringing these seemingly contradictory commands within scripture into harmony, St. Augustine teaches, I
 
@@ -185,7 +187,7 @@ to our article succinctly in writing, "A [12:35] rash oath lacks judgment. A fal
 
 to swear only if it is necessary, pertaining to something true and confirming that which is lawful to swear regarding article four, whether an oath
 
-is an act of religion or latria. Aquinas teaches that he that swears calls God to witness and confirmation of what he says. Now nothing is confirmed saved by
+is an act of religion or latria. Aquinas teaches that he that swears calls God to witness and confirmation of what he says. Now nothing is confirmed save by
 
 what is more certain and more powerful. Therefore, in the very fact that a man [13:06] swears by God, he acknowledges God to be more powerful by reason of his unfailing
 
@@ -247,7 +249,7 @@ men of great dignity like the clergy should not have their words called into dou
 
 Also, children should not swear because they have not full use of reason and perjurers should not swear because it is demeaning to the act of calling God to
 
-witness. Therefore, in response to article, an oath can be avoided by a condition of person or time. Which brings us to the close of another
+witness. Therefore, in response to article, an oath can be voided by a condition of person or time. Which brings us to the close of another
 
 episode. We have just finished covering questions 88 and 89 of the Secunda Secundae that is of vows and of oaths. My name is Austin Habash with Think
 

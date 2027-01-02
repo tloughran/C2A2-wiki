@@ -16,15 +16,17 @@ fetch_path: youtube-transcript-api (bash sandbox)
 synthesis: "[[Day-197 - Is Anger Sinful - Contemporary]]"
 fidelity_checked: true
 tags: [summa, day/197, pars/II, q/158, q/159]
-last_qc_at: "2026-12-22T00:20:59"
+last_qc_at: "2026-12-30T04:18:50"
 last_qc_outcome: "rewrote"
 ---
 
 # Day 197 — Is Anger Sinful?
 
-> Typo cleanup (QC sweep 2026-12-22): ranker → rancor (twice); accepting → excepting; "whereas he has caused to be sins for unreasonable patience" → "whereas he has cause to be, sins. For unreasonable patience" (Q.158 a.8 quotation, checked against the English Dominican translation at New Advent). Captions refetched 2026-12-22.
+> Typo cleanup (QC sweep 2026-12-22): ranker → rancor (twice); accepting → excepting; "whereas he has caused to be sins for unreasonable patience" → "whereas he has cause to be, sins. For unreasonable patience" (Q.158 a.8 quotation, checked against the English Dominican translation at New Advent). Captions refetched 2026-12-22. Added 2026-12-30: habish → Habash; suma, sumanir → Summa; aquinus → Aquinas; sukunda sukund → Secunda Secundae; a Maria Press → Ave Maria Press; concupisence → concupiscence; meed → meted; contumly → contumely; beastial, beastiality → bestial, bestiality; injurous → injurious; illconformity → ill-conformity; desiraability → desirability; so to → so too (twice). Captions refetched and compared word by word.
 
 Q.158 treats anger directly — when it is lawful, when sinful, its species, and its status as a capital vice; Q.159 treats cruelty, the vice opposed to clemency.
+
+## Transcript
 
 [00:04] Hello, my name is Austin Habash, the founder of Think Catholic, and you're listening to the Summa podcast, where we study St. Thomas Aquinas, the Summa
 
@@ -40,7 +42,7 @@ at a discounted price from Ave Maria Press's site by typing in the code Summa 10
 
 review the passions are neither good nor evil in themselves generally speaking excepting things like envy so that's sorrow at another's good that's an evil
 
-sadness in itself however most of the time passions are good or evil depending on their conformity or illconformity with right reason. For example, if a man
+sadness in itself however most of the time passions are good or evil depending on their conformity or ill-conformity with right reason. For example, if a man
 
 [01:18] breaks into your house and you use anger to help fend him off, then this anger will be praiseworthy. You ought to be angry in this case. And what is anger?
 
@@ -100,13 +102,13 @@ beyond what is necessary and to the detriment of one's other actions. In this wa
 
 an undue cause perhaps, while ill will and rancor would denote an undue duration of that anger. Article six, whether anger should be reckoned among
 
-the capital vices. Capital vices are vices which lead to other vices by way of the desiraability of their end. The goal of anger being vengeance, a kind of
+the capital vices. Capital vices are vices which lead to other vices by way of the desirability of their end. The goal of anger being vengeance, a kind of
 
 [06:00] justice is sufficiently seen or evidenced in human history to have a very powerful sway over men as to lead them into other acts, other vices.
 
 Aquinas gives us here two reasons why this is the case and why anger is a capital vice in the following words. The first is on the part of its object which
 
-has much of the aspect of desiraability in so far as revenge is desired under the aspect of justice which is attractive by its excellence. The second
+has much of the aspect of desirability in so far as revenge is desired under the aspect of justice which is attractive by its excellence. The second
 
 is on the part of its impetuosity whereby it precipitates the mind into all kinds of inordinate action. Therefore it is evident that anger is a
 
@@ -116,7 +118,7 @@ to other vices. Next, naturally, Aquinas relates what exactly those vices are. A
 
 If such thought being in the contemplation of the punishment, to be meted out, we shall have swelling of the mind. If vicious anger spills out into
 
-[07:08] disorderly, confused words, there is clamor. If in injurous words towards neighbor, there will be contumely. And if against God, blasphemy. Lastly, if it
+[07:08] disorderly, confused words, there is clamor. If in injurious words towards neighbor, there will be contumely. And if against God, blasphemy. Lastly, if it
 
 spill over into undue deeds, there will be called quarreling. And thus we arrive at the six daughter sins of anger, which are indignation, swelling of the mind,
 
@@ -134,11 +136,11 @@ sentence from this article, he who is not angry, whereas he has cause to be, sin
 
 negligence and incites not only the wicked but even the good to do wrong. Moving then on to question 159 on cruelty. Article one, whether cruelty is
 
-[08:41] opposed to clemency. As vicious anger is opposed to the virtue of meekness, so to cruelty is opposed to the virtue of clemency. As is taught within this
+[08:41] opposed to clemency. As vicious anger is opposed to the virtue of meekness, so too cruelty is opposed to the virtue of clemency. As is taught within this
 
 article, just as it belongs to equity to mitigate punishment according to reason, while the sweetness of soul, which inclines one to this, belongs to
 
-clemency, so to excess in punishment as regards the external action belongs to injustice, but as regards the hardness of heart, which makes one ready to
+clemency, so too excess in punishment as regards the external action belongs to injustice, but as regards the hardness of heart, which makes one ready to
 
 increase punishment belongs to cruelty. In other words, equity and injustice are virtue and vice in the external action of punishing while clemency and cruelty
 

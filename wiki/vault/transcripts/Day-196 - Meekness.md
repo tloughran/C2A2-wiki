@@ -16,15 +16,17 @@ fetch_path: youtube-transcript-api (bash sandbox)
 synthesis: "[[Day-196 - Meekness - Contemporary]]"
 fidelity_checked: true
 tags: [summa, day/196, pars/II, q/156, q/157]
-last_qc_at: "2026-12-22T00:20:59"
+last_qc_at: "2026-12-30T04:18:50"
 last_qc_outcome: "rewrote"
 ---
 
 # Day 196 — Meekness
 
-> Typo cleanup (QC sweep 2026-12-22): uneasable → unappeasable (2 Timothy 3); aforesetaid → aforesaid; bear their fangs → bare their fangs. Captions refetched 2026-12-22.
+> Typo cleanup (QC sweep 2026-12-22): uneasable → unappeasable (2 Timothy 3); aforesetaid → aforesaid; bear their fangs → bare their fangs. Captions refetched 2026-12-22. Added 2026-12-30: habish → Habash; suma, sumanir → Summa; aquinus → Aquinas; sukunda sukund → Secunda Secundae; a Maria Press → Ave Maria Press; concupisence, concupisible, irassable → concupiscence, concupiscible, irascible; inmperate, intemperant → intemperate; in tempmperance → intemperance; weakwilled → weak-willed. Captions refetched and compared word by word.
 
 Aquinas continues through the virtues annexed to temperance. Q.156 treats incontinence (the soul's failure to resist passion by reason); Q.157 treats clemency and meekness, the virtues that restrain anger and the severity of punishment.
+
+## Transcript
 
 [00:05] Hello, my name is Austin Habash, the founder of Think Catholic, and you're listening to the Summa podcast, where we study St. Thomas Aquinas's Summa
 
@@ -66,11 +68,11 @@ three, whether the incontinent man sins more gravely than the intemperate. To be
 
 the engagement of the will in intemperate action and likely repeated action over time in order to truly possess the vice in the concupiscible passions, which
 
-[03:16] we're calling in temperance, which is quite grave. The incontinent man, on the other hand, need not have lived such a life to merely be weakwilled under the
+[03:16] we're calling intemperance, which is quite grave. The incontinent man, on the other hand, need not have lived such a life to merely be weak-willed under the
 
 sway of some chance impulse of passion. In Aquinas's words, where there is a greater inclination of the will to sin, there is a graver sin. Now, in the
 
-intemperant man, the will is inclined to sin in virtue of its own choice, which proceeds from a habit acquired through custom. Whereas in the incontinent man,
+intemperate man, the will is inclined to sin in virtue of its own choice, which proceeds from a habit acquired through custom. Whereas in the incontinent man,
 
 the will is inclined to sin through a passion. Hence it follows that the intemperate man is much worse than the incontinent. Article four whether the
 

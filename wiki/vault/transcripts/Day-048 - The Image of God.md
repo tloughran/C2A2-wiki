@@ -15,8 +15,8 @@ fetched_at: 2026-05-05
 fetch_path: "tactiq.io via Chrome MCP (catch-up batch)"
 synthesis: "[[Day-048 - The Image of God - Contemporary]]"
 fidelity_checked: true
-last_qc_at: "2026-11-28T12:18:21"
-last_qc_outcome: "pass"
+last_qc_at: "2027-01-01T21:16:18"
+last_qc_outcome: "rewrote"
 render_pass: auto-catchup-2026-05-05
 tags: [summa, day/048, pars/I]
 ---
@@ -27,6 +27,8 @@ tags: [summa, day/048, pars/I]
 > Summa reference: *Prima Pars, Q.93 + Q.94*
 
 > Auto-generated captions, automatic typo cleanup applied: \bSuma\b -> Summa; \bainus\b -> Aquinas; \baquanus\b -> Aquinas; \baquinas\b -> Aquinas; \baquinus\b -> Aquinas; \bhabish\b -> Habash; \btheologia\b -> Theologiae. Article/Question section headers were added by QC on 2026-09-26; prose is preserved verbatim from the original auto-render and paragraph breaks remain heuristic (sparse terminal punctuation — the fidelity-check content-audit sentence sampler cannot run on this file; article coverage and length sanity are unaffected and pass).
+>
+> Typo cleanup (QC 2027-01-01, caption mishearings): Aquinas ass Summa -> Aquinas's Summa; the Summa near podcast -> the Summa in a Year podcast; Summa in year podcast -> Summa in a Year podcast; Ender term -> end or term; a Maria press -> Ave Maria Press; rought with -> wrought with; vesage -> vestige; article for whether -> article four whether; assigned upon us that Psalm 4:7 -> is signed upon us that's Psalm 4:7; as a coin is in an image of the king -> as a coin is an image of the king; likess -> likeness; preall -> prefall; NE necessary -> necessary; better Reign on -> better rein on; man named the angels as it is written in Genesis 2:2 but -> man named the animals as it is written in Genesis 2:20 but; quanus will say -> Aquinas will say; canot can't -> cannot.
 
 ## Transcript
 
@@ -34,9 +36,9 @@ tags: [summa, day/048, pars/I]
 
 [00:00:04] hello my name is Austin Habash the
 
-[00:00:06] founder of think Catholic and you're listening to the Summa in year podcast where we study St Thomas Aquinas ass Summa Theologiae in a way simple and insightful for anyone to understand the Summa near podcast is brought to you by think Catholic taking two questions of the Summa a day we'll seek to summarize St Thomas's responses discovering the Brilliance of Aquinas and his Catholic faith this day 48 so let's get started we're covering today questions 93 and 94 of the Prima pars that is the Ender term of the production of man and on the
+[00:00:06] founder of think Catholic and you're listening to the Summa in a Year podcast where we study St Thomas Aquinas's Summa Theologiae in a way simple and insightful for anyone to understand the Summa in a Year podcast is brought to you by think Catholic taking two questions of the Summa a day we'll seek to summarize St Thomas's responses discovering the Brilliance of Aquinas and his Catholic faith this day 48 so let's get started we're covering today questions 93 and 94 of the Prima pars that is the end or term of the production of man and on the
 
-[00:00:37] state and condition of the first man as regards his intellect the translation that I always use in these podcasts is the one generously provided to me by a Maria press the five volumes set translated by the fathers of the English Dominican province which you can now get at a discounted price from a Maria press a site by typing in the code Summa 10 and
+[00:00:37] state and condition of the first man as regards his intellect the translation that I always use in these podcasts is the one generously provided to me by Ave Maria Press the five volumes set translated by the fathers of the English Dominican province which you can now get at a discounted price from Ave Maria Press a site by typing in the code Summa 10 and
 
 [00:00:57] so here we go 
 
@@ -62,19 +64,19 @@ article two whether the image of God is to be found in irrational creatures is t
 
 **Article 3 — Whether the angels are more to the image of God than man is**
 
-article three whether the angels are more to the image of God than man is St Gregory says the angel is called a seal of resemblance because in him the resemblance of the Divine image is rought with greater expression for the fact they are more intellectual and the capacity for intelligence is what we have said as cause for calling one thing an image of God and another thing only a trace or a vesage of God yet since since a human can beget a son and the Divine person of
+article three whether the angels are more to the image of God than man is St Gregory says the angel is called a seal of resemblance because in him the resemblance of the Divine image is wrought with greater expression for the fact they are more intellectual and the capacity for intelligence is what we have said as cause for calling one thing an image of God and another thing only a trace or a vestige of God yet since since a human can beget a son and the Divine person of
 
 [00:03:34] the father begets the Divine person of the son in this aspect man is actually more like God than the angels and for how procession works in the Trinity between the father and the son I would check out episodes 22 and 18 so in one way angels are more like God than man intellectually speaking and in another way man is more like God than the Angels according to God's Triune nature 
 
 **Article 4 — Whether the image of God is found in every man**
 
-article for whether the image of God is found in every man we can probably predict what the answer to this question will be but
+article four whether the image of God is found in every man we can probably predict what the answer to this question will be but
 
 [00:04:05] Aquinas is using it as a means to show how one man can increase in that image of God and therefore how one man can be more in God's image than another We Are All Made In God's image via our intellectual nature but become even more Godlike through first the habitual knowledge and love of God habit here meaning the quality of the mind and the will the first what we call Faith the second we call Charity these are Supernatural habits one receives a
 
 [00:04:35] baptism and retains unless through sinning secondly we can be made more Godlike through knowledge of him directly and loving him according to that knowledge which is what occurs in the beatific Vision in heaven and we will have much more to say about habits virtues and vices faith and charity much later in the Summa to these points St Thomas writes we see that the image of God is in man in three ways way first in as much as man possesses a natural aptitude for understanding and loving God and this aptitude consists in the
 
-[00:05:06] very nature of the mind which is common to all men secondly in as much as Man actually and habitually knows and loves God though imperfectly and this image consists in the Conformity of Grace thirdly in as much as man knows and loves God perfectly and this image consists in the likeness of Glory wherefore on the words the light of thy countenance O Lord assigned upon us that Psalm 4:7 the gloss distinguishes a three-fold image of creation of recreation and of
+[00:05:06] very nature of the mind which is common to all men secondly in as much as Man actually and habitually knows and loves God though imperfectly and this image consists in the Conformity of Grace thirdly in as much as man knows and loves God perfectly and this image consists in the likeness of Glory wherefore on the words the light of thy countenance O Lord is signed upon us that's Psalm 4:7 the gloss distinguishes a three-fold image of creation of recreation and of
 
 [00:05:39] likeness the first is found in all men the second only in the just and the
 
@@ -92,7 +94,7 @@ Article 5 whether the image of God is in man according to the Trinity of persons
 
 article six whether the image of God is in man as regards the mind only St Thomas begins with scripture where it is written in Ephesians 4 be renewed in the spirit of your minds and put on the new nature created after the likeness of God which seems to indicate that the image of God is in the mind only and squares with what we've been saying thus far that man is called the image of God on account of his capacity to understand plus God is Not bodily as we said in episode three with the Incarnation being
 
-[00:06:49] something we will speak to much later in the Summa Aquinas wraps up this article in the following words man is called the image of God not that he is essentially or by his Essence an image but that the image of God is impressed on his mind as a coin is in an image of the king as having the image of the king wherefore there is no need to consider the image of God as existing in every part of man so just as the king is imaged on the
+[00:06:49] something we will speak to much later in the Summa Aquinas wraps up this article in the following words man is called the image of God not that he is essentially or by his Essence an image but that the image of God is impressed on his mind as a coin is an image of the king as having the image of the king wherefore there is no need to consider the image of God as existing in every part of man so just as the king is imaged on the
 
 [00:07:21] coin God's intellectual nature is imaged on our very own or in our very own
 
@@ -130,13 +132,13 @@ article 9 whether likeness is properly distinguished from image St Thomas respon
 
 [00:12:06] will be but a less perfect likeness than the Saints in heaven but someday God willing we will join them and be like
 
-[00:12:13] them in that likess 
+[00:12:13] them in that likeness 
 
 ### Q.94 — The State and Condition of the First Man as Regards His Intellect
 
 and on to question 94 of the state and condition of the first man as regards his intellect what was man's mind like before the fall in the next episode we'll get into some broader consideration such as whether Man was created in a super Natural State being raised to it by the gift of God but here in question 94 we have some very specific question about man's mind
 
-[00:12:37] preall such as 
+[00:12:37] prefall such as 
 
 **Article 1 — Whether the first man saw God through his essence**
 
@@ -154,15 +156,15 @@ article one whether the first man saw God through his Essence St Thomas responds
 
 Article 2 whether Adam and the state of Innocence saw the Angels through their Essence the soul of Adam was of the same nature as ours but our souls cannot Now understand separate substances therefore neither could Adam's soul we cannot know angels as they are in themselves because we receive knowledge through the senses and then by turning to the internal senses from which we can abstract the nature of things from what we've been calling the fantasm the mental word or image representing the thing and since
 
-[00:14:46] we cannot sense or conjure up a fantasm of angels we cannot abstract their Essence from that image or know them as they are in themselves however according to Aquinas man before the fall would have had better knowledge of angels and having a better Reign on his body without any disordered passions or affections to distract him from whatever knowledge he could have had of immaterial spirits there in the
+[00:14:46] we cannot sense or conjure up a fantasm of angels we cannot abstract their Essence from that image or know them as they are in themselves however according to Aquinas man before the fall would have had better knowledge of angels and having a better rein on his body without any disordered passions or affections to distract him from whatever knowledge he could have had of immaterial spirits there in the
 
 [00:15:11] beginning 
 
 **Article 3 — Whether the first man knew all things**
 
-article three whether the first man knew all things Aquinas responds man named the angels as it is written in Genesis 2:2 but names should be adapted to the nature of things therefore Adam knew the animals natures and in like manner he was possessed of the knowledge of other things then based on reason alone St Thomas will say that since Man was created naturally perfect then such Perfection would have also had to extend to his ability to instruct and
+article three whether the first man knew all things Aquinas responds man named the animals as it is written in Genesis 2:20 but names should be adapted to the nature of things therefore Adam knew the animals natures and in like manner he was possessed of the knowledge of other things then based on reason alone St Thomas will say that since Man was created naturally perfect then such Perfection would have also had to extend to his ability to instruct and
 
-[00:15:41] govern any forthcoming Offspring but one cannot instruct and govern perfectly unless he has a complete knowledge of those things necessary for such government this meant that man could have had at the beginning not only a perfect knowledge of all those things to which his natural knowledge could extend and were NE necessary to carry out his role as father and ruler but also to those Supernatural truths which would have been required of him in his state to know how to direct himself and others towards man's divinely appointed
+[00:15:41] govern any forthcoming Offspring but one cannot instruct and govern perfectly unless he has a complete knowledge of those things necessary for such government this meant that man could have had at the beginning not only a perfect knowledge of all those things to which his natural knowledge could extend and were necessary to carry out his role as father and ruler but also to those Supernatural truths which would have been required of him in his state to know how to direct himself and others towards man's divinely appointed
 
 [00:16:13] Supernatural end in St Thomas's words because the life of man is directed to a supernatural end just as it is necessary for us to know the truths of faith in order to direct our own lives the first man was endowed with such a knowledge of these Supernatural truths as was necessary for the direction of human life in that state but those things which cannot be known by merely human effort and which are not necessary for the direction of human life were not known by the first man such as the thoughts of men future contingent events
 
@@ -172,13 +174,13 @@ article three whether the first man knew all things Aquinas responds man named t
 
 **Article 4 — Whether man in his first state could be deceived**
 
-Article 4 whether man in his first state could be deceived at first glance it seems like the response to this article to be in the affirmative especially since it is written in 1 Timothy 2:14 that the woman namely Eve was deceived and became a transgressor however quanus will say that since the understanding is simply receptive of the essence of things and in this way is never false falsity or deception could have only come from the realm of judgment that saying a thing is
+Article 4 whether man in his first state could be deceived at first glance it seems like the response to this article to be in the affirmative especially since it is written in 1 Timothy 2:14 that the woman namely Eve was deceived and became a transgressor however Aquinas will say that since the understanding is simply receptive of the essence of things and in this way is never false falsity or deception could have only come from the realm of judgment that saying a thing is
 
 [00:17:20] or is not when it is actually the opposite but even here St Thomas holds that the first man or woman could not have been mistaken in regards to Natural things because man nature would not have had any defect or disorder in it nor could man have been misguided in Supernatural things because God would have simply assisted and guided his knowledge in those things therefore St Thomas concludes the woman must have sinned in her heart before being deceived and that the disorder caused by that sin allowed the possibility of
 
-[00:17:51] deception in his words though the woman was deceived before she sinned indeed still it was not till she had already sinned by interior Pride for Augustine says that the woman could not have believed the words of the serpent had she not already acquiesced in the love of her own power and in a presumption of self-conceit and that concludes questions 93 and 94 of the Prima pars that is the Ender term of the production of man and on the state and condition of
+[00:17:51] deception in his words though the woman was deceived before she sinned indeed still it was not till she had already sinned by interior Pride for Augustine says that the woman could not have believed the words of the serpent had she not already acquiesced in the love of her own power and in a presumption of self-conceit and that concludes questions 93 and 94 of the Prima pars that is the end or term of the production of man and on the state and condition of
 
-[00:18:22] the first man as regards his intellect my name is Austin Habash with think Catholic and I canot can't wait to see you tomorrow
+[00:18:22] the first man as regards his intellect my name is Austin Habash with think Catholic and I cannot wait to see you tomorrow
 
 ## Notes
 

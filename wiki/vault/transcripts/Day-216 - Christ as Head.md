@@ -16,7 +16,7 @@ fetch_path: youtube-transcript-api (bash sandbox)
 synthesis: "[[Day-216 - Christ as Head - Contemporary]]"
 fidelity_checked: true
 tags: [summa, day/216, pars/III, q/7 q/8]
-last_qc_at: "2026-12-22T04:20:56"
+last_qc_at: "2026-12-30T12:18:01"
 last_qc_outcome: "rewrote"
 ---
 
@@ -24,7 +24,7 @@ last_qc_outcome: "rewrote"
 
 > Episode: <https://www.youtube.com/watch?v=VqpKbaiQwQ8>
 > Summa reference: *Tertia Pars (III), Q.7-8*
-> Typo cleanup (QC sweep 2026-12-22): "to me. Bet Maria Press" → "to me by Ave Maria Press"; hypothatic → hypostatic (3 times); suppososetum → suppositum; hypothesis → hypostasis (a.13); predition → perdition; "rendered ed" → rendered; workketh → worketh; "Aversion from God is the nature of an end" → "has the nature of an end" (Q.8 a.7 quotation, checked against the English Dominican translation at New Advent). In the Notes, the article numbers for headship over men and angels corrected from a.5-7 to a.3-4. Captions refetched 2026-12-22.
+> Typo cleanup (QC sweeps 2026-12-22 and 2026-12-30): Habish → Habash; Sumanir and Suma → Summa; Theologia → Theologiae; Aquinus → Aquinas; Tertiia and Tersia → Tertia; wayfairers → wayfarers; beatotific → beatific; "to me. Bet Maria Press" → "to me by Ave Maria Press"; hypothatic → hypostatic (3 times); suppososetum → suppositum; hypothesis → hypostasis (a.13); predition → perdition; "rendered ed" → rendered; workketh → worketh; "Aversion from God is the nature of an end" → "has the nature of an end" (Q.8 a.7 quotation, checked against the English Dominican translation at New Advent). Restored from the English Dominican translation: "i.e he to be the mother" → "i.e. to be the mother" (Q.7 a.10 ad 1); "grace ordaining there to presuppose" → "grace ordaining thereto, presuppose" (Q.7 a.13). In the Notes, the article numbers for headship over men and angels corrected from a.5-7 to a.3-4. Captions refetched 2026-12-22.
 
 Context: Day 216 covers III Q.7 (the grace of Christ as an individual man — His habitual grace, the virtues, the gifts, the gratuitous graces or charisms, and whether His grace was infinite and could increase) and III Q.8 (the grace of Christ as He is the Head of the Church — whether Christ is the Head of all men and angels, the grace of headship, and whether the devil is a head of the wicked). Austin Habash moves quickly through some 21 articles, stressing that the fullness of grace in Christ overflows from Him as Head to the members of His body.
 
@@ -144,7 +144,7 @@ Article 10. Whether
 
 [05:22] excellence nor for all the effects of grace but she is said to be full of grace in reference to herself i.e in as much as she had sufficient grace for the
 
-[05:31] state to which God had chosen her i.e he to be the mother of his only begotten. So too, Steven is said to be full of grace, since he had sufficient grace to
+[05:31] state to which God had chosen her i.e. to be the mother of his only begotten. So too, Steven is said to be full of grace, since he had sufficient grace to
 
 [05:40] be a fit minister and witness of God, to which office he had been called. And the same must be said of others. Of these fullnesses, one is greater than another,
 
@@ -182,7 +182,7 @@ Article
 
 [07:26] grace since it is ordained to acting rightly and action belongs to the suppositum and the individual. Hence action and in consequence grace
 
-[07:36] ordaining there to presuppose the hypostasis which operates. 
+[07:36] ordaining thereto, presuppose the hypostasis which operates. 
 
 ### Q.8 — The Grace of Christ, as He Is the Head of the Church
 

@@ -15,8 +15,8 @@ fetched_at: 2026-05-28
 fetch_path: chrome-mcp via tactiq.io
 synthesis: "[[Day-164 - Superstition - Contemporary]]"
 fidelity_checked: true
-last_qc_at: "2026-12-01T12:17:40"
-last_qc_outcome: "pass"
+last_qc_at: "2027-01-01T21:16:19"
+last_qc_outcome: "rewrote"
 tags: [summa, day/164, pars/II-II, q/92–93]
 ---
 
@@ -25,6 +25,8 @@ tags: [summa, day/164, pars/II-II, q/92–93]
 Austin Habash's Day 164 episode of the *Summa* podcast covers Aquinas's Secunda Secundae, Q.92–93.
 
 > Typo cleanup: Summa nira → Summa in a Year (×2, ASR intro-name garble); Theologia → Theologiae; Habish → Habash; sukunda sukund → Secunda Secundae; QC 2026-09-28: stray "day" after "Secunda Secundae" at [00:35] removed (residue of the raw ASR "sukund day" = Secundae; the closing at [06:17] reads "Secunda Secundae" with no "day").
+>
+> Typo cleanup (QC 2027-01-01, caption mishearings): a maria press -> Ave Maria Press; a Maria Press -> Ave Maria Press; concupisence -> concupiscence.
 
 ## Transcript
 
@@ -36,9 +38,7 @@ Summa Day will seek to summarize St. Thomas's responses discovering the brillian
 
 We're covering today questions 92 and 93 of the Secunda Secundae. That is vices [00:35] opposed to religion beginning with superstition i.e by way of excess and of
 
-superstition consisting in undue worship of the true god. The translation that I always use in these podcasts is the one generously provided to me by a maria
-
-press. The five volume set translated by the fathers of the English Dominican province which you can now get at a discounted price from a Maria Press's
+superstition consisting in undue worship of the true god. The translation that I always use in these podcasts is the one generously provided to me by Ave Maria Press. The five volume set translated by the fathers of the English Dominican province which you can now get at a discounted price from Ave Maria Press's
 
 site by typing in the code Summa 10. And so here we go. Article one, whether superstition is a vice contrary to [01:06] religion. Within the article,
 
@@ -96,7 +96,7 @@ proportion. Meaning there can be worship out of proportion or not proportioned, 
 
 contacting demons, wearing three socks [05:46] to ensure luck wins the basketball game. But giving the last words of our episode to Aquinas, if that which is done be in
 
-itself not conducive to God's glory, nor raise man's mind to God, nor curb inordinate concupisence, or again, if it be not in accordance with the
+itself not conducive to God's glory, nor raise man's mind to God, nor curb inordinate concupiscence, or again, if it be not in accordance with the
 
 commandments of God and of the church, or if it be contrary to the general custom, which according to Augustine has the force of law, all this must be
 

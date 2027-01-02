@@ -15,20 +15,22 @@ fetched_at: 2026-06-02
 fetch_path: youtube-transcript-api via bash sandbox
 synthesis: "[[Day-186 - Patience and Perseverance - Contemporary]]"
 fidelity_checked: true
-last_qc_at: "2026-12-21T20:19:25"
-last_qc_outcome: "pass"
+last_qc_at: "2026-12-30T00:19:26"
+last_qc_outcome: "rewrote"
 tags: [summa, day/186, pars/II, q/136]
 ---
 
 # Day 186 — Patience & Perseverance
 
-> Typo cleanup (QC sweep 2026-06-12): ariduous → arduous; Longimity → Longanimity; "required for patients longanimity" → "required for patience, longanimity" (ASR homophone). Verified against raw ASR refetched 2026-06-12.
+> Typo cleanup (QC sweep 2026-06-12): ariduous → arduous; Longimity → Longanimity; "required for patients longanimity" → "required for patience, longanimity" (ASR homophone). Verified against raw ASR refetched 2026-06-12. QC sweep 2026-12-30: podcast name restored (caption "sumanir/sumir"); "fall short" → "falls short", "Though perseverance" → "So perseverance", "delay and accomplishing" → "delay in accomplishing", "Now belongs" → "Now it belongs" (quotations from Q.136 a.2, Q.137 a.1-3, checked against the Dominican-fathers text); "constance" → constancy; "So to hear" → "So too here"; "patience of virtue which bears things evils" → "patience a virtue which bears these evils" (inferred). Transcript header added.
 
 *Aquinas treats patience (Q.136) and perseverance (Q.137) — both annexed to the cardinal virtue of fortitude. Patience steadies reason against the passion of sorrow; perseverance holds the pursued good across the long burden of time. Both, in their perfected form, require grace.*
 
-[00:05] Hello, my name is Austin Habash, the founder of Think Catholic, and you're listening to the Summa podcast, where we study St. Thomas Aquinas's Summa
+## Transcript
 
-Theologiae in a way simple and insightful for anyone to understand. The Summa podcast is brought to you by Think Catholic. Taking two questions of the
+[00:05] Hello, my name is Austin Habash, the founder of Think Catholic, and you're listening to the Summa in a Year podcast, where we study St. Thomas Aquinas's Summa
+
+Theologiae in a way simple and insightful for anyone to understand. The Summa in a Year podcast is brought to you by Think Catholic. Taking two questions of the
 
 Summa a day will seek to summarize St. Thomas's responses, discovering the brilliance of Aquinas and his Catholic faith. is day 186. So let's get started.
 
@@ -46,7 +48,7 @@ good of reason. Hence the necessity for a virtue to safeguard the good of reason
 
 two whether patience is the greatest of the virtues beginning with a sentence from Aquinas which we can then unpack. Patience is not the greatest of the
 
-[01:38] virtues, but fall short, not only of the theological virtues and of prudence and justice, which directly establish man in good, but also of fortitude and
+[01:38] virtues, but falls short, not only of the theological virtues and of prudence and justice, which directly establish man in good, but also of fortitude and
 
 temperance which withdraw him from greater obstacles to good. In other words, first of all, the supernatural virtues are greater than the natural.
 
@@ -66,7 +68,7 @@ subdue it, lest after preaching to others, I myself should be disqualified." St.
 
 salvation of himself and his brothers. This is true patience stemming from a true supernatural love of God, which is charity. Therefore, although a man
 
-[03:11] surely can endure suffering for the sake of a promotion or a trophy or the like, we call that patience of virtue which bears things evils as being directed
+[03:11] surely can endure suffering for the sake of a promotion or a trophy or the like, we call that patience a virtue which bears these evils as being directed
 
 towards the correct end which is the love of God and neighbor for God's sake. As it is written in first Corinthians, charity is patient. Article four,
 
@@ -82,7 +84,7 @@ because it is similar to fortitude yet is pertaining to lesser evils is only an 
 
 as well as endure the pains along the way which pertains to constancy. So patience is not identical to longanimity but it seems longanimity and
 
-constance are required for patience which is why Aquinas teaches in commenting on Cicero. Patience is the voluntary and prolonged endurance of
+constancy are required for patience which is why Aquinas teaches in commenting on Cicero. Patience is the voluntary and prolonged endurance of
 
 [04:39] arduous and difficult things for the sake of virtue or profit. By saying arduous, Cicero refers to constancy in good. When he says difficult, he refers
 
@@ -98,7 +100,7 @@ the difficult and the good. So Aquinas concludes that where there is a specifica
 
 as unique virtue pertaining to it. For example, because there are difficulties such as the fear of death or sorrowful evils inflicted upon us or among goods,
 
-[05:47] things like riches or honors, then we have the following virtues. Fortitude, patience, liberality, magnanimity, magnificence. So to hear we are treating
+[05:47] things like riches or honors, then we have the following virtues. Fortitude, patience, liberality, magnanimity, magnificence. So too here we are treating
 
 of a unique difficulty, holding on to the pursued good across the expanse, the burden of time. And therefore with this unique difficulty there corresponds a
 
@@ -106,11 +108,11 @@ unique virtue modifying man to act suitably in the midst of this difficulty that
 
 [06:19] and fortitude are special virtues for the reason that the one moderates pleasures of touch which is of itself a difficult thing while the other
 
-moderates fear and daring in connection with dangers of death which is also something difficult in itself. Though perseverance is a special virtue since
+moderates fear and daring in connection with dangers of death which is also something difficult in itself. So perseverance is a special virtue since
 
 it consists in enduring delays in the above or other virtuous deeds so far as necessity requires. Article two, whether perseverance is a part of fortitude. In
 
-a sentence from Aquinas, the endurance of difficulty arising from delay and accomplishing a good work gives perseverance its claim to praise. Nor is
+a sentence from Aquinas, the endurance of difficulty arising from delay in accomplishing a good work gives perseverance its claim to praise. Nor is
 
 [06:55] this so difficult as to endure dangers of death. Therefore, perseverance is annexed to fortitude as secondary to principal virtue. So, like the other
 
@@ -118,7 +120,7 @@ annexed virtues to fortitude, perseverance is similar to fortitude in that its m
 
 that its matter is less arduous than the possibility of being killed, which is what fortitude is about. Article three, whether constancy pertains to
 
-[07:24] perseverance. In a sentence from St. Thomas, one is said to be constant because one stands to a thing. Now belongs to perseverance to stand to
+[07:24] perseverance. In a sentence from St. Thomas, one is said to be constant because one stands to a thing. Now it belongs to perseverance to stand to
 
 certain things. Therefore, constancy belongs to perseverance. Article four in our last article, whether perseverance needs the help of grace. A couple things
 
