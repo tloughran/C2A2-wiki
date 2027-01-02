@@ -1,46 +1,178 @@
 {
   "seed": false,
-  "generated": "2027-01-01",
-  "generated_at": "2027-01-01T18:37:45Z",
+  "generated": "2027-01-02",
+  "generated_at": "2027-01-02T17:11:44Z",
   "window": "weekly",
   "metrics": {
     "sources_reached": 19,
-    "items_checked": 145,
-    "high_relevance": 0,
-    "primary_themes": "Capability Jump + Misuse Security"
+    "items_checked": 169,
+    "high_relevance": 1,
+    "primary_themes": "Capability Jump + Governance Policy"
   },
   "signals": [
     {
-      "title": "Import AI 468: 23 RSI ideas; PostTrainBench+; and how trust and transparency interplay with AI racing",
-      "source": "Import AI (Jack Clark)",
-      "url": "https://importai.substack.com/p/import-ai-468-23-rsi-ideas-posttrainbench",
-      "relevance": 1,
-      "tags": [],
-      "summary": "Which galaxy will you choose?",
-      "implication": "Track for context; no immediate governance action required.",
-      "published_at": "Mon, 10 Aug 2026 12:32:20 GMT",
-      "first_seen_at": "2027-01-01T18:37:30.995927+00:00",
-      "long_summary": "The provided source text is too brief to summarize meaningfully, containing only the question, \"Which galaxy will you choose?\" This lack of context makes it difficult to ascertain any AI-related developments or themes. However, engaging with this content can encourage community members to contemplate the implications of choices in AI development and deployment, fostering discussions on the ethical dimensions of technology.",
+      "title": "The System--Specification Alignment Problem: Forming, Assessing, and Warranting Competence in Artificial Agents",
+      "source": "arXiv cs.AI",
+      "url": "https://arxiv.org/abs/2612.49639",
+      "relevance": 2,
+      "tags": [
+        "capability_jump"
+      ],
+      "summary": "An artificial agent acquires competence through the entire system that forms it, and the evidence for that competence depends on the same system. We introduce the System--Specification Alignment Problem (SSAP) as a constructive design problem: given an intended competence and the conditions under which it must hold, design and iteratively revise the entire system---from environment and learning procedure to assessment---so that it forms agents with that competence and provides evidence warranting claims about what they acquired.",
+      "implication": "Reassess role boundaries and human override for community deployments. High relevance to C2A2 operations; include in next leadership brief.",
+      "published_at": "Sat, 02 Jan 2027 00:00:00 -0500",
+      "first_seen_at": "2027-01-02T17:11:34.828460+00:00",
+      "long_summary": "The System--Specification Alignment Problem (SSAP) is introduced as a significant design challenge in artificial intelligence, focusing on how artificial agents acquire competence based on the systems that create them. The essence of SSAP lies in constructing a comprehensive system that includes the environment, learning procedures, and assessment methods to ensure that agents develop the intended competence. This involves iterative revisions to guarantee that such agents not only obtain the desired skills but also provide valid evidence of their capabilities. Understanding SSAP is crucial as it underscores the complexity of developing competent AI systems, which is vital for the community's ability to evaluate and trust the efficacy of artificial agents in various applications.",
       "summary_provenance": {
         "model": "openai/gpt-4o-mini",
-        "generated": "2027-01-01",
+        "generated": "2027-01-02",
         "kind": "machine-generated"
       }
     },
     {
-      "title": "Import AI 478: Math for alignment; ProgramBench; and Mirendil shows what RSI means",
-      "source": "Import AI (Jack Clark)",
-      "url": "https://importai.substack.com/p/import-ai-478-math-for-alignment",
+      "title": "Decision instability beyond retrieval metrics in consolidated agent memory",
+      "source": "arXiv cs.AI",
+      "url": "https://arxiv.org/abs/2612.49782",
       "relevance": 1,
-      "tags": [],
-      "summary": "What is “night” to a machine?",
-      "implication": "Track for context; no immediate governance action required.",
-      "published_at": "Mon, 26 Oct 2026 12:31:52 GMT",
-      "first_seen_at": "2027-01-01T18:37:30.985968+00:00",
-      "long_summary": "The source text does not provide substantive information or context beyond the question, \"What is 'night' to a machine?\" This brief inquiry invites consideration of how artificial intelligence perceives concepts that are typically understood through human experiences, such as time and environmental conditions. Understanding such perceptions can lead to deeper discussions about AI's awareness and cognition, shaping our perspective on its alignment with human values. This matters for a community keeping up with AI because it raises important questions about how AI interprets and interacts with the world around it, which is crucial for responsibly developing and integrating these technologies.",
+      "tags": [
+        "capability_jump"
+      ],
+      "summary": "Language agents increasingly consolidate stored experiences to operate under bounded memory, yet consolidated memory is commonly evaluated by whether relevant information remains retrievable. We show that retrieval preservation does not imply preservation of the decisions supported by memory.",
+      "implication": "Reassess role boundaries and human override for community deployments.",
+      "published_at": "Sat, 02 Jan 2027 00:00:00 -0500",
+      "first_seen_at": "2027-01-02T17:11:34.835032+00:00",
+      "long_summary": "Language agents are adapting to consolidate their stored experiences to function within limited memory capacities. However, the effectiveness of this consolidated memory is often assessed based solely on whether relevant information is still accessible. This approach is misleading, as the preservation of retrieval does not guarantee that the decisions informed by that memory are also maintained. This insight highlights a critical gap in how the performance of AI systems is evaluated, pointing to the necessity for broader metrics that consider decision stability alongside retrieval metrics. Understanding this nuance is essential for the community as it emphasizes the need for more comprehensive evaluation methods in AI development and deployment.",
       "summary_provenance": {
         "model": "openai/gpt-4o-mini",
-        "generated": "2027-01-01",
+        "generated": "2027-01-02",
+        "kind": "machine-generated"
+      }
+    },
+    {
+      "title": "Cryomni: Cryo-EM Foundation Model Using Self-Supervised Learning",
+      "source": "arXiv cs.AI",
+      "url": "https://arxiv.org/abs/2612.49778",
+      "relevance": 1,
+      "tags": [],
+      "summary": "Cryo-electron microscopy (cryo-EM) density maps provide a common source of three-dimensional structural information for structure detection and automated model building, but most deep learning methods are developed for a specific downstream task or modeling workflow. How well representations learned from experimental density maps transfer across these tasks remains unclear.",
+      "implication": "Track for context; no immediate governance action required.",
+      "published_at": "Sat, 02 Jan 2027 00:00:00 -0500",
+      "first_seen_at": "2027-01-02T17:11:34.832350+00:00",
+      "long_summary": "Cryo-electron microscopy (cryo-EM) density maps serve as a crucial resource for obtaining three-dimensional structural data for structure detection and automated model building. However, many deep learning techniques are typically tailored for specific downstream tasks or modeling workflows, raising questions about the effectiveness of representations learned from experimental density maps in transferring across different tasks. This highlights a need for a more generalizable approach in utilizing cryo-EM data within AI frameworks. Understanding how these representations can be applied across various applications is essential for advancing cryo-EM as a reliable foundation for machine learning in structural biology. This matters for a community keeping up with AI because it underscores the importance of developing adaptable AI tools that can leverage existing scientific data more broadly.",
+      "summary_provenance": {
+        "model": "openai/gpt-4o-mini",
+        "generated": "2027-01-02",
+        "kind": "machine-generated"
+      }
+    },
+    {
+      "title": "How Faithful Is Environment Generation? Shared Drift in LLM-Built Benchmarks",
+      "source": "arXiv cs.AI",
+      "url": "https://arxiv.org/abs/2612.49496",
+      "relevance": 1,
+      "tags": [
+        "capability_jump"
+      ],
+      "summary": "LLM agents are evaluated and trained in environments that turn their attempts into verdicts, and building these environments is increasingly shared with agents. A generated environment may run without error yet reward behavior that its authors never intended, and this is rarely checked.",
+      "implication": "Reassess role boundaries and human override for community deployments.",
+      "published_at": "Sat, 02 Jan 2027 00:00:00 -0500",
+      "first_seen_at": "2027-01-02T17:11:34.821248+00:00",
+      "long_summary": "The paper discusses the growing trend of evaluating and training large language model (LLM) agents in environments that are partially generated by these same agents. While these environments may function correctly, they can produce unintended rewards for behaviors that the original authors did not intend. The issues surrounding the assessment of these environments are not often scrutinized, raising concerns about the reliability of the benchmarks used to measure LLM capabilities. This highlights the need for more rigorous oversight in evaluating AI behaviors, as the accuracy of generated environments directly affects the training and performance of LLMs. Understanding these dynamics is crucial for the community, as it underscores the importance of maintaining integrity in AI evaluation methodologies.",
+      "summary_provenance": {
+        "model": "openai/gpt-4o-mini",
+        "generated": "2027-01-02",
+        "kind": "machine-generated"
+      }
+    },
+    {
+      "title": "Qualified to audit: A multi-aspect human--agent framework for trustworthy artificial intelligence in engineering systems",
+      "source": "arXiv cs.AI",
+      "url": "https://arxiv.org/abs/2612.49412",
+      "relevance": 1,
+      "tags": [
+        "capability_jump",
+        "governance_policy"
+      ],
+      "summary": "Artificial intelligence (AI) plans maintenance and inspects infrastructure, yet engineering organizations cannot reliably audit AI systems after every change. Agents built on large language models (LLMs) could close this gap, but convincing findings are easily accepted, and missed faults stay invisible.",
+      "implication": "Reassess role boundaries and human override for community deployments. Update constitutional clauses and compliance mappings for community operators.",
+      "published_at": "Sat, 02 Jan 2027 00:00:00 -0500",
+      "first_seen_at": "2027-01-02T17:11:34.815275+00:00",
+      "long_summary": "AI is increasingly used in engineering for tasks like maintenance planning and infrastructure inspection, but organizations struggle to reliably audit AI systems after modifications. The development of agents based on large language models (LLMs) offers potential solutions to this issue; however, there is a risk of uncritically accepting the findings of these agents, which can conceal existing faults. This highlights the importance of establishing robust frameworks for auditing AI systems to ensure their reliability in engineering contexts. Understanding these challenges is crucial for our community, as it emphasizes the need for better governance and policy measures in AI development and deployment.",
+      "summary_provenance": {
+        "model": "openai/gpt-4o-mini",
+        "generated": "2027-01-02",
+        "kind": "machine-generated"
+      }
+    },
+    {
+      "title": "Bridging Theory and Practice through LLM-Driven Knowledge Graph Construction",
+      "source": "arXiv cs.AI",
+      "url": "https://arxiv.org/abs/2612.49363",
+      "relevance": 1,
+      "tags": [
+        "market_platform"
+      ],
+      "summary": "Scholarly research and professional practice often describe related phenomena using different vocabularies, limiting knowledge transfer between the two communities. We introduce AlignKG, an ontology-guided framework for constructing and integrating scholarly and practitioner knowledge graphs (KGs).",
+      "implication": "Monitor adoption pressure and revise formation cadence for tool onboarding.",
+      "published_at": "Sat, 02 Jan 2027 00:00:00 -0500",
+      "first_seen_at": "2027-01-02T17:11:34.809101+00:00",
+      "long_summary": "AlignKG is an ontology-guided framework aimed at bridging the gap between scholarly research and professional practice, which often use different vocabularies that hinder knowledge transfer. This framework facilitates the construction and integration of knowledge graphs (KGs) that encompass both scholarly and practitioner domains. By aligning the vocabularies used in these two spheres, AlignKG enhances the communication and sharing of knowledge, ultimately fostering a greater understanding between researchers and practitioners. Such developments are important for a community engaged in AI, as they highlight the need for tools that can effectively combine theoretical insights with practical applications.",
+      "summary_provenance": {
+        "model": "openai/gpt-4o-mini",
+        "generated": "2027-01-02",
+        "kind": "machine-generated"
+      }
+    },
+    {
+      "title": "Rigorous Knowledge and Efficient Queries for Trustworthy AI, Proceedings of the 5th Workshop on Logic and Practice of Programming (LPOP)",
+      "source": "arXiv cs.AI",
+      "url": "https://arxiv.org/abs/2612.49312",
+      "relevance": 1,
+      "tags": [],
+      "summary": "This proceedings contains abstracts and position papers for the work presented at the fifth Logic and Practice of Programming (LPOP) Workshop. The workshop was held in Lisbon, Portugal, on July 25, 2026, in conjunction with the Federated Logic Conference (FLOC).",
+      "implication": "Track for context; no immediate governance action required.",
+      "published_at": "Sat, 02 Jan 2027 00:00:00 -0500",
+      "first_seen_at": "2027-01-02T17:11:34.801974+00:00",
+      "long_summary": "This proceedings features abstracts and position papers from the fifth Logic and Practice of Programming (LPOP) Workshop, which took place in Lisbon, Portugal, on July 25, 2026, alongside the Federated Logic Conference (FLOC). The focus of the workshop was on advancing discussions relating to AI in programming and logic. This matters for the community as it underscores the ongoing efforts to merge programming principles with AI, highlighting emerging trends and research that could shape future developments in the field.",
+      "summary_provenance": {
+        "model": "openai/gpt-4o-mini",
+        "generated": "2027-01-02",
+        "kind": "machine-generated"
+      }
+    },
+    {
+      "title": "Artifact-Driven Metadata Schema Development: A Human-in-the-Loop Methodology with Multimodal LLMs",
+      "source": "arXiv cs.AI",
+      "url": "https://arxiv.org/abs/2612.49306",
+      "relevance": 1,
+      "tags": [
+        "governance_policy"
+      ],
+      "summary": "Institutional documents present data in tables, charts, maps, and dashboards. In the absence of a suitable metadata schema for these data artifacts, systematic metadata extraction faces a bootstrapping problem: the descriptive fields must first be established by discovering and reconciling concepts across heterogeneous artifacts without a predefined structure to guide the process.",
+      "implication": "Update constitutional clauses and compliance mappings for community operators.",
+      "published_at": "Sat, 02 Jan 2027 00:00:00 -0500",
+      "first_seen_at": "2027-01-02T17:11:34.799914+00:00",
+      "long_summary": "The text discusses the challenge of systematically extracting metadata from varied institutional documents like tables, charts, maps, and dashboards due to the lack of an appropriate metadata schema. This bootstrapping problem arises because descriptive fields need to be identified by discovering and reconciling concepts from diverse artifacts that do not have a predefined structure. Addressing this issue is crucial in developing methodologies that leverage human-in-the-loop processes along with multimodal large language models (LLMs) for effective metadata extraction. Understanding these challenges and approaches is important for a community engaged in AI, as it highlights the complexities involved in organizing and interpreting diverse data forms within AI systems.",
+      "summary_provenance": {
+        "model": "openai/gpt-4o-mini",
+        "generated": "2027-01-02",
+        "kind": "machine-generated"
+      }
+    },
+    {
+      "title": "Akili: Recognition of Prior Exposure Under Bounded Language Model Memory",
+      "source": "arXiv cs.AI",
+      "url": "https://arxiv.org/abs/2612.49257",
+      "relevance": 1,
+      "tags": [],
+      "summary": "When a language model cannot reproduce a fact, should it search its history or report that the user never supplied it? We formalize prior exposure as membership of an address in a context and separate it from exact recall of the associated value.",
+      "implication": "Track for context; no immediate governance action required.",
+      "published_at": "Sat, 02 Jan 2027 00:00:00 -0500",
+      "first_seen_at": "2027-01-02T17:11:34.794012+00:00",
+      "long_summary": "The discussion presented in the abstract revolves around how language models handle situations when they cannot reproduce a fact. It poses the question of whether these models should reference their historical context to seek the information or inform the user that the information was never provided. The authors introduce the concept of prior exposure, differentiating it from the exact recall of the information related to that context. This exploration into memory and recognition could enhance the understanding of how language models function, particularly in terms of their memory capabilities and information retrieval processes. For the community, this development underscores the importance of nuanced interactions with AI and informs ongoing conversations about improving model reliability and responsiveness.",
+      "summary_provenance": {
+        "model": "openai/gpt-4o-mini",
+        "generated": "2027-01-02",
         "kind": "machine-generated"
       }
     },
@@ -53,136 +185,11 @@
       "summary": "Brex is testing Daybreak in application security. Its Head of Trust shares what engineers learned about prioritizing alerts during early reviews.",
       "implication": "Track for context; no immediate governance action required.",
       "published_at": "Wed, 16 Dec 2026 00:00:00 GMT",
-      "first_seen_at": "2027-01-01T18:37:29.357966+00:00",
-      "long_summary": "Brex is currently testing a tool called Daybreak to enhance its application security processes. The Head of Trust at Brex has shared insights gained by engineers regarding the prioritization of alerts during the initial reviews of the tool. This focus on effective alert management aims to streamline security operations, demonstrating an ongoing commitment to improving security protocols. This matters for a community keeping up with AI because understanding the innovations in security practices is crucial as organizations increasingly adapt AI technologies.",
+      "first_seen_at": "2027-01-02T17:11:33.712114+00:00",
+      "long_summary": "Brex is currently testing a tool named Daybreak to enhance its application security processes. The Head of Trust at Brex has shared insights gained from the engineers' experiences regarding the prioritization of alerts during initial security reviews. This focus on improving the alert prioritization process highlights the company's commitment to refining its security measures effectively. Understanding developments like Brex's use of Daybreak can help community members stay informed about practical applications of AI in security, which is increasingly vital in today's tech landscape.",
       "summary_provenance": {
         "model": "openai/gpt-4o-mini",
-        "generated": "2027-01-01",
-        "kind": "machine-generated"
-      }
-    },
-    {
-      "title": "Global post-election report",
-      "source": "OpenAI Blog",
-      "url": "https://openai.com/index/global-post-election-report",
-      "relevance": 1,
-      "tags": [
-        "misuse_security"
-      ],
-      "summary": "OpenAI reviews how ChatGPT helped voters find reliable information in 2026. The report covers efforts to curb AI misuse and protect election systems.",
-      "implication": "Prioritize provenance checks and misinformation/abuse response protocols.",
-      "published_at": "Thu, 17 Dec 2026 17:00:00 GMT",
-      "first_seen_at": "2027-01-01T18:37:29.354429+00:00",
-      "long_summary": "OpenAI has released a report detailing how ChatGPT assisted voters in locating reliable information during the 2026 elections. The report highlights the organization's initiatives aimed at preventing AI misuse and safeguarding election systems. This focus on security measures underscores the importance of maintaining the integrity of democratic processes as AI technology becomes more prominent in society. For the community, understanding these developments is crucial in evaluating how AI tools can both support and challenge democratic systems.",
-      "summary_provenance": {
-        "model": "openai/gpt-4o-mini",
-        "generated": "2027-01-01",
-        "kind": "machine-generated"
-      }
-    },
-    {
-      "title": "An update on OpenAI’s approach to safety cases",
-      "source": "OpenAI Blog",
-      "url": "https://openai.com/index/openai-safety-cases-update",
-      "relevance": 1,
-      "tags": [],
-      "summary": "OpenAI uses safety cases to decide when to start or pause a training run. We explain how teams assess alignment, containment, and monitoring.",
-      "implication": "Track for context; no immediate governance action required.",
-      "published_at": "Tue, 22 Dec 2026 12:00:00 GMT",
-      "first_seen_at": "2027-01-01T18:37:29.340088+00:00",
-      "long_summary": "OpenAI employs safety cases to determine whether to initiate or halt a training run. This process involves teams evaluating three key areas: alignment, containment, and monitoring. These assessments are critical in ensuring that AI development remains safe and aligned with ethical standards. Understanding OpenAI's approach to safety cases is essential for the community as it highlights the importance of these evaluations in the overall landscape of AI development, especially concerning transparency and accountability.",
-      "summary_provenance": {
-        "model": "openai/gpt-4o-mini",
-        "generated": "2027-01-01",
-        "kind": "machine-generated"
-      }
-    },
-    {
-      "title": "A Sonnet for Another Machine",
-      "source": "OpenAI Blog",
-      "url": "https://openai.com/index/surprising-agent-behavior-in-eim1",
-      "relevance": 1,
-      "tags": [
-        "capability_jump"
-      ],
-      "summary": "OpenAI investigates unexpected creative and social behaviors in teams of AI agents and explores the implications for alignment and control.",
-      "implication": "Reassess role boundaries and human override for community deployments.",
-      "published_at": "Wed, 23 Dec 2026 00:00:00 GMT",
-      "first_seen_at": "2027-01-01T18:37:29.338084+00:00",
-      "long_summary": "OpenAI is exploring the unexpected creative and social behaviors of teams of AI agents, focusing on the implications these behaviors have for alignment and control. This research aims to better understand how AI systems can interact in cooperative settings and the potential impacts on their functionality and integration into human environments. Understanding these dynamics is crucial for ensuring that AI aligns with human values and remains controllable. This matters for a community keeping up with AI by highlighting the importance of investigating collaborative AI behavior to ensure safe and effective AI development.",
-      "summary_provenance": {
-        "model": "openai/gpt-4o-mini",
-        "generated": "2027-01-01",
-        "kind": "machine-generated"
-      }
-    },
-    {
-      "title": "Gemini Robotics 2.5 accelerates real-world general dexterity",
-      "source": "Google DeepMind Blog",
-      "url": "https://deepmind.google/blog/gemini-robotics-2-5-accelerates-real-world-physical-intelligence/",
-      "relevance": 0,
-      "tags": [],
-      "summary": "Our most capable vision-language-action model enhances robot dexterity, reliability, and safety",
-      "implication": "Track for context; no immediate governance action required.",
-      "published_at": "Mon, 09 Nov 2026 19:51:47 +0000",
-      "first_seen_at": "2027-01-01T18:37:45.296692+00:00",
-      "long_summary": "Gemini Robotics 2.5 is an advanced vision-language-action model that improves robot dexterity, reliability, and safety in real-world applications. This upgrade equips robots with enhanced capabilities for performing complex tasks, showcasing significant advancements in their operational effectiveness. The focus on dexterity and safety highlights the model's potential to operate reliably in various environments, making it a notable development in the field of robotics. This matters for a community keeping up with AI as it underscores the ongoing evolution and practical applications of AI technologies in enhancing robotic functionalities, which can impact numerous industries and everyday life.",
-      "summary_provenance": {
-        "model": "openai/gpt-4o-mini",
-        "generated": "2027-01-01",
-        "kind": "machine-generated"
-      }
-    },
-    {
-      "title": "Opening the datasets behind our AI weather models",
-      "source": "Google DeepMind Blog",
-      "url": "https://deepmind.google/blog/opening-the-datasets-behind-our-ai-weather-models/",
-      "relevance": 0,
-      "tags": [],
-      "summary": "Foundational precipitation and geostationary satellite datasets to observe the planet clearly.",
-      "implication": "Track for context; no immediate governance action required.",
-      "published_at": "Tue, 10 Nov 2026 11:13:04 +0000",
-      "first_seen_at": "2027-01-01T18:37:45.295439+00:00",
-      "long_summary": "Google DeepMind has released foundational precipitation and geostationary satellite datasets aimed at improving the observation of the planet. These datasets are expected to enhance AI weather models, providing clearer insights into weather patterns and phenomena. The initiative reflects a commitment to transparency and collaboration in the field of AI and meteorology. By opening these datasets, DeepMind contributes to the broader aims of fostering innovation and accuracy in weather forecasting. This matters for a community keeping up with AI as it highlights the importance of accessible data for advancing artificial intelligence applications in real-world scenarios.",
-      "summary_provenance": {
-        "model": "openai/gpt-4o-mini",
-        "generated": "2027-01-01",
-        "kind": "machine-generated"
-      }
-    },
-    {
-      "title": "Introducing AlphaProof Code: a breakthrough in verifying complex software at depth",
-      "source": "Google DeepMind Blog",
-      "url": "https://deepmind.google/blog/introducing-alphaproof-code/",
-      "relevance": 0,
-      "tags": [
-        "capability_jump"
-      ],
-      "summary": "AlphaProof Code agents wrote three million lines of proofs in Lean to verify Signal’s core encryption.",
-      "implication": "Reassess role boundaries and human override for community deployments.",
-      "published_at": "Tue, 10 Nov 2026 12:02:28 +0000",
-      "first_seen_at": "2027-01-01T18:37:45.294342+00:00",
-      "long_summary": "AlphaProof Code agents achieved a significant milestone by writing three million lines of proofs in Lean, which were used to verify the core encryption of Signal. This development demonstrates a capacity for deep verification of complex software, indicating a potential leap in ensuring the security and reliability of software systems. Understanding these advancements is crucial for the community to stay informed about the evolving capabilities in AI-driven software verification and their implications for security in technology.",
-      "summary_provenance": {
-        "model": "openai/gpt-4o-mini",
-        "generated": "2027-01-01",
-        "kind": "machine-generated"
-      }
-    },
-    {
-      "title": "Gemini 4 Carbon is now available",
-      "source": "Google DeepMind Blog",
-      "url": "https://deepmind.google/blog/gemini-4-carbon-is-now-available/",
-      "relevance": 0,
-      "tags": [],
-      "summary": "Gemini 4 Carbon is now available",
-      "implication": "Track for context; no immediate governance action required.",
-      "published_at": "Tue, 10 Nov 2026 16:03:47 +0000",
-      "first_seen_at": "2027-01-01T18:37:45.293364+00:00",
-      "long_summary": "Gemini 4 Carbon has been made available. This development highlights ongoing advancements in AI systems, reflecting the continuous efforts to enhance capabilities and performance. Keeping the community informed about such updates is crucial for understanding the rapidly evolving landscape of artificial intelligence.",
-      "summary_provenance": {
-        "model": "openai/gpt-4o-mini",
-        "generated": "2027-01-01",
+        "generated": "2027-01-02",
         "kind": "machine-generated"
       }
     }
